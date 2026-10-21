@@ -26,6 +26,18 @@ export default function App() {
   const [onlyUnlabeled, setOnlyUnlabeled] = useState(false);
   const [saveErr, setSaveErr] = useState<string | null>(null);
   const [hiddenRuns, setHiddenRuns] = useState<string[]>(() => pref("tox.hiddenRuns", []));
+  // dark mode: saved choice, else the system setting; `d` toggles it unless typing in a field
+  const [dark, setDark] = useState<boolean>(() => pref("tox.dark", window.matchMedia?.("(prefers-color-scheme: dark)").matches ?? false));
+  useEffect(() => { document.documentElement.classList.toggle("dark", dark); }, [dark]);
+  useEffect(() => {
+    const h = (ev: KeyboardEvent) => {
+      const t = ev.target as HTMLElement;
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(t?.tagName) || t?.isContentEditable || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      if (ev.key === "d") setDark((v) => { savePref("tox.dark", !v); return !v; });
+    };
+    window.addEventListener("keydown", h);
+    return () => window.removeEventListener("keydown", h);
+  }, []);
   useEffect(() => savePref("tox.hiddenRuns", hiddenRuns), [hiddenRuns]);
 
   const reload = useCallback(() => {
@@ -127,9 +139,12 @@ export default function App() {
         </span>
         <button onClick={reload} className="text-xs text-slate-300 underline">reload results</button>
         {saveErr && <span className="text-sm text-red-300">label save failed: {saveErr}</span>}
+        <label className="text-sm flex items-center gap-1 ml-auto shrink-0" title="toggle dark mode (d)">
+          <input type="checkbox" checked={dark} onChange={(e) => { setDark(e.target.checked); savePref("tox.dark", e.target.checked); }} /> dark (d)
+        </label>
       </header>
       <div className="flex flex-1 min-h-0">
-        <aside className="w-80 shrink-0 border-r bg-white flex flex-col min-h-0">
+        <aside className="themed w-80 shrink-0 border-r bg-white flex flex-col min-h-0">
           <div className="p-2 border-b space-y-1">
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="filter: tier, queue, champion, why…" className="w-full text-sm border rounded px-2 py-1" />
             <div className="flex items-center gap-2 text-xs">
@@ -147,7 +162,7 @@ export default function App() {
               selected={g.game_id === sel} onClick={() => { setSel(g.game_id); setFocusSeq(null); setView("review"); }} />)}
           </div>
         </aside>
-        <main className="flex-1 min-w-0">
+        <main className="themed flex-1 min-w-0">
           {view === "review" && game && (
             <GameView game={game} events={events[game.game_id]} runs={runs} results={results} labels={labels} showModels={showModels}
               focusSeq={focusSeq} setFocusSeq={setFocusSeq} setLabel={setLabel} nextGame={nextGame} toggleModels={() => setShowModels((s) => !s)} />

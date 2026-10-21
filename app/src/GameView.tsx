@@ -121,7 +121,7 @@ export default function GameView(p: Props) {
               {g} {(events ?? []).filter((e) => (GROUP_OF[e.type] ?? "other") === g).length}
             </button>
           ))}
-          <span className="text-xs text-slate-400 ml-2">j/k line · 0–3 severity · y/n · x clear · e note · r reasoning · m models · [ ] game</span>
+          <span className="text-xs text-slate-400 ml-2">j/k line · 0–3 severity · y/n · x clear · e note · r reasoning · m models · d dark · [ ] game</span>
         </div>
       </div>
 

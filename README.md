@@ -121,6 +121,6 @@ Open http://127.0.0.1:5178. Labels save to `labels.json` on every keypress.
   badge per run (H / S = claude CLI Haiku / Sonnet, L / Lm = codex CLI GPT-6 Luna low / medium, Hs / Ss = Claude Code subagents, Hb / Lb = Bedrock API, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
   or reasoning summary. Untick **show model output** (or press `m`) to label blind.
 - Keys: `j`/`k` next/previous line · `0`–`3` severity (1+ means toxic) and advance · `y`/`n` toxic/not toxic and advance ·
-  `x` clear · `e` note · `r` expand reasoning · `[`/`]` previous/next game.
+  `x` clear · `e` note · `r` expand reasoning · `m` model output · `d` dark mode (also a checkbox, top right) · `[`/`]` previous/next game.
 - **Summary**: per run vs your labels: agreement, Cohen's κ, precision/recall/F1 on toxic, severity confusion matrix;
   model vs model; cost and tokens per run with a $/1k-games projection; a disagreement list where each row jumps to its line.
