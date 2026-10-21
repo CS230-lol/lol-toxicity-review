@@ -116,6 +116,15 @@ cd ~/code/lol-toxicity-review && eval "$(fnm env)" && npm run dev
 
 Open http://127.0.0.1:5178. Labels save to `labels.json` on every keypress.
 
+Deep links: `http://127.0.0.1:5178/<game_id>` opens a game (e.g. `/5658612493`), and `/<game_id>/<seq>` also focuses a chat
+line. The address bar follows your selection, and back/forward moves between games.
+
+**"Stopped"** (purple badge): a tracked player in this game ended their session after it. Their next game, in any queue,
+started more than 45 minutes after this one ended. If this was their latest game, it means they had been idle for over
+45 minutes when their history was fetched. "Kept playing" means a next game within 45 minutes; "unknown" means the latest
+game was fetched less than 45 minutes after it ended. The badge shows the gap to the next game (e.g. "1 d 3 h"). This comes
+from `histories.parquet` (`ends_session`, `gap_after_min`), and only the ~1.2k tracked players have it.
+
 - **Review**: pick a game on the left. Chat lines are the large rows; kills, objectives and buildings are the small grey
   lines between them (toggle event types with the chips; pings and shares are off by default). Each line shows a verdict
   badge per run (H / S = claude CLI Haiku / Sonnet, L / Lm = codex CLI GPT-6 Luna low / medium, Hs / Ss = Claude Code subagents, Hb / Lb = Bedrock API, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking

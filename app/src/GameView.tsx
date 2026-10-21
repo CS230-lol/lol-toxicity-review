@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { type Game, type GameEvent, type Label, type Labels, type Result, type Results, isLabeled, key, mmss, runShort } from "./types";
+import { type Game, type GameEvent, type Label, type Labels, type Result, type Results, isLabeled, key, mmss, runShort, trackedInfo } from "./types";
 
 const GROUPS: Record<string, string[]> = {
   chat: ["chat"], kill: ["kill"], objective: ["monster", "dragon_soul"], building: ["building"],
@@ -94,12 +94,14 @@ export default function GameView(p: Props) {
           <span className="text-sm">{game.queue} · {game.med_tier ?? "?"} · {mmss(game.duration_s)} · {game.ended_by}</span>
           <span className="text-sm"><b className={TEAM_TXT[winTeam]}>{winTeam} won</b> · kills <span className="text-sky-700">{game.kills.blue}</span>–<span className="text-rose-700">{game.kills.red}</span> · towers {game.towers.blue}–{game.towers.red} · drakes {game.dragons.blue}–{game.dragons.red}</span>
           <span className="text-sm text-slate-600">{nLabeled}/{chats.length} labeled</span>
-          {game.tracked.map((t) => (
-            <span key={t.pid} className={`text-xs px-1.5 py-0.5 rounded ${t.ends_session ? "bg-purple-600 text-white" : "bg-slate-200"}`}
-              title={`tracked player; gap to next game ${t.gap_after_min ?? "?"} min`}>
-              tracked P{t.pid}: {t.ends_session === null ? "unknown" : t.ends_session ? "stopped after" : "kept playing"}
-            </span>
-          ))}
+          {game.tracked.map((t) => {
+            const info = trackedInfo(t);
+            return (
+              <span key={t.pid} className={`text-xs px-1.5 py-0.5 rounded cursor-help ${t.ends_session ? "bg-purple-600 text-white" : "bg-slate-200"}`} title={info.title}>
+                tracked P{t.pid} {champ[t.pid]?.champion}: <b>{info.status}</b>{info.detail && ` · ${info.detail}`}
+              </span>
+            );
+          })}
         </div>
         <div className="grid grid-cols-2 gap-1 mt-2">
           {(["blue", "red"] as const).map((team) => (

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import GameView from "./GameView";
 import Summary from "./Summary";
-import { type Game, type GameEvent, type Label, type Labels, type LedgerTotals, type Results, RUN_SHORT, TIER_ORDER, isLabeled, mmss, runShort } from "./types";
+import { type Game, type GameEvent, type Label, type Labels, type LedgerTotals, type Results, RUN_SHORT, STOPPED_DEF, TIER_ORDER, isLabeled, mmss, runShort, trackedInfo } from "./types";
 
 const get = <T,>(u: string): Promise<T> => fetch(u).then((r) => r.json());
 const pref = <T,>(k: string, d: T): T => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } };
@@ -16,8 +16,13 @@ export default function App() {
   const [ledger, setLedger] = useState<LedgerTotals>({});
   const [labels, setLabels] = useState<Labels>({});
   const [events, setEvents] = useState<Record<number, GameEvent[]>>({});
-  const [sel, setSel] = useState<number | null>(() => pref("tox.sel", null));
-  const [focusSeq, setFocusSeq] = useState<number | null>(null);
+  // deep links: /<game_id> opens a game, /<game_id>/<seq> also focuses that chat line; the URL follows the selection
+  const fromUrl = () => {
+    const m = window.location.pathname.match(/^\/(\d+)(?:\/(\d+))?\/?$/);
+    return m ? { gid: +m[1], seq: m[2] !== undefined ? +m[2] : null } : null;
+  };
+  const [sel, setSel] = useState<number | null>(() => fromUrl()?.gid ?? pref("tox.sel", null));
+  const [focusSeq, setFocusSeq] = useState<number | null>(() => fromUrl()?.seq ?? null);
   const [view, setView] = useState<"review" | "summary">("review");
   const [showModels, setShowModels] = useState<boolean>(() => pref("tox.showModels", true));
   const [sort, setSort] = useState<Sort>(() => pref("tox.sort", "order"));
@@ -45,12 +50,24 @@ export default function App() {
     get<LedgerTotals>("/api/ledger").then(setLedger);
   }, []);
   useEffect(() => {
-    get<Game[]>("/api/games").then((g) => { setGames(g); setSel((s) => s ?? g[0]?.game_id ?? null); });
+    get<Game[]>("/api/games").then((g) => { setGames(g); setSel((s) => (s !== null && g.some((x) => x.game_id === s) ? s : g[0]?.game_id ?? null)); });
     get<Record<string, string>>("/api/chats").then(setTexts);
     get<Labels>("/api/labels").then(setLabels);
     reload();
   }, [reload]);
   useEffect(() => savePref("tox.sel", sel), [sel]);
+  useEffect(() => {
+    if (sel === null) return;
+    const path = `/${sel}${focusSeq !== null ? `/${focusSeq}` : ""}`;
+    if (path === window.location.pathname) return;
+    const sameGame = fromUrl()?.gid === sel;
+    window.history[sameGame ? "replaceState" : "pushState"](null, "", path);   // new game = history entry; line moves don't
+  }, [sel, focusSeq]);
+  useEffect(() => {
+    const h = () => { const u = fromUrl(); if (u) { setSel(u.gid); setFocusSeq(u.seq); setView("review"); } };
+    window.addEventListener("popstate", h);
+    return () => window.removeEventListener("popstate", h);
+  }, []);
   useEffect(() => savePref("tox.showModels", showModels), [showModels]);
   useEffect(() => savePref("tox.sort", sort), [sort]);
   useEffect(() => {
@@ -192,7 +209,8 @@ function GameRow({ g, c, runs, showModels, selected, onClick }: {
         <span className="text-slate-400 w-5">{g.order + 1}</span>
         <span className="font-medium text-sm truncate flex-1">{g.why}</span>
         {g.stars > 0 && <span className="px-1 rounded bg-slate-800 text-white" title="typed *** in chat">***</span>}
-        {g.tracked_stopped && <span className="px-1 rounded bg-purple-600 text-white" title="a tracked player stopped playing after this game">stopped</span>}
+        {g.tracked_stopped && <span className="px-1 rounded bg-purple-600 text-white cursor-help"
+          title={g.tracked.filter((t) => t.ends_session).map((t) => { const i = trackedInfo(t); return `P${t.pid} ${g.roster.find((r) => r.pid === t.pid)?.champion}: ${i.status}${i.detail ? `, ${i.detail}` : ""}`; }).join("\n") + "\n\n" + STOPPED_DEF}>stopped</span>}
       </div>
       <div className="flex items-center gap-1 mt-0.5 pl-5">
         <span className={`px-1 rounded ${TIER_CLS[g.med_tier ?? ""] ?? "bg-slate-200"}`}>{g.med_tier ?? "—"}</span>

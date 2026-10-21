@@ -56,6 +56,28 @@ export const runShort = (r: string) => RUN_SHORT[r] ?? r;
 
 export const TIER_ORDER = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND", "MASTER+"];
 
+/** Gap between a tracked player's game and their next one, readable: "7 min", "11.4 h", "1 d 2 h". */
+export const fmtGap = (min: number | null) => {
+  if (min === null) return null;
+  if (min < 60) return `${Math.round(min)} min`;
+  if (min < 24 * 60) return `${(min / 60).toFixed(1)} h`;
+  const d = Math.floor(min / 1440), h = Math.round((min - d * 1440) / 60);
+  return `${d} d ${h} h`;
+};
+
+export type Tracked = Game["tracked"][number];
+/** Badge text and tooltip for a tracked player (from DS histories.parquet: ends_session, gap_after_min). */
+export function trackedInfo(t: Tracked) {
+  const gap = fmtGap(t.gap_after_min);
+  const status = t.ends_session === null ? "unknown" : t.ends_session ? "stopped after" : "kept playing";
+  const detail = gap ? `next game ${gap} later` : t.ends_session ? "no later game in their history" : "";
+  return { status, detail, title: STOPPED_DEF + (gap ? `\nGap to next game: ${gap} (${Math.round(t.gap_after_min!)} min).` : "") };
+}
+export const STOPPED_DEF =
+  "Stopped = this tracked player's session ended after this game: their next game in any queue started more than 45 min " +
+  "after this one ended (or, if this was their latest game, they had been idle over 45 min when their history was fetched). " +
+  "Kept playing = next game within 45 min. Unknown = latest game, fetched less than 45 min after it.";
+
 export const mmss = (t: number) => {
   const s = Math.floor(t);
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
