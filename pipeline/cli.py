@@ -2,8 +2,9 @@
 those subscriptions, not AWS). One call per game: the rubric replaces the CLI's own system prompt / base instructions, the
 game (roster + all events + the chat ids to judge) goes on stdin, and a JSON schema forces {"verdicts": [...]}.
 
-usage: uv run python -m pipeline.cli claude-haiku [--games 2 | --only <id> ...] [--workers 4]
-Runs: claude-haiku, claude-sonnet (claude -p, effort low), codex-luna-low, codex-luna-medium (codex exec, gpt-6-luna).
+usage: uv run python -m pipeline.cli haiku-low [--games 2 | --only <id> ...] [--workers 4]
+Runs (named <model>-<effort>): haiku-low, sonnet-low (claude -p); luna-low, luna-medium (codex exec, gpt-6-luna);
+terra-low (codex exec, gpt-5.6-terra: gpt-6-terra is not available to Codex on a ChatGPT account).
 Each game's reply is cached in imports/<run>/<game>.json (rerun skips it), its verdicts are imported into results/<run>/,
 and usage goes to results/cli_ledger.jsonl (separate from the Bedrock ledger and its $3 cap).
 """
@@ -19,13 +20,18 @@ ROOT = Path(__file__).resolve().parent.parent
 IMPORTS, RES = ROOT / "imports", ROOT / "results"
 LEDGER = RES / "cli_ledger.jsonl"
 RUNS = {
-    "claude-haiku": ("claude", "haiku", "low"),
-    "claude-sonnet": ("claude", "sonnet", "low"),
-    "codex-luna-low": ("codex", "gpt-6-luna", "low"),
-    "codex-luna-medium": ("codex", "gpt-6-luna", "medium"),
+    "haiku-low": ("claude", "haiku", "low"),
+    "sonnet-low": ("claude", "sonnet", "low"),
+    "luna-low": ("codex", "gpt-6-luna", "low"),
+    "luna-medium": ("codex", "gpt-6-luna", "medium"),
+    "terra-low": ("codex", "gpt-5.6-terra", "low"),
 }
-# API-equivalent USD per 1M tokens, for the cost column only (nothing is billed per call): Luna at its Bedrock us. rate.
-LUNA_EQUIV = {"input": 0.11, "cache_read": 0.011, "output": 0.55}
+# API-equivalent USD per 1M tokens for codex runs, for the cost column only (nothing is billed per call): each model's
+# Bedrock us. rate card. Claude runs use the claude CLI's own total_cost_usd.
+CODEX_EQUIV = {
+    "gpt-6-luna": {"input": 0.11, "cache_read": 0.011, "output": 0.55},
+    "gpt-5.6-terra": {"input": 2.2, "cache_read": 0.22, "output": 13.2},
+}
 
 RUBRIC = BATCH_RUBRIC.split("## Output")[0] + """## Output
 
@@ -89,7 +95,8 @@ def run_codex(model, effort, prompt, cwd):
     cached = u.get("cached_input_tokens", 0)
     usage = {"input": u.get("input_tokens", 0) - cached, "cache_write": u.get("cache_write_input_tokens", 0),
              "cache_read": cached, "output": u.get("output_tokens", 0), "reasoning": u.get("reasoning_output_tokens")}
-    equiv = sum(usage[k] * LUNA_EQUIV[k] for k in LUNA_EQUIV) / 1e6
+    rate = CODEX_EQUIV[model]
+    equiv = sum(usage[k] * rate[k] for k in rate) / 1e6
     return out, usage, equiv, model
 
 

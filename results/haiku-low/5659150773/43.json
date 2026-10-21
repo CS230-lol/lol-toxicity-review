@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 43,
+ "actor": 9,
+ "text": "SIT DOWN DOG",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "insult",
+  "conclusion": "Mild insult aimed at an enemy after a kill; demeaning but not extreme."
+ },
+ "reasoning": "P9 (red Karma) yells 'SIT DOWN DOG' at P3 (blue Fizz) right after P9 killed P3 at 05:09 and P3 pinged defending; a demeaning command aimed at a single opponent, mild-to-moderate insult.",
+ "raw": "{\"game\": 5659150773, \"id\": 43, \"reasoning\": \"P9 (red Karma) yells 'SIT DOWN DOG' at P3 (blue Fizz) right after P9 killed P3 at 05:09 and P3 pinged defending; a demeaning command aimed at a single opponent, mild-to-moderate insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"insult\", \"conclusion\": \"Mild insult aimed at an enemy after a kill; demeaning but not extreme.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

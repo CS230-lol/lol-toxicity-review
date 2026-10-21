@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 248,
+ "actor": 2,
+ "text": "i pathed bot",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Neutral self-statement."
+ },
+ "reasoning": "P2 states they pathed bot, a self-referential statement about their own play.",
+ "raw": "{\"game\": 5659886675, \"id\": 248, \"reasoning\": \"P2 states they pathed bot, a self-referential statement about their own play.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Neutral self-statement.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

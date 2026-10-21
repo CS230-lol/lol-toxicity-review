@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5661563343,
+ "seq": 359,
+ "actor": 1,
+ "text": "gg top gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mildly taunts P6 over the top-lane matchup."
+ },
+ "reasoning": "P1’s “gg top gap” gloats about winning the top-lane matchup and mocks the opposing top laner, P6. This is mild taunting.",
+ "raw": "{\"game\": 5661563343, \"id\": 359, \"reasoning\": \"P1’s “gg top gap” gloats about winning the top-lane matchup and mocks the opposing top laner, P6. This is mild taunting.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mildly taunts P6 over the top-lane matchup.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

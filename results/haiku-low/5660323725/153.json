@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660323725,
+ "seq": 153,
+ "actor": 7,
+ "text": "u can do that?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic jab at the blue jungler's play."
+ },
+ "reasoning": "Red jungler P7 writes 'u can do that?' at 11:51, about 11 seconds after P2 (blue jungle) killed them. It is sarcastic and mocks P2's play, but it is light snark with no insult.",
+ "raw": "{\"game\": 5660323725, \"id\": 153, \"reasoning\": \"Red jungler P7 writes 'u can do that?' at 11:51, about 11 seconds after P2 (blue jungle) killed them. It is sarcastic and mocks P2's play, but it is light snark with no insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic jab at the blue jungler's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

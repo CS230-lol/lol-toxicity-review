@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 285,
+ "actor": 2,
+ "text": "plus im assassin noc",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral gameplay explanation."
+ },
+ "reasoning": "P2 explains that he is an assassin Nocturne, giving context for his play rather than insulting anyone.",
+ "raw": "{\"game\": 5659886675, \"id\": 285, \"reasoning\": \"P2 explains that he is an assassin Nocturne, giving context for his play rather than insulting anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral gameplay explanation.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

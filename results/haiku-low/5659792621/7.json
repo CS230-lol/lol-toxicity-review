@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 7,
+ "actor": 8,
+ "text": "1800 dpm average",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P4",
+  "category": "taunt",
+  "conclusion": "Mild snark at P4 about their stats."
+ },
+ "reasoning": "P8 mocks P4's claimed DPM stat sarcastically, a light jab.",
+ "raw": "{\"game\": 5659792621, \"id\": 7, \"reasoning\": \"P8 mocks P4's claimed DPM stat sarcastically, a light jab.\", \"toxic\": true, \"severity\": 1, \"target\": \"P4\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at P4 about their stats.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

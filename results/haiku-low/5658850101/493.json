@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658850101,
+ "seq": 493,
+ "actor": 2,
+ "text": "hoily",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "banter",
+  "conclusion": "Nonsense victory exclamation with no target, not toxic."
+ },
+ "reasoning": "P2 types 'hoily' right after 'ez' at game end. It reads as a meaningless victory exclamation or typo for 'holy', with no clear target or intent to hurt.",
+ "raw": "{\"game\": 5658850101, \"id\": 493, \"reasoning\": \"P2 types 'hoily' right after 'ez' at game end. It reads as a meaningless victory exclamation or typo for 'holy', with no clear target or intent to hurt.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"banter\", \"conclusion\": \"Nonsense victory exclamation with no target, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

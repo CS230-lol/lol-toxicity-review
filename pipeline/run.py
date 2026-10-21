@@ -1,8 +1,8 @@
 """Run one model configuration over every chat line of the sample, caching each answer on disk.
 
-usage (under aws-vault):  uv run python -m pipeline.run haiku-low [--games 2] [--workers 6]
-       dry run (no calls): uv run python -m pipeline.run haiku-low --dry-run
-Runs: haiku-low, luna-low, luna-medium. Lines within a game go in order (each extends the previous cached prefix);
+usage (under aws-vault):  uv run python -m pipeline.run bedrock-haiku-low [--games 2] [--workers 6]
+       dry run (no calls): uv run python -m pipeline.run bedrock-haiku-low --dry-run
+Runs: bedrock-haiku-low, bedrock-luna-low, bedrock-luna-medium. Lines within a game go in order (each extends the previous cached prefix);
 games run in parallel. Stops before any call once results/ledger.jsonl totals >= CAP_USD across all runs.
 """
 import argparse, json, sys, threading, time, traceback
@@ -16,7 +16,7 @@ from .prompt import RUBRIC, game_requests, load_games
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
 LEDGER = RES / "ledger.jsonl"
-RUNS = {"haiku-low": ("haiku", "low"), "luna-low": ("luna", "low"), "luna-medium": ("luna", "medium")}
+RUNS = {"bedrock-haiku-low": ("haiku", "low"), "bedrock-luna-low": ("luna", "low"), "bedrock-luna-medium": ("luna", "medium")}
 
 
 class Ledger:

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658998817,
+ "seq": 171,
+ "actor": 1,
+ "text": "what are u doıng on top",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "A mild, pointed criticism aimed at Xerath."
+ },
+ "reasoning": "P1 asks Xerath what they are doing “on top,” a mildly reproachful challenge directed at the opposing player.",
+ "raw": "{\"game\": 5658998817, \"id\": 171, \"reasoning\": \"P1 asks Xerath what they are doing “on top,” a mildly reproachful challenge directed at the opposing player.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"A mild, pointed criticism aimed at Xerath.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659351623,
+ "seq": 482,
+ "actor": 6,
+ "text": "now you lose bc u didnt dodge",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "This is mild personal blame."
+ },
+ "reasoning": "P6 blames P1 for the impending loss because P1 did not dodge the game, continuing the hostile exchange.",
+ "raw": "{\"game\": 5659351623, \"id\": 482, \"reasoning\": \"P6 blames P1 for the impending loss because P1 did not dodge the game, continuing the hostile exchange.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"This is mild personal blame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,91 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660167833,
+ "lines": 7,
+ "returned": 7,
+ "usage": {
+  "input": 2,
+  "cache_write": 7470,
+  "cache_read": 2691,
+  "output": 899,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0019706100000000002,
+ "latency_s": 9.3,
+ "at": "2026-10-21T00:48:13+00:00",
+ "verdicts": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "A lone 'Ñ' typed at 02:16 with no target or context; it reads as a stray keystroke or gibberish, not speech aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Meaningless single character with no hostile content or target."
+  },
+  {
+   "game": 5660167833,
+   "id": 115,
+   "reasoning": "A lone 'ñ' at 10:16 with no target or surrounding context; appears to be a stray keystroke, not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Meaningless single character, not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 168,
+   "reasoning": "'oh thanks' at 14:01 is a polite acknowledgment, likely replying to a teammate's help; no negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Polite thanks, not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 283,
+   "reasoning": "'do yall think ur gonna win this im confuised' at 22:56 is a mildly snarky, rhetorical jab at both teams while P2 is ahead; it's aimed at the group without a real insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "Mildly teasing rhetorical question with no insult; not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 291,
+   "reasoning": "'ok' at 23:56 is a neutral acknowledgment with no target or negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral one-word reply, not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 299,
+   "reasoning": "'gg' at game end from P10, the red utility who was repeatedly killed; a neutral sportsmanlike closer.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Standard 'gg', not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 304,
+   "reasoning": "'jg gap' at 24:24 is light blame aimed at the blue jungler P2 (its own team's jungler) in a game already won, or a mild comment on the jungle's gap; it's low-impact snark rather than a hurtful insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of own jungler for a gap, low-impact negativity, severity 1."
+  }
+ ]
+}

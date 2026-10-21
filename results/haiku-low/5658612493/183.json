@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 183,
+ "actor": 1,
+ "text": "plz report olaf",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "Encouraging reports of a teammate for poor play is mild toxicity."
+ },
+ "reasoning": "P1 (blue top, Ashe) asks the team to report Olaf (P2) at 15:44 after deaths; this is a call to report a teammate, which encourages reporting for play quality, aimed at a teammate.",
+ "raw": "{\"game\": 5658612493, \"id\": 183, \"reasoning\": \"P1 (blue top, Ashe) asks the team to report Olaf (P2) at 15:44 after deaths; this is a call to report a teammate, which encourages reporting for play quality, aimed at a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"Encouraging reports of a teammate for poor play is mild toxicity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

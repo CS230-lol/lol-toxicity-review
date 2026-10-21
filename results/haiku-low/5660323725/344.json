@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660323725,
+ "seq": 344,
+ "actor": 7,
+ "text": "the timings off",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "Disagreement about game timing, not toxic."
+ },
+ "reasoning": "P7 says 'the timings off', disputing P2's timing. It is a factual disagreement about the game, not a personal attack.",
+ "raw": "{\"game\": 5660323725, \"id\": 344, \"reasoning\": \"P7 says 'the timings off', disputing P2's timing. It is a factual disagreement about the game, not a personal attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"Disagreement about game timing, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

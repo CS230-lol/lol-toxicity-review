@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 312,
+ "actor": 8,
+ "text": "not really gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P8 says 'not really gg', a sarcastic but non-hostile post-game line.",
+ "raw": "{\"game\": 5659792621, \"id\": 312, \"reasoning\": \"P8 says 'not really gg', a sarcastic but non-hostile post-game line.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

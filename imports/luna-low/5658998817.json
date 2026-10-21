@@ -1,0 +1,151 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5658998817,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 8057,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 944,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.001542046,
+ "latency_s": 23.9,
+ "at": "2026-10-21T00:47:26+00:00",
+ "verdicts": [
+  {
+   "game": 5658998817,
+   "id": 11,
+   "reasoning": "P6 says “Nice try” after killing P1 and P2; it is a brief, mild taunt toward the opposing team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "A mild post-kill taunt aimed at blue."
+  },
+  {
+   "game": 5658998817,
+   "id": 21,
+   "reasoning": "P8 calls out Lux after being killed by Lux twice, apparently directing attention to the opposing mid without an explicit insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "A neutral reference to Lux, not clearly toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 22,
+   "reasoning": "P8 says “lol” after naming Lux; alone, it is too ambiguous to count as an insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Contextual laughter alone is not clearly toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 25,
+   "reasoning": "P8 sarcastically says “too skillful” following another death to Lux, mocking Lux’s play or skill.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "A mild sarcastic taunt aimed at Lux."
+  },
+  {
+   "game": 5658998817,
+   "id": 59,
+   "reasoning": "P8 asks opponents to report Briar, a teammate, but the line alone does not establish targeted abuse or a clear false accusation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "A report request without clear abuse is not toxic here."
+  },
+  {
+   "game": 5658998817,
+   "id": 168,
+   "reasoning": "P1 calls out Xerath after Xerath killed P1; this is too brief and ambiguous to establish blame or an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "A name alone is not clearly toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 171,
+   "reasoning": "P1 asks Xerath what they are doing “on top,” a mildly reproachful challenge directed at the opposing player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "A mild, pointed criticism aimed at Xerath."
+  },
+  {
+   "game": 5658998817,
+   "id": 179,
+   "reasoning": "P6 says they “were taking that butt,” apparently joking about the recent kill; the phrasing reads as playful banter, not a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "This appears to be harmless banter."
+  },
+  {
+   "game": 5658998817,
+   "id": 187,
+   "reasoning": "P4 replies “ur butt better,” echoing P6’s playful phrasing rather than making a serious personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "A reciprocal joke with no clear intent to hurt."
+  },
+  {
+   "game": 5658998817,
+   "id": 294,
+   "reasoning": "P4 asks whether three opponents are top, which is a game-related location question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gameplay communication."
+  },
+  {
+   "game": 5658998817,
+   "id": 317,
+   "reasoning": "P8 again asks for Briar to be reported, targeting a teammate; this is blameful and meant to invite punishment, though not an explicit insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "other",
+   "conclusion": "A mild toxic report request aimed at Briar."
+  },
+  {
+   "game": 5658998817,
+   "id": 318,
+   "reasoning": "P8 accuses Briar of intentionally feeding after asking for reports, directly blaming a teammate for the game.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "flame_teammate",
+   "conclusion": "Directly accusing a teammate of intentional feeding is moderate toxicity."
+  },
+  {
+   "game": 5658998817,
+   "id": 355,
+   "reasoning": "P4 directs a censored insult at Teemo after Teemo killed P4, using demeaning language toward an opponent.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "A direct, moderately toxic insult aimed at Teemo."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658999531,
+ "seq": 50,
+ "actor": 1,
+ "text": "ganks would help",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mildly blames a teammate for not ganking; toxic at low severity."
+ },
+ "reasoning": "P1 says ganks would help after repeatedly dying to the opposing top laner, a mild complaint that implicitly blames their own jungler, P2.",
+ "raw": "{\"game\": 5658999531, \"id\": 50, \"reasoning\": \"P1 says ganks would help after repeatedly dying to the opposing top laner, a mild complaint that implicitly blames their own jungler, P2.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mildly blames a teammate for not ganking; toxic at low severity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

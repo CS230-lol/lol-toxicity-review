@@ -1,0 +1,161 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5659500697,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 21143,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 961,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0028542800000000003,
+ "latency_s": 26.6,
+ "at": "2026-10-21T00:50:41+00:00",
+ "verdicts": [
+  {
+   "game": 5659500697,
+   "id": 154,
+   "reasoning": "P9's “.i.” has no clear target or harmful meaning in context; it appears to be a neutral or accidental message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 253,
+   "reasoning": "P5 says “wp” after a team fight; this is a brief compliment with no clear target of abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 256,
+   "reasoning": "P5 tells others to honor J4 (P7), apparently praising the opposing jungler rather than attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 257,
+   "reasoning": "P5 praises P7's engage as game-winning; this is positive, complimentary chat.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "P7 says “look at my top,” likely pointing out their lane or performance; it is not clearly aimed as an insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 264,
+   "reasoning": "P5's “3/2?” is an ambiguous question about a score or play, with no clear hostile meaning on its own.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 265,
+   "reasoning": "P7 says “he deserve sloss,” seemingly a typo-ridden, sarcastic remark about an opponent deserving a loss after their teamfight success. It is a mild taunt, but the target is unclear.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunting toward the opposing team."
+  },
+  {
+   "game": 5659500697,
+   "id": 275,
+   "reasoning": "P5 repeats the positive request to honor P7 after the fight; there is no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 276,
+   "reasoning": "P5 again compliments P7's engage as game-winning, with no harmful intent evident.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 278,
+   "reasoning": "“geeg” appears to be a typo for “gg,” a conventional end-of-game sportsmanlike remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 396,
+   "reasoning": "P5's “bro” is a generic reaction after P3's triple kill, not a clear insult or attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 397,
+   "reasoning": "P5 says “someone nerf locke,” criticizing the champion P3, Locke, as unusually strong after their successful fight. This is playful, low-impact banter rather than a personal insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "banter",
+   "conclusion": "Not toxic; the line is lighthearted champion-related banter."
+  },
+  {
+   "game": 5659500697,
+   "id": 399,
+   "reasoning": "P5 reacts to Locke's apparent strength with “wtf is this champ lmfao”; the profanity is not directed at a person, and the message reads as humorous commentary about the champion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 407,
+   "reasoning": "P3 says “gege,” likely a typo for “gg” at the end of the match; it is a conventional, non-hostile sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

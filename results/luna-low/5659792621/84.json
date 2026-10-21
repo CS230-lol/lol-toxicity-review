@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 84,
+ "actor": 5,
+ "text": "unranked",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "This is a neutral answer."
+ },
+ "reasoning": "P5 says they are unranked, answering the rank discussion.",
+ "raw": "{\"game\": 5659792621, \"id\": 84, \"reasoning\": \"P5 says they are unranked, answering the rank discussion.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"This is a neutral answer.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

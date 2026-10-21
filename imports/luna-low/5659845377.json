@@ -1,0 +1,71 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5659845377,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 22937,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 392,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00273867,
+ "latency_s": 12.4,
+ "at": "2026-10-21T00:50:52+00:00",
+ "verdicts": [
+  {
+   "game": 5659845377,
+   "id": 516,
+   "reasoning": "P9 says “gg” to the opposing team as the game is ending; this is ordinary sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral end-of-game greeting."
+  },
+  {
+   "game": 5659845377,
+   "id": 519,
+   "reasoning": "P9 tells the opposing team to report their mid, likely P3, just after P3 helped kill P6 and P9 was killed. Encouraging reports targets a player negatively.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "other",
+   "conclusion": "This is a mild toxic call to report P3."
+  },
+  {
+   "game": 5659845377,
+   "id": 520,
+   "reasoning": "P9’s exclamation mark follows the request to report mid, but by itself it conveys no clear insult or additional abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This punctuation alone is not toxic."
+  },
+  {
+   "game": 5659845377,
+   "id": 523,
+   "reasoning": "P5 addresses P9 with a joking, garbled remark about paying the masonry to win, in the context of P9’s “report mid” complaint. It reads as playful teasing rather than a serious personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "This appears to be non-hostile banter."
+  },
+  {
+   "game": 5659845377,
+   "id": 536,
+   "reasoning": "P3 says “GG” to the other team after the match is effectively decided; this is standard sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral end-of-game greeting."
+  }
+ ]
+}

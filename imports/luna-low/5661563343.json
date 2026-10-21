@@ -1,0 +1,81 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5661563343,
+ "lines": 6,
+ "returned": 6,
+ "usage": {
+  "input": 20065,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 497,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0024805,
+ "latency_s": 16.1,
+ "at": "2026-10-21T00:50:04+00:00",
+ "verdicts": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "P1 addresses P6 after killing him, with “mad bro?” serving as a mild taunt. It is directed at the opposing top laner.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mildly taunts P6 after the kill."
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "P1 appears to mock the opposing player’s purchase or recall decision, likely P6 given their top-lane rivalry and prior taunt. This is a mild personal jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mildly mocks P6’s decision to return to buy."
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "P7 tells everyone to report two opponents, accusing Lucian and Veigar of being AFK. This unfairly encourages coordinated reporting and targets P9 and P8.",
+   "toxic": true,
+   "severity": 1,
+   "target": "everyone",
+   "category": "other",
+   "conclusion": "Encourages reporting P9 and P8 by accusing them of being AFK."
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "P2 says “jung diff” in all-chat, gloating about the jungle matchup after the game is effectively won. It taunts the opposing team’s jungler, P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mildly taunts P7 over the jungle matchup."
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "P4 says “gg,” a conventional good-game message without an insulting or hostile target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A neutral good-game message."
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "P1’s “gg top gap” gloats about winning the top-lane matchup and mocks the opposing top laner, P6. This is mild taunting.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mildly taunts P6 over the top-lane matchup."
+  }
+ ]
+}

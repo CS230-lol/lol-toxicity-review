@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 88,
+ "actor": 9,
+ "text": "fedding my ahri",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Self-deprecating comment, not toxic."
+ },
+ "reasoning": "P9 (red Karma, a teammate of P8) says 'fedding my ahri' as self-deprecation about their own feeding; not aimed at P8 as a flame.",
+ "raw": "{\"game\": 5659150773, \"id\": 88, \"reasoning\": \"P9 (red Karma, a teammate of P8) says 'fedding my ahri' as self-deprecation about their own feeding; not aimed at P8 as a flame.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Self-deprecating comment, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

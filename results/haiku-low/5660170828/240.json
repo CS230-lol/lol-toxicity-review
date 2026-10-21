@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660170828,
+ "seq": 240,
+ "actor": 1,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Ambiguous bare question with no clear target or insult; not toxic under the lower-severity default."
+ },
+ "reasoning": "P1 follows the 'ff' with a bare '?' at 27:46. No teammate just died and nothing identifies a target, so it reads as an ambiguous question rather than a flame.",
+ "raw": "{\"game\": 5660170828, \"id\": 240, \"reasoning\": \"P1 follows the 'ff' with a bare '?' at 27:46. No teammate just died and nothing identifies a target, so it reads as an ambiguous question rather than a flame.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Ambiguous bare question with no clear target or insult; not toxic under the lower-severity default.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

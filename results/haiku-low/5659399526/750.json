@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659399526,
+ "seq": 750,
+ "actor": 10,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Standard 'gg' sign-off, not toxic."
+ },
+ "reasoning": "P10 (red utility) types 'gg' at game end. This is a neutral closing message with no target or negativity.",
+ "raw": "{\"game\": 5659399526, \"id\": 750, \"reasoning\": \"P10 (red utility) types 'gg' at game end. This is a neutral closing message with no target or negativity.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Standard 'gg' sign-off, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

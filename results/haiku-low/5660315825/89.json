@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660315825,
+ "seq": 89,
+ "actor": 1,
+ "text": "keep ganking me",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Complaint about getting ganked, not a personal attack; not toxic."
+ },
+ "reasoning": "P1 is complaining about being repeatedly ganked by the enemy jungler (P7) at 12:37. It reads as self-directed frustration, not a demeaning remark.",
+ "raw": "{\"game\": 5660315825, \"id\": 89, \"reasoning\": \"P1 is complaining about being repeatedly ganked by the enemy jungler (P7) at 12:37. It reads as self-directed frustration, not a demeaning remark.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Complaint about getting ganked, not a personal attack; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

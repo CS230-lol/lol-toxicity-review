@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 259,
+ "actor": 10,
+ "text": "REPORT APHELIOS",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "Encourages reporting a teammate, mild negativity toward P9."
+ },
+ "reasoning": "P10 tells everyone to report red ADC P9 at 23:27 after a series of deaths, encouraging a report of a teammate.",
+ "raw": "{\"game\": 5659886675, \"id\": 259, \"reasoning\": \"P10 tells everyone to report red ADC P9 at 23:27 after a series of deaths, encouraging a report of a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"Encourages reporting a teammate, mild negativity toward P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

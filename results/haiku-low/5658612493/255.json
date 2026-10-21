@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 255,
+ "actor": 6,
+ "text": "I mean she trying to be fair. not her fault she against a really good rumble",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "none",
+  "conclusion": "Defensive, friendly comment."
+ },
+ "reasoning": "P6 (red top) defends Ashe P1 saying the enemy is good and it's not her fault; supportive, not toxic.",
+ "raw": "{\"game\": 5658612493, \"id\": 255, \"reasoning\": \"P6 (red top) defends Ashe P1 saying the enemy is good and it's not her fault; supportive, not toxic.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"none\", \"conclusion\": \"Defensive, friendly comment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

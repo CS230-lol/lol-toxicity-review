@@ -1,0 +1,161 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660323725,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 4,
+  "cache_write": 16243,
+  "cache_read": 17903,
+  "output": 5690,
+  "reasoning": 2420
+ },
+ "api_equiv_usd": 0.006273030000000001,
+ "latency_s": 31.6,
+ "at": "2026-10-21T00:50:00+00:00",
+ "verdicts": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "Red jungler P7 writes 'u can do that?' at 11:51, about 11 seconds after P2 (blue jungle) killed them. It is sarcastic and mocks P2's play, but it is light snark with no insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic jab at the blue jungler's play."
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "At 20:33, P7 types '?????' right after P2 killed them at 20:29. A burst of '?' aimed at the enemy who just got the kill is a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild '?' jab at the blue jungler after a death."
+  },
+  {
+   "game": 5660323725,
+   "id": 334,
+   "reasoning": "P7 complains about being spotted by wards everywhere. This is frustration about the game's vision, not a personal insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about the game situation, not aimed at a person."
+  },
+  {
+   "game": 5660323725,
+   "id": 336,
+   "reasoning": "'holy fuck' is an exclamation with no target and no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Untargeted profanity is not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "P2 replies 'nah' to P7's ward complaint. It is a short disagreement with no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Plain disagreement, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 338,
+   "reasoning": "P2 says 'its obvious' in response to P7's ward complaint. It is a dismissive, condescending jab at P7's argument, which is mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Condescending dismissal of the opponent's complaint; mild passive-aggressive snark."
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "P7 says they spawned when P2 killed Baron, arguing about timing. It is a factual counter-argument about the game, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Argumentative explanation of timing, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 343,
+   "reasoning": "P7 asks 'how is that obvious', a question disputing P2's claim. It is not insulting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Pushback question, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 344,
+   "reasoning": "P7 says 'the timings off', disputing P2's timing. It is a factual disagreement about the game, not a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Disagreement about game timing, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "P7 vents 'EVERYONE HAVIN A FIELD DAY IN MY JG' about being ganked in the jungle. This complains about the game situation and is not a direct insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Frustrated venting about jungle pressure, not a personal attack."
+  },
+  {
+   "game": 5660323725,
+   "id": 495,
+   "reasoning": "P7 writes 'ENJOY THE COOKIES MAN' after being ganked. The sarcastic taunt mocks the enemy's gains, which is mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt at the enemy after their ganks."
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "P2 replies 'first time?' to P7's complaint about being ganked. It is a condescending jab at P7's death, which is mild mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild condescending mockery of the opponent's death."
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "P5 types 'gg' at game end. This is a standard sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Good-game message, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "P7 types 'ggs' at game end. This is a standard sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Good-game message, not toxic."
+  }
+ ]
+}

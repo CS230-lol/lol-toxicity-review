@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659150773,
+ "seq": 95,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P6's “?” is an ambiguous reaction after P3 used an ultimate; there is no clear evidence it is directed as blame or mockery.",
+ "raw": "{\"game\": 5659150773, \"id\": 95, \"reasoning\": \"P6's “?” is an ambiguous reaction after P3 used an ultimate; there is no clear evidence it is directed as blame or mockery.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

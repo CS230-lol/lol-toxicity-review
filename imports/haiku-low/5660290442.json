@@ -1,0 +1,281 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660290442,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 2,
+  "cache_write": 10343,
+  "cache_read": 2691,
+  "output": 2913,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0035522099999999997,
+ "latency_s": 14.9,
+ "at": "2026-10-21T00:49:36+00:00",
+ "verdicts": [
+  {
+   "game": 5660290442,
+   "id": 54,
+   "reasoning": "P4 (bot Cassiopeia) jokes with Jhin's player, P9, about a TV show. Friendly, no one is hurt, and it is not aimed to demean.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Friendly show chat with no negativity."
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "P3 posts 'XD' with no target or negative content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral laughter."
+  },
+  {
+   "game": 5660290442,
+   "id": 56,
+   "reasoning": "P4 says they are on episode 6 of the show, continuing the friendly joke with no hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral, friendly talk."
+  },
+  {
+   "game": 5660290442,
+   "id": 58,
+   "reasoning": "P7 (enemy Yi) jokes that P9 Jhin is Todd from Breaking Bad. This is a light ribbing of an opponent, but it reads as part of the shared show joke and is not a serious insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "Playful reference to the shared show joke, not meant to hurt."
+  },
+  {
+   "game": 5660290442,
+   "id": 62,
+   "reasoning": "P4 writes 'yoooo' as an excited reaction with no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral exclamation."
+  },
+  {
+   "game": 5660290442,
+   "id": 102,
+   "reasoning": "P4 says 'rip walter jr' after P6 (Sett, red top) dies at 08:00. The line mocks P6 by calling them Walter Jr., a Breaking Bad reference, which is light snark about a death.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Light mocking of a death, low impact."
+  },
+  {
+   "game": 5660290442,
+   "id": 107,
+   "reasoning": "P7 says Jhin (P9) has 'palsay' for sure, which is a mild jab at P9's play or luck after a kill sequence. It is snark, not a serious insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild snark at an enemy ADC."
+  },
+  {
+   "game": 5660290442,
+   "id": 120,
+   "reasoning": "P3 posts 'wtf' right after a sequence of deaths. It is a general exclamation not aimed at a specific person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Profanity with no target."
+  },
+  {
+   "game": 5660290442,
+   "id": 151,
+   "reasoning": "P3 types 'ahir', a misspelling of Ahri, shortly after P8 (Ahri) was killed. This is a mocking callout at the enemy mid. It is short and low impact.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild mocking callout of the enemy Ahri."
+  },
+  {
+   "game": 5660290442,
+   "id": 156,
+   "reasoning": "P3 types 'ahri' right after another kill on the enemy mid, a repeated callout with no further insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Neutral callout of the enemy Ahri."
+  },
+  {
+   "game": 5660290442,
+   "id": 158,
+   "reasoning": "P3 asks P8 whether they know how to play against Malzahar. This is a passive-aggressive jab at an enemy mid, aimed at a person.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Passive-aggressive jab at the enemy Ahri player."
+  },
+  {
+   "game": 5660290442,
+   "id": 159,
+   "reasoning": "P3 says the enemy should have brought Ignite. This is blame aimed at the enemy's summoner choices, mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild snark about the enemy's summoner spell."
+  },
+  {
+   "game": 5660290442,
+   "id": 193,
+   "reasoning": "P4 types 'jhin' at 13:59, a callout of the enemy ADC who was just killed. It is neutral on its own.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Neutral callout."
+  },
+  {
+   "game": 5660290442,
+   "id": 221,
+   "reasoning": "P3 asks 'report ahri too? xD' after the enemy Ahri (P8) has been dying. It encourages reporting a person in a mocking way, which is light and jokey.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "Mocking joke about reporting the enemy Ahri."
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "P3 says 'drake ez pz' after their team takes the Hextech Drake. This is gloating over an objective, and the enemies are not the target of a personal insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Gloating about taking the drake, mild taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 370,
+   "reasoning": "P7 asks the team to report Jhin (P9). Encouraging a report against a player is an 'other' form of toxicity, and it is aimed at P9.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Encourages reporting the enemy ADC."
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "P3 agrees 'foir sure' to report Jhin, joining the call to report P9.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Agrees with reporting the enemy ADC."
+  },
+  {
+   "game": 5660290442,
+   "id": 372,
+   "reasoning": "P7 says 'makes walter jr look normal', mocking P9 (Jhin) via the Breaking Bad joke as a dig at their play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild mocking jab at the enemy ADC."
+  },
+  {
+   "game": 5660290442,
+   "id": 375,
+   "reasoning": "P4 says 'mean!' as a playful reaction to the P7 jab. Lighthearted, no hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Playful, not hostile."
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "P4 says 'penta krill' after the enemy P7 got a penta, which is a mild jab at P7's play, a taunt about the enemy's achievement.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Neutral-ish congratulation-like jab; not meant to hurt."
+  },
+  {
+   "game": 5660290442,
+   "id": 394,
+   "reasoning": "P2 says 'XD yi player' after P7 (Yi) got kills, a mild jab at the enemy Yi player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Light mocking jab at the enemy Yi player."
+  },
+  {
+   "game": 5660290442,
+   "id": 399,
+   "reasoning": "P7 says 'let me have fun mann' during a winning streak. It is a playful boast with no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "banter",
+   "conclusion": "Playful self-expression."
+  },
+  {
+   "game": 5660290442,
+   "id": 421,
+   "reasoning": "P7 types 'EZ PENTA GG' after their penta. This is gloating and taunting the enemy team, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Gloating taunt after the penta kill."
+  },
+  {
+   "game": 5660290442,
+   "id": 422,
+   "reasoning": "P3 says 'ggwp yoi' at the end, a neutral post-game sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral gg."
+  },
+  {
+   "game": 5660290442,
+   "id": 423,
+   "reasoning": "P4 says 'gg guys!' at the end, a friendly sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly gg."
+  },
+  {
+   "game": 5660290442,
+   "id": 428,
+   "reasoning": "P5 says 'gg' at the end, neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral gg."
+  }
+ ]
+}

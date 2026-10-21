@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660170828,
+ "seq": 318,
+ "actor": 9,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "This is a non-toxic endgame greeting."
+ },
+ "reasoning": "P9 responds “gg” during the endgame; it is conventional sportsmanship, not an insult or taunt.",
+ "raw": "{\"game\": 5660170828, \"id\": 318, \"reasoning\": \"P9 responds “gg” during the endgame; it is conventional sportsmanship, not an insult or taunt.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"This is a non-toxic endgame greeting.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

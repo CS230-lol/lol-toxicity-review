@@ -64,19 +64,19 @@ The brief's $0.10 / $0.01 / $0.50 are the `global.` numbers. The `us.` profile w
 - The Anthropic one-time use-case form has never been submitted. AWS says it's required before using Anthropic models. A
   missing form normally returns `FTUFormNotFilled`, though, so it is likely not the (only) cause.
 
-## Interim runs through the local CLIs (2026-10-20)
+## Interim runs through the local CLIs (2026-10-20; runs renamed from claude-haiku / codex-luna-low)
 
 All runs used the same rubric, one whole-game prompt per call ("judge each line only from what came before it"), 633/633
 lines, 0 errors or parse failures, and 0 toxic/severity mismatches. None of it was billed to AWS.
 
 | run | how | toxic lines | sev 0/1/2/3 | tokens in / out | API-equiv $ | ≈ $/1k games |
 |---|---|---|---|---|---|---|
-| claude-haiku | `claude -p --model haiku --effort low`, rubric as `--system-prompt`, `--json-schema` | 288 | 345/241/46/1 | 603k (34% cache reads) / 135k (43k thinking) | 0.149 | 2.73 |
-| codex-luna-low | `codex exec -m gpt-6-luna` effort low, rubric as `model_instructions_file`, `--output-schema` | 249 | 384/184/57/8 | 744k (28% cached) / 43k (0 reasoning) | 0.084 (Luna Bedrock rate) | 1.54 |
+| haiku-low | `claude -p --model haiku --effort low`, rubric as `--system-prompt`, `--json-schema` | 288 | 345/241/46/1 | 603k (34% cache reads) / 135k (43k thinking) | 0.149 | 2.73 |
+| luna-low | `codex exec -m gpt-6-luna` effort low, rubric as `model_instructions_file`, `--output-schema` | 249 | 384/184/57/8 | 744k (28% cached) / 43k (0 reasoning) | 0.084 (Luna Bedrock rate) | 1.54 |
 
-- claude-haiku vs codex-luna-low: toxic yes/no agreement 80.6% (κ 0.60), severity exact 74.9%.
+- haiku-low vs luna-low: toxic yes/no agreement 80.6% (κ 0.60), severity exact 74.9%.
 - Two Claude Code subagent runs (Haiku, Sonnet; 5–6 games per context, rubric read from a file) were also made and then
-  removed at the user's request (they are in git history). The Haiku subagent agreed with claude-haiku on 87.8% of lines.
+  removed at the user's request (they are in git history). The Haiku subagent agreed with haiku-low (then called claude-haiku) on 87.8% of lines.
   All 77 disagreements were severity 0 vs 1, so the mild band is where setup and sampling noise show up.
 - Luna alone rates disability mockery ("palsy", "walter jr") and crude "your mom" sexual taunts as severity 3/slur. The
   Claude run gives them 1–2. The rubric lists ableist slurs under 3, so this is a rubric ambiguity worth settling with hand labels.

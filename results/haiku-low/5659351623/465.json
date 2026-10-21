@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 465,
+ "actor": 6,
+ "text": "gigantic pussy",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P1",
+  "category": "insult",
+  "conclusion": "Repeated demeaning insult at P1 in the same argument."
+ },
+ "reasoning": "P6 repeats the gendered insult 'gigantic pussy' aimed at P1 after the lane fight, continuing the harassment of the same player.",
+ "raw": "{\"game\": 5659351623, \"id\": 465, \"reasoning\": \"P6 repeats the gendered insult 'gigantic pussy' aimed at P1 after the lane fight, continuing the harassment of the same player.\", \"toxic\": true, \"severity\": 2, \"target\": \"P1\", \"category\": \"insult\", \"conclusion\": \"Repeated demeaning insult at P1 in the same argument.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

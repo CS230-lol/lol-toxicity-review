@@ -1,0 +1,671 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660065789,
+ "lines": 65,
+ "returned": 65,
+ "usage": {
+  "input": 4,
+  "cache_write": 20570,
+  "cache_read": 17918,
+  "output": 19200,
+  "reasoning": 6704
+ },
+ "api_equiv_usd": 0.013893579999999999,
+ "latency_s": 75.3,
+ "at": "2026-10-21T00:48:56+00:00",
+ "verdicts": [
+  {
+   "game": 5660065789,
+   "id": 149,
+   "reasoning": "P3 mocks Yasuo's Exhaust usage as a 'lame cop out'. Snark at an opponent's play, not sustained.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild snark mocking the enemy Yasuo's play."
+  },
+  {
+   "game": 5660065789,
+   "id": 250,
+   "reasoning": "P2 asks the team to ease up on Yone, a teammate who just died. This defends a teammate.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral coordination that defends a teammate."
+  },
+  {
+   "game": 5660065789,
+   "id": 252,
+   "reasoning": "'cant you see hes already down' is an exasperated remark with an ambiguous target, reading as game coordination.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Ambiguous, low-impact comment about a play."
+  },
+  {
+   "game": 5660065789,
+   "id": 254,
+   "reasoning": "P8 posts a bare 'ew' with no clear target or content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Too little content to count as toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 255,
+   "reasoning": "P2 replies with a bare 'ew'. Dismissive but low-content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Too little content to count as toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 286,
+   "reasoning": "P8 calls Thresh (P5) a 'full blown ped', a sexualized accusatory insult aimed at a person.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Demeaning insult at the blue Thresh player."
+  },
+  {
+   "game": 5660065789,
+   "id": 288,
+   "reasoning": "P2 replies 'what now?' to P8's insult, a dismissive jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild dismissive jab at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 294,
+   "reasoning": "P8 mocks P5's champion with 'look at ur champ lmao'. Snark aimed at a person.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Mild mocking of the Thresh player."
+  },
+  {
+   "game": 5660065789,
+   "id": 295,
+   "reasoning": "P2 replies with a bare '?' to P8's taunt, a dismissive jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild dismissive '?' at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 296,
+   "reasoning": "P8 calls P2 'disgusting', a demeaning insult aimed at a person.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild insult at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 297,
+   "reasoning": "P2 pushes back on P8 with 'you single P8', a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild insult at P8 in a back-and-forth."
+  },
+  {
+   "game": 5660065789,
+   "id": 314,
+   "reasoning": "P8 says 'tf that even mean', a confused reply with no toxic content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Confusion, not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 316,
+   "reasoning": "P8 posts a bare '?' with no clear target or context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Too little context to count as toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 319,
+   "reasoning": "P3 tells P8 'that you're bad', a direct insult to the enemy Yasuo's ability.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Direct but mild insult at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 320,
+   "reasoning": "P3 sarcastically tells P8 to go get kills off everyone else, mocking P8's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic snark at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 322,
+   "reasoning": "P2 tells P8 'read a book yas', a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild insult at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 333,
+   "reasoning": "P8 says 'yall god awful' to the blue team, a demeaning insult to the group.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "Mild insult aimed at the blue team."
+  },
+  {
+   "game": 5660065789,
+   "id": 341,
+   "reasoning": "P2 says 'youre dead again' to P8, who had just died to P2. Taunt at the enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 352,
+   "reasoning": "P8 says 'look at ur champion ur chronically online' to P2, a mocking insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild mocking insult at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 354,
+   "reasoning": "P2 posts a string of '?' at P8, a dismissive reply.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild dismissive '?' at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 355,
+   "reasoning": "P8 says 'i bet over lvl 150' to P2, a mild jab at their account or age.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild jab at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 356,
+   "reasoning": "P2 calls P8 a 'sped kid', using an ableist term as an insult. Hit on the uncertain side, so I rate it moderate.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Ableist-tinged insult at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 359,
+   "reasoning": "P8 writes 'if i was you bro', an unfinished line with no clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Unclear and not clearly toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 360,
+   "reasoning": "P8 says 'id buyb a rope' to P2, which suggests self-harm. This is telling someone to kill themselves.",
+   "toxic": true,
+   "severity": 3,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Suggests P2 harm themselves, a severe abuse."
+  },
+  {
+   "game": 5660065789,
+   "id": 361,
+   "reasoning": "P6 tells P5 'ur just extra thresh', a mild dig at the Thresh player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Mild dig at P5."
+  },
+  {
+   "game": 5660065789,
+   "id": 364,
+   "reasoning": "P3 says 'our thresh literally gaps you all', gloating over the enemy team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloating at the red team."
+  },
+  {
+   "game": 5660065789,
+   "id": 365,
+   "reasoning": "P2 tells P8 'youre projecting yas', a dismissive insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild dismissive insult at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 377,
+   "reasoning": "P8 calls P2 'bunz', a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild insult at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 384,
+   "reasoning": "P2 says 'waiting for yas to be dead again', a mild gloat at P8's death.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild gloat at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 388,
+   "reasoning": "P2 says 'ope there it is', a neutral reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral reaction."
+  },
+  {
+   "game": 5660065789,
+   "id": 392,
+   "reasoning": "P8 says 'lmao ok wtv u say ape' to P2, a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild dismissive insult at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 393,
+   "reasoning": "P2 says 'yas you live in gray screen' to P8, a mocking jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild mocking jab at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 394,
+   "reasoning": "P8 says 'sorry i dont live on the internet' to P2, a snarky reply.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild snark at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 396,
+   "reasoning": "P2 says 'youre still projecting' to P8, a mild jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild jab at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 397,
+   "reasoning": "P8 says 'sit playing ll all day' to P2, a mild mocking jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild mocking jab at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 398,
+   "reasoning": "P4 says 'look at the bromance', friendly teasing between opponents with no real hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "Friendly teasing, not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 399,
+   "reasoning": "P2 tells P8 they're unemployed-sounding ('im employed'), a mild jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild jab at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 400,
+   "reasoning": "P4 asks 'what yall fightin bout', neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral question."
+  },
+  {
+   "game": 5660065789,
+   "id": 403,
+   "reasoning": "P2 makes a crude sexual remark about P8 ('wants some good dick').",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "harassment",
+   "conclusion": "Crude sexual remark aimed at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 439,
+   "reasoning": "P8 says 'ekko and syndra have to be AI', a mild insult at P2 and P3.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild snark at the blue players."
+  },
+  {
+   "game": 5660065789,
+   "id": 440,
+   "reasoning": "P8 posts 'lmao' with no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 444,
+   "reasoning": "P2 posts a bare '?' in reply to P8's claim, a dismissive reply.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild dismissive '?' at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 450,
+   "reasoning": "P2 taunts the red team with 'cause you keep dying to us?' after a fight.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloating at the red team."
+  },
+  {
+   "game": 5660065789,
+   "id": 453,
+   "reasoning": "P8 says 'how that bootlicking going' to P2, a mocking jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild mocking jab at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 454,
+   "reasoning": "P2 says 'youre just saying buzz words big dog' to P8, a dismissive jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild dismissive jab at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 455,
+   "reasoning": "P4 posts 'xd', a neutral reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral reaction."
+  },
+  {
+   "game": 5660065789,
+   "id": 456,
+   "reasoning": "P8 says 'oh ik ur intelligent' to P2, a sarcastic jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild sarcastic jab at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 459,
+   "reasoning": "P3 compliments P5 with 'this thresh is a god'.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P5",
+   "category": "none",
+   "conclusion": "Compliment, not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 469,
+   "reasoning": "P8 says 'ty', a neutral thank-you.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 472,
+   "reasoning": "P2 replies 'no no thank you for the tower' sarcastically to P8, mocking.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic mocking at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 473,
+   "reasoning": "P2 corrects P8's typo 'towers***' as a mocking jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild nitpicking jab at P8."
+  },
+  {
+   "game": 5660065789,
+   "id": 476,
+   "reasoning": "P2 says 'and the ults' as a gloat at the red team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloat at the red team."
+  },
+  {
+   "game": 5660065789,
+   "id": 484,
+   "reasoning": "P3 calls someone on the enemy team 'loser' after a loss, a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "Mild insult at the red team."
+  },
+  {
+   "game": 5660065789,
+   "id": 485,
+   "reasoning": "P3 says 'lay of', a demand that someone stop, likely at P8 who was harassing them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "A demand to stop, not clearly toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 486,
+   "reasoning": "P3 says 'lay off me', a self-defensive remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-defensive, not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 502,
+   "reasoning": "P3 says 'baited' after a red player's death, a mild mocking jab at the enemy play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild mocking jab at the red team."
+  },
+  {
+   "game": 5660065789,
+   "id": 503,
+   "reasoning": "P2 posts a bare '?', which has no clear target or meaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Too little content to count as toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 504,
+   "reasoning": "P2 asks 'whered you go', a neutral question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral question."
+  },
+  {
+   "game": 5660065789,
+   "id": 506,
+   "reasoning": "P8 says 'holy carrried' sarcastically, a mild jab at P2's carry play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic jab at P2."
+  },
+  {
+   "game": 5660065789,
+   "id": 508,
+   "reasoning": "P8 says 'thresh doff' to P5, a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Mild insult at P5."
+  },
+  {
+   "game": 5660065789,
+   "id": 509,
+   "reasoning": "P8 says 'diff' at P5, a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Mild insult at P5."
+  },
+  {
+   "game": 5660065789,
+   "id": 513,
+   "reasoning": "P8 says 'supp diff' to P5, a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Mild insult at P5."
+  },
+  {
+   "game": 5660065789,
+   "id": 514,
+   "reasoning": "P8 says 'to the mon', unclear and not clearly directed.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Unclear, not clearly toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 516,
+   "reasoning": "P2 says 'ggs', a neutral closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gg."
+  },
+  {
+   "game": 5660065789,
+   "id": 517,
+   "reasoning": "P8 says 'gw luc', a neutral gg wp.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gg wp."
+  }
+ ]
+}

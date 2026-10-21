@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660290442,
+ "seq": 193,
+ "actor": 4,
+ "text": "jhin",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "Neutral callout."
+ },
+ "reasoning": "P4 types 'jhin' at 13:59, a callout of the enemy ADC who was just killed. It is neutral on its own.",
+ "raw": "{\"game\": 5660290442, \"id\": 193, \"reasoning\": \"P4 types 'jhin' at 13:59, a callout of the enemy ADC who was just killed. It is neutral on its own.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"Neutral callout.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

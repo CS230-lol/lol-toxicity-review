@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660359514,
+ "seq": 4,
+ "actor": 8,
+ "text": "we are so back",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Team celebration with no target; not toxic."
+ },
+ "reasoning": "'we are so back' is a celebratory line by red after their winning fights. It is not aimed at a person and it is not an insult.",
+ "raw": "{\"game\": 5660359514, \"id\": 4, \"reasoning\": \"'we are so back' is a celebratory line by red after their winning fights. It is not aimed at a person and it is not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Team celebration with no target; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

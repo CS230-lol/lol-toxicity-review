@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660315825,
+ "seq": 493,
+ "actor": 6,
+ "text": "gank the tank",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "banter",
+  "conclusion": "This reads as mild banter about the repeated ganks."
+ },
+ "reasoning": "P6 echoes P1’s earlier “gank the tank” after red has killed P1 repeatedly; it is a light, reciprocal gameplay taunt, not a personal insult.",
+ "raw": "{\"game\": 5660315825, \"id\": 493, \"reasoning\": \"P6 echoes P1’s earlier “gank the tank” after red has killed P1 repeatedly; it is a light, reciprocal gameplay taunt, not a personal insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"banter\", \"conclusion\": \"This reads as mild banter about the repeated ganks.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

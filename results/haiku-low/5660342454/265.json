@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660342454,
+ "seq": 265,
+ "actor": 10,
+ "text": "lmao",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral reaction to their own death; not toxic."
+ },
+ "reasoning": "P10 (red Pyke) typed \"lmao\" at 18:28, right after P4 (Ashe) killed P10. It is a reaction to their own death, not directed at anyone, with no insult or gloating.",
+ "raw": "{\"game\": 5660342454, \"id\": 265, \"reasoning\": \"P10 (red Pyke) typed \\\"lmao\\\" at 18:28, right after P4 (Ashe) killed P10. It is a reaction to their own death, not directed at anyone, with no insult or gloating.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral reaction to their own death; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

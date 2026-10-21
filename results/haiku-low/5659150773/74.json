@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 74,
+ "actor": 7,
+ "text": "top its done nub",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P1",
+  "category": "insult",
+  "conclusion": "Direct insult ('nub') aimed at an enemy top laner."
+ },
+ "reasoning": "P7 (red Amumu) says 'top its done nub' aimed at P1 (blue Darius) after top-side fight; insult calling P1 a nub.",
+ "raw": "{\"game\": 5659150773, \"id\": 74, \"reasoning\": \"P7 (red Amumu) says 'top its done nub' aimed at P1 (blue Darius) after top-side fight; insult calling P1 a nub.\", \"toxic\": true, \"severity\": 2, \"target\": \"P1\", \"category\": \"insult\", \"conclusion\": \"Direct insult ('nub') aimed at an enemy top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

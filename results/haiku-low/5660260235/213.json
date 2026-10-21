@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660260235,
+ "seq": 213,
+ "actor": 6,
+ "text": "xd?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild mocking taunt at an enemy."
+ },
+ "reasoning": "Red top P6 Gangplank mocks blue top P1 with 'xd?' after P1 died and was flamed, a light taunt aimed at an opponent.",
+ "raw": "{\"game\": 5660260235, \"id\": 213, \"reasoning\": \"Red top P6 Gangplank mocks blue top P1 with 'xd?' after P1 died and was flamed, a light taunt aimed at an opponent.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking taunt at an enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

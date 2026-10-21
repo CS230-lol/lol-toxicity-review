@@ -1,0 +1,421 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5659886675,
+ "lines": 40,
+ "returned": 40,
+ "usage": {
+  "input": 4,
+  "cache_write": 13235,
+  "cache_read": 13653,
+  "output": 11450,
+  "reasoning": 3606
+ },
+ "api_equiv_usd": 0.008508930000000001,
+ "latency_s": 47.5,
+ "at": "2026-10-21T00:49:00+00:00",
+ "verdicts": [
+  {
+   "game": 5659886675,
+   "id": 0,
+   "reasoning": "Crude hostile threat-style message at the blue team at 00:24 ('I WILL f*** YOUR FAMILIES'), with no prior context. Aimed at the opposing side.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "harassment",
+   "conclusion": "Crude, hostile message at the blue team, moderate severity."
+  },
+  {
+   "game": 5659886675,
+   "id": 1,
+   "reasoning": "Direct profanity insult ('f*** you') right after the previous hostile message, aimed at the opposing players.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "Direct insult toward the enemy team."
+  },
+  {
+   "game": 5659886675,
+   "id": 4,
+   "reasoning": "P8 tells the team to report their own support P10 (Shaco) after P10's hostile messages, encouraging a report of a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "other",
+   "conclusion": "Encourages reporting a teammate, mild negativity toward P10."
+  },
+  {
+   "game": 5659886675,
+   "id": 5,
+   "reasoning": "P10 blames ADC P9 right after P9 died ('ADC GAP'), a light blame aimed at a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of teammate P9's lane performance."
+  },
+  {
+   "game": 5659886675,
+   "id": 187,
+   "reasoning": "P10 calls out a gap between top and mid at 18:02, light blame on red teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame directed at red top and mid laners."
+  },
+  {
+   "game": 5659886675,
+   "id": 216,
+   "reasoning": "P2 expresses frustration ('NOOOO') after a fight with no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Emotional exclamation, not aimed at anyone."
+  },
+  {
+   "game": 5659886675,
+   "id": 219,
+   "reasoning": "P8 says 'tough' after a death; neutral remark with no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral comment, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 244,
+   "reasoning": "P8 makes a neutral 'bot canyon' coordination callout.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Game coordination, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 247,
+   "reasoning": "P5 sends a smiley ':}' with no negative content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral emoticon."
+  },
+  {
+   "game": 5659886675,
+   "id": 248,
+   "reasoning": "P2 states they pathed bot, a self-referential statement about their own play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Neutral self-statement."
+  },
+  {
+   "game": 5659886675,
+   "id": 259,
+   "reasoning": "P10 tells everyone to report red ADC P9 at 23:27 after a series of deaths, encouraging a report of a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Encourages reporting a teammate, mild negativity toward P9."
+  },
+  {
+   "game": 5659886675,
+   "id": 262,
+   "reasoning": "P2 asks 'why' with no clear insult or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral question."
+  },
+  {
+   "game": 5659886675,
+   "id": 263,
+   "reasoning": "P10 replies 'idk' with no hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral reply."
+  },
+  {
+   "game": 5659886675,
+   "id": 264,
+   "reasoning": "P2 mocks the enemy ADC P9 for lacking a support, a mild jab at the enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild taunt toward the enemy ADC."
+  },
+  {
+   "game": 5659886675,
+   "id": 265,
+   "reasoning": "P9 says 'ty' with no negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Polite acknowledgement."
+  },
+  {
+   "game": 5659886675,
+   "id": 266,
+   "reasoning": "P2 teasingly tells enemy ADC P9 'i know how miserable it is', a condescending jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild condescending snark at the enemy ADC."
+  },
+  {
+   "game": 5659886675,
+   "id": 267,
+   "reasoning": "P5 says 'that hard' agreeing with P2's jab at P9, mild mocking.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild mocking agreement aimed at the enemy ADC."
+  },
+  {
+   "game": 5659886675,
+   "id": 268,
+   "reasoning": "P4 compliments the enemy ADC as a good player, a sympathetic remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Friendly, non-toxic comment."
+  },
+  {
+   "game": 5659886675,
+   "id": 269,
+   "reasoning": "P2 writes 'to 1v2', a jab at the enemy ADC's laning situation.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild taunt at the enemy ADC."
+  },
+  {
+   "game": 5659886675,
+   "id": 270,
+   "reasoning": "P8 posts '27 vision score btw', an ambiguous aside with no clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral stat comment."
+  },
+  {
+   "game": 5659886675,
+   "id": 274,
+   "reasoning": "P2 snarks that the enemy ADC is begging for support, a mild jab at the red team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild snark at the red team."
+  },
+  {
+   "game": 5659886675,
+   "id": 276,
+   "reasoning": "P2 says 'he didnt get one' continuing the mockery of enemy ADC P9.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild continued mockery of the enemy ADC."
+  },
+  {
+   "game": 5659886675,
+   "id": 277,
+   "reasoning": "P9 sarcastically says 'omg ppl with brains tysm' in response to P2's jabs, a mild jab at the blue side.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic jab at blue players."
+  },
+  {
+   "game": 5659886675,
+   "id": 278,
+   "reasoning": "P2 says 'he got shaco', a mild dig at enemy ADC P9's support.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild mocking of the enemy ADC's support."
+  },
+  {
+   "game": 5659886675,
+   "id": 285,
+   "reasoning": "P2 says 'plus im assassin noc', a self-referential statement.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Neutral self-description."
+  },
+  {
+   "game": 5659886675,
+   "id": 286,
+   "reasoning": "P10 asks 'what is support?', self-deprecating and not aimed at anyone harmfully.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-deprecation, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 293,
+   "reasoning": "P4 sends a crude sexual insult ('its what i do to your mothers flaps') at the red team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "Crude sexual insult toward the enemy team, moderate severity."
+  },
+  {
+   "game": 5659886675,
+   "id": 295,
+   "reasoning": "P9 complains that teammates Gnar and Hwei called him a bot, mild blame of teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame aimed at teammates for calling him a bot."
+  },
+  {
+   "game": 5659886675,
+   "id": 298,
+   "reasoning": "P4 taunts the red team with a 'your mom' style insult ('im in your moms bot canyon').",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "Mild 'your mom' insult at the red team."
+  },
+  {
+   "game": 5659886675,
+   "id": 299,
+   "reasoning": "P10 calls the blue team's lanes a 'diff' (adc mid jg diff), a taunt toward blue.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt at the blue team's lanes."
+  },
+  {
+   "game": 5659886675,
+   "id": 301,
+   "reasoning": "P10 says 'top diff to', taunting blue top P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt at blue top laner."
+  },
+  {
+   "game": 5659886675,
+   "id": 303,
+   "reasoning": "P10 writes 'actually', an ambiguous one-word aside with no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 304,
+   "reasoning": "P10 says 'i am my whole team', self-deprecating joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-deprecation, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 305,
+   "reasoning": "P2 complains generally about getting bad supports, not aimed at a specific person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "General complaint, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 309,
+   "reasoning": "P9 says 'yea', neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral reply."
+  },
+  {
+   "game": 5659886675,
+   "id": 310,
+   "reasoning": "P5 says 'gg' after the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Good game message."
+  },
+  {
+   "game": 5659886675,
+   "id": 313,
+   "reasoning": "P2 says laning 1v2 is misery, a complaint about the situation not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about the game, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 315,
+   "reasoning": "P7 mocks red support P10 with '9x shaco' after the feed, a mild flame toward a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "flame_teammate",
+   "conclusion": "Mild mocking of teammate P10's death count."
+  },
+  {
+   "game": 5659886675,
+   "id": 316,
+   "reasoning": "P5 apologizes to P9 ('sorry aaph'), friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Friendly apology, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 317,
+   "reasoning": "P2 says 'gg' at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Good game message."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 204,
+ "actor": 6,
+ "text": "fuck yall doin here",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild hostile jab at blue team."
+ },
+ "reasoning": "P6 asks 'fuck yall doin here', a hostile jab at the blue team.",
+ "raw": "{\"game\": 5659792621, \"id\": 204, \"reasoning\": \"P6 asks 'fuck yall doin here', a hostile jab at the blue team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild hostile jab at blue team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

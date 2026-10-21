@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 259,
+ "actor": 4,
+ "text": "no, the rumber is against a very bad ashe",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild taunt at the opposing top laner."
+ },
+ "reasoning": "P4 (red bot) says the Rumble is against a very bad Ashe, a jab at P1's play; mild taunt.",
+ "raw": "{\"game\": 5658612493, \"id\": 259, \"reasoning\": \"P4 (red bot) says the Rumble is against a very bad Ashe, a jab at P1's play; mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at the opposing top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

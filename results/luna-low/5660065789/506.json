@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660065789,
+ "seq": 506,
+ "actor": 8,
+ "text": "holy carrried",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild toxic taunting."
+ },
+ "reasoning": "P8 sarcastically says “holy carried,” mocking the blue team for being carried.",
+ "raw": "{\"game\": 5660065789, \"id\": 506, \"reasoning\": \"P8 sarcastically says “holy carried,” mocking the blue team for being carried.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild toxic taunting.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

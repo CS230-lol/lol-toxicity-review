@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 187,
+ "actor": 6,
+ "text": "ERZ",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Gloating end-game shorthand; mild taunt."
+ },
+ "reasoning": "P6 (Draven) says 'ERZ' at 15:11, a gloating or mocking shorthand at the end of the game.",
+ "raw": "{\"game\": 5660438990, \"id\": 187, \"reasoning\": \"P6 (Draven) says 'ERZ' at 15:11, a gloating or mocking shorthand at the end of the game.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Gloating end-game shorthand; mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

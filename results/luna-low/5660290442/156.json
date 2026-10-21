@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660290442,
+ "seq": 156,
+ "actor": 3,
+ "text": "ahri",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P8",
+  "category": "none",
+  "conclusion": "This is a neutral clarification."
+ },
+ "reasoning": "P3 corrects the spelling of Ahri’s name, still without hostile content.",
+ "raw": "{\"game\": 5660290442, \"id\": 156, \"reasoning\": \"P3 corrects the spelling of Ahri’s name, still without hostile content.\", \"toxic\": false, \"severity\": 0, \"target\": \"P8\", \"category\": \"none\", \"conclusion\": \"This is a neutral clarification.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

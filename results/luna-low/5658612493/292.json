@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658612493,
+ "seq": 292,
+ "actor": 5,
+ "text": "i personally would K a cat",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "This is not targeted toxic speech."
+ },
+ "reasoning": "P5 says they would kill a cat, but quickly corrects the wording; this appears to be a typo, not a threat toward a player.",
+ "raw": "{\"game\": 5658612493, \"id\": 292, \"reasoning\": \"P5 says they would kill a cat, but quickly corrects the wording; this appears to be a typo, not a threat toward a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"This is not targeted toxic speech.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

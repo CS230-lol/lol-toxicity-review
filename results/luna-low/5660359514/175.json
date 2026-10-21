@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660359514,
+ "seq": 175,
+ "actor": 8,
+ "text": "flash abuser",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mildly toxic taunting of P2."
+ },
+ "reasoning": "P8 calls an opponent a “flash abuser,” a mildly derisive comment about their use of the summoner spell, likely aimed at P2 after the recent fight.",
+ "raw": "{\"game\": 5660359514, \"id\": 175, \"reasoning\": \"P8 calls an opponent a “flash abuser,” a mildly derisive comment about their use of the summoner spell, likely aimed at P2 after the recent fight.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mildly toxic taunting of P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

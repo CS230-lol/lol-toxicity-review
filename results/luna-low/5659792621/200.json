@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 200,
+ "actor": 6,
+ "text": "these kids know what DP is",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "This is not toxic."
+ },
+ "reasoning": "P6 asks if the players in the earlier rank discussion know what DP means; it is a neutral question.",
+ "raw": "{\"game\": 5659792621, \"id\": 200, \"reasoning\": \"P6 asks if the players in the earlier rank discussion know what DP means; it is a neutral question.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"This is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

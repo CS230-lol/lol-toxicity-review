@@ -1,0 +1,261 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5658999531,
+ "lines": 24,
+ "returned": 24,
+ "usage": {
+  "input": 2,
+  "cache_write": 9227,
+  "cache_read": 2691,
+  "output": 3226,
+  "reasoning": 1045
+ },
+ "api_equiv_usd": 0.0034855100000000003,
+ "latency_s": 14.0,
+ "at": "2026-10-21T00:47:24+00:00",
+ "verdicts": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "Friendly opener 'glhf <3' with no target negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly greeting, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "'glhf' is a neutral pre-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral greeting, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "'too' is a neutral reply to the greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 4,
+   "reasoning": "Self-deprecating remark about being a little scared; aimed at self only.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-deprecation, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "Playful pre-game joke ('no fun allowed') followed by 'jk', with no one being hurt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Light joke, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "Emoticon ':c' showing mild sadness, no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "'jk' follows the earlier joke, which was friendly and not directed at anyone harmfully.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "Post-game 'GGwp' sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Sportsmanlike, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "Friendly heart emoticon to opponents after a kill.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Friendly, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 50,
+   "reasoning": "At 8:55, after P1 died repeatedly and pinged for assistance, 'ganks would help' is a passive-aggressive jab at the jungler (P2) for not ganking. Low-impact blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild passive-aggressive blame of the jungler for not ganking."
+  },
+  {
+   "game": 5658999531,
+   "id": 70,
+   "reasoning": "'np' is a neutral acknowledgment after a teammate's comment.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 71,
+   "reasoning": "'teamwork' after a team fight is ambiguous but reads as a neutral or positive remark; no clear target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not clearly toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 318,
+   "reasoning": "Neutral 'gg' from P10 at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 320,
+   "reasoning": "P2 is forfeiting citing a personal reason (doctor). Calling ff is a vote, not a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Personal excuse for ff, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 321,
+   "reasoning": "Joking about a foot injury as the reason for leaving; self-directed.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 323,
+   "reasoning": "P10 jokes about needing to go to work; self-directed humor, no one attacked.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 338,
+   "reasoning": "'end pls' is a complaint about the game's length, not aimed at any person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about game, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 359,
+   "reasoning": "Neutral 'GG' from P7 after a team fight.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 361,
+   "reasoning": "At 29:44 P1 mocks the red team's composition ('why so many adc?'). Light snark aimed at the enemy team, not a personal insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Light snark mocking the enemy team's ADC-heavy comp."
+  },
+  {
+   "game": 5658999531,
+   "id": 371,
+   "reasoning": "Neutral post-game 'ggwp'.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 372,
+   "reasoning": "Neutral 'GG' from P7.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 373,
+   "reasoning": "'idk' is a neutral, non-targeted reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 374,
+   "reasoning": "'NIce' is a compliment toward the game or opponents.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Compliment, not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 375,
+   "reasoning": "Neutral 'gg' at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

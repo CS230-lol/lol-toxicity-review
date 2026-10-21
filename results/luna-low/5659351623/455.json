@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659351623,
+ "seq": 455,
+ "actor": 1,
+ "text": "im not the one giving it to u",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "none",
+  "conclusion": "This reply is not toxic."
+ },
+ "reasoning": "P1 replies that they are not the one giving P6 LP, pushing back without insulting or threatening anyone.",
+ "raw": "{\"game\": 5659351623, \"id\": 455, \"reasoning\": \"P1 replies that they are not the one giving P6 LP, pushing back without insulting or threatening anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"none\", \"conclusion\": \"This reply is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

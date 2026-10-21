@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660260235,
+ "seq": 305,
+ "actor": 3,
+ "text": "fast as hell with t1 boots",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral comment about movement speed."
+ },
+ "reasoning": "P3 Nasus comments that someone is 'fast as hell with t1 boots', a neutral observation about an opponent's movement speed with no insult.",
+ "raw": "{\"game\": 5660260235, \"id\": 305, \"reasoning\": \"P3 Nasus comments that someone is 'fast as hell with t1 boots', a neutral observation about an opponent's movement speed with no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral comment about movement speed.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

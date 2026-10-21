@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660065789,
+ "seq": 394,
+ "actor": 8,
+ "text": "sorry i dont live on the internet",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild snark at P2."
+ },
+ "reasoning": "P8 says 'sorry i dont live on the internet' to P2, a snarky reply.",
+ "raw": "{\"game\": 5660065789, \"id\": 394, \"reasoning\": \"P8 says 'sorry i dont live on the internet' to P2, a snarky reply.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

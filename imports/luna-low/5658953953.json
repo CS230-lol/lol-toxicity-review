@@ -1,0 +1,31 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5658953953,
+ "lines": 1,
+ "returned": 1,
+ "usage": {
+  "input": 10198,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 94,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.001310056,
+ "latency_s": 5.9,
+ "at": "2026-10-21T00:47:07+00:00",
+ "verdicts": [
+  {
+   "game": 5658953953,
+   "id": 509,
+   "reasoning": "P4 says “ez” to the opposing team after blue has nearly finished the game, making it a gloating taunt rather than neutral commentary.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is mild taunting directed at the red team."
+  }
+ ]
+}

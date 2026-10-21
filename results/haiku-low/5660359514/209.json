@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660359514,
+ "seq": 209,
+ "actor": 8,
+ "text": "flash abuser",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Repeated mild mocking of blue's Flash usage."
+ },
+ "reasoning": "'flash abuser' repeated at 17:31, right after blue's Hexflash and Barrier. It is a repeated mild jab at the blue team's Flash usage.",
+ "raw": "{\"game\": 5660359514, \"id\": 209, \"reasoning\": \"'flash abuser' repeated at 17:31, right after blue's Hexflash and Barrier. It is a repeated mild jab at the blue team's Flash usage.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Repeated mild mocking of blue's Flash usage.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

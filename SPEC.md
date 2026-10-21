@@ -108,7 +108,7 @@ with `error`, not retried silently, and are reported.
 - **Hard cap**: before each call the runner sums the ledger (all runs, all models); at ≥ $3.00 it stops. Expected total is
   well under $1.
 - **Result cache**: `results/<run>/<game_id>/<seq>.json` holds the parsed verdict, raw text, thinking/summary and usage.
-  Existing files are never re-billed. `<run>` is `haiku-low`, `luna-low`, `luna-medium`.
+  Existing files are never re-billed. `<run>` is `bedrock-haiku-low`, `bedrock-luna-low`, `bedrock-luna-medium` (the local CLI runs, which did run, are `haiku-low`, `luna-low`, etc.; see README).
 - Concurrency: games run in parallel (a few at a time), lines within a game strictly in order.
 
 ## 3. App (offline)

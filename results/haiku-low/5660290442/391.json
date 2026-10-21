@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660290442,
+ "seq": 391,
+ "actor": 4,
+ "text": "penta krill",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Neutral-ish congratulation-like jab; not meant to hurt."
+ },
+ "reasoning": "P4 says 'penta krill' after the enemy P7 got a penta, which is a mild jab at P7's play, a taunt about the enemy's achievement.",
+ "raw": "{\"game\": 5660290442, \"id\": 391, \"reasoning\": \"P4 says 'penta krill' after the enemy P7 got a penta, which is a mild jab at P7's play, a taunt about the enemy's achievement.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Neutral-ish congratulation-like jab; not meant to hurt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

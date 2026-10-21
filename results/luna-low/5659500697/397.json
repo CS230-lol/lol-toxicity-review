@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659500697,
+ "seq": 397,
+ "actor": 5,
+ "text": "someone nerf locke",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "banter",
+  "conclusion": "Not toxic; the line is lighthearted champion-related banter."
+ },
+ "reasoning": "P5 says “someone nerf locke,” criticizing the champion P3, Locke, as unusually strong after their successful fight. This is playful, low-impact banter rather than a personal insult.",
+ "raw": "{\"game\": 5659500697, \"id\": 397, \"reasoning\": \"P5 says “someone nerf locke,” criticizing the champion P3, Locke, as unusually strong after their successful fight. This is playful, low-impact banter rather than a personal insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"banter\", \"conclusion\": \"Not toxic; the line is lighthearted champion-related banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

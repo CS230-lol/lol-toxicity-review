@@ -1,0 +1,281 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660290442,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 12320,
+  "cache_write": 0,
+  "cache_read": 8320,
+  "output": 1732,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0023993200000000004,
+ "latency_s": 39.3,
+ "at": "2026-10-21T00:51:21+00:00",
+ "verdicts": [
+  {
+   "game": 5660290442,
+   "id": 54,
+   "reasoning": "P4 asks Jhin about watching Breaking Bad, continuing a casual conversation with no hostile intent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "This is friendly conversation, not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "P3 responds with an amused reaction to the casual exchange.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral friendly reaction."
+  },
+  {
+   "game": 5660290442,
+   "id": 56,
+   "reasoning": "P4 shares their progress in the show, continuing the light conversation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is harmless conversation."
+  },
+  {
+   "game": 5660290442,
+   "id": 58,
+   "reasoning": "P7 makes a joking Breaking Bad reference about Jhin being Todd; it follows a friendly TV discussion and is not a serious insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "This is playful banter without clear intent to hurt."
+  },
+  {
+   "game": 5660290442,
+   "id": 62,
+   "reasoning": "P4 gives an enthusiastic reaction to the ongoing casual exchange.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is harmless friendly chat."
+  },
+  {
+   "game": 5660290442,
+   "id": 102,
+   "reasoning": "P4 makes another Breaking Bad reference about Walter Jr, continuing the shared joke rather than attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is a harmless running joke."
+  },
+  {
+   "game": 5660290442,
+   "id": 107,
+   "reasoning": "P7 jokes that Jhin has palsy, mocking a disability in reference to the ongoing TV joke. This is an ableist slur/insult aimed at P9.",
+   "toxic": true,
+   "severity": 3,
+   "target": "P9",
+   "category": "slur",
+   "conclusion": "This is severe ableist abuse directed at Jhin."
+  },
+  {
+   "game": 5660290442,
+   "id": 120,
+   "reasoning": "P3 says “wtf” without directing it at a player; the line alone is just an expression of surprise or frustration.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Profanity without a personal target is not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 151,
+   "reasoning": "P3 misspells Ahri’s name while referring to the opposing midlaner, without any insulting content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "This is a neutral name reference."
+  },
+  {
+   "game": 5660290442,
+   "id": 156,
+   "reasoning": "P3 corrects the spelling of Ahri’s name, still without hostile content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "This is a neutral clarification."
+  },
+  {
+   "game": 5660290442,
+   "id": 158,
+   "reasoning": "P3 sarcastically asks Ahri if they know how to play against Malzahar, gloating after their encounters.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at Ahri."
+  },
+  {
+   "game": 5660290442,
+   "id": 159,
+   "reasoning": "P3 tells Ahri they should have brought Ignite, a pointed, mildly mocking comment about their gameplay.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "This is a mild gameplay taunt aimed at Ahri."
+  },
+  {
+   "game": 5660290442,
+   "id": 193,
+   "reasoning": "P4 says “jhin” without further content or a clear hostile implication.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "A name by itself is not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 221,
+   "reasoning": "P3 jokingly asks whether Ahri should be reported, followed by “xD”; this is playful rather than an earnest call to punish them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "banter",
+   "conclusion": "This is a light joke, not toxic speech."
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "P3 boasts that taking the dragon was easy after their team secured it, a mild opponent-directed taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is mild gloating at the opposing team."
+  },
+  {
+   "game": 5660290442,
+   "id": 370,
+   "reasoning": "P7 tells the other team to report Jhin, encouraging punishment of a specific player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "This is a mild targeted call to report Jhin."
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "P3 replies “for sure,” apparently agreeing with the call to report Jhin.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "This endorses the targeted report request."
+  },
+  {
+   "game": 5660290442,
+   "id": 372,
+   "reasoning": "P7 says Jhin makes Walter Jr look normal, extending the earlier disability mockery and targeting P9.",
+   "toxic": true,
+   "severity": 3,
+   "target": "P9",
+   "category": "slur",
+   "conclusion": "This continues severe ableist abuse directed at Jhin."
+  },
+  {
+   "game": 5660290442,
+   "id": 375,
+   "reasoning": "P4 responds “mean!” to the group’s insults, signaling that the joke has crossed a line rather than joining in.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a non-toxic objection to the mockery."
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "P4 jokes about P7’s quadra kill as “penta krill,” a playful pun without a clear attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "This is harmless playful banter."
+  },
+  {
+   "game": 5660290442,
+   "id": 394,
+   "reasoning": "P2 laughs at Yi’s play after Yi earns a penta; in context it reads as friendly admiration rather than ridicule.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "This is a friendly reaction, not a taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 399,
+   "reasoning": "P7 asks to be allowed to have fun after the penta, expressing frustration without attacking a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-targeted complaint, not toxic speech."
+  },
+  {
+   "game": 5660290442,
+   "id": 421,
+   "reasoning": "P7 celebrates the penta and game with “EZ,” a mild gloating taunt toward the opposing team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is mild opponent-directed gloating."
+  },
+  {
+   "game": 5660290442,
+   "id": 422,
+   "reasoning": "P3 says “ggwp” and appears to typo “you,” offering a sportsmanlike end-of-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a friendly good-game message."
+  },
+  {
+   "game": 5660290442,
+   "id": 423,
+   "reasoning": "P4 says “gg guys!” as a friendly closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic good-game message."
+  },
+  {
+   "game": 5660290442,
+   "id": 428,
+   "reasoning": "P5 says “gg” as a routine sportsmanlike closing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic good-game message."
+  }
+ ]
+}

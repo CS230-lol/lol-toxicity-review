@@ -1,0 +1,71 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5659845377,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 2,
+  "cache_write": 12684,
+  "cache_read": 2691,
+  "output": 1439,
+  "reasoning": 737
+ },
+ "api_equiv_usd": 0.0032834100000000005,
+ "latency_s": 14.4,
+ "at": "2026-10-21T00:49:29+00:00",
+ "verdicts": [
+  {
+   "game": 5659845377,
+   "id": 516,
+   "reasoning": "A plain 'gg' at the end of the game, sent to no one in particular. It is neutral sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral 'gg' with no target, not toxic."
+  },
+  {
+   "game": 5659845377,
+   "id": 519,
+   "reasoning": "Red bottom P9 says 'report mid' after red has lost its mid towers and is losing the game. This is aimed at red mid P8 and urges teammates to report them, which is blame and encourages a report. It is not a severe insult, so it is rated mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "Mild blame and report-encouragement aimed at the red mid teammate, with no slur or heavy insult."
+  },
+  {
+   "game": 5659845377,
+   "id": 520,
+   "reasoning": "A lone '!' sent right after P9's other messages. It carries no negative intent and no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Meaningless punctuation, not toxic."
+  },
+  {
+   "game": 5659845377,
+   "id": 523,
+   "reasoning": "Blue utility P5 is winning and jabs at the red team with a sarcastic remark about not paying for the masonry tower. It is snark at the opponents rather than a serious insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild, sarcastic gloating at the losing red team, rated low severity."
+  },
+  {
+   "game": 5659845377,
+   "id": 536,
+   "reasoning": "Blue mid P3 types a 'GG' at game end. This is a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral 'GG' at the end of the game, not toxic."
+  }
+ ]
+}

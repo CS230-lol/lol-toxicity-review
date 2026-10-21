@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 136,
+ "actor": 1,
+ "text": "could never be your fault right, games busted",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Passive-aggressive mockery of the enemy."
+ },
+ "reasoning": "P1 sarcastically says the game being busted means it can't be the enemy's fault, mocking the red team's blame.",
+ "raw": "{\"game\": 5659792621, \"id\": 136, \"reasoning\": \"P1 sarcastically says the game being busted means it can't be the enemy's fault, mocking the red team's blame.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Passive-aggressive mockery of the enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

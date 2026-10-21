@@ -1,0 +1,41 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660234160,
+ "lines": 2,
+ "returned": 2,
+ "usage": {
+  "input": 21587,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 165,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00246532,
+ "latency_s": 9.8,
+ "at": "2026-10-21T00:47:57+00:00",
+ "verdicts": [
+  {
+   "game": 5660234160,
+   "id": 228,
+   "reasoning": "P3 sends “?” to all shortly after P2 and P5 die, but it is ambiguous and not clearly directed at a player; in isolation it reads as a reaction rather than an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This ambiguous reaction is not clearly toxic."
+  },
+  {
+   "game": 5660234160,
+   "id": 460,
+   "reasoning": "P10 says “gg” to everyone at the end of the game, a conventional neutral closing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic end-of-game message."
+  }
+ ]
+}

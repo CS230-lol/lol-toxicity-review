@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657392040,
+ "seq": 2,
+ "actor": 8,
+ "text": "So we are jjust gonna be mean",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Mild commentary about the enemy being mean after first blood, not abusive."
+ },
+ "reasoning": "P8 (red mid) says 'So we are jjust gonna be mean' at 01:36, shortly after first blood. It is a mild complaint about the opponents' playstyle with no insult or target-specific abuse.",
+ "raw": "{\"game\": 5657392040, \"id\": 2, \"reasoning\": \"P8 (red mid) says 'So we are jjust gonna be mean' at 01:36, shortly after first blood. It is a mild complaint about the opponents' playstyle with no insult or target-specific abuse.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Mild commentary about the enemy being mean after first blood, not abusive.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

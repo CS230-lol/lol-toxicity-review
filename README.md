@@ -34,22 +34,22 @@ cd ~/code/lol-toxicity-review && uv run python -m pipeline.prepare
 A dry run prints the call count, a rough token count and one full prompt, and costs nothing:
 
 ```bash
-cd ~/code/lol-toxicity-review && uv run python -m pipeline.run haiku-low --dry-run
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.run bedrock-haiku-low --dry-run
 ```
 
 Real runs, under aws-vault. Results are cached in `results/<run>/<game>/<seq>.json`, so a rerun only bills missing lines.
 Every call is logged to `results/ledger.jsonl`, and the runner stops at $3.00 total across all runs:
 
 ```bash
-cd ~/code/lol-toxicity-review && aws-vault exec CS230-TIJA --no-session -- uv run python -m pipeline.run haiku-low
+cd ~/code/lol-toxicity-review && aws-vault exec CS230-TIJA --no-session -- uv run python -m pipeline.run bedrock-haiku-low
 ```
 
 ```bash
-cd ~/code/lol-toxicity-review && aws-vault exec CS230-TIJA --no-session -- uv run python -m pipeline.run luna-low
+cd ~/code/lol-toxicity-review && aws-vault exec CS230-TIJA --no-session -- uv run python -m pipeline.run bedrock-luna-low
 ```
 
 ```bash
-cd ~/code/lol-toxicity-review && aws-vault exec CS230-TIJA --no-session -- uv run python -m pipeline.run luna-medium
+cd ~/code/lol-toxicity-review && aws-vault exec CS230-TIJA --no-session -- uv run python -m pipeline.run bedrock-luna-medium
 ```
 
 Add `--games 2` to try a couple of games first, or `--only <game_id>` for one. Cost and token totals per run:
@@ -66,14 +66,16 @@ AWS. Each game is one call: the rubric replaces the CLI's system prompt (`claude
 per game in `imports/<run>/<game>.json`, so reruns skip finished games. Usage goes to `results/cli_ledger.jsonl`.
 
 ```bash
-cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli claude-haiku
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli haiku-low
 ```
 
 ```bash
-cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli codex-luna-low
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli luna-low
 ```
 
-Also available: `claude-sonnet` and `codex-luna-medium`. Use `--only <game_id>` to run a single game.
+Runs are named `<model>-<effort>`: `haiku-low` and `sonnet-low` (claude CLI); `luna-low`, `luna-medium` and `terra-low`
+(codex CLI). `terra-low` uses GPT-5.6 Terra, because Codex on a ChatGPT account doesn't offer `gpt-6-terra`. Use
+`--only <game_id>` to run a single game.
 
 ## 2c. Pasting into ChatGPT (optional)
 
@@ -126,7 +128,7 @@ from `histories.parquet` (`ends_session`, `gap_after_min`), and only the ~1.2k t
 
 - **Review**: pick a game on the left. Chat lines are the large rows; kills, objectives and buildings are the small grey
   lines between them (toggle event types with the chips; pings and shares are off by default). Each line shows a verdict
-  badge per run (H / S = claude CLI Haiku / Sonnet, L / Lm = codex CLI GPT-6 Luna low / medium, Hb / Lb = Bedrock API, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
+  badge per run (H / S = haiku-low / sonnet-low, L / Lm = luna-low / luna-medium, T = terra-low, Hb / Lb = Bedrock API runs, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
   or reasoning summary. Untick **show model output** (or press `m`) to label blind.
 - Keys: `j`/`k` next/previous line · `0`–`3` severity (1+ means toxic) and advance · `y`/`n` toxic/not toxic and advance ·
   `x` clear · `e` note · `r` expand reasoning · `m` model output · `d` dark mode (also a checkbox, top right) · `[`/`]` previous/next game.

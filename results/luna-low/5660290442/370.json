@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660290442,
+ "seq": 370,
+ "actor": 7,
+ "text": "report the jhin please",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "This is a mild targeted call to report Jhin."
+ },
+ "reasoning": "P7 tells the other team to report Jhin, encouraging punishment of a specific player.",
+ "raw": "{\"game\": 5660290442, \"id\": 370, \"reasoning\": \"P7 tells the other team to report Jhin, encouraging punishment of a specific player.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"This is a mild targeted call to report Jhin.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

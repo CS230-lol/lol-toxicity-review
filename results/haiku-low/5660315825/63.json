@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660315825,
+ "seq": 63,
+ "actor": 1,
+ "text": "gank the tank, idgaf",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Self-directed game talk with no one being attacked."
+ },
+ "reasoning": "P1 is the Malphite tank, so 'gank the tank' is self-directed. 'idgaf' is a mild shrug aimed at no one.",
+ "raw": "{\"game\": 5660315825, \"id\": 63, \"reasoning\": \"P1 is the Malphite tank, so 'gank the tank' is self-directed. 'idgaf' is a mild shrug aimed at no one.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Self-directed game talk with no one being attacked.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

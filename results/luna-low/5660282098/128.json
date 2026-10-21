@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660282098,
+ "seq": 128,
+ "actor": 6,
+ "text": "jg diff",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "This is mild toxic taunting directed at the blue jungler."
+ },
+ "reasoning": "P6’s “jg diff” is a mild, dismissive jab at the opposing jungler after the red team secures an objective.",
+ "raw": "{\"game\": 5660282098, \"id\": 128, \"reasoning\": \"P6’s “jg diff” is a mild, dismissive jab at the opposing jungler after the red team secures an objective.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"This is mild toxic taunting directed at the blue jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

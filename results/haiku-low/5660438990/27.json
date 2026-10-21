@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 27,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "none",
+  "category": "flame_teammate",
+  "conclusion": "Lone '?' after a teammate's death is a mild passive-aggressive flame."
+ },
+ "reasoning": "P6 (Draven) sends a single '?' at 03:38 right after P4 killed P9 (their own teammate); this is a mild jab at a teammate's death or at the opposing team's play, reads as a passive-aggressive flame.",
+ "raw": "{\"game\": 5660438990, \"id\": 27, \"reasoning\": \"P6 (Draven) sends a single '?' at 03:38 right after P4 killed P9 (their own teammate); this is a mild jab at a teammate's death or at the opposing team's play, reads as a passive-aggressive flame.\", \"toxic\": true, \"severity\": 1, \"target\": \"none\", \"category\": \"flame_teammate\", \"conclusion\": \"Lone '?' after a teammate's death is a mild passive-aggressive flame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

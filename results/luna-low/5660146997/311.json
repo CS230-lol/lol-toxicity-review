@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660146997,
+ "seq": 311,
+ "actor": 2,
+ "text": "lmao what a cuck",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "everyone",
+  "category": "insult",
+  "conclusion": "A moderate insult with no specific target identifiable."
+ },
+ "reasoning": "P2 calls someone a 'cuck,' a demeaning personal insult in response to the ongoing mockery. The target is not clear from the line, so this is directed broadly at the other players.",
+ "raw": "{\"game\": 5660146997, \"id\": 311, \"reasoning\": \"P2 calls someone a 'cuck,' a demeaning personal insult in response to the ongoing mockery. The target is not clear from the line, so this is directed broadly at the other players.\", \"toxic\": true, \"severity\": 2, \"target\": \"everyone\", \"category\": \"insult\", \"conclusion\": \"A moderate insult with no specific target identifiable.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

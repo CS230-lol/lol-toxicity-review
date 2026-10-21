@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659494125,
+ "seq": 308,
+ "actor": 2,
+ "text": "STUPID TEAM",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Insults own team as stupid, flaming."
+ },
+ "reasoning": "'STUPID TEAM' at 17:38 by P2 insults own teammates as stupid.",
+ "raw": "{\"game\": 5659494125, \"id\": 308, \"reasoning\": \"'STUPID TEAM' at 17:38 by P2 insults own teammates as stupid.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Insults own team as stupid, flaming.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

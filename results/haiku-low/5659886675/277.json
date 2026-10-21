@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 277,
+ "actor": 9,
+ "text": "omg ppl with brains tysm",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic jab at blue players."
+ },
+ "reasoning": "P9 sarcastically says 'omg ppl with brains tysm' in response to P2's jabs, a mild jab at the blue side.",
+ "raw": "{\"game\": 5659886675, \"id\": 277, \"reasoning\": \"P9 sarcastically says 'omg ppl with brains tysm' in response to P2's jabs, a mild jab at the blue side.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic jab at blue players.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

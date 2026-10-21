@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5657358954,
+ "seq": 100,
+ "actor": 6,
+ "text": "ur 1/3",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt aimed at P1."
+ },
+ "reasoning": "P6 mocks P1's 1/3 score after P1's recent kill, making a pointed dig at their performance.",
+ "raw": "{\"game\": 5657358954, \"id\": 100, \"reasoning\": \"P6 mocks P1's 1/3 score after P1's recent kill, making a pointed dig at their performance.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt aimed at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

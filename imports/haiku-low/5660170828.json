@@ -1,0 +1,91 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660170828,
+ "lines": 7,
+ "returned": 7,
+ "usage": {
+  "input": 2,
+  "cache_write": 8323,
+  "cache_read": 2691,
+  "output": 2064,
+  "reasoning": 1134
+ },
+ "api_equiv_usd": 0.00272371,
+ "latency_s": 10.8,
+ "at": "2026-10-21T00:47:18+00:00",
+ "verdicts": [
+  {
+   "game": 5660170828,
+   "id": 70,
+   "reasoning": "P3 (blue mid) types a neutral 'wp' to the whole lobby after a teamfight. No target and no negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral good-game style comment, not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 239,
+   "reasoning": "P1 (blue top) types 'ff' at 27:44, a surrender vote for the whole team. It is a comment on the game state, not an insult or attack on a specific player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Surrender vote about the game, not aimed at a person, so not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 240,
+   "reasoning": "P1 follows the 'ff' with a bare '?' at 27:46. No teammate just died and nothing identifies a target, so it reads as an ambiguous question rather than a flame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Ambiguous bare question with no clear target or insult; not toxic under the lower-severity default."
+  },
+  {
+   "game": 5660170828,
+   "id": 316,
+   "reasoning": "P1 types 'gg' at the end of the game. Standard sportsmanlike closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard 'gg', not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 317,
+   "reasoning": "P1 types 'wp' after the game ends. Positive sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Positive closing message, not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 318,
+   "reasoning": "P9 (red bot) types 'gg' at the game's end. Neutral sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard 'gg', not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 328,
+   "reasoning": "P9 (red bot) says 'reportable imo' at 34:39 after the game is lost, implicitly calling for someone on the other team to be reported. No name is given and there are no insults, but it encourages reporting a player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Mild toxicity: encourages reporting an unnamed opponent after the loss, with no direct insult."
+  }
+ ]
+}

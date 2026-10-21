@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 134,
+ "actor": 4,
+ "text": "3 crits on 25% is isane",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Reaction about crit damage; not toxic."
+ },
+ "reasoning": "P4 (Kog'Maw) says '3 crits on 25% is isane' at 11:33; an exclamation about a play, mild commentary with no insult.",
+ "raw": "{\"game\": 5660438990, \"id\": 134, \"reasoning\": \"P4 (Kog'Maw) says '3 crits on 25% is isane' at 11:33; an exclamation about a play, mild commentary with no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Reaction about crit damage; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

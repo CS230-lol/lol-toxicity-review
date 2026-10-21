@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658999531,
+ "seq": 5,
+ "actor": 5,
+ "text": "no fun allowed",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Light joke, not toxic."
+ },
+ "reasoning": "Playful pre-game joke ('no fun allowed') followed by 'jk', with no one being hurt.",
+ "raw": "{\"game\": 5658999531, \"id\": 5, \"reasoning\": \"Playful pre-game joke ('no fun allowed') followed by 'jk', with no one being hurt.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Light joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660438990,
+ "seq": 27,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "This context does not make the question mark toxic."
+ },
+ "reasoning": "P6's question mark follows P10's heart rather than an apparent mistake or death; there is no clear target or hostile intent.",
+ "raw": "{\"game\": 5660438990, \"id\": 27, \"reasoning\": \"P6's question mark follows P10's heart rather than an apparent mistake or death; there is no clear target or hostile intent.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"This context does not make the question mark toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

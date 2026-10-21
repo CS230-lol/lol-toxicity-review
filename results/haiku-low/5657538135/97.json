@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657538135,
+ "seq": 97,
+ "actor": 4,
+ "text": "why gank a losing lane",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of a teammate for their gank decisions."
+ },
+ "reasoning": "P4 (blue bot) blames a teammate for ganking a losing lane, which is light blame aimed at a blue teammate.",
+ "raw": "{\"game\": 5657538135, \"id\": 97, \"reasoning\": \"P4 (blue bot) blames a teammate for ganking a losing lane, which is light blame aimed at a blue teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of a teammate for their gank decisions.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

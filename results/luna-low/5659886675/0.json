@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 0,
+ "actor": 10,
+ "text": "I WILL **** YOUR FAMILIES",
+ "verdict": {
+  "toxic": true,
+  "severity": 3,
+  "target": "everyone",
+  "category": "threat",
+  "conclusion": "Severe threat directed at other players."
+ },
+ "reasoning": "P10 directs a censored threat of sexual violence toward the other players' families. This is severe threatening abuse aimed broadly at everyone.",
+ "raw": "{\"game\": 5659886675, \"id\": 0, \"reasoning\": \"P10 directs a censored threat of sexual violence toward the other players' families. This is severe threatening abuse aimed broadly at everyone.\", \"toxic\": true, \"severity\": 3, \"target\": \"everyone\", \"category\": \"threat\", \"conclusion\": \"Severe threat directed at other players.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

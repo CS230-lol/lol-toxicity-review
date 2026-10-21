@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 4,
+ "actor": 1,
+ "text": "ruderr",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Early-game ambiguous text with no clear target or insult; not toxic."
+ },
+ "reasoning": "P1 (Garen) says 'ruderr' right after getting first blood killed by P6 at 01:11 is a self-directed or light mock; no clear insult aimed at anyone, it reads as a typo-ish taunt at an early death. Too ambiguous to call toxic; pick lower severity.",
+ "raw": "{\"game\": 5660438990, \"id\": 4, \"reasoning\": \"P1 (Garen) says 'ruderr' right after getting first blood killed by P6 at 01:11 is a self-directed or light mock; no clear insult aimed at anyone, it reads as a typo-ish taunt at an early death. Too ambiguous to call toxic; pick lower severity.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Early-game ambiguous text with no clear target or insult; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

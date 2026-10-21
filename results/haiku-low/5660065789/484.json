@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660065789,
+ "seq": 484,
+ "actor": 3,
+ "text": "loser",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "insult",
+  "conclusion": "Mild insult at the red team."
+ },
+ "reasoning": "P3 calls someone on the enemy team 'loser' after a loss, a direct insult.",
+ "raw": "{\"game\": 5660065789, \"id\": 484, \"reasoning\": \"P3 calls someone on the enemy team 'loser' after a loss, a direct insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"insult\", \"conclusion\": \"Mild insult at the red team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

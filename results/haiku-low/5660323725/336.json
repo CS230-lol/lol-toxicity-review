@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660323725,
+ "seq": 336,
+ "actor": 7,
+ "text": "holy fuck",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Untargeted profanity is not toxic."
+ },
+ "reasoning": "'holy fuck' is an exclamation with no target and no insult.",
+ "raw": "{\"game\": 5660323725, \"id\": 336, \"reasoning\": \"'holy fuck' is an exclamation with no target and no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Untargeted profanity is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

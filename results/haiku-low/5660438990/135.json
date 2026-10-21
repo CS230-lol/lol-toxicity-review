@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 135,
+ "actor": 6,
+ "text": "even without crits you lose buddy!",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P4",
+  "category": "taunt",
+  "conclusion": "Condescending gloat aimed at the Kog'Maw player; mild."
+ },
+ "reasoning": "P6 (Draven) says 'even without crits you lose buddy!' at 11:39 aimed at P4 (Kog'Maw), a condescending, gloating jab.",
+ "raw": "{\"game\": 5660438990, \"id\": 135, \"reasoning\": \"P6 (Draven) says 'even without crits you lose buddy!' at 11:39 aimed at P4 (Kog'Maw), a condescending, gloating jab.\", \"toxic\": true, \"severity\": 1, \"target\": \"P4\", \"category\": \"taunt\", \"conclusion\": \"Condescending gloat aimed at the Kog'Maw player; mild.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659754213,
+ "seq": 658,
+ "actor": 2,
+ "text": "report top sabotage (stealing camps and such)",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "other",
+  "conclusion": "Mild toxicity: the jungler blames the top laner for sabotage and encourages reporting them."
+ },
+ "reasoning": "P2 (blue jungle) tells everyone to report the top laner for \"sabotage\" and stealing camps. The top lane is blue's own top (P1), who has died many times, so this reads as blaming a teammate and encouraging reports. The target is ambiguous, so I chose the lower severity.",
+ "raw": "{\"game\": 5659754213, \"id\": 658, \"reasoning\": \"P2 (blue jungle) tells everyone to report the top laner for \\\"sabotage\\\" and stealing camps. The top lane is blue's own top (P1), who has died many times, so this reads as blaming a teammate and encouraging reports. The target is ambiguous, so I chose the lower severity.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"other\", \"conclusion\": \"Mild toxicity: the jungler blames the top laner for sabotage and encourages reporting them.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

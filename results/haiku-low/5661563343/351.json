@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5661563343,
+ "seq": 351,
+ "actor": 7,
+ "text": "report our lucian and veigar afk",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "red",
+  "category": "other",
+  "conclusion": "Accuses two teammates of being AFK and urges reporting them, which is a moderate flame and encourages reports."
+ },
+ "reasoning": "Red jungle P7 tells everyone to report two of their own teammates, Lucian (P9) and Veigar (P8), as AFK. This is an attack on teammates that encourages reporting them, which can get them punished and is meant to hurt. Both teammates are named, so the target is recorded as red.",
+ "raw": "{\"game\": 5661563343, \"id\": 351, \"reasoning\": \"Red jungle P7 tells everyone to report two of their own teammates, Lucian (P9) and Veigar (P8), as AFK. This is an attack on teammates that encourages reporting them, which can get them punished and is meant to hurt. Both teammates are named, so the target is recorded as red.\", \"toxic\": true, \"severity\": 2, \"target\": \"red\", \"category\": \"other\", \"conclusion\": \"Accuses two teammates of being AFK and urges reporting them, which is a moderate flame and encourages reports.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 187,
+ "actor": 10,
+ "text": "top mid gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild team-directed taunt."
+ },
+ "reasoning": "P10 calls out a “top mid gap,” a mild dismissive comparison of opposing lanes after blue has taken several structures and is ahead.",
+ "raw": "{\"game\": 5659886675, \"id\": 187, \"reasoning\": \"P10 calls out a “top mid gap,” a mild dismissive comparison of opposing lanes after blue has taken several structures and is ahead.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild team-directed taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

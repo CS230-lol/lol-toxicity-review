@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 295,
+ "actor": 9,
+ "text": "this gnar said i am a bot & hwei said bot canyon, like i cant bruh",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame aimed at teammates for calling him a bot."
+ },
+ "reasoning": "P9 complains that teammates Gnar and Hwei called him a bot, mild blame of teammates.",
+ "raw": "{\"game\": 5659886675, \"id\": 295, \"reasoning\": \"P9 complains that teammates Gnar and Hwei called him a bot, mild blame of teammates.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame aimed at teammates for calling him a bot.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

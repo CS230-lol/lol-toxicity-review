@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5657538135,
+ "seq": 288,
+ "actor": 5,
+ "text": "MAD",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "This is mild gloating directed at the opposing team."
+ },
+ "reasoning": "P5 calls the opposing players mad, gloating after the blue team takes down opponents.",
+ "raw": "{\"game\": 5657538135, \"id\": 288, \"reasoning\": \"P5 calls the opposing players mad, gloating after the blue team takes down opponents.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"This is mild gloating directed at the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

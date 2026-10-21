@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658998817,
+ "seq": 187,
+ "actor": 4,
+ "text": "ur butt better",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Mild crude banter aimed at the red top laner."
+ },
+ "reasoning": "P4 (blue Ashe) replies 'ur butt better' to P6's jab, a crude back-and-forth banter between opponents.",
+ "raw": "{\"game\": 5658998817, \"id\": 187, \"reasoning\": \"P4 (blue Ashe) replies 'ur butt better' to P6's jab, a crude back-and-forth banter between opponents.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Mild crude banter aimed at the red top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

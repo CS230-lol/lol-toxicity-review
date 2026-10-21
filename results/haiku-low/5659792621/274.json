@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 274,
+ "actor": 8,
+ "text": "this is why you got solo'd by riven 5x as her hardest counter",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame of teammate P6's play."
+ },
+ "reasoning": "P8 tells teammate P6 they got solo'd by Riven, mocking their play.",
+ "raw": "{\"game\": 5659792621, \"id\": 274, \"reasoning\": \"P8 tells teammate P6 they got solo'd by Riven, mocking their play.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame of teammate P6's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

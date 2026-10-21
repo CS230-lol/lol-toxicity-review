@@ -1,0 +1,261 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5658999531,
+ "lines": 24,
+ "returned": 24,
+ "usage": {
+  "input": 8014,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 1621,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.001909666,
+ "latency_s": 36.1,
+ "at": "2026-10-21T00:48:02+00:00",
+ "verdicts": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "P8 offers a friendly game-start greeting; it is aimed at everyone and is not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly greeting; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "P4 returns the friendly game-start greeting to everyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly greeting; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "P3's “too” appears to continue the friendly opening exchange, with no hostile target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral conversational reply; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 4,
+   "reasoning": "P3 says they are a little scared, apparently in the lighthearted opening conversation; this is self-referential, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-directed lighthearted comment; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "P5's “no fun allowed” is followed by “jk,” signaling a playful joke rather than hostility toward anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "Clearly playful banter; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "P8 responds with a sad-face emoticon in the lighthearted exchange, without targeting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-hostile emoticon; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "P5 clarifies that “no fun allowed” was a joke; it is not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "Playful clarification; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "After being killed, P3 says “GGwp,” a conventional sportsmanlike response with no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Sportsmanlike comment; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "P8 responds with a heart emoticon after P3's “GGwp,” conveying friendliness rather than taunting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly response; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 50,
+   "reasoning": "P1 says ganks would help after repeatedly dying to the opposing top laner, a mild complaint that implicitly blames their own jungler, P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mildly blames a teammate for not ganking; toxic at low severity."
+  },
+  {
+   "game": 5658999531,
+   "id": 70,
+   "reasoning": "P1 says “np” in response to the earlier exchange, without a clear hostile target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral shorthand; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 71,
+   "reasoning": "P1's “teamwork” reads as a sarcastic jab in the context of the earlier gank complaint, aimed at P1's own team, especially the jungler P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild sarcastic criticism of the allied team's coordination; toxic at low severity."
+  },
+  {
+   "game": 5658999531,
+   "id": 318,
+   "reasoning": "P10 says “gg” to everyone, a conventional end-of-game greeting without hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Conventional sportsmanlike message; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 320,
+   "reasoning": "P2 asks to forfeit because they need to go to the doctor; this is a practical explanation, not an attack on anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Non-hostile explanation for wanting to end the game; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 321,
+   "reasoning": "P2 explains they have a foot injury, giving context for the prior message without targeting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Personal explanation; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 323,
+   "reasoning": "P10 says they have to go to work and mentions a tequila representative; it is casual personal context, not hostile speech.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Casual non-hostile comment; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 338,
+   "reasoning": "P10 asks the opposing team to end the game while their nexus is under pressure; this is a surrender plea, not an attack on a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Request to end the game without personal hostility; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 359,
+   "reasoning": "P7 says “GG” as the opposing team is losing, a routine sportsmanlike message without a clear taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Conventional sportsmanlike message; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 361,
+   "reasoning": "P1 asks why there are so many ADCs after the enemy lineup's unusual champion selections; it is a neutral question, not directed abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral question about team composition; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 371,
+   "reasoning": "P3 says “ggwp” near the end of the game, with no hostile target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Sportsmanlike message; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 372,
+   "reasoning": "P7 says “GG,” a conventional end-of-game message without hostile content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Conventional sportsmanlike message; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 373,
+   "reasoning": "P10's “idk” is a neutral reply with no identifiable attack or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral response; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 374,
+   "reasoning": "P3 says “Nice” amid end-of-game greetings, with no clear hostile context or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Positive or neutral comment; not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 375,
+   "reasoning": "P5 says “gg,” a conventional sportsmanlike closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Sportsmanlike message; not toxic."
+  }
+ ]
+}

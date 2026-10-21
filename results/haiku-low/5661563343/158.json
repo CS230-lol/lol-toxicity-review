@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5661563343,
+ "seq": 158,
+ "actor": 1,
+ "text": "what did you even back to buy",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild passive-aggressive blame aimed at an ally, below the threshold for moderate toxicity."
+ },
+ "reasoning": "\"what did you even back to buy\" is a sneering jab at a teammate for recalling at a bad time. It is passive-aggressive blame of a teammate, but not an insult or sustained abuse. The target is unclear, so the target is set to blue.",
+ "raw": "{\"game\": 5661563343, \"id\": 158, \"reasoning\": \"\\\"what did you even back to buy\\\" is a sneering jab at a teammate for recalling at a bad time. It is passive-aggressive blame of a teammate, but not an insult or sustained abuse. The target is unclear, so the target is set to blue.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild passive-aggressive blame aimed at an ally, below the threshold for moderate toxicity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659494125,
+ "seq": 183,
+ "actor": 6,
+ "text": "28?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "Neutral reply questioning the LP comment."
+ },
+ "reasoning": "P6 (red Sion) asks '28?' at 10:41, a short question responding to the LP comment, with no real negativity.",
+ "raw": "{\"game\": 5659494125, \"id\": 183, \"reasoning\": \"P6 (red Sion) asks '28?' at 10:41, a short question responding to the LP comment, with no real negativity.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"Neutral reply questioning the LP comment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

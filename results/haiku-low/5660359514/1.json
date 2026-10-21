@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660359514,
+ "seq": 1,
+ "actor": 8,
+ "text": "yas yone getting nerfed next pathc",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild snark aimed at the blue Yone player about an upcoming nerf."
+ },
+ "reasoning": "P8 (red Diana) jokes that Yone (P1) is getting nerfed next patch. This is light snark aimed at P1's champion, a mocking jab with no slur or extended abuse.",
+ "raw": "{\"game\": 5660359514, \"id\": 1, \"reasoning\": \"P8 (red Diana) jokes that Yone (P1) is getting nerfed next patch. This is light snark aimed at P1's champion, a mocking jab with no slur or extended abuse.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild snark aimed at the blue Yone player about an upcoming nerf.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

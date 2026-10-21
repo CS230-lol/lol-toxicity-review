@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660065789,
+ "seq": 286,
+ "actor": 8,
+ "text": "thresh is a full blown ped",
+ "verdict": {
+  "toxic": true,
+  "severity": 3,
+  "target": "P5",
+  "category": "slur",
+  "conclusion": "Severe toxic speech."
+ },
+ "reasoning": "P8 insults Thresh with an ableist slur, using it to demean the player.",
+ "raw": "{\"game\": 5660065789, \"id\": 286, \"reasoning\": \"P8 insults Thresh with an ableist slur, using it to demean the player.\", \"toxic\": true, \"severity\": 3, \"target\": \"P5\", \"category\": \"slur\", \"conclusion\": \"Severe toxic speech.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

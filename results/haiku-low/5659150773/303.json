@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 303,
+ "actor": 1,
+ "text": "this is probably the easiest game im going to play all year to be honest",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild gloating taunt at the enemy team."
+ },
+ "reasoning": "P1 (blue Darius), who is dominating, says the game is the easiest they'll play all year; self-boast aimed at the opponents, mild gloating.",
+ "raw": "{\"game\": 5659150773, \"id\": 303, \"reasoning\": \"P1 (blue Darius), who is dominating, says the game is the easiest they'll play all year; self-boast aimed at the opponents, mild gloating.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating taunt at the enemy team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

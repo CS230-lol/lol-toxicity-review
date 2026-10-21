@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 236,
+ "actor": 3,
+ "text": "?????",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "This is a mild nonverbal taunt."
+ },
+ "reasoning": "P3's question marks react to P6's repeated confusion and express exasperation; they are a mild jab at P6.",
+ "raw": "{\"game\": 5659792621, \"id\": 236, \"reasoning\": \"P3's question marks react to P6's repeated confusion and express exasperation; they are a mild jab at P6.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"This is a mild nonverbal taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

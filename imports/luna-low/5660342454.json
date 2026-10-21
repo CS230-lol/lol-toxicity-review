@@ -1,0 +1,41 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660342454,
+ "lines": 2,
+ "returned": 2,
+ "usage": {
+  "input": 22884,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 175,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0026134900000000004,
+ "latency_s": 8.9,
+ "at": "2026-10-21T00:46:53+00:00",
+ "verdicts": [
+  {
+   "game": 5660342454,
+   "id": 265,
+   "reasoning": "P10 says “lmao” after being killed by P4, likely laughing at the exchange; it does not directly insult or target anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a contextually plausible reaction, not toxic speech."
+  },
+  {
+   "game": 5660342454,
+   "id": 533,
+   "reasoning": "P8 asks “penta?” after P7's quadra kill, apparently hoping P7 gets a pentakill; it is light game-related banter, not an attack on a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This playful comment is not toxic."
+  }
+ ]
+}

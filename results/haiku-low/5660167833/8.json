@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660167833,
+ "seq": 8,
+ "actor": 3,
+ "text": "Ñ",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Meaningless single character with no hostile content or target."
+ },
+ "reasoning": "A lone 'Ñ' typed at 02:16 with no target or context; it reads as a stray keystroke or gibberish, not speech aimed at anyone.",
+ "raw": "{\"game\": 5660167833, \"id\": 8, \"reasoning\": \"A lone 'Ñ' typed at 02:16 with no target or context; it reads as a stray keystroke or gibberish, not speech aimed at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Meaningless single character with no hostile content or target.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660065789,
+ "seq": 297,
+ "actor": 2,
+ "text": "what are you talking about you single P8",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P8",
+  "category": "insult",
+  "conclusion": "Moderate toxic insult."
+ },
+ "reasoning": "P2 responds to P8 with a personal insult, calling them single.",
+ "raw": "{\"game\": 5660065789, \"id\": 297, \"reasoning\": \"P2 responds to P8 with a personal insult, calling them single.\", \"toxic\": true, \"severity\": 2, \"target\": \"P8\", \"category\": \"insult\", \"conclusion\": \"Moderate toxic insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

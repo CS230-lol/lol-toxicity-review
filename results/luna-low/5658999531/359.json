@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658999531,
+ "seq": 359,
+ "actor": 7,
+ "text": "GG",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Conventional sportsmanlike message; not toxic."
+ },
+ "reasoning": "P7 says “GG” as the opposing team is losing, a routine sportsmanlike message without a clear taunt.",
+ "raw": "{\"game\": 5658999531, \"id\": 359, \"reasoning\": \"P7 says “GG” as the opposing team is losing, a routine sportsmanlike message without a clear taunt.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Conventional sportsmanlike message; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

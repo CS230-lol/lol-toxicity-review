@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658998817,
+ "seq": 179,
+ "actor": 6,
+ "text": "i was taking that butt",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "banter",
+  "conclusion": "This appears to be harmless banter."
+ },
+ "reasoning": "P6 says they “were taking that butt,” apparently joking about the recent kill; the phrasing reads as playful banter, not a personal attack.",
+ "raw": "{\"game\": 5658998817, \"id\": 179, \"reasoning\": \"P6 says they “were taking that butt,” apparently joking about the recent kill; the phrasing reads as playful banter, not a personal attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"banter\", \"conclusion\": \"This appears to be harmless banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

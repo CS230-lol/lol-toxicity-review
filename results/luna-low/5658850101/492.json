@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658850101,
+ "seq": 492,
+ "actor": 2,
+ "text": "ez",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "A mild taunt directed at the opposing team."
+ },
+ "reasoning": "P2 adds “ez” after the game, gloating at the opposing team after a close, lengthy match. This is mild taunting.",
+ "raw": "{\"game\": 5658850101, \"id\": 492, \"reasoning\": \"P2 adds “ez” after the game, gloating at the opposing team after a close, lengthy match. This is mild taunting.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt directed at the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

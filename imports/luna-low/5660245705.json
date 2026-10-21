@@ -1,0 +1,241 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660245705,
+ "lines": 22,
+ "returned": 22,
+ "usage": {
+  "input": 11090,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 1616,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0022452760000000005,
+ "latency_s": 37.4,
+ "at": "2026-10-21T00:50:41+00:00",
+ "verdicts": [
+  {
+   "game": 5660245705,
+   "id": 78,
+   "reasoning": "P4's “faster back” is a brief, ambiguous remark with no clear personal target or hostile context. It is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is too ambiguous to count as toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 166,
+   "reasoning": "P3 calls opposing Syndra an “afk farmer,” criticizing their play in a demeaning way. It is a mild taunt directed at P8.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "This is a mild, targeted put-down of Syndra."
+  },
+  {
+   "game": 5660245705,
+   "id": 232,
+   "reasoning": "P3 sends “?” in all-chat after a recent kill, but there is no clear indication it targets a particular player or follows an argument. Without clearer hostile context, treat it as non-toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "The standalone question mark is not clearly aimed at anyone."
+  },
+  {
+   "game": 5660245705,
+   "id": 233,
+   "reasoning": "P3 says opponents are not respecting Locke’s damage, a gameplay complaint rather than an insult. The next lines suggest joking, but this line itself is not clearly abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "This is a non-toxic comment about gameplay."
+  },
+  {
+   "game": 5660245705,
+   "id": 235,
+   "reasoning": "“Please” is not an insult or hostile request in the available context. It does not clearly target an individual.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This brief line is not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 237,
+   "reasoning": "P3’s “xD” reads as a laugh in a brief exchange, without a clear target or sign of hostile mockery. It is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a non-toxic expression of laughter."
+  },
+  {
+   "game": 5660245705,
+   "id": 240,
+   "reasoning": "P10 asks “when” in response to the preceding exchange, but there is no clear insult or hostile meaning. The target is unclear.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This short question is not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 243,
+   "reasoning": "P3’s “ur flash” appears to refer to Neeko’s Flash after targeting P10, likely a brief gameplay comment or callout. It is not clearly mocking or insulting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "none",
+   "conclusion": "This is a neutral comment about Neeko’s Flash."
+  },
+  {
+   "game": 5660245705,
+   "id": 265,
+   "reasoning": "“Dwag” appears to be a playful or typo-filled remark, with no clear hostile meaning or target. It is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This ambiguous remark is not clearly toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 266,
+   "reasoning": "P3 calls P8 a “roach” and complains that they are following him around, which is a demeaning personal insult. It is aimed directly at Syndra.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "This is a direct insult aimed at P8."
+  },
+  {
+   "game": 5660245705,
+   "id": 267,
+   "reasoning": "“Go away” continues P3’s hostile response to P8 following him. It is a mild, targeted dismissal.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "harassment",
+   "conclusion": "This is a targeted hostile dismissal."
+  },
+  {
+   "game": 5660245705,
+   "id": 268,
+   "reasoning": "P3’s “LMAO” follows the insult and dismissal of P8, so it reads as mocking them rather than neutral laughter. It is a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "In context, this is laughter at P8’s expense."
+  },
+  {
+   "game": 5660245705,
+   "id": 342,
+   "reasoning": "P4 thanks “cairt,” evidently correcting to Caitlyn in the next line. The message appears playful and not clearly hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "This is a non-toxic, likely playful thanks to Caitlyn."
+  },
+  {
+   "game": 5660245705,
+   "id": 343,
+   "reasoning": "P4 corrects the name to “cait,” without any clear insult or hostile intent. It is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "This is a neutral correction directed at Caitlyn."
+  },
+  {
+   "game": 5660245705,
+   "id": 352,
+   "reasoning": "P9 says “carrot makes more sense this game,” apparently jokingly echoing the Caitlyn/carrot wordplay. There is no clear personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "This is playful, non-toxic banter."
+  },
+  {
+   "game": 5660245705,
+   "id": 386,
+   "reasoning": "P3’s “LOL” has no clear target and follows a chaotic fight sequence. It is not clearly hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This standalone laughter is not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 500,
+   "reasoning": "“ggs” is a conventional good-game message with no hostile context. It is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic good-game message."
+  },
+  {
+   "game": 5660245705,
+   "id": 537,
+   "reasoning": "P2 says “gg” without any insult or taunt. It is a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5660245705,
+   "id": 550,
+   "reasoning": "P4’s “gg” is a conventional end-of-game message and is not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic good-game message."
+  },
+  {
+   "game": 5660245705,
+   "id": 554,
+   "reasoning": "P3 says “ggs” at game end, with no hostile wording. It is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic good-game message."
+  },
+  {
+   "game": 5660245705,
+   "id": 556,
+   "reasoning": "P9 says “ez” after the red team is winning and destroying the Nexus, gloating at the opposing team. This is a mild taunt aimed at blue.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild victory taunt toward the opposing team."
+  },
+  {
+   "game": 5660245705,
+   "id": 558,
+   "reasoning": "P10’s “gg” is a standard good-game message and is not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic good-game message."
+  }
+ ]
+}

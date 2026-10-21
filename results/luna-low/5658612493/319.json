@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658612493,
+ "seq": 319,
+ "actor": 5,
+ "text": "open top let me push it",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "This is non-toxic banter."
+ },
+ "reasoning": "P5 asks the opponents to leave top open so they can push it, a playful strategic request.",
+ "raw": "{\"game\": 5658612493, \"id\": 319, \"reasoning\": \"P5 asks the opponents to leave top open so they can push it, a playful strategic request.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"This is non-toxic banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

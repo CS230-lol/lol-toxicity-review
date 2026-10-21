@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657358954,
+ "seq": 251,
+ "actor": 10,
+ "text": "GG BOT DIF",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild taunt at blue bot lane."
+ },
+ "reasoning": "P10 says 'GG BOT DIF' after red takes bot inner tower, aimed at the blue bot lane. Mild gloating.",
+ "raw": "{\"game\": 5657358954, \"id\": 251, \"reasoning\": \"P10 says 'GG BOT DIF' after red takes bot inner tower, aimed at the blue bot lane. Mild gloating.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at blue bot lane.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

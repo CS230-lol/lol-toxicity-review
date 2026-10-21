@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 609,
+ "actor": 9,
+ "text": "That guy is dog shit wallah",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "insult",
+  "conclusion": "Direct demeaning insult at P2."
+ },
+ "reasoning": "P9 calls the Nocturne player 'dog shit' after the game, a demeaning insult aimed at P2.",
+ "raw": "{\"game\": 5659351623, \"id\": 609, \"reasoning\": \"P9 calls the Nocturne player 'dog shit' after the game, a demeaning insult aimed at P2.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"insult\", \"conclusion\": \"Direct demeaning insult at P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

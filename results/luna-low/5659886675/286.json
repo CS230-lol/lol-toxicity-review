@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 286,
+ "actor": 10,
+ "text": "what is support?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "Mild taunt aimed at P9."
+ },
+ "reasoning": "P10 asks what support is, a sarcastic jab at P9's complaint about lacking support. It mocks P9's situation mildly.",
+ "raw": "{\"game\": 5659886675, \"id\": 286, \"reasoning\": \"P10 asks what support is, a sarcastic jab at P9's complaint about lacking support. It mocks P9's situation mildly.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt aimed at P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

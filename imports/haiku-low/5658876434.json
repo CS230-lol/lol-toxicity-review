@@ -1,0 +1,51 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5658876434,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 2,
+  "cache_write": 10235,
+  "cache_read": 2691,
+  "output": 466,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00230711,
+ "latency_s": 11.9,
+ "at": "2026-10-21T00:48:09+00:00",
+ "verdicts": [
+  {
+   "game": 5658876434,
+   "id": 270,
+   "reasoning": "P3 (red... no, blue Ryze) posts 'WINIONS' to all-chat at 21:51 after a run of blue kills and objectives; it is a celebratory taunt at the enemy team, not aimed at a specific player or containing an insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt at the red team ('WINIONS') with no slur or personal insult, so it is low-severity negativity."
+  },
+  {
+   "game": 5658876434,
+   "id": 417,
+   "reasoning": "P3 posts 'gg' at game end, a neutral sportsmanlike closing message aimed at no one in particular.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Plain 'gg' at game end is not toxic."
+  },
+  {
+   "game": 5658876434,
+   "id": 419,
+   "reasoning": "P1 posts 'ggwp' at game end, a neutral sportsmanlike closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Plain 'ggwp' at game end is not toxic."
+  }
+ ]
+}

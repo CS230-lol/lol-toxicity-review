@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660282098,
+ "seq": 220,
+ "actor": 7,
+ "text": "ty for baron?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt toward the blue team."
+ },
+ "reasoning": "P7’s “ty for baron?” addresses the opposing team after red takes Baron; it reads as light, sarcastic gloating.",
+ "raw": "{\"game\": 5660282098, \"id\": 220, \"reasoning\": \"P7’s “ty for baron?” addresses the opposing team after red takes Baron; it reads as light, sarcastic gloating.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt toward the blue team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

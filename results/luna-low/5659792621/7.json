@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 7,
+ "actor": 8,
+ "text": "1800 dpm average",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "none",
+  "conclusion": "The performance statistic is not clearly toxic."
+ },
+ "reasoning": "P8 cites an average damage-per-minute figure, apparently teasing P4 but not clearly insulting them.",
+ "raw": "{\"game\": 5659792621, \"id\": 7, \"reasoning\": \"P8 cites an average damage-per-minute figure, apparently teasing P4 but not clearly insulting them.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"none\", \"conclusion\": \"The performance statistic is not clearly toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

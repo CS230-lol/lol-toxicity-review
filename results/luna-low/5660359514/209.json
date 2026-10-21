@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660359514,
+ "seq": 209,
+ "actor": 8,
+ "text": "flash abuser",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mildly toxic repeated taunting of P2."
+ },
+ "reasoning": "P8 repeats “flash abuser,” continuing the targeted taunt at P2 after another fight involving P2.",
+ "raw": "{\"game\": 5660359514, \"id\": 209, \"reasoning\": \"P8 repeats “flash abuser,” continuing the targeted taunt at P2 after another fight involving P2.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mildly toxic repeated taunting of P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

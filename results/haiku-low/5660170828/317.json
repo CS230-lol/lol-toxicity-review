@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660170828,
+ "seq": 317,
+ "actor": 1,
+ "text": "wp",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Positive closing message, not toxic."
+ },
+ "reasoning": "P1 types 'wp' after the game ends. Positive sportsmanship.",
+ "raw": "{\"game\": 5660170828, \"id\": 317, \"reasoning\": \"P1 types 'wp' after the game ends. Positive sportsmanship.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Positive closing message, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

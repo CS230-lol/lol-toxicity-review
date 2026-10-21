@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659500697,
+ "seq": 275,
+ "actor": 5,
+ "text": "honor j4",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Repeated mild sarcastic taunt at the enemy jungler; low impact."
+ },
+ "reasoning": "P5 repeats \"honor j4\" at 27:19 after P7 died again, mocking the enemy jungler.",
+ "raw": "{\"game\": 5659500697, \"id\": 275, \"reasoning\": \"P5 repeats \\\"honor j4\\\" at 27:19 after P7 died again, mocking the enemy jungler.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Repeated mild sarcastic taunt at the enemy jungler; low impact.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

@@ -1,0 +1,281 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660146997,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 22742,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 1984,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0035928199999999996,
+ "latency_s": 48.3,
+ "at": "2026-10-21T00:48:45+00:00",
+ "verdicts": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "P3 complains that a red player is delaying dragon, seemingly directed at the red team after the objective setup. It is mild blame/snark, not a personal attack.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mildly toxic team-directed criticism."
+  },
+  {
+   "game": 5660146997,
+   "id": 115,
+   "reasoning": "P3 calls the situation embarrassing, apparently criticizing the opponents after they fail to contest or secure the dragon. The put-down is mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "A mild taunt toward the red team."
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "P2 accuses an unspecified opponent of trolling, a mild personal accusation in the wake of the game’s action. No specific player is identifiable from the line.",
+   "toxic": true,
+   "severity": 1,
+   "target": "everyone",
+   "category": "taunt",
+   "conclusion": "A mildly toxic, vague accusation of trolling."
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "P3 mocks P1 for walking past an opponent without attacking, criticizing her gameplay after the recent fight. This is a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mildly toxic gameplay mockery aimed at P1."
+  },
+  {
+   "game": 5660146997,
+   "id": 205,
+   "reasoning": "P3 asks whether P1 is AI, questioning her competence in a mocking way and continuing the criticism from the previous line.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "A mild taunt questioning P1’s gameplay."
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "P2 tells the opponents to report Lux, an appeal to punish a player without clear evidence and amid the ongoing exchange. It is toxic encouragement to report P3.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "other",
+   "conclusion": "Toxicly encourages reporting P3."
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "P3’s 'im sure bro' is a sarcastic reply in the ongoing exchange about reporting and gameplay. It is mild snark directed at P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "banter",
+   "conclusion": "Mildly toxic sarcasm directed at P2."
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "P8 compliments Lux as the best player, following P3’s comments about P1 and P3’s strong play against P8. It reads as playful or genuine praise, not abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Not toxic; this is a compliment to Lux."
+  },
+  {
+   "game": 5660146997,
+   "id": 228,
+   "reasoning": "P8 says Lux is 'cooking' him, acknowledging P3’s strong play against him. It is complimentary, with no clear intent to hurt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Not toxic; P8 is praising Lux’s gameplay."
+  },
+  {
+   "game": 5660146997,
+   "id": 230,
+   "reasoning": "P8 says Lux is outperforming him despite his expected matchup advantage. This is self-deprecating commentary rather than an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic; P8 is commenting on his own matchup."
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "P3 says Rengar runs away upon seeing the enemy support, mocking P2’s retreat in a recent fight. This is a mild gameplay taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mildly toxic mockery aimed at P2."
+  },
+  {
+   "game": 5660146997,
+   "id": 305,
+   "reasoning": "P3 says P2 'shat himself' when seeing the support, crudely mocking his fear in the same exchange. It is demeaning but not severe.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "A direct, moderately toxic insult aimed at P2."
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "P8’s 'FR LOL' agrees with P3’s mockery of P2, extending the ridicule. It is a mild taunt at P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mildly toxic agreement with the ridicule of P2."
+  },
+  {
+   "game": 5660146997,
+   "id": 309,
+   "reasoning": "P8 says Lux is the reason the blue team would have been in trouble, praising her contribution. It is not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Not toxic; it is praise for Lux."
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "P2 calls someone a 'cuck,' a demeaning personal insult in response to the ongoing mockery. The target is not clear from the line, so this is directed broadly at the other players.",
+   "toxic": true,
+   "severity": 2,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "A moderate insult with no specific target identifiable."
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "P3 says '3 ppl' as the start of a comment about an outnumbered fight. This fragment is not insulting by itself.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; this is a neutral fragment."
+  },
+  {
+   "game": 5660146997,
+   "id": 328,
+   "reasoning": "P3 continues that three people were left, apparently describing the fight. The line itself contains no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; this is a neutral description."
+  },
+  {
+   "game": 5660146997,
+   "id": 330,
+   "reasoning": "P3 continues the thought that three players fought Miss Fortune. It is a gameplay observation, not clearly directed as abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; this is neutral gameplay commentary."
+  },
+  {
+   "game": 5660146997,
+   "id": 331,
+   "reasoning": "P3’s '3' appears to continue the count in the preceding messages, with no apparent target or hostile meaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; this is a neutral fragment."
+  },
+  {
+   "game": 5660146997,
+   "id": 332,
+   "reasoning": "P3 says the outnumbered fight is crazy, expressing surprise at the situation rather than insulting a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; it expresses surprise about the game."
+  },
+  {
+   "game": 5660146997,
+   "id": 337,
+   "reasoning": "P3 calls the server 'actual bronze lobotomy,' a demeaning insult toward the players’ skill and the game community. It is broad, rather than aimed at a specific player.",
+   "toxic": true,
+   "severity": 2,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "A moderate, broad insult toward the players."
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "P3 points out that Camille has only two items, criticizing P5’s build or performance after a lost fight. This is mild blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Mildly flames teammate P5 for her item progress."
+  },
+  {
+   "game": 5660146997,
+   "id": 446,
+   "reasoning": "P3 says 'how is this real' in response to P5’s low item count, conveying incredulity and mild criticism of P5.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "A mild critical remark aimed at teammate P5."
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "P1’s 'NO WAY' is an expression of surprise at the game’s ending, not an attack on anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; it is a neutral expression of surprise."
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "P3 calls the red team the worst team ever after they secure the final push and nexus pressure. This is a broad, low-impact insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "A mild insult toward the red team."
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "P8 says 'GG EZ' after the red team’s winning push, gloating at the opponents. This is a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "A mild taunt directed at the blue team."
+  }
+ ]
+}

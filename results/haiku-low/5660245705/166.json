@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660245705,
+ "seq": 166,
+ "actor": 3,
+ "text": "syndra the afk farmer",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "insult",
+  "conclusion": "Mild insult at the enemy mid laner for supposedly AFK farming."
+ },
+ "reasoning": "P3 (blue mid Locke) calls P8 (red mid Syndra) an 'afk farmer' at 15:55. It is a direct name-calling insult aimed at an opponent's play, but mild and isolated.",
+ "raw": "{\"game\": 5660245705, \"id\": 166, \"reasoning\": \"P3 (blue mid Locke) calls P8 (red mid Syndra) an 'afk farmer' at 15:55. It is a direct name-calling insult aimed at an opponent's play, but mild and isolated.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"insult\", \"conclusion\": \"Mild insult at the enemy mid laner for supposedly AFK farming.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

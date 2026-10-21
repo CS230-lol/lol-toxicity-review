@@ -1,0 +1,131 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660359514,
+ "lines": 11,
+ "returned": 11,
+ "usage": {
+  "input": 2,
+  "cache_write": 6294,
+  "cache_read": 2691,
+  "output": 1379,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00197541,
+ "latency_s": 10.4,
+ "at": "2026-10-21T00:49:27+00:00",
+ "verdicts": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "P8 (red Diana) jokes that Yone (P1) is getting nerfed next patch. This is light snark aimed at P1's champion, a mocking jab with no slur or extended abuse.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild snark aimed at the blue Yone player about an upcoming nerf."
+  },
+  {
+   "game": 5660359514,
+   "id": 2,
+   "reasoning": "Follow-up 'patch' continues the same nerf jab at Yone. It is a continuation of the mild taunt, with no escalation.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Continues the mild nerf snark at the Yone player."
+  },
+  {
+   "game": 5660359514,
+   "id": 3,
+   "reasoning": "'nature is healing' is a jab at Yone's dead-Yasuo-era meme. It mocks P1's champion's expected weakness and is mildly taunting toward the blue side.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild gloating about Yone being weak, aimed at P1."
+  },
+  {
+   "game": 5660359514,
+   "id": 4,
+   "reasoning": "'we are so back' is a celebratory line by red after their winning fights. It is not aimed at a person and it is not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Team celebration with no target; not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "P8 (Diana, red mid) asks 'faker what was that' at blue's P2 (Elise) around 12:28, right after P2 killed P6 earlier. The 'faker' reference mocks a player's play, which is a mild jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild mocking jab at the blue jungler's play."
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "'flash abuser' at 15:30 is P8 mocking blue's Flash usage, which is aimed at the blue side's Flash plays. It is snark about a mechanic rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild snark mocking blue for using Flash."
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "'flash abuser' repeated at 17:31, right after blue's Hexflash and Barrier. It is a repeated mild jab at the blue team's Flash usage.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Repeated mild mocking of blue's Flash usage."
+  },
+  {
+   "game": 5660359514,
+   "id": 222,
+   "reasoning": "'imagine if you had flash there' at 18:11 mocks blue for lacking Flash after a fight. It is passive-aggressive snark aimed at blue.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Passive-aggressive taunt at blue for missing Flash."
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "P7 (red Briar) typed 'GG' at game end, a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'GG' with no target."
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "P1 typed 'gg' at game end, a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'gg' with no target."
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "P10 typed ':p' at game end, a playful emoticon with no target and no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Playful emoticon with no toxicity."
+  }
+ ]
+}

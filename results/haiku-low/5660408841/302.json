@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660408841,
+ "seq": 302,
+ "actor": 5,
+ "text": "ggs guys",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Friendly 'gg' sign-off; not toxic."
+ },
+ "reasoning": "P5 (Leona, blue utility) types 'ggs guys' at 25:31 as the game ends with a blue win. This is a standard friendly closing message to everyone.",
+ "raw": "{\"game\": 5660408841, \"id\": 302, \"reasoning\": \"P5 (Leona, blue utility) types 'ggs guys' at 25:31 as the game ends with a blue win. This is a standard friendly closing message to everyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Friendly 'gg' sign-off; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

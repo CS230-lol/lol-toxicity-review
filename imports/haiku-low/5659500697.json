@@ -1,0 +1,161 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5659500697,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 2,
+  "cache_write": 10288,
+  "cache_read": 2691,
+  "output": 3338,
+  "reasoning": 1597
+ },
+ "api_equiv_usd": 0.00375371,
+ "latency_s": 21.1,
+ "at": "2026-10-21T00:49:21+00:00",
+ "verdicts": [
+  {
+   "game": 5659500697,
+   "id": 154,
+   "reasoning": "P9 (red bottom) types \".i.\" right after killing P4. It is a meaningless fragment with no clear aim at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral filler; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 253,
+   "reasoning": "P5 says \"wp\" (well played) after a winning fight. Friendly and neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral well-played message; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 256,
+   "reasoning": "P5 (blue support) writes \"honor j4\" at 26:28, shortly after red jungler P7 (Jarvan IV) died to P4. The sarcastic honor jab mocks the dead enemy jungler.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt at the enemy jungler after a kill; low impact."
+  },
+  {
+   "game": 5659500697,
+   "id": 257,
+   "reasoning": "P5 sarcastically writes \"game winning engage\" at 26:31, mocking P7's failed Jarvan engage after blue got the kills.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic mockery of the enemy jungler's engage; low-impact negativity."
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "P7 (red jungle) says \"look at my top\" at 26:39, a neutral comment with no insult or target harm.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral comment; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 264,
+   "reasoning": "P5 asks \"3/2?\" at 26:48, a mocking question about an enemy's K/D score, aimed at red after their deaths.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild snark at the enemy team's score; low impact."
+  },
+  {
+   "game": 5659500697,
+   "id": 265,
+   "reasoning": "P7 (red jungle) says \"he deserve sloss\" at 26:49, wishing a loss on an unnamed player, most likely a red teammate who was dying, so it reads as a flame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame wishing a loss on a teammate; the target is ambiguous, so kept at low severity."
+  },
+  {
+   "game": 5659500697,
+   "id": 275,
+   "reasoning": "P5 repeats \"honor j4\" at 27:19 after P7 died again, mocking the enemy jungler.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Repeated mild sarcastic taunt at the enemy jungler; low impact."
+  },
+  {
+   "game": 5659500697,
+   "id": 276,
+   "reasoning": "P5 repeats \"game winning engage\" at 27:21 as sarcasm toward P7's failed engage.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Repeated mild sarcastic taunt at the enemy jungler; low impact."
+  },
+  {
+   "game": 5659500697,
+   "id": 278,
+   "reasoning": "P5 types \"geeg\" (a gg variant) at 27:25 after a win-streak fight. Reads as a closing remark without clear hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Gg-style closing message; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 396,
+   "reasoning": "P5 types \"bro\" at 34:52 with no target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Filler word; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 397,
+   "reasoning": "P5 says \"someone nerf locke\" at 34:54, a complaint about the champion balance, not a person. Locke is a teammate (P3) who is carrying.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about game balance rather than a person; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 399,
+   "reasoning": "P5 says \"wtf is this champ lmfao\" at 34:57 about Locke, a teammate who is doing well. It is a laughing comment about the champion's strength, with no real intent to hurt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Lighthearted comment about a champion, not a demeaning attack; not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 407,
+   "reasoning": "P3 (blue mid) types \"gege\" at 35:40 as a sign-off after winning. Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral closing message; not toxic."
+  }
+ ]
+}

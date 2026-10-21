@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 216,
+ "actor": 2,
+ "text": "NOOOO",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Emotional exclamation, not aimed at anyone."
+ },
+ "reasoning": "P2 expresses frustration ('NOOOO') after a fight with no target.",
+ "raw": "{\"game\": 5659886675, \"id\": 216, \"reasoning\": \"P2 expresses frustration ('NOOOO') after a fight with no target.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Emotional exclamation, not aimed at anyone.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

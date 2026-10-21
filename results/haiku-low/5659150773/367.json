@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 367,
+ "actor": 2,
+ "text": "well you couuld be this leo with",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild mocking snark at enemy players."
+ },
+ "reasoning": "P2 (blue Sejuani) types a mocking comparison ('well you couuld be this leo with armro') aimed at red mid/adc, mocking play; mild snark.",
+ "raw": "{\"game\": 5659150773, \"id\": 367, \"reasoning\": \"P2 (blue Sejuani) types a mocking comparison ('well you couuld be this leo with armro') aimed at red mid/adc, mocking play; mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking snark at enemy players.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

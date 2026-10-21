@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658612493,
+ "seq": 245,
+ "actor": 3,
+ "text": "well never using ult well",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "This is continued teammate flame."
+ },
+ "reasoning": "P3 reiterates that Ashe never uses her ultimate, continuing the criticism of teammate P1.",
+ "raw": "{\"game\": 5658612493, \"id\": 245, \"reasoning\": \"P3 reiterates that Ashe never uses her ultimate, continuing the criticism of teammate P1.\", \"toxic\": true, \"severity\": 2, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"This is continued teammate flame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

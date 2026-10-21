@@ -1,0 +1,51 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5658876434,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 21042,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 217,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0024339699999999997,
+ "latency_s": 11.5,
+ "at": "2026-10-21T00:48:57+00:00",
+ "verdicts": [
+  {
+   "game": 5658876434,
+   "id": 270,
+   "reasoning": "P3 says “WINIONS,” a playful reference to minions helping win; it is not directed at or demeaning anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is harmless game-related banter."
+  },
+  {
+   "game": 5658876434,
+   "id": 417,
+   "reasoning": "P3 says “gg” to everyone near the end of the game, a conventional sportsmanlike sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is neutral, non-toxic chat."
+  },
+  {
+   "game": 5658876434,
+   "id": 419,
+   "reasoning": "P1 says “ggwp” to everyone at the game’s end, expressing good game and well played.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is positive, non-toxic chat."
+  }
+ ]
+}

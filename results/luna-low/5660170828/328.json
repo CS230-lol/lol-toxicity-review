@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660170828,
+ "seq": 328,
+ "actor": 9,
+ "text": "reportable imo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "other",
+  "conclusion": "This is a mild report-baiting comment directed at blue."
+ },
+ "reasoning": "P9 says “reportable imo” after blue is destroying red’s base, seemingly encouraging reports against the opponents without naming a specific player. This is mild negative, potentially aimed at blue as a team.",
+ "raw": "{\"game\": 5660170828, \"id\": 328, \"reasoning\": \"P9 says “reportable imo” after blue is destroying red’s base, seemingly encouraging reports against the opponents without naming a specific player. This is mild negative, potentially aimed at blue as a team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"other\", \"conclusion\": \"This is a mild report-baiting comment directed at blue.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

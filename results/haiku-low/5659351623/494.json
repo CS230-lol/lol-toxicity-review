@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 494,
+ "actor": 1,
+ "text": "jayce ur balls are scary",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Crude but mild jab at the enemy jungler."
+ },
+ "reasoning": "P1 jokes at Jayce (P7) with a crude remark 'jayce ur balls are scary' during ongoing trash talk. It is crude but reads as mild banter.",
+ "raw": "{\"game\": 5659351623, \"id\": 494, \"reasoning\": \"P1 jokes at Jayce (P7) with a crude remark 'jayce ur balls are scary' during ongoing trash talk. It is crude but reads as mild banter.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Crude but mild jab at the enemy jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660282098,
+ "seq": 308,
+ "actor": 10,
+ "text": "raghav you need to get better at brand",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P3",
+  "category": "insult",
+  "conclusion": "This is a moderate personal insult aimed at the Brand player."
+ },
+ "reasoning": "P10 addresses P3 by name and tells them to improve at Brand, a personal put-down rather than constructive advice.",
+ "raw": "{\"game\": 5660282098, \"id\": 308, \"reasoning\": \"P10 addresses P3 by name and tells them to improve at Brand, a personal put-down rather than constructive advice.\", \"toxic\": true, \"severity\": 2, \"target\": \"P3\", \"category\": \"insult\", \"conclusion\": \"This is a moderate personal insult aimed at the Brand player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

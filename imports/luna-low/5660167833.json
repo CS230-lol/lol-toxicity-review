@@ -1,0 +1,91 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660167833,
+ "lines": 7,
+ "returned": 7,
+ "usage": {
+  "input": 19215,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 470,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00237215,
+ "latency_s": 18.0,
+ "at": "2026-10-21T00:49:13+00:00",
+ "verdicts": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "P3 sends only “Ñ,” with no discernible insulting or hostile meaning in context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic speech."
+  },
+  {
+   "game": 5660167833,
+   "id": 115,
+   "reasoning": "P3 again sends only “ñ,” with no clear target or hostile meaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic speech."
+  },
+  {
+   "game": 5660167833,
+   "id": 168,
+   "reasoning": "P2 says “oh thanks” after killing P10, but the brief remark is not clearly sarcastic or insulting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic speech."
+  },
+  {
+   "game": 5660167833,
+   "id": 283,
+   "reasoning": "P2 questions whether red will win while blue has a substantial lead; it reads as taunting the opposing team rather than neutral inquiry.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is mild taunting directed at red."
+  },
+  {
+   "game": 5660167833,
+   "id": 291,
+   "reasoning": "P2’s “ok” is a neutral, context-light acknowledgment with no clear target or hostile intent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic speech."
+  },
+  {
+   "game": 5660167833,
+   "id": 299,
+   "reasoning": "P10 says “gg,” a conventional end-of-game acknowledgment without an insult or clear hostile intent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic speech."
+  },
+  {
+   "game": 5660167833,
+   "id": 304,
+   "reasoning": "P2 says “jg gap” after blue has dominated the match; this is a mild gloat aimed at red’s jungler, P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "This is mild taunting aimed at P7."
+  }
+ ]
+}

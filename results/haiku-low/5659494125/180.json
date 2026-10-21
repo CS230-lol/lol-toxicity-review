@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659494125,
+ "seq": 180,
+ "actor": 2,
+ "text": "ENJOY +28 LP",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Sarcastic snark at opponents about LP gain, mild taunt."
+ },
+ "reasoning": "'ENJOY +28 LP' at 10:29 is sarcastic taunting aimed at the red team's player who will gain LP, mocking the opponent's ranked gain.",
+ "raw": "{\"game\": 5659494125, \"id\": 180, \"reasoning\": \"'ENJOY +28 LP' at 10:29 is sarcastic taunting aimed at the red team's player who will gain LP, mocking the opponent's ranked gain.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic snark at opponents about LP gain, mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

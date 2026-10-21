@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 186,
+ "actor": 4,
+ "text": "gg 2v5",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "banter",
+  "conclusion": "End-of-game gg with a light numbers jab; not toxic."
+ },
+ "reasoning": "P4 (Kog'Maw) says 'gg 2v5' at 15:09 at game end, mildly snarky at the opposing team for disconnect/numbers but not an insult.",
+ "raw": "{\"game\": 5660438990, \"id\": 186, \"reasoning\": \"P4 (Kog'Maw) says 'gg 2v5' at 15:09 at game end, mildly snarky at the opposing team for disconnect/numbers but not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"banter\", \"conclusion\": \"End-of-game gg with a light numbers jab; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660323725,
+ "seq": 496,
+ "actor": 2,
+ "text": "first time?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild condescending mockery of the opponent's death."
+ },
+ "reasoning": "P2 replies 'first time?' to P7's complaint about being ganked. It is a condescending jab at P7's death, which is mild mockery.",
+ "raw": "{\"game\": 5660323725, \"id\": 496, \"reasoning\": \"P2 replies 'first time?' to P7's complaint about being ganked. It is a condescending jab at P7's death, which is mild mockery.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild condescending mockery of the opponent's death.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

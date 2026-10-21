@@ -1,0 +1,421 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5659886675,
+ "lines": 40,
+ "returned": 40,
+ "usage": {
+  "input": 7336,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 2718,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.002438436,
+ "latency_s": 59.9,
+ "at": "2026-10-21T00:50:13+00:00",
+ "verdicts": [
+  {
+   "game": 5659886675,
+   "id": 0,
+   "reasoning": "P10 directs a censored threat of sexual violence toward the other players' families. This is severe threatening abuse aimed broadly at everyone.",
+   "toxic": true,
+   "severity": 3,
+   "target": "everyone",
+   "category": "threat",
+   "conclusion": "Severe threat directed at other players."
+  },
+  {
+   "game": 5659886675,
+   "id": 1,
+   "reasoning": "P10 follows with a hostile censored insult directed at others. In context of the preceding threat, it is abusive all-chat.",
+   "toxic": true,
+   "severity": 2,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "Hostile insult aimed at everyone."
+  },
+  {
+   "game": 5659886675,
+   "id": 4,
+   "reasoning": "P8 asks the other team to report P10 after his threatening messages. This criticizes P10 but is not itself an insult or abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "none",
+   "conclusion": "A report request, not toxic speech."
+  },
+  {
+   "game": 5659886675,
+   "id": 5,
+   "reasoning": "P10 says “ADC gap,” blaming the opposing bot lane after P4 killed P9 twice. This is mild gloating/blame aimed at P9.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild taunt about the ADC matchup."
+  },
+  {
+   "game": 5659886675,
+   "id": 187,
+   "reasoning": "P10 calls out a “top mid gap,” a mild dismissive comparison of opposing lanes after blue has taken several structures and is ahead.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild team-directed taunt."
+  },
+  {
+   "game": 5659886675,
+   "id": 216,
+   "reasoning": "P2's “NOOOO” is an emotional reaction after being shut down, not an attack on anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic reaction."
+  },
+  {
+   "game": 5659886675,
+   "id": 219,
+   "reasoning": "P8 says “tough” after the fight, which reads as a brief, mild taunt toward the recently defeated opponents.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt after the fight."
+  },
+  {
+   "game": 5659886675,
+   "id": 244,
+   "reasoning": "“Bot canyon” is a joking reference to the bot lane being dominated, not a personal attack on a specific player in this context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic game-related banter."
+  },
+  {
+   "game": 5659886675,
+   "id": 247,
+   "reasoning": "P5 posts a smiley face after the opponents' “bot canyon” remark. It is a playful reaction, not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic playful response."
+  },
+  {
+   "game": 5659886675,
+   "id": 248,
+   "reasoning": "P2 explains that he path-focused bot. It is a neutral explanation and not directed as blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gameplay explanation."
+  },
+  {
+   "game": 5659886675,
+   "id": 259,
+   "reasoning": "P10 urges players to report P9, an attempt to direct negative attention at a teammate. This is targeted report-baiting.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Toxic encouragement to report a teammate."
+  },
+  {
+   "game": 5659886675,
+   "id": 262,
+   "reasoning": "P2 asks “why” in response to the report request, without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic question."
+  },
+  {
+   "game": 5659886675,
+   "id": 263,
+   "reasoning": "P10 says “idk,” a neutral response with no insult or hostile implication.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic response."
+  },
+  {
+   "game": 5659886675,
+   "id": 264,
+   "reasoning": "P2 explains that P9 has no support. This is a factual observation in the discussion, not a put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Neutral explanation about P9's lane."
+  },
+  {
+   "game": 5659886675,
+   "id": 265,
+   "reasoning": "P9 says “ty” after P2 and others defend him, a straightforward expression of thanks.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic thanks."
+  },
+  {
+   "game": 5659886675,
+   "id": 266,
+   "reasoning": "P2 empathizes with the misery of being left to lane 1v2. It is supportive rather than insulting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Supportive comment, not toxic."
+  },
+  {
+   "game": 5659886675,
+   "id": 267,
+   "reasoning": "P5's fragment “that hard” is unclear, but in context appears to echo the discussion of laning 1v2, not target an insult at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "No clear toxic intent."
+  },
+  {
+   "game": 5659886675,
+   "id": 268,
+   "reasoning": "P4 compliments P9 as a good player and reassures him that the game did not go his way. It is explicitly supportive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Supportive compliment."
+  },
+  {
+   "game": 5659886675,
+   "id": 269,
+   "reasoning": "P2 completes the thought that P9 had to “1v2,” explaining the difficult lane situation without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Neutral continuation of supportive explanation."
+  },
+  {
+   "game": 5659886675,
+   "id": 270,
+   "reasoning": "P8 points out P9's low vision score in the context of discussing his support situation. This is a mild jab at P9's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild taunt about P9's performance."
+  },
+  {
+   "game": 5659886675,
+   "id": 274,
+   "reasoning": "P2 says the ADC is begging for support, pointing out P9's request to P10. It is critical but framed as an explanation of the lane problem, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "none",
+   "conclusion": "Critical but not toxic explanation."
+  },
+  {
+   "game": 5659886675,
+   "id": 276,
+   "reasoning": "P2 says P9 did not get support, continuing the explanation of the difficult lane. It is not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Neutral explanation."
+  },
+  {
+   "game": 5659886675,
+   "id": 277,
+   "reasoning": "P9 thanks people for understanding and calls them “ppl with brains,” mildly insulting the others by implication. The tone appears appreciative, but the phrasing is still a jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "Mild implied insult toward the other players."
+  },
+  {
+   "game": 5659886675,
+   "id": 278,
+   "reasoning": "P2 clarifies that P9 did have Shaco as support. This is factual and not disparaging.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Neutral clarification."
+  },
+  {
+   "game": 5659886675,
+   "id": 285,
+   "reasoning": "P2 explains that he is an assassin Nocturne, giving context for his play rather than insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gameplay explanation."
+  },
+  {
+   "game": 5659886675,
+   "id": 286,
+   "reasoning": "P10 asks what support is, a sarcastic jab at P9's complaint about lacking support. It mocks P9's situation mildly.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild taunt aimed at P9."
+  },
+  {
+   "game": 5659886675,
+   "id": 293,
+   "reasoning": "P4 makes a crude sexual remark about the opponents' mothers. It is sexualized personal abuse directed at the other team.",
+   "toxic": true,
+   "severity": 3,
+   "target": "red",
+   "category": "harassment",
+   "conclusion": "Severe crude sexual harassment toward the opposing team."
+  },
+  {
+   "game": 5659886675,
+   "id": 295,
+   "reasoning": "P9 complains that P6 and P8 called him a bot and used “bot canyon.” He is recounting and objecting to their remarks, not abusing them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic report of others' taunts."
+  },
+  {
+   "game": 5659886675,
+   "id": 298,
+   "reasoning": "P4 continues with a crude sexualized “bot canyon” insult about the opponents' mother. It is targeted vulgar harassment of the red team.",
+   "toxic": true,
+   "severity": 3,
+   "target": "red",
+   "category": "harassment",
+   "conclusion": "Severe sexualized harassment aimed at red."
+  },
+  {
+   "game": 5659886675,
+   "id": 299,
+   "reasoning": "P10 says “adc mid jg diff,” blaming several opposing roles for the loss. It is a mild team-directed taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt about the blue team's roles."
+  },
+  {
+   "game": 5659886675,
+   "id": 301,
+   "reasoning": "P10 says “top diff” after his team has fallen behind, mocking the opposing top matchup. This is mild taunting.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt directed at the opposing top laner."
+  },
+  {
+   "game": 5659886675,
+   "id": 303,
+   "reasoning": "P10's “actually” continues his self-aggrandizing response, not an attack on another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Non-toxic self-directed continuation."
+  },
+  {
+   "game": 5659886675,
+   "id": 304,
+   "reasoning": "P10 says he is his whole team, a boastful joke and self-referential banter rather than a clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Non-toxic self-directed banter."
+  },
+  {
+   "game": 5659886675,
+   "id": 305,
+   "reasoning": "P2 complains that playing ADC depends on getting a decent support. This is a general complaint about the role and not a direct attack on a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic complaint about gameplay."
+  },
+  {
+   "game": 5659886675,
+   "id": 309,
+   "reasoning": "P9 says “yea” in agreement with the ongoing discussion, without insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic agreement."
+  },
+  {
+   "game": 5659886675,
+   "id": 310,
+   "reasoning": "P5 says “gg,” a standard end-of-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Non-toxic sportsmanship."
+  },
+  {
+   "game": 5659886675,
+   "id": 313,
+   "reasoning": "P2 says laning 1v2 is miserable, describing the experience rather than attacking a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic gameplay complaint."
+  },
+  {
+   "game": 5659886675,
+   "id": 315,
+   "reasoning": "P7 tells others to report P10, encouraging negative action against a teammate in response to his earlier abuse. It is targeted report-baiting.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P10",
+   "category": "other",
+   "conclusion": "Toxic encouragement to report a teammate."
+  },
+  {
+   "game": 5659886675,
+   "id": 316,
+   "reasoning": "P5 apologizes to P9 (Aphelios) at game's end. This is conciliatory, not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Non-toxic apology."
+  },
+  {
+   "game": 5659886675,
+   "id": 317,
+   "reasoning": "P2 says “gg,” a neutral sportsmanlike closing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Non-toxic sportsmanship."
+  }
+ ]
+}

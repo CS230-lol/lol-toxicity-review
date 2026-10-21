@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657358954,
+ "seq": 128,
+ "actor": 6,
+ "text": "its yuumi",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of teammate P10."
+ },
+ "reasoning": "P6 blames their own utility P10 'its yuumi' for the loss of the fight. Light blame of a teammate.",
+ "raw": "{\"game\": 5657358954, \"id\": 128, \"reasoning\": \"P6 blames their own utility P10 'its yuumi' for the loss of the fight. Light blame of a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of teammate P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

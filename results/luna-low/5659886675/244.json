@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 244,
+ "actor": 8,
+ "text": "bot canyon",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Non-toxic game-related banter."
+ },
+ "reasoning": "“Bot canyon” is a joking reference to the bot lane being dominated, not a personal attack on a specific player in this context.",
+ "raw": "{\"game\": 5659886675, \"id\": 244, \"reasoning\": \"“Bot canyon” is a joking reference to the bot lane being dominated, not a personal attack on a specific player in this context.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Non-toxic game-related banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

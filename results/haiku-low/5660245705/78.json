@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660245705,
+ "seq": 78,
+ "actor": 4,
+ "text": "faster back",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "blue",
+  "category": "none",
+  "conclusion": "Neutral team coordination, not toxic."
+ },
+ "reasoning": "P4 (blue bottom) tells teammates to back faster at 08:49, which is game coordination aimed at their own team, not a person.",
+ "raw": "{\"game\": 5660245705, \"id\": 78, \"reasoning\": \"P4 (blue bottom) tells teammates to back faster at 08:49, which is game coordination aimed at their own team, not a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"blue\", \"category\": \"none\", \"conclusion\": \"Neutral team coordination, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

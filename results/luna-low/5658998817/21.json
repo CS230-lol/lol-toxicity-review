@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658998817,
+ "seq": 21,
+ "actor": 8,
+ "text": "lux mid",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "none",
+  "conclusion": "A neutral reference to Lux, not clearly toxic."
+ },
+ "reasoning": "P8 calls out Lux after being killed by Lux twice, apparently directing attention to the opposing mid without an explicit insult.",
+ "raw": "{\"game\": 5658998817, \"id\": 21, \"reasoning\": \"P8 calls out Lux after being killed by Lux twice, apparently directing attention to the opposing mid without an explicit insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"none\", \"conclusion\": \"A neutral reference to Lux, not clearly toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

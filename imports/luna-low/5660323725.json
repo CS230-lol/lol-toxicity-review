@@ -1,0 +1,161 @@
+{
+ "run": "luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660323725,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 10425,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 984,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0018245260000000001,
+ "latency_s": 126.8,
+ "at": "2026-10-21T00:53:07+00:00",
+ "verdicts": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "P7 asks the opponents whether they can do that, after being killed earlier; it reads as a brief, non-hostile question rather than an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral question."
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "P7 reacts with question marks after dying to P2, conveying mild frustration or disbelief but not directly insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "The reaction is not clearly aimed as toxic speech."
+  },
+  {
+   "game": 5660323725,
+   "id": 334,
+   "reasoning": "P7 asks whether the enemy team has vision in the jungle, following a series of deaths and a lost Baron; this is a gameplay question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral gameplay question."
+  },
+  {
+   "game": 5660323725,
+   "id": 336,
+   "reasoning": "P7 says “holy fuck” in frustration after being killed, but the profanity is not directed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Profanity alone is not toxic under the guidelines."
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "P2 responds “nah” to P7’s question about being on wards; it is a brief, non-insulting reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This is a neutral response."
+  },
+  {
+   "game": 5660323725,
+   "id": 338,
+   "reasoning": "P2 says it is obvious, answering P7’s question about why the enemy keeps finding him; the dismissive phrasing is mildly snarky but not a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "This is mild snark directed at P7."
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "P7 explains that he respawned just as the opponents killed Baron, clarifying the timing rather than attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral explanation."
+  },
+  {
+   "game": 5660323725,
+   "id": 343,
+   "reasoning": "P7 asks P2 how the situation was obvious, continuing their brief exchange without insulting or blaming.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "This is a neutral question."
+  },
+  {
+   "game": 5660323725,
+   "id": 344,
+   "reasoning": "P7 says the timings are off as an explanation for his confusion; it is not directed as abuse toward another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral clarification."
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "P7 complains that everyone is invading his jungle, using exaggerated wording but not personally attacking any player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a gameplay complaint, not toxic speech."
+  },
+  {
+   "game": 5660323725,
+   "id": 495,
+   "reasoning": "P7 sarcastically tells the opponents to enjoy the “cookies” after they have repeatedly taken his jungle camps; this is light taunting rather than a personal insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is mild taunting directed at the blue team."
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "P2 asks P7 “first time?” in response to the jungle complaint, implying he is inexperienced and mocking him mildly.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P7."
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "P5 says “gg” as the game ends; this is conventional sportsmanship, not hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral good-game message."
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "P7 says “ggs” at the end of the match, a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral good-game message."
+  }
+ ]
+}

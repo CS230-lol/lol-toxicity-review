@@ -1,0 +1,71 @@
+{
+ "run": "haiku-low",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5657392040,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 2,
+  "cache_write": 7696,
+  "cache_read": 2691,
+  "output": 715,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0019238100000000002,
+ "latency_s": 7.3,
+ "at": "2026-10-21T00:47:07+00:00",
+ "verdicts": [
+  {
+   "game": 5657392040,
+   "id": 2,
+   "reasoning": "P8 (red mid) says 'So we are jjust gonna be mean' at 01:36, shortly after first blood. It is a mild complaint about the opponents' playstyle with no insult or target-specific abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Mild commentary about the enemy being mean after first blood, not abusive."
+  },
+  {
+   "game": 5657392040,
+   "id": 26,
+   "reasoning": "P6 (red top Tryndamere) says 'keys pussys' at 05:23, right after dying to P1 (blue top Jax). It is a sexual/demeaning slur-like insult aimed at the opposing team, which is crude and meant to demean; the 'pussys' term used as an insult toward the enemy players is crude sexual language directed at others.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "Crude, demeaning insult aimed at the blue team after P6 died, which is moderate toxicity."
+  },
+  {
+   "game": 5657392040,
+   "id": 304,
+   "reasoning": "P8 (red mid) says 'gg' at 32:09 near game end. This is a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'gg' with no hostility."
+  },
+  {
+   "game": 5657392040,
+   "id": 306,
+   "reasoning": "P1 (blue top) says 'gg' at 32:14 near game end. This is a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'gg' with no hostility."
+  },
+  {
+   "game": 5657392040,
+   "id": 307,
+   "reasoning": "P5 (blue utility) says 'gg' at 32:21 near game end. This is a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'gg' with no hostility."
+  }
+ ]
+}

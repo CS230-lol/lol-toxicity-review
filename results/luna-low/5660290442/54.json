@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660290442,
+ "seq": 54,
+ "actor": 4,
+ "text": "jhin are you rewatching breaking bad too",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "This is friendly conversation, not toxic."
+ },
+ "reasoning": "P4 asks Jhin about watching Breaking Bad, continuing a casual conversation with no hostile intent.",
+ "raw": "{\"game\": 5660290442, \"id\": 54, \"reasoning\": \"P4 asks Jhin about watching Breaking Bad, continuing a casual conversation with no hostile intent.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"This is friendly conversation, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

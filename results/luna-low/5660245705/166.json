@@ -1,0 +1,29 @@
+{
+ "run": "luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660245705,
+ "seq": 166,
+ "actor": 3,
+ "text": "syndra the afk farmer",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "This is a mild, targeted put-down of Syndra."
+ },
+ "reasoning": "P3 calls opposing Syndra an “afk farmer,” criticizing their play in a demeaning way. It is a mild taunt directed at P8.",
+ "raw": "{\"game\": 5660245705, \"id\": 166, \"reasoning\": \"P3 calls opposing Syndra an “afk farmer,” criticizing their play in a demeaning way. It is a mild taunt directed at P8.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"This is a mild, targeted put-down of Syndra.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

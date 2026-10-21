@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660282098,
+ "seq": 186,
+ "actor": 7,
+ "text": "ty for soul",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Friendly thanks, not toxic."
+ },
+ "reasoning": "P7 says 'ty for soul' after red takes dragon soul; this is a thank-you with no negativity.",
+ "raw": "{\"game\": 5660282098, \"id\": 186, \"reasoning\": \"P7 says 'ty for soul' after red takes dragon soul; this is a thank-you with no negativity.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Friendly thanks, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

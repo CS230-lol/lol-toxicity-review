@@ -1,0 +1,29 @@
+{
+ "run": "haiku-low",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660167833,
+ "seq": 304,
+ "actor": 2,
+ "text": "jg gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of own jungler for a gap, low-impact negativity, severity 1."
+ },
+ "reasoning": "'jg gap' at 24:24 is light blame aimed at the blue jungler P2 (its own team's jungler) in a game already won, or a mild comment on the jungle's gap; it's low-impact snark rather than a hurtful insult.",
+ "raw": "{\"game\": 5660167833, \"id\": 304, \"reasoning\": \"'jg gap' at 24:24 is light blame aimed at the blue jungler P2 (its own team's jungler) in a game already won, or a mild comment on the jungle's gap; it's low-impact snark rather than a hurtful insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of own jungler for a gap, low-impact negativity, severity 1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}
