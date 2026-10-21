@@ -1,0 +1,151 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5658998817,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 20477,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 1116,
+  "reasoning": 219
+ },
+ "api_equiv_usd": 0.0573254,
+ "latency_s": 25.6,
+ "at": "2026-10-21T03:43:02+00:00",
+ "verdicts": [
+  {
+   "game": 5658998817,
+   "id": 11,
+   "reasoning": "P6 says this after killing P1 and P2. It reads as light competitive banter rather than a put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 21,
+   "reasoning": "P8 names the opposing mid player, P3, without an insult or clear criticism.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 22,
+   "reasoning": "P8's standalone laugh follows their mention of Lux, but it does not clearly mock a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 25,
+   "reasoning": "After P3 has killed P8 twice, P8's 'too skillful' reads as a sarcastic jab at P3's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mildly toxic sarcasm aimed at P3."
+  },
+  {
+   "game": 5658998817,
+   "id": 59,
+   "reasoning": "P8 calls for others to report their teammate P7 after another death. It publicly singles P7 out for blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "other",
+   "conclusion": "Mildly toxic call to report a teammate."
+  },
+  {
+   "game": 5658998817,
+   "id": 168,
+   "reasoning": "P1 only addresses P9 by champion name; the line itself contains no criticism.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 171,
+   "reasoning": "P1 asks P9 why they are top after P9 assisted in killing P1 there. It is a question, without a clear insult or put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 179,
+   "reasoning": "P6's remark appears to mean they were trying to take that target. In context it reads as casual banter, not an attack on a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 187,
+   "reasoning": "P4 playfully replies to P6's earlier 'butt' remark, with no clear intent to demean anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 294,
+   "reasoning": "P4 asks whether three opponents were top after being killed there. It expresses surprise rather than blaming a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 317,
+   "reasoning": "P8 again calls for others to report teammate P7 after P7 dies. The repeated public blame is targeted negativity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "other",
+   "conclusion": "Mildly toxic call to report P7."
+  },
+  {
+   "game": 5658998817,
+   "id": 318,
+   "reasoning": "P8 follows the repeated report call by accusing teammate P7 of intentionally feeding. This continues the targeted blame, though it contains no direct insult or threat.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "flame_teammate",
+   "conclusion": "Mildly toxic accusation against P7."
+  },
+  {
+   "game": 5658998817,
+   "id": 355,
+   "reasoning": "P4 addresses P6 after P6 assisted in killing them; the censored phrase is an apparent insult. Its exact wording is unclear, so the lower severity fits.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "Mildly toxic insult aimed at P6."
+  }
+ ]
+}

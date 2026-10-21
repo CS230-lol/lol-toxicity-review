@@ -1,0 +1,71 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5657392040,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 19292,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 387,
+  "reasoning": 50
+ },
+ "api_equiv_usd": 0.0466994,
+ "latency_s": 11.7,
+ "at": "2026-10-21T03:42:49+00:00",
+ "verdicts": [
+  {
+   "game": 5657392040,
+   "id": 2,
+   "reasoning": "P8 appears to be commenting on the tone of play or chat, without clearly insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657392040,
+   "id": 26,
+   "reasoning": "After dying to P1, P6 calls the opponents “pussys,” a direct insult. The preceding word is unclear, but it does not change the insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "A direct insult aimed at the blue team."
+  },
+  {
+   "game": 5657392040,
+   "id": 304,
+   "reasoning": "P8 says “gg” near the end of the game, with no hostile wording.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A routine, non-toxic sign-off."
+  },
+  {
+   "game": 5657392040,
+   "id": 306,
+   "reasoning": "P1 says “gg” in response near the end of the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A routine, non-toxic sign-off."
+  },
+  {
+   "game": 5657392040,
+   "id": 307,
+   "reasoning": "P5 says “gg” near the end of the game, without a taunt or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A routine, non-toxic sign-off."
+  }
+ ]
+}

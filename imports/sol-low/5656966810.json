@@ -1,0 +1,51 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5656966810,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 19728,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 214,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.04575560000000001,
+ "latency_s": 10.7,
+ "at": "2026-10-21T03:45:59+00:00",
+ "verdicts": [
+  {
+   "game": 5656966810,
+   "id": 9,
+   "reasoning": "P1's playful opening challenge is not aimed at a specific player and contains no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Playful, non-toxic banter."
+  },
+  {
+   "game": 5656966810,
+   "id": 146,
+   "reasoning": "P5 blames their jungler, P2, for the losing game with 'jg gap.' This is mild teammate-directed flame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mildly toxic blame toward a teammate."
+  },
+  {
+   "game": 5656966810,
+   "id": 336,
+   "reasoning": "P7 says 'gg' at the end of the game without mocking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic end-of-game greeting."
+  }
+ ]
+}

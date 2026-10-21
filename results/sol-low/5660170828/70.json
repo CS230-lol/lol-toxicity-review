@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660170828,
+ "seq": 70,
+ "actor": 3,
+ "text": "wp",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P8",
+  "category": "none",
+  "conclusion": "This is a non-toxic compliment."
+ },
+ "reasoning": "P3 says “wp” after being killed by P8, complimenting the play.",
+ "raw": "{\"game\": 5660170828, \"id\": 70, \"reasoning\": \"P3 says “wp” after being killed by P8, complimenting the play.\", \"toxic\": false, \"severity\": 0, \"target\": \"P8\", \"category\": \"none\", \"conclusion\": \"This is a non-toxic compliment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

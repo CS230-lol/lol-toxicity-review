@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660065789,
+ "seq": 476,
+ "actor": 2,
+ "text": "and the ults",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "This continues the mild taunt."
+ },
+ "reasoning": "P2 adds that the red team also spent their ultimates, continuing the sarcastic thanks.",
+ "raw": "{\"game\": 5660065789, \"id\": 476, \"reasoning\": \"P2 adds that the red team also spent their ultimates, continuing the sarcastic thanks.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"This continues the mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

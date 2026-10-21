@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5657358954,
+ "seq": 235,
+ "actor": 1,
+ "text": "the tables have turned my friend",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Playful, non-toxic banter."
+ },
+ "reasoning": "P1 playfully notes the reversal against P6 and calls them 'my friend.'",
+ "raw": "{\"game\": 5657358954, \"id\": 235, \"reasoning\": \"P1 playfully notes the reversal against P6 and calls them 'my friend.'\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Playful, non-toxic banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

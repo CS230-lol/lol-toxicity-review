@@ -1,0 +1,51 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5658876434,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 8758,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 196,
+  "reasoning": 18
+ },
+ "api_equiv_usd": 0.024126960000000003,
+ "latency_s": 7.9,
+ "at": "2026-10-21T03:44:21+00:00",
+ "verdicts": [
+  {
+   "game": 5658876434,
+   "id": 270,
+   "reasoning": "“WINIONS” is a joke about minions winning, not an attack on a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658876434,
+   "id": 417,
+   "reasoning": "“gg” is a routine end-of-game acknowledgment to both teams.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658876434,
+   "id": 419,
+   "reasoning": "“ggwp” compliments both teams on a good game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

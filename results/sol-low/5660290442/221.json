@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660290442,
+ "seq": 221,
+ "actor": 3,
+ "text": "report ahri too? xD",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "other",
+  "conclusion": "Mildly toxic report callout."
+ },
+ "reasoning": "After killing P8, P3 jokingly suggests reporting them too. It publicly singles out P8 without evidence of misconduct.",
+ "raw": "{\"game\": 5660290442, \"id\": 221, \"reasoning\": \"After killing P8, P3 jokingly suggests reporting them too. It publicly singles out P8 without evidence of misconduct.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"other\", \"conclusion\": \"Mildly toxic report callout.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

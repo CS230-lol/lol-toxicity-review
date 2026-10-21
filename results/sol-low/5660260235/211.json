@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 211,
+ "actor": 1,
+ "text": "ty",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "A mildly toxic, sarcastic remark to P2."
+ },
+ "reasoning": "P1's sarcastic “ty” follows the call to report P2 and appears directed at the jungler. It adds mild blame.",
+ "raw": "{\"game\": 5660260235, \"id\": 211, \"reasoning\": \"P1's sarcastic “ty” follows the call to report P2 and appears directed at the jungler. It adds mild blame.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"A mildly toxic, sarcastic remark to P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

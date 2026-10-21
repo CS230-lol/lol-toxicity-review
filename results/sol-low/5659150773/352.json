@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659150773,
+ "seq": 352,
+ "actor": 2,
+ "text": "how you guys in gold with your team comp",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "red",
+  "category": "insult",
+  "conclusion": "Belittles the red team's rank and ability."
+ },
+ "reasoning": "P2 asks how the red team can be in Gold with its composition, mocking their rank and ability. This is a team-directed put-down.",
+ "raw": "{\"game\": 5659150773, \"id\": 352, \"reasoning\": \"P2 asks how the red team can be in Gold with its composition, mocking their rank and ability. This is a team-directed put-down.\", \"toxic\": true, \"severity\": 2, \"target\": \"red\", \"category\": \"insult\", \"conclusion\": \"Belittles the red team's rank and ability.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

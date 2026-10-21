@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659150773,
+ "seq": 359,
+ "actor": 3,
+ "text": "st",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "This fragment is not independently toxic."
+ },
+ "reasoning": "P3's fragment appears to begin a response to P9's earlier 'sit down' insult. By itself, 'st' has no clear toxic meaning.",
+ "raw": "{\"game\": 5659150773, \"id\": 359, \"reasoning\": \"P3's fragment appears to begin a response to P9's earlier 'sit down' insult. By itself, 'st' has no clear toxic meaning.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"This fragment is not independently toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

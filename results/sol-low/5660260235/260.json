@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 260,
+ "actor": 1,
+ "text": "rep",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "A mildly toxic repeated call to report P2."
+ },
+ "reasoning": "P1 repeats the earlier call to report teammate P2 after P2 dies again. It continues the public blame.",
+ "raw": "{\"game\": 5660260235, \"id\": 260, \"reasoning\": \"P1 repeats the earlier call to report teammate P2 after P2 dies again. It continues the public blame.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"A mildly toxic repeated call to report P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

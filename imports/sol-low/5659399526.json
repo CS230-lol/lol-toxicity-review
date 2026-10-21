@@ -1,0 +1,51 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5659399526,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 17038,
+  "cache_write": 0,
+  "cache_read": 8320,
+  "output": 280,
+  "reasoning": 63
+ },
+ "api_equiv_usd": 0.04239400000000001,
+ "latency_s": 11.0,
+ "at": "2026-10-21T03:46:20+00:00",
+ "verdicts": [
+  {
+   "game": 5659399526,
+   "id": 412,
+   "reasoning": "P3 reacts to ultimates in the game without insulting or clearly blaming a player. The profanity alone is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a non-toxic reaction to gameplay."
+  },
+  {
+   "game": 5659399526,
+   "id": 750,
+   "reasoning": "P10 says “gg” at the end of the game, with no insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic end-of-game greeting."
+  },
+  {
+   "game": 5659399526,
+   "id": 752,
+   "reasoning": "P4 replies “gg” at the end of the game, with no insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic end-of-game greeting."
+  }
+ ]
+}

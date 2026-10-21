@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660146997,
+ "seq": 205,
+ "actor": 3,
+ "text": "is she ai",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "A demeaning insult toward a teammate."
+ },
+ "reasoning": "P3 follows up by mocking P1 as if she were an AI player.",
+ "raw": "{\"game\": 5660146997, \"id\": 205, \"reasoning\": \"P3 follows up by mocking P1 as if she were an AI player.\", \"toxic\": true, \"severity\": 2, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"A demeaning insult toward a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

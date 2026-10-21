@@ -1,0 +1,161 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660323725,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 10557,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 959,
+  "reasoning": 77
+ },
+ "api_equiv_usd": 0.036477760000000005,
+ "latency_s": 22.1,
+ "at": "2026-10-21T03:46:38+00:00",
+ "verdicts": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "P7 appears to be asking about a play that just happened, not attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A neutral question about gameplay."
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "P7 has just been killed and expresses surprise with question marks, without clearly mocking another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Surprise at the play, not a targeted taunt."
+  },
+  {
+   "game": 5660323725,
+   "id": 334,
+   "reasoning": "P7 asks whether enemies have vision of him everywhere. This is a question about the game state, not an accusation or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic question about vision."
+  },
+  {
+   "game": 5660323725,
+   "id": 336,
+   "reasoning": "P7 reacts in frustration, but the profanity is not aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Untargeted profanity is not toxic here."
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "P2 answers P7's vision question without insulting him.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "A neutral reply to P7."
+  },
+  {
+   "game": 5660323725,
+   "id": 338,
+   "reasoning": "P2 says P7's path was predictable, but does not mock or demean him.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "A matter-of-fact gameplay reply."
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "P7 explains the timing of his respawn to P2 during their discussion of the ambush.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "A non-toxic explanation."
+  },
+  {
+   "game": 5660323725,
+   "id": 343,
+   "reasoning": "P7 challenges P2's explanation, but asks about the timing rather than insulting P2.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "A non-toxic disagreement about gameplay."
+  },
+  {
+   "game": 5660323725,
+   "id": 344,
+   "reasoning": "P7 continues disputing the timing without directing abuse at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "A non-toxic gameplay disagreement."
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "P7 jokes that everyone is taking resources from his jungle. The line is lighthearted rather than abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "Playful complaint about jungle invades."
+  },
+  {
+   "game": 5660323725,
+   "id": 495,
+   "reasoning": "P7 continues the joke by telling the invaders to enjoy the jungle resources.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "banter",
+   "conclusion": "Playful banter, not an insult."
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "P2 replies to P7's jungle joke with a light quip. In this exchange it does not read as intended to hurt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Friendly banter in response to P7."
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "P5 says 'gg' near the end of the game, with no insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A routine good-game message."
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "P7 says 'ggs' as the game ends, without hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A routine good-games message."
+  }
+ ]
+}

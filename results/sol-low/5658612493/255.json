@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 255,
+ "actor": 6,
+ "text": "I mean she trying to be fair. not her fault she against a really good rumble",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "banter",
+  "conclusion": "Lighthearted boasting without a clear insult."
+ },
+ "reasoning": "P6 says P1 is trying and jokingly credits his own Rumble play for her difficult game. In context, it is light banter rather than an attack.",
+ "raw": "{\"game\": 5658612493, \"id\": 255, \"reasoning\": \"P6 says P1 is trying and jokingly credits his own Rumble play for her difficult game. In context, it is light banter rather than an attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"banter\", \"conclusion\": \"Lighthearted boasting without a clear insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

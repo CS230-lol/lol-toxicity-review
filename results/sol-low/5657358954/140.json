@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5657358954,
+ "seq": 140,
+ "actor": 6,
+ "text": "keep crying",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild personal taunt."
+ },
+ "reasoning": "P6 tells P1 to 'keep crying,' dismissing them as upset.",
+ "raw": "{\"game\": 5657358954, \"id\": 140, \"reasoning\": \"P6 tells P1 to 'keep crying,' dismissing them as upset.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild personal taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

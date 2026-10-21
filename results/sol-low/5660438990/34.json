@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 34,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Mild repeated snark toward P10."
+ },
+ "reasoning": "P6 repeats a question mark during the exchange with P10. Given the prior report call, it reads as another mild jab at their teammate.",
+ "raw": "{\"game\": 5660438990, \"id\": 34, \"reasoning\": \"P6 repeats a question mark during the exchange with P10. Given the prior report call, it reads as another mild jab at their teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild repeated snark toward P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

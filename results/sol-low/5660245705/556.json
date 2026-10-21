@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660245705,
+ "seq": 556,
+ "actor": 9,
+ "text": "ez",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "A mild victory taunt."
+ },
+ "reasoning": "P9 says “ez” as the red team is finishing the game, belittling the losing blue team.",
+ "raw": "{\"game\": 5660245705, \"id\": 556, \"reasoning\": \"P9 says “ez” as the red team is finishing the game, belittling the losing blue team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"A mild victory taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

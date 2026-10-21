@@ -1,0 +1,61 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660408841,
+ "lines": 4,
+ "returned": 4,
+ "usage": {
+  "input": 6990,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 405,
+  "reasoning": 79
+ },
+ "api_equiv_usd": 0.022536360000000002,
+ "latency_s": 12.9,
+ "at": "2026-10-21T03:42:58+00:00",
+ "verdicts": [
+  {
+   "game": 5660408841,
+   "id": 99,
+   "reasoning": "P1 says “tent” after being killed top with the enemy jungler assisting, likely complaining about being camped. It does not attack a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic; this is a brief complaint about the situation."
+  },
+  {
+   "game": 5660408841,
+   "id": 169,
+   "reasoning": "P3 posts “?” immediately after killing the opposing mid laner, P8. In this context it mocks the opponent's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "A mild taunt aimed at P8."
+  },
+  {
+   "game": 5660408841,
+   "id": 295,
+   "reasoning": "P3's “mid canyon” claims a huge mid-lane skill gap while blue is taking red's nexus towers. It mocks opposing mid laner P8.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "A mild taunt about the opposing mid laner."
+  },
+  {
+   "game": 5660408841,
+   "id": 302,
+   "reasoning": "P5 says “ggs guys” at the end of the game. It is a conventional, non-hostile sign-off to everyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic; this is a sportsmanlike sign-off."
+  }
+ ]
+}

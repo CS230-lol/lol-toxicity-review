@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 244,
+ "actor": 8,
+ "text": "bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame toward red bot lane."
+ },
+ "reasoning": "P8 says 'bot canyon' after red's bot lane has struggled, mocking teammates' performance.",
+ "raw": "{\"game\": 5659886675, \"id\": 244, \"reasoning\": \"P8 says 'bot canyon' after red's bot lane has struggled, mocking teammates' performance.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame toward red bot lane.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

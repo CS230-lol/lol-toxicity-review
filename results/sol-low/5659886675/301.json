@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 301,
+ "actor": 10,
+ "text": "top diff to",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame toward P6."
+ },
+ "reasoning": "P10 adds their top laner to the teammates they are blaming.",
+ "raw": "{\"game\": 5659886675, \"id\": 301, \"reasoning\": \"P10 adds their top laner to the teammates they are blaming.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame toward P6.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

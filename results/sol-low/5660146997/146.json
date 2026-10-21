@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660146997,
+ "seq": 146,
+ "actor": 2,
+ "text": "uiur trolling",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "flame_teammate",
+  "conclusion": "Mild accusation aimed at a teammate."
+ },
+ "reasoning": "P2 accuses a teammate, likely P3 amid their disagreement, of trolling.",
+ "raw": "{\"game\": 5660146997, \"id\": 146, \"reasoning\": \"P2 accuses a teammate, likely P3 amid their disagreement, of trolling.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild accusation aimed at a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

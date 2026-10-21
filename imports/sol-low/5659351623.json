@@ -1,0 +1,291 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5659351623,
+ "lines": 27,
+ "returned": 27,
+ "usage": {
+  "input": 11848,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1663,
+  "reasoning": 135
+ },
+ "api_equiv_usd": 0.04706196,
+ "latency_s": 35.8,
+ "at": "2026-10-21T03:46:16+00:00",
+ "verdicts": [
+  {
+   "game": 5659351623,
+   "id": 303,
+   "reasoning": "P1 reacts to the lost fight without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 304,
+   "reasoning": "P1's hesitation is not aimed at a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 305,
+   "reasoning": "P1 appears to be giving up on the fight, not insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 444,
+   "reasoning": "P6 uses a direct crude insult after defeating blue; the ensuing exchange indicates P1 is the target.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "A direct insult toward P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 449,
+   "reasoning": "P1 laughs in response to P6's insult without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 450,
+   "reasoning": "P6 gloats to the losing blue team about gaining rank points.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild gloating at blue."
+  },
+  {
+   "game": 5659351623,
+   "id": 455,
+   "reasoning": "P1 replies to P6's gloat, denying personal responsibility without insulting P6.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 456,
+   "reasoning": "P6 calls P1 a demeaning name for playing Anivia top.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "A direct insult toward P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 459,
+   "reasoning": "P1 explains that they were assigned top rather than choosing it.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 462,
+   "reasoning": "P1 explains that they asked to play mid, without disparaging their teammate.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 464,
+   "reasoning": "P6 acknowledges P1's explanation and apologizes.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 465,
+   "reasoning": "Despite the apology, P6 repeats the demeaning name toward P1.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "A repeated direct insult toward P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 466,
+   "reasoning": "P1 laughs off P6's remark rather than insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 467,
+   "reasoning": "P1 explains that they mainly play Anivia.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 470,
+   "reasoning": "P6 tells P1 they should have dodged the match, continuing to blame their pick.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "A mild jab at P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 472,
+   "reasoning": "P1 explains why they did not dodge, noting that P3 declined a role trade without insulting them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 482,
+   "reasoning": "P6 taunts P1 that their failure to dodge will cost blue the game.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "A mild taunt blaming P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 483,
+   "reasoning": "P1 shifts blame for the loss to their mid teammate P3 by citing their poor score.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "P1 flames P3 for the team's loss."
+  },
+  {
+   "game": 5659351623,
+   "id": 494,
+   "reasoning": "P1 playfully tells enemy Jayce P7 that his damage or aggression is scary.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Playful, non-hostile banter."
+  },
+  {
+   "game": 5659351623,
+   "id": 547,
+   "reasoning": "P2 asks about a surprising death during Hourglass without blaming a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 549,
+   "reasoning": "P10 answers P2's question with a gameplay explanation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 587,
+   "reasoning": "P9 announces the apparent win in a slightly smug way to blue.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild victory taunt."
+  },
+  {
+   "game": 5659351623,
+   "id": 602,
+   "reasoning": "P9 offers a conventional end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 606,
+   "reasoning": "P9 tells blue to blame their jungler P2 for the loss.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Encourages blaming P2."
+  },
+  {
+   "game": 5659351623,
+   "id": 609,
+   "reasoning": "P9 directly calls blue's Nocturne P2 bad using a harsh insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "A direct insult toward P2."
+  },
+  {
+   "game": 5659351623,
+   "id": 613,
+   "reasoning": "P6 gloats over red's win with 'GGEZ.'",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild end-of-game taunt."
+  },
+  {
+   "game": 5659351623,
+   "id": 615,
+   "reasoning": "P10 says a conventional end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

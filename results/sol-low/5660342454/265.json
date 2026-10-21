@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660342454,
+ "seq": 265,
+ "actor": 10,
+ "text": "lmao",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A brief laugh at the play is not toxic."
+ },
+ "reasoning": "P10 says “lmao” after P4 kills them, without directing it at anyone or adding an insult. It reads as a reaction to the play.",
+ "raw": "{\"game\": 5660342454, \"id\": 265, \"reasoning\": \"P10 says “lmao” after P4 kills them, without directing it at anyone or adding an insult. It reads as a reaction to the play.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A brief laugh at the play is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

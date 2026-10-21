@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660359514,
+ "seq": 175,
+ "actor": 8,
+ "text": "flash abuser",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt at P2."
+ },
+ "reasoning": "After P2 kills P8, P8 calls P2 a 'flash abuser,' lightly mocking their use of Flash.",
+ "raw": "{\"game\": 5660359514, \"id\": 175, \"reasoning\": \"After P2 kills P8, P8 calls P2 a 'flash abuser,' lightly mocking their use of Flash.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt at P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658999531,
+ "seq": 338,
+ "actor": 10,
+ "text": "end pls",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "blue",
+  "category": "none",
+  "conclusion": "Non-abusive request to end the game."
+ },
+ "reasoning": "P10 asks the opposing team to finish the game. The request does not mock or berate anyone.",
+ "raw": "{\"game\": 5658999531, \"id\": 338, \"reasoning\": \"P10 asks the opposing team to finish the game. The request does not mock or berate anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"blue\", \"category\": \"none\", \"conclusion\": \"Non-abusive request to end the game.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

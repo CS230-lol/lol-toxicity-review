@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5657358954,
+ "seq": 139,
+ "actor": 10,
+ "text": "LMAO OK BET",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "banter",
+  "conclusion": "Non-toxic banter."
+ },
+ "reasoning": "P10's 'LMAO OK BET' is a playful challenge in the ongoing exchange, not an insult.",
+ "raw": "{\"game\": 5657358954, \"id\": 139, \"reasoning\": \"P10's 'LMAO OK BET' is a playful challenge in the ongoing exchange, not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"banter\", \"conclusion\": \"Non-toxic banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

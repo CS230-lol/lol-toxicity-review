@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660065789,
+ "seq": 314,
+ "actor": 8,
+ "text": "tf that even mean",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "This is a question, not an attack."
+ },
+ "reasoning": "P8 asks what P2's earlier remark meant.",
+ "raw": "{\"game\": 5660065789, \"id\": 314, \"reasoning\": \"P8 asks what P2's earlier remark meant.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"This is a question, not an attack.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659500697,
+ "seq": 276,
+ "actor": 5,
+ "text": "game winning engage",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "A repeated sarcastic taunt at P7."
+ },
+ "reasoning": "P5 repeats the remark about Jarvan's “game winning engage” after blue is wiped. In the ongoing exchange, it remains sarcastic rather than a clear compliment.",
+ "raw": "{\"game\": 5659500697, \"id\": 276, \"reasoning\": \"P5 repeats the remark about Jarvan's “game winning engage” after blue is wiped. In the ongoing exchange, it remains sarcastic rather than a clear compliment.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"A repeated sarcastic taunt at P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

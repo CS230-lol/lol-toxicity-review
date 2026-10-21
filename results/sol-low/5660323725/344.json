@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660323725,
+ "seq": 344,
+ "actor": 7,
+ "text": "the timings off",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "A non-toxic gameplay disagreement."
+ },
+ "reasoning": "P7 continues disputing the timing without directing abuse at anyone.",
+ "raw": "{\"game\": 5660323725, \"id\": 344, \"reasoning\": \"P7 continues disputing the timing without directing abuse at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"A non-toxic gameplay disagreement.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

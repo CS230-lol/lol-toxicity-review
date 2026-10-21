@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 189,
+ "actor": 10,
+ "text": "GG",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Non-toxic good-game message."
+ },
+ "reasoning": "P10 says 'GG' at game end. This is ordinary sportsmanship.",
+ "raw": "{\"game\": 5660438990, \"id\": 189, \"reasoning\": \"P10 says 'GG' at game end. This is ordinary sportsmanship.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Non-toxic good-game message.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

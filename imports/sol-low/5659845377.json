@@ -1,0 +1,71 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5659845377,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 10653,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 496,
+  "reasoning": 110
+ },
+ "api_equiv_usd": 0.03159596,
+ "latency_s": 14.3,
+ "at": "2026-10-21T03:46:09+00:00",
+ "verdicts": [
+  {
+   "game": 5659845377,
+   "id": 516,
+   "reasoning": "P9 says a neutral 'gg' as the game nears its end. It is not aimed at anyone abusively.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659845377,
+   "id": 519,
+   "reasoning": "P9 asks everyone to report their own mid laner, P8, after a lost fight. Publicly singling out a teammate for punishment is mild toxicity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "A toxic call to report a teammate."
+  },
+  {
+   "game": 5659845377,
+   "id": 520,
+   "reasoning": "The exclamation mark immediately follows P9's call to report P8 and reinforces it. On its own it adds no insult, so the severity remains mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "Mildly toxic emphasis on the report call."
+  },
+  {
+   "game": 5659845377,
+   "id": 523,
+   "reasoning": "P5 appears to tease the losing red team about not paying the 'masonry' to win. The wording is unclear, but in context it reads as a light end-game taunt rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "A mild taunt toward the opposing team."
+  },
+  {
+   "game": 5659845377,
+   "id": 536,
+   "reasoning": "P3 says 'GG' at the end of the game. This is ordinary sportsmanship, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

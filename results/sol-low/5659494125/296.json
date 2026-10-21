@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659494125,
+ "seq": 296,
+ "actor": 2,
+ "text": "REPORT TEAM",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "other",
+  "conclusion": "This is a mild call to punish P2's team."
+ },
+ "reasoning": "Given P2's ongoing complaints, 'REPORT TEAM' asks others to report their blue teammates.",
+ "raw": "{\"game\": 5659494125, \"id\": 296, \"reasoning\": \"Given P2's ongoing complaints, 'REPORT TEAM' asks others to report their blue teammates.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"other\", \"conclusion\": \"This is a mild call to punish P2's team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

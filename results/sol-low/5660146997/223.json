@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660146997,
+ "seq": 223,
+ "actor": 3,
+ "text": "im sure bro",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "banter",
+  "conclusion": "Mild sarcastic retort."
+ },
+ "reasoning": "P3's sarcastic reply is aimed at P2's call to report Lux. It is dismissive but relatively mild.",
+ "raw": "{\"game\": 5660146997, \"id\": 223, \"reasoning\": \"P3's sarcastic reply is aimed at P2's call to report Lux. It is dismissive but relatively mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"banter\", \"conclusion\": \"Mild sarcastic retort.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

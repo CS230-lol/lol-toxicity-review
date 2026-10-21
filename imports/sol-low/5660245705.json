@@ -1,0 +1,241 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660245705,
+ "lines": 22,
+ "returned": 22,
+ "usage": {
+  "input": 11222,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1595,
+  "reasoning": 179
+ },
+ "api_equiv_usd": 0.04493676,
+ "latency_s": 34.8,
+ "at": "2026-10-21T03:45:55+00:00",
+ "verdicts": [
+  {
+   "game": 5660245705,
+   "id": 78,
+   "reasoning": "P4 appears to be commenting on their own return timing after dying to minions or a turret. It does not attack another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 166,
+   "reasoning": "P3 mocks opposing mid P8 as an “afk farmer” after repeatedly beating them in lane.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "A mild taunt aimed at P8."
+  },
+  {
+   "game": 5660245705,
+   "id": 232,
+   "reasoning": "P3's question mark appears directed at an opponent in the ongoing all-chat taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "A mild mocking question mark."
+  },
+  {
+   "game": 5660245705,
+   "id": 233,
+   "reasoning": "P3 tells the opponents to respect their damage, boasting at their expense.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "A mild boastful taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 235,
+   "reasoning": "P3's “please” continues the preceding jab about opponents underestimating their damage.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "A mild continuation of the taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 237,
+   "reasoning": "The laughing emoticon follows P3's taunt toward the opponents and adds to its mocking tone.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild mocking laughter in context."
+  },
+  {
+   "game": 5660245705,
+   "id": 240,
+   "reasoning": "P10 asks “when,” apparently seeking clarification in the conversation. There is no clear insult or mockery.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 243,
+   "reasoning": "P3 answers P10's question with “ur flash,” referring to an in-game ability rather than insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 265,
+   "reasoning": "P3's “dwag” is a casual address before speaking to the opponent who just killed them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5660245705,
+   "id": 266,
+   "reasoning": "After P7 kills P3, P3 compares P7 to a roach for repeatedly following them. The demeaning comparison is aimed at P7.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "A direct insult aimed at P7."
+  },
+  {
+   "game": 5660245705,
+   "id": 267,
+   "reasoning": "P3 tells P7 to go away, continuing the complaint about being followed. It is dismissive but not a strong insult on its own.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "A mild dismissive jab at P7."
+  },
+  {
+   "game": 5660245705,
+   "id": 268,
+   "reasoning": "P3 laughs immediately after comparing P7 to a roach, reinforcing the mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild mocking laughter at P7."
+  },
+  {
+   "game": 5660245705,
+   "id": 342,
+   "reasoning": "P4 thanks opposing Caitlyn after taking Baron and killing her, which reads as sarcastic gratitude for an advantageous play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "A mild sarcastic taunt at P9."
+  },
+  {
+   "game": 5660245705,
+   "id": 343,
+   "reasoning": "P4 only corrects the misspelling of Caitlyn's name from the preceding message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "The spelling correction is not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 352,
+   "reasoning": "P9 makes a wordplay joke about P4's misspelling of Caitlyn. It is light banter without a clear personal put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "banter",
+   "conclusion": "Harmless wordplay."
+  },
+  {
+   "game": 5660245705,
+   "id": 386,
+   "reasoning": "P3 laughs during a chaotic exchange of kills. No specific player is clearly the butt of the line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 500,
+   "reasoning": "P3 says “ggs” as the opposing team advances. It is a customary good-game message, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 537,
+   "reasoning": "P2 says “gg” near the end of the match without mocking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 550,
+   "reasoning": "P4 says “gg” at the end of the match. It is sportsmanlike rather than hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 554,
+   "reasoning": "P3 says “ggs” at the end of the match without an insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 556,
+   "reasoning": "P9 says “ez” as the red team is finishing the game, belittling the losing blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "A mild victory taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 558,
+   "reasoning": "P10 says “gg” at the end of the match. The line itself is not insulting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

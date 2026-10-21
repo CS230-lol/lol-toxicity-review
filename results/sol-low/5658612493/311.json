@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 311,
+ "actor": 4,
+ "text": "they need to learn",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "A mild taunt toward the opposing team."
+ },
+ "reasoning": "P4 says the opponents 'need to learn' after refusing to surrender. It is a mild, condescending jab at red team.",
+ "raw": "{\"game\": 5658612493, \"id\": 311, \"reasoning\": \"P4 says the opponents 'need to learn' after refusing to surrender. It is a mild, condescending jab at red team.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt toward the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

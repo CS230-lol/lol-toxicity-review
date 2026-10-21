@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660245705,
+ "seq": 166,
+ "actor": 3,
+ "text": "syndra the afk farmer",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "A mild taunt aimed at P8."
+ },
+ "reasoning": "P3 mocks opposing mid P8 as an “afk farmer” after repeatedly beating them in lane.",
+ "raw": "{\"game\": 5660245705, \"id\": 166, \"reasoning\": \"P3 mocks opposing mid P8 as an “afk farmer” after repeatedly beating them in lane.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt aimed at P8.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659150773,
+ "seq": 88,
+ "actor": 9,
+ "text": "fedding my ahri",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Gloats about blue feeding Ahri."
+ },
+ "reasoning": "After Ahri gets a triple kill, P9 gloats that the blue team is feeding her. This is a mild team-directed taunt.",
+ "raw": "{\"game\": 5659150773, \"id\": 88, \"reasoning\": \"After Ahri gets a triple kill, P9 gloats that the blue team is feeding her. This is a mild team-directed taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Gloats about blue feeding Ahri.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

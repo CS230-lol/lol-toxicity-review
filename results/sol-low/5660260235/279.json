@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 279,
+ "actor": 1,
+ "text": "blind",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "A mild jab at P2's play."
+ },
+ "reasoning": "P1 says “blind” shortly after P2 dies, following earlier complaints about P2. In that context it appears to criticize the jungler's awareness.",
+ "raw": "{\"game\": 5660260235, \"id\": 279, \"reasoning\": \"P1 says “blind” shortly after P2 dies, following earlier complaints about P2. In that context it appears to criticize the jungler's awareness.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"A mild jab at P2's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

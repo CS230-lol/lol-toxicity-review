@@ -1,0 +1,141 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660282098,
+ "lines": 12,
+ "returned": 12,
+ "usage": {
+  "input": 7226,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 964,
+  "reasoning": 180
+ },
+ "api_equiv_usd": 0.02920456,
+ "latency_s": 25.1,
+ "at": "2026-10-21T03:44:58+00:00",
+ "verdicts": [
+  {
+   "game": 5660282098,
+   "id": 0,
+   "reasoning": "P9 asks about Syndra (P8), but the meaning of “maga” is unclear and there is no clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not clearly toxic."
+  },
+  {
+   "game": 5660282098,
+   "id": 114,
+   "reasoning": "P2 reacts to being killed by Syndra. “lol what” does not attack another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic reaction."
+  },
+  {
+   "game": 5660282098,
+   "id": 128,
+   "reasoning": "P6's “jg diff” mocks the opposing jungler P2 after red secured another dragon and P2 died.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "A mild taunt at the opposing jungler."
+  },
+  {
+   "game": 5660282098,
+   "id": 186,
+   "reasoning": "P7 thanks blue for a dragon soul red has not yet taken, implying blue is giving it away.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "A mild, premature gloat at blue team."
+  },
+  {
+   "game": 5660282098,
+   "id": 206,
+   "reasoning": "P10's “nice flash” is sarcastic praise aimed at Varus (P1) during a fight.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "A mild taunt about Varus's play."
+  },
+  {
+   "game": 5660282098,
+   "id": 220,
+   "reasoning": "After taking Baron, P7 sarcastically thanks blue team for it.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "A mild gloat at blue team."
+  },
+  {
+   "game": 5660282098,
+   "id": 221,
+   "reasoning": "P2's “YW” plays along with P7's Baron comment rather than attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "A non-toxic bantering reply."
+  },
+  {
+   "game": 5660282098,
+   "id": 222,
+   "reasoning": "P7's heart continues the playful exchange with P2.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "banter",
+   "conclusion": "Friendly, non-toxic banter."
+  },
+  {
+   "game": 5660282098,
+   "id": 252,
+   "reasoning": "P7's “ruuuun” playfully taunts the opposing team while red is pressing its advantage.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "A mild taunt at blue team."
+  },
+  {
+   "game": 5660282098,
+   "id": 307,
+   "reasoning": "P10 says “ggs” near the end of the match without putting anyone down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic good-game message."
+  },
+  {
+   "game": 5660282098,
+   "id": 308,
+   "reasoning": "P10 singles out the blue Brand player (P3) and criticizes their ability after the game is effectively decided.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "A mild personal jab at Brand's play."
+  },
+  {
+   "game": 5660282098,
+   "id": 314,
+   "reasoning": "P6 says “gg” at the end, with no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic good-game message."
+  }
+ ]
+}

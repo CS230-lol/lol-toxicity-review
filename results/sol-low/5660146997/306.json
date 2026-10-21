@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660146997,
+ "seq": 306,
+ "actor": 8,
+ "text": "FR LOL",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild participation in a targeted taunt."
+ },
+ "reasoning": "P8 laughs in agreement with P3's insult of P2, adding to the mockery.",
+ "raw": "{\"game\": 5660146997, \"id\": 306, \"reasoning\": \"P8 laughs in agreement with P3's insult of P2, adding to the mockery.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild participation in a targeted taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

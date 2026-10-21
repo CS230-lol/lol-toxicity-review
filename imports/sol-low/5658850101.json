@@ -1,0 +1,71 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5658850101,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 22248,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 324,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.052509600000000003,
+ "latency_s": 11.9,
+ "at": "2026-10-21T03:45:20+00:00",
+ "verdicts": [
+  {
+   "game": 5658850101,
+   "id": 39,
+   "reasoning": "P1 asks an opponent about an ability cooldown. It is a gameplay question, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658850101,
+   "id": 489,
+   "reasoning": "P2 says “gg” at the end of the match. It is a conventional sportsmanlike sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658850101,
+   "id": 491,
+   "reasoning": "P4 says “Gg” at the end of the match. It is a conventional sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658850101,
+   "id": 492,
+   "reasoning": "P2 says “ez” after winning, belittling the red team’s effort. This is a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mildly toxic post-game taunt."
+  },
+  {
+   "game": 5658850101,
+   "id": 493,
+   "reasoning": "P2’s “hoily” reads as a brief exclamation, with no clear insult or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

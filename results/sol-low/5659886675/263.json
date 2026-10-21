@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 263,
+ "actor": 10,
+ "text": "idk",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "Non-toxic reply."
+ },
+ "reasoning": "P10 says they do not know why P9 should be reported; this line itself contains no attack.",
+ "raw": "{\"game\": 5659886675, \"id\": 263, \"reasoning\": \"P10 says they do not know why P9 should be reported; this line itself contains no attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"Non-toxic reply.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

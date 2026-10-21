@@ -73,7 +73,8 @@ cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli haiku-low
 cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli luna-low
 ```
 
-Runs are named `<model>-<effort>`: `haiku-low` and `sonnet-low` (claude CLI); `luna-low` and `luna-medium` (codex CLI). Use `--only <game_id>` to run a single game.
+Runs are named `<model>-<effort>`: `haiku-low` and `sonnet-low` (claude CLI); `luna-low`, `luna-medium` and `sol-low` (codex CLI; Sol is the GPT-6 model at Sonnet's price, Luna at Haiku's). Use
+`--only <game_id>` to run a single game.
 
 ## 2c. Pasting into ChatGPT (optional)
 
@@ -126,7 +127,7 @@ from `histories.parquet` (`ends_session`, `gap_after_min`), and only the ~1.2k t
 
 - **Review**: pick a game on the left. Chat lines are the large rows; kills, objectives and buildings are the small grey
   lines between them (toggle event types with the chips; pings and shares are off by default). Each line shows a verdict
-  badge per run (H / S = haiku-low / sonnet-low, L / Lm = luna-low / luna-medium, Hb / Lb = Bedrock API runs, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
+  badge per run (H / S = haiku-low / sonnet-low, L / Lm = luna-low / luna-medium, So = sol-low, Hb / Lb = Bedrock API runs, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
   or reasoning summary. Untick **show model output** (or press `m`) to label blind.
 - Keys: `j`/`k` next/previous line · `0`–`3` severity (1+ means toxic) and advance · `y`/`n` toxic/not toxic and advance ·
   `x` clear · `e` note · `r` expand reasoning · `m` model output · `d` dark mode (also a checkbox, top right) · `[`/`]` previous/next game.

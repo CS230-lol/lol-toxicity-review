@@ -1,0 +1,861 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5659792621,
+ "lines": 84,
+ "returned": 84,
+ "usage": {
+  "input": 19345,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 4713,
+  "reasoning": 145
+ },
+ "api_equiv_usd": 0.094402,
+ "latency_s": 88.8,
+ "at": "2026-10-21T03:44:33+00:00",
+ "verdicts": [
+  {
+   "game": 5659792621,
+   "id": 0,
+   "reasoning": "P8 asks P4 about her rank without an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "none",
+   "conclusion": "This is a neutral question."
+  },
+  {
+   "game": 5659792621,
+   "id": 1,
+   "reasoning": "P5 gives a rank as an answer.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 2,
+   "reasoning": "P8 laughs at the low-rank answer, lightly mocking P4.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "This is mild rank-based mockery."
+  },
+  {
+   "game": 5659792621,
+   "id": 3,
+   "reasoning": "P6 says this is their main account.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 4,
+   "reasoning": "P6 asks a self-directed question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 5,
+   "reasoning": "P4 playfully challenges the assumption about their account.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "banter",
+   "conclusion": "This is harmless banter."
+  },
+  {
+   "game": 5659792621,
+   "id": 6,
+   "reasoning": "P7 jokes about the ongoing exchange, without clear abuse.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is playful banter."
+  },
+  {
+   "game": 5659792621,
+   "id": 7,
+   "reasoning": "P8 states a damage statistic about P4 without directly insulting them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 8,
+   "reasoning": "P4 gives another rank in the conversation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 9,
+   "reasoning": "P8 adds context about the small number of games played.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 10,
+   "reasoning": "P6 asks what the statistic means.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral question."
+  },
+  {
+   "game": 5659792621,
+   "id": 11,
+   "reasoning": "P4 jokingly asks whether the statistic is good.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "banter",
+   "conclusion": "This is harmless banter."
+  },
+  {
+   "game": 5659792621,
+   "id": 12,
+   "reasoning": "P6 makes an incomplete wordplay joke, not a targeted remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 18,
+   "reasoning": "After dying to P1, P6 complains about the tower rather than a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 71,
+   "reasoning": "P1 asks whether lag spikes are being caused by someone; the profanity is not itself an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 72,
+   "reasoning": "P8 remarks on P1 repeatedly solo-killing P6, implicitly disparaging P6's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "This is mild criticism of a teammate's play."
+  },
+  {
+   "game": 5659792621,
+   "id": 73,
+   "reasoning": "P1 directly calls P6 terrible.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "This is a direct insult."
+  },
+  {
+   "game": 5659792621,
+   "id": 74,
+   "reasoning": "P6 describes their own play after the criticism.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 75,
+   "reasoning": "P6 says they are not good, which is self-deprecation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 78,
+   "reasoning": "P6 includes themself in a light comment about rank.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 79,
+   "reasoning": "P5 corrects the rank claim without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 80,
+   "reasoning": "P5 jokingly calls their own side iron.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "banter",
+   "conclusion": "This is harmless self-directed banter."
+  },
+  {
+   "game": 5659792621,
+   "id": 81,
+   "reasoning": "P6 clarifies their own rank.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 82,
+   "reasoning": "P6 asks P5 whether they are low iron in the ongoing joking rank discussion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P5",
+   "category": "banter",
+   "conclusion": "This reads as playful rank talk."
+  },
+  {
+   "game": 5659792621,
+   "id": 84,
+   "reasoning": "P5 answers with their rank status.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 93,
+   "reasoning": "P6 asks for clarification about being unranked.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P5",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 109,
+   "reasoning": "P8 exclaims about how long they were controlled after dying; no player is insulted.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is frustration about gameplay."
+  },
+  {
+   "game": 5659792621,
+   "id": 111,
+   "reasoning": "P8 complains about crowd control rather than attacking a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 112,
+   "reasoning": "P5 echoes the crowd-control topic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 116,
+   "reasoning": "P8 directs an angry profanity at P5 after being killed by P5's crowd control.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "This is a direct hostile remark."
+  },
+  {
+   "game": 5659792621,
+   "id": 117,
+   "reasoning": "P5 complains about the state of the game, not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 119,
+   "reasoning": "P8 calls the crowd-control experience stupid, criticizing gameplay rather than a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 128,
+   "reasoning": "P6 reacts to dying to P1 with a brusque dismissal.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is mild hostile banter."
+  },
+  {
+   "game": 5659792621,
+   "id": 129,
+   "reasoning": "P6 laughs immediately after their own death, without a clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 134,
+   "reasoning": "P8 sarcastically praises P3's Flash after it is used.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "This mildly mocks an opponent's play."
+  },
+  {
+   "game": 5659792621,
+   "id": 136,
+   "reasoning": "P1 sarcastically blames P8 for complaining about the game, following P8's crowd-control complaints.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "This is a mild personal jab."
+  },
+  {
+   "game": 5659792621,
+   "id": 139,
+   "reasoning": "P6 explains their own tower dive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 141,
+   "reasoning": "P6 says they expected P1 to die in the dive, without insulting them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 143,
+   "reasoning": "P6 accepts responsibility for the failed dive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 171,
+   "reasoning": "P6 reacts to being killed again by P1 without an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 173,
+   "reasoning": "P6 laughs after their own death.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 175,
+   "reasoning": "P8 reacts to P1's double kill without clearly attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 176,
+   "reasoning": "P8 offers a brief good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 200,
+   "reasoning": "P6 comments on opponents knowing the term DP; the phrasing is teasing but not yet a clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 201,
+   "reasoning": "P6 continues the surprised comment about rank without a direct put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 202,
+   "reasoning": "P6 laughs during the rank discussion without a clear target of mockery.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 204,
+   "reasoning": "P6 asks why the blue players are in this rank, implying they do not belong here.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild rank-based taunt."
+  },
+  {
+   "game": 5659792621,
+   "id": 206,
+   "reasoning": "P3 makes a crude wordplay guess about DP, but does not direct it sexually at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is not targeted toxicity."
+  },
+  {
+   "game": 5659792621,
+   "id": 214,
+   "reasoning": "P6 says they do not understand why others are discussing DP.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 216,
+   "reasoning": "P6 asks what the term means; profanity is not aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 219,
+   "reasoning": "P6 asks the blue players why their rank is low, turning the rank discussion into a put-down.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild rank-based jab."
+  },
+  {
+   "game": 5659792621,
+   "id": 222,
+   "reasoning": "P2 pushes back on P6's rank argument without insulting P6.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 226,
+   "reasoning": "P6 clarifies that they mean knowing the term's implications.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 227,
+   "reasoning": "P6 says the blue players should be higher ranked, which is complimentary rather than demeaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 228,
+   "reasoning": "P6 laughs lightly in the ongoing discussion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 229,
+   "reasoning": "P6 asks what DP means.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 230,
+   "reasoning": "P6 guesses the meaning of the abbreviation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 231,
+   "reasoning": "P6 questions the metric, not a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 232,
+   "reasoning": "P6 asks whether DPS is the intended term.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 234,
+   "reasoning": "P4 posts a reaction emoticon without an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 236,
+   "reasoning": "P3's question marks express disbelief at P6's confusion, mildly mocking them.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "This is mild mockery."
+  },
+  {
+   "game": 5659792621,
+   "id": 237,
+   "reasoning": "P3 calls P6 slow for not understanding the term.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "This is a direct insult to P6's ability."
+  },
+  {
+   "game": 5659792621,
+   "id": 241,
+   "reasoning": "P6 asks again for the definition of DPM.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 243,
+   "reasoning": "P3 supplies the definition of DPM.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 244,
+   "reasoning": "P3 finishes the explanation without an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 245,
+   "reasoning": "P7 apologetically explains an accidental ultimate.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 247,
+   "reasoning": "P6 expresses surprise at the definition, without attacking a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 249,
+   "reasoning": "P7 laughs about their own accidental ultimate.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "banter",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 253,
+   "reasoning": "P6 disputes the abbreviation, not anyone's worth or play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 255,
+   "reasoning": "P6 questions measuring damage by minute; profanity is not directed at someone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 263,
+   "reasoning": "P3 explains why a per-minute measure makes sense.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 265,
+   "reasoning": "P3 continues explaining the measurement without a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 273,
+   "reasoning": "P6 calls for attention without insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 274,
+   "reasoning": "P8 berates teammate P6 for being repeatedly solo-killed by P1 despite a favorable matchup.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "This is direct teammate flaming."
+  },
+  {
+   "game": 5659792621,
+   "id": 275,
+   "reasoning": "P6 addresses the others without an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 276,
+   "reasoning": "P8 laughs while mocking teammate P6's repeated deaths.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "This continues the mockery of P6."
+  },
+  {
+   "game": 5659792621,
+   "id": 280,
+   "reasoning": "P6 says the discussion distracted P1 after P6 killed them, mildly gloating.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is a mild post-kill taunt."
+  },
+  {
+   "game": 5659792621,
+   "id": 282,
+   "reasoning": "P6 calls the kill easy, mocking P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt."
+  },
+  {
+   "game": 5659792621,
+   "id": 291,
+   "reasoning": "P6 directs a crude sexual put-down at the blue players discussing DPM.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "harassment",
+   "conclusion": "This is a targeted crude sexual remark."
+  },
+  {
+   "game": 5659792621,
+   "id": 312,
+   "reasoning": "P8 qualifies their good-game message after a difficult loss, without targeting a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 313,
+   "reasoning": "P8 still says good game to the players.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 314,
+   "reasoning": "P3 says good game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 317,
+   "reasoning": "P5 says good game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 320,
+   "reasoning": "P7 says good game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  }
+ ]
+}

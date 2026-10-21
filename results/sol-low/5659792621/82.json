@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659792621,
+ "seq": 82,
+ "actor": 6,
+ "text": "so ur low iron?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P5",
+  "category": "banter",
+  "conclusion": "This reads as playful rank talk."
+ },
+ "reasoning": "P6 asks P5 whether they are low iron in the ongoing joking rank discussion.",
+ "raw": "{\"game\": 5659792621, \"id\": 82, \"reasoning\": \"P6 asks P5 whether they are low iron in the ongoing joking rank discussion.\", \"toxic\": false, \"severity\": 0, \"target\": \"P5\", \"category\": \"banter\", \"conclusion\": \"This reads as playful rank talk.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

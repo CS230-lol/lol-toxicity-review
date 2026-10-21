@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659792621,
+ "seq": 236,
+ "actor": 3,
+ "text": "?????",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "This is mild mockery."
+ },
+ "reasoning": "P3's question marks express disbelief at P6's confusion, mildly mocking them.",
+ "raw": "{\"game\": 5659792621, \"id\": 236, \"reasoning\": \"P3's question marks express disbelief at P6's confusion, mildly mocking them.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"This is mild mockery.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

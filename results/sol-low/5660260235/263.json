@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 263,
+ "actor": 3,
+ "text": "yes",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "Mildly toxic agreement with targeting P2 for reports."
+ },
+ "reasoning": "P3 agrees with P1's call to report the jungler, P2. This supports the blame but contains no direct insult.",
+ "raw": "{\"game\": 5660260235, \"id\": 263, \"reasoning\": \"P3 agrees with P1's call to report the jungler, P2. This supports the blame but contains no direct insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"Mildly toxic agreement with targeting P2 for reports.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

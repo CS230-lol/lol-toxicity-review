@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 213,
+ "actor": 6,
+ "text": "xd?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "A mild taunt aimed at P1."
+ },
+ "reasoning": "P6's “xd?” responds to P1's complaint after P6 killed P1 and P2. In context it lightly mocks P1.",
+ "raw": "{\"game\": 5660260235, \"id\": 213, \"reasoning\": \"P6's “xd?” responds to P1's complaint after P6 killed P1 and P2. In context it lightly mocks P1.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt aimed at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

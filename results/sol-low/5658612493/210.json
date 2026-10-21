@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 210,
+ "actor": 1,
+ "text": "0 gank hes crying",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Sustained public flaming of the jungler."
+ },
+ "reasoning": "P1 blames teammate P2 for providing no ganks and says he is crying. It continues P1's public criticism of P2.",
+ "raw": "{\"game\": 5658612493, \"id\": 210, \"reasoning\": \"P1 blames teammate P2 for providing no ganks and says he is crying. It continues P1's public criticism of P2.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Sustained public flaming of the jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

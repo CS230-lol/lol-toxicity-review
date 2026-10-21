@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659500697,
+ "seq": 264,
+ "actor": 5,
+ "text": "3/2?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "A mild score-based taunt at P7."
+ },
+ "reasoning": "P5's “3/2?” appears to mock P7's score in the ongoing exchange about Jarvan. The exact reference is uncertain, so the lower severity fits.",
+ "raw": "{\"game\": 5659500697, \"id\": 264, \"reasoning\": \"P5's “3/2?” appears to mock P7's score in the ongoing exchange about Jarvan. The exact reference is uncertain, so the lower severity fits.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"A mild score-based taunt at P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

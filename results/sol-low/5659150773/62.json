@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659150773,
+ "seq": 62,
+ "actor": 1,
+ "text": "literally been top side for the last 5 minutes no wonder why you cant climb",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "Mocks P7's ability to climb ranks."
+ },
+ "reasoning": "P1 continues addressing P7, mocking his repeated top-side visits and saying he cannot climb. The rank-related put-down is meant to belittle him.",
+ "raw": "{\"game\": 5659150773, \"id\": 62, \"reasoning\": \"P1 continues addressing P7, mocking his repeated top-side visits and saying he cannot climb. The rank-related put-down is meant to belittle him.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"Mocks P7's ability to climb ranks.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

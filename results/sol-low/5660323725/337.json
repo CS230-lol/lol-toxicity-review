@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660323725,
+ "seq": 337,
+ "actor": 2,
+ "text": "nah",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "none",
+  "conclusion": "A neutral reply to P7."
+ },
+ "reasoning": "P2 answers P7's vision question without insulting him.",
+ "raw": "{\"game\": 5660323725, \"id\": 337, \"reasoning\": \"P2 answers P7's vision question without insulting him.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"none\", \"conclusion\": \"A neutral reply to P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

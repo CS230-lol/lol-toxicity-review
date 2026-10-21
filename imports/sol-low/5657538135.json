@@ -1,0 +1,221 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5657538135,
+ "lines": 20,
+ "returned": 20,
+ "usage": {
+  "input": 6903,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1494,
+  "reasoning": 207
+ },
+ "api_equiv_usd": 0.03432396,
+ "latency_s": 32.8,
+ "at": "2026-10-21T03:45:48+00:00",
+ "verdicts": [
+  {
+   "game": 5657538135,
+   "id": 10,
+   "reasoning": "P5 insults an opponent after the early bot-lane fight; the following address to Nocturne clarifies P7 as the target.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "A direct insult aimed at P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 12,
+   "reasoning": "P5 calls out Nocturne, P7, without an insult in this line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Calling out a player is not toxic by itself."
+  },
+  {
+   "game": 5657538135,
+   "id": 13,
+   "reasoning": "P5 says hello to P7 without adding anything abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This line is not toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 14,
+   "reasoning": "P5 again addresses Nocturne, P7, but this line contains no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Calling out P7 is not toxic by itself."
+  },
+  {
+   "game": 5657538135,
+   "id": 15,
+   "reasoning": "P5 is addressing P7, but the word alone does not convey an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This fragment is not toxic on its own."
+  },
+  {
+   "game": 5657538135,
+   "id": 16,
+   "reasoning": "P5 continues addressing P7, but this fragment is not abusive on its own.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This fragment is not toxic on its own."
+  },
+  {
+   "game": 5657538135,
+   "id": 17,
+   "reasoning": "P5 completes the message to P7 with a direct insult about their ability.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "P5 directly insults P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 18,
+   "reasoning": "P8 laughs immediately after P5 insults P7; the laughter alone does not clearly attack anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Laughter alone is not clearly toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 97,
+   "reasoning": "After P7 ganks bot and kills P4, P4 questions the choice to gank a losing lane, belittling red bot lane.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt about the opposing bot lane."
+  },
+  {
+   "game": 5657538135,
+   "id": 99,
+   "reasoning": "P5 agrees with P4's complaint, but adds no personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Agreement alone is not toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 100,
+   "reasoning": "P5 resumes the earlier attack on Nocturne, P7, with a direct insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "P5 directly insults P7 again."
+  },
+  {
+   "game": 5657538135,
+   "id": 277,
+   "reasoning": "P1 sends a question mark in all-chat just after blue kills the opposing top laner and support, apparently mocking P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "The question mark is a mild post-kill taunt."
+  },
+  {
+   "game": 5657538135,
+   "id": 286,
+   "reasoning": "P1 claims a top-lane gap over opposing top laner P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt at P6."
+  },
+  {
+   "game": 5657538135,
+   "id": 287,
+   "reasoning": "P5 shouts excitedly, without a clear insult or target in this line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "An excited shout is not toxic by itself."
+  },
+  {
+   "game": 5657538135,
+   "id": 288,
+   "reasoning": "Given P5's earlier attacks on Nocturne, this appears to mock P7 as upset.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "P5 mildly taunts P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 289,
+   "reasoning": "P5 explicitly calls Nocturne, P7, a loser, continuing the targeted insults.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "This is another direct, targeted insult at P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 290,
+   "reasoning": "P5 laughs immediately after insulting P7, making the laughter part of the mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "The laughter mildly taunts P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 291,
+   "reasoning": "P5 again calls P7 a loser, continuing the targeted abuse.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "P5 continues insulting P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 292,
+   "reasoning": "P4 says a routine good game without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 293,
+   "reasoning": "P5 mocks P7's loss amid a string of insults directed at Nocturne.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "This is a mild, targeted victory taunt."
+  }
+ ]
+}

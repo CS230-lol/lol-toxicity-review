@@ -1,0 +1,161 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5659500697,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 8804,
+  "cache_write": 0,
+  "cache_read": 11648,
+  "output": 1171,
+  "reasoning": 167
+ },
+ "api_equiv_usd": 0.03481236,
+ "latency_s": 26.3,
+ "at": "2026-10-21T03:45:58+00:00",
+ "verdicts": [
+  {
+   "game": 5659500697,
+   "id": 154,
+   "reasoning": "P9 posts a suggestive ASCII taunt immediately after killing P4. It is mild gloating directed at P4.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "A mild post-kill taunt."
+  },
+  {
+   "game": 5659500697,
+   "id": 253,
+   "reasoning": "P5 says “wp” after P4 gets a double kill. It reads as a compliment, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "none",
+   "conclusion": "A non-toxic compliment."
+  },
+  {
+   "game": 5659500697,
+   "id": 256,
+   "reasoning": "P5's call to honor the opposing Jarvan follows Jarvan dying in the fight. In context, it sarcastically mocks P7's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "A mild sarcastic taunt at P7."
+  },
+  {
+   "game": 5659500697,
+   "id": 257,
+   "reasoning": "P5 sarcastically credits the opposing Jarvan's engage for blue's advantage. This continues the mockery of P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "A mild taunt about P7's engage."
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "P7 tells everyone to look at his own top laner, P6, while red is losing ground. This shifts blame onto a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "Mild public blame of P6."
+  },
+  {
+   "game": 5659500697,
+   "id": 264,
+   "reasoning": "P5's “3/2?” appears to mock P7's score in the ongoing exchange about Jarvan. The exact reference is uncertain, so the lower severity fits.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "A mild score-based taunt at P7."
+  },
+  {
+   "game": 5659500697,
+   "id": 265,
+   "reasoning": "P7 says his top laner deserves the loss, continuing his public blame of P6. It is direct teammate flame.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "P7 directly berates P6."
+  },
+  {
+   "game": 5659500697,
+   "id": 275,
+   "reasoning": "P5 repeats “honor j4” after Jarvan helps red win the fight. Given the earlier exchange, it reads as continued sarcastic needling of P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "A repeated mild taunt at P7."
+  },
+  {
+   "game": 5659500697,
+   "id": 276,
+   "reasoning": "P5 repeats the remark about Jarvan's “game winning engage” after blue is wiped. In the ongoing exchange, it remains sarcastic rather than a clear compliment.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "A repeated sarcastic taunt at P7."
+  },
+  {
+   "game": 5659500697,
+   "id": 278,
+   "reasoning": "“geeg” is a variant of “gg” and does not attack a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic game-ending remark."
+  },
+  {
+   "game": 5659500697,
+   "id": 396,
+   "reasoning": "“bro” expresses surprise after the fight without blaming or insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic expression of surprise."
+  },
+  {
+   "game": 5659500697,
+   "id": 397,
+   "reasoning": "P5 complains that Locke, P3's champion, is too strong. The complaint is about the champion, not P3 as a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic complaint about a champion."
+  },
+  {
+   "game": 5659500697,
+   "id": 399,
+   "reasoning": "P5's profanity expresses disbelief about the champion. It is not aimed at a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic reaction to the champion."
+  },
+  {
+   "game": 5659500697,
+   "id": 407,
+   "reasoning": "“gege” is a variant of “gg” with no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic closing remark."
+  }
+ ]
+}

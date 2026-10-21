@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 212,
+ "actor": 1,
+ "text": "dogshit",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "insult",
+  "conclusion": "A moderately toxic insult toward P2."
+ },
+ "reasoning": "P1 calls teammate P2 “dogshit” amid complaints about the jungler. This is a direct insult.",
+ "raw": "{\"game\": 5660260235, \"id\": 212, \"reasoning\": \"P1 calls teammate P2 “dogshit” amid complaints about the jungler. This is a direct insult.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"insult\", \"conclusion\": \"A moderately toxic insult toward P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

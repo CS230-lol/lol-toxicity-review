@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 337,
+ "actor": 5,
+ "text": "can u guys all agree to never kill yuumi and let the yuumi push top for the funny win?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "banter",
+  "conclusion": "A playful, non-toxic request."
+ },
+ "reasoning": "P5 jokingly asks everyone to let Yuumi push top for a funny win. No player is attacked.",
+ "raw": "{\"game\": 5658612493, \"id\": 337, \"reasoning\": \"P5 jokingly asks everyone to let Yuumi push top for a funny win. No player is attacked.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"banter\", \"conclusion\": \"A playful, non-toxic request.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

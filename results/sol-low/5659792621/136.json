@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659792621,
+ "seq": 136,
+ "actor": 1,
+ "text": "could never be your fault right, games busted",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "This is a mild personal jab."
+ },
+ "reasoning": "P1 sarcastically blames P8 for complaining about the game, following P8's crowd-control complaints.",
+ "raw": "{\"game\": 5659792621, \"id\": 136, \"reasoning\": \"P1 sarcastically blames P8 for complaining about the game, following P8's crowd-control complaints.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"This is a mild personal jab.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

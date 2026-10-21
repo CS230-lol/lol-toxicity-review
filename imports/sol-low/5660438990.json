@@ -1,0 +1,291 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660438990,
+ "lines": 27,
+ "returned": 27,
+ "usage": {
+  "input": 5410,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 2031,
+  "reasoning": 162
+ },
+ "api_equiv_usd": 0.03694636,
+ "latency_s": 41.2,
+ "at": "2026-10-21T03:47:01+00:00",
+ "verdicts": [
+  {
+   "game": 5660438990,
+   "id": 4,
+   "reasoning": "P1 is playfully reacting to P6 killing them. The exaggerated 'ruderr' is friendly banter, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Playful response to a kill."
+  },
+  {
+   "game": 5660438990,
+   "id": 5,
+   "reasoning": "P1 promises to get P6 back in the game. This is lighthearted competition, not a threat of harm.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Friendly competitive banter."
+  },
+  {
+   "game": 5660438990,
+   "id": 16,
+   "reasoning": "P6 tells everyone to report their teammate P10 without giving a reason. It singles P10 out and encourages a negative response toward them.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "other",
+   "conclusion": "Mildly toxic call to report a teammate."
+  },
+  {
+   "game": 5660438990,
+   "id": 25,
+   "reasoning": "P10 sends a heart after the recent fight. It does not demean anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic emoticon."
+  },
+  {
+   "game": 5660438990,
+   "id": 27,
+   "reasoning": "P6's question mark follows P10's heart and appears to challenge or mock their teammate. It is low-impact snark in the context of P6's earlier call to report Pyke.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "flame_teammate",
+   "conclusion": "Mild snark toward P10."
+  },
+  {
+   "game": 5660438990,
+   "id": 29,
+   "reasoning": "P10 laughs in the ongoing exchange, but the line alone does not clearly insult or blame anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Laughter without a clear toxic target."
+  },
+  {
+   "game": 5660438990,
+   "id": 34,
+   "reasoning": "P6 repeats a question mark during the exchange with P10. Given the prior report call, it reads as another mild jab at their teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "flame_teammate",
+   "conclusion": "Mild repeated snark toward P10."
+  },
+  {
+   "game": 5660438990,
+   "id": 63,
+   "reasoning": "P6 says 'OKAY' amid retreat and on-my-way pings. No person is clearly criticized.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "No clear toxic content."
+  },
+  {
+   "game": 5660438990,
+   "id": 83,
+   "reasoning": "P2 laughs after P3 kills two red players. It is not clearly directed at or demeaning anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Contextual laughter, not toxic speech."
+  },
+  {
+   "game": 5660438990,
+   "id": 90,
+   "reasoning": "P6 calls P1 'trash' immediately after their mutual kill. This is a direct insult to an opponent.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct moderate insult of P1."
+  },
+  {
+   "game": 5660438990,
+   "id": 91,
+   "reasoning": "P6 thanks P1 for Draven stacks after insulting them. It continues the gloat at P1's expense.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild gloating at P1."
+  },
+  {
+   "game": 5660438990,
+   "id": 117,
+   "reasoning": "P10 sends a heart after the fight. It contains no clear insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic emoticon."
+  },
+  {
+   "game": 5660438990,
+   "id": 119,
+   "reasoning": "P6's '>?' appears to question P10's heart, but its meaning is unclear. On its own it does not clearly demean anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "none",
+   "conclusion": "Ambiguous reaction, not clearly toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 120,
+   "reasoning": "P6 says 'nice int' just after P5 kills them while dying. It sarcastically accuses the opposing Morgana of intentionally dying.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt at P5."
+  },
+  {
+   "game": 5660438990,
+   "id": 127,
+   "reasoning": "P4 complains about lucky critical hits after P6 kills them. The complaint is about game luck rather than P6 as a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about game luck, not a player."
+  },
+  {
+   "game": 5660438990,
+   "id": 134,
+   "reasoning": "P4 continues discussing the odds of P6's critical hits. It criticizes the outcome, not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic comment about critical-hit luck."
+  },
+  {
+   "game": 5660438990,
+   "id": 135,
+   "reasoning": "P6 tells P4 they would lose even without the lucky critical hits. This mocks P4's ability to win the fight.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "Mild taunt about P4 losing."
+  },
+  {
+   "game": 5660438990,
+   "id": 136,
+   "reasoning": "P6 boasts that their build beats P4's. In the ongoing exchange, 'Diff!' is a mild competitive taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "Mild boast aimed at P4."
+  },
+  {
+   "game": 5660438990,
+   "id": 156,
+   "reasoning": "P6 belittles P1's kill by saying it was their first real one and happened while P6 was not fighting them. It is a targeted taunt about P1's performance.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt diminishing P1's kill."
+  },
+  {
+   "game": 5660438990,
+   "id": 157,
+   "reasoning": "P6 laughs immediately after belittling P1's kill. In context, the laughter continues the mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking laughter directed at P1."
+  },
+  {
+   "game": 5660438990,
+   "id": 186,
+   "reasoning": "P4 says 'gg 2v5,' implying only two blue players contributed against the full red team. This blames their own teammates for the loss.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild team-directed blame."
+  },
+  {
+   "game": 5660438990,
+   "id": 187,
+   "reasoning": "P6's 'ERZ' appears to be a mistyped 'EZ' at game end. It gloats over the blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild end-of-game gloat."
+  },
+  {
+   "game": 5660438990,
+   "id": 188,
+   "reasoning": "P7's 'g' appears to be a brief good-game message. It has no negative target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic game-ending remark."
+  },
+  {
+   "game": 5660438990,
+   "id": 189,
+   "reasoning": "P10 says 'GG' at game end. This is ordinary sportsmanship.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic good-game message."
+  },
+  {
+   "game": 5660438990,
+   "id": 191,
+   "reasoning": "P6 says 'EZ' to the losing blue team. It is a mild gloating taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild end-of-game taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 192,
+   "reasoning": "P8 says 'gg' at game end without mocking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic good-game message."
+  },
+  {
+   "game": 5660438990,
+   "id": 193,
+   "reasoning": "P6 repeats 'EZ' to mock the losing blue team. It remains a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Repeated mild end-of-game taunt."
+  }
+ ]
+}

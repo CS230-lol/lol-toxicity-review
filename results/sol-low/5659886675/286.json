@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 286,
+ "actor": 10,
+ "text": "what is support?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "banter",
+  "conclusion": "Non-toxic self-directed joke."
+ },
+ "reasoning": "P10's question about what support is reads as self-directed joking in this exchange.",
+ "raw": "{\"game\": 5659886675, \"id\": 286, \"reasoning\": \"P10's question about what support is reads as self-directed joking in this exchange.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"banter\", \"conclusion\": \"Non-toxic self-directed joke.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

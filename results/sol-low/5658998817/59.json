@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658998817,
+ "seq": 59,
+ "actor": 8,
+ "text": "report briar",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "other",
+  "conclusion": "Mildly toxic call to report a teammate."
+ },
+ "reasoning": "P8 calls for others to report their teammate P7 after another death. It publicly singles P7 out for blame.",
+ "raw": "{\"game\": 5658998817, \"id\": 59, \"reasoning\": \"P8 calls for others to report their teammate P7 after another death. It publicly singles P7 out for blame.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"other\", \"conclusion\": \"Mildly toxic call to report a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

@@ -1,0 +1,91 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660170828,
+ "lines": 7,
+ "returned": 7,
+ "usage": {
+  "input": 19757,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 558,
+  "reasoning": 92
+ },
+ "api_equiv_usd": 0.0496034,
+ "latency_s": 15.7,
+ "at": "2026-10-21T03:43:04+00:00",
+ "verdicts": [
+  {
+   "game": 5660170828,
+   "id": 70,
+   "reasoning": "P3 says “wp” after being killed by P8, complimenting the play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "This is a non-toxic compliment."
+  },
+  {
+   "game": 5660170828,
+   "id": 239,
+   "reasoning": "P1's team is winning, so “ff” in all-chat tells red to surrender rather than coordinating with teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is a mild surrender taunt."
+  },
+  {
+   "game": 5660170828,
+   "id": 240,
+   "reasoning": "P1 follows the surrender taunt with “?”, mocking the losing red team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt."
+  },
+  {
+   "game": 5660170828,
+   "id": 316,
+   "reasoning": "P1 says “gg” near the end of the game, with no insult or mockery.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic sportsmanship message."
+  },
+  {
+   "game": 5660170828,
+   "id": 317,
+   "reasoning": "P1 follows “gg” with “wp”, complimenting the other players' play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic compliment."
+  },
+  {
+   "game": 5660170828,
+   "id": 318,
+   "reasoning": "P9 replies “gg” without blaming or insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic sportsmanship message."
+  },
+  {
+   "game": 5660170828,
+   "id": 328,
+   "reasoning": "P9 calls someone's conduct “reportable” after the loss, but does not identify who or what conduct. It is a mild accusatory remark rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "other",
+   "conclusion": "This is a mild, unspecified report accusation."
+  }
+ ]
+}

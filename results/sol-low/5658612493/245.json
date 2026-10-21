@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 245,
+ "actor": 3,
+ "text": "well never using ult well",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "Continues mildly blaming P1's play."
+ },
+ "reasoning": "P3 corrects the preceding accusation to say P1 is not using her ultimate well. It continues the criticism, but the wording is less harsh.",
+ "raw": "{\"game\": 5658612493, \"id\": 245, \"reasoning\": \"P3 corrects the preceding accusation to say P1 is not using her ultimate well. It continues the criticism, but the wording is less harsh.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"Continues mildly blaming P1's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

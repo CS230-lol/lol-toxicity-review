@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 4,
+ "actor": 1,
+ "text": "ruderr",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Playful response to a kill."
+ },
+ "reasoning": "P1 is playfully reacting to P6 killing them. The exaggerated 'ruderr' is friendly banter, not an insult.",
+ "raw": "{\"game\": 5660438990, \"id\": 4, \"reasoning\": \"P1 is playfully reacting to P6 killing them. The exaggerated 'ruderr' is friendly banter, not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Playful response to a kill.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

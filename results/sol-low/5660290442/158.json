@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660290442,
+ "seq": 158,
+ "actor": 3,
+ "text": "you know how to play against a malzahar right?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Mildly toxic taunt."
+ },
+ "reasoning": "P3 asks opposing mid laner P8 a pointed question after killing them. It lightly mocks P8's ability to play the matchup.",
+ "raw": "{\"game\": 5660290442, \"id\": 158, \"reasoning\": \"P3 asks opposing mid laner P8 a pointed question after killing them. It lightly mocks P8's ability to play the matchup.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Mildly toxic taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

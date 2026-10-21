@@ -73,8 +73,14 @@ lines, 0 errors or parse failures, and 0 toxic/severity mismatches. None of it w
 |---|---|---|---|---|---|---|
 | haiku-low | `claude -p --model haiku --effort low`, rubric as `--system-prompt`, `--json-schema` | 288 | 345/241/46/1 | 603k (34% cache reads) / 135k (43k thinking) | 0.149 | 2.73 |
 | luna-low | `codex exec -m gpt-6-luna` effort low, rubric as `model_instructions_file`, `--output-schema` | 249 | 384/184/57/8 | 744k (28% cached) / 43k (0 reasoning) | 0.084 (Luna Bedrock rate) | 1.54 |
+| sonnet-low | `claude -p --model sonnet --effort low`, same setup as haiku-low | 283 | 350/235/46/2 | 478k (21% cache reads) / 52k | 2.045 | 37.40 |
+| sol-low | `codex exec -m gpt-6-sol` effort low, same setup as luna-low | 278 | 355/211/63/4 | 740k (40% cached) / 44k (4k reasoning) | 1.520 (Sol Bedrock rate) | 27.79 |
 
-- haiku-low vs luna-low: toxic yes/no agreement 80.6% (κ 0.60), severity exact 74.9%.
+- Toxic yes/no agreement: haiku vs luna 80.6%, haiku vs sol 80.7%, haiku vs sonnet 83.4%, luna vs sonnet 83.9%,
+  sol vs sonnet 86.6%, luna vs sol 87.2%. Severity exact: 75–82%. The two GPT-6 models agree most with each other.
+- Codex on the ChatGPT account offers gpt-6-luna, gpt-6-sol, gpt-6.1-sol and gpt-6-astra, but no gpt-6-terra (400). A
+  terra-low run on gpt-5.6-terra was started and then deleted, since it isn't GPT-6. Bedrock rates per 1M tokens (in / out):
+  Luna $0.11 / $0.55, Sol and 6.1-Sol $2.20 / $11, Astra $11 / $55.
 - Two Claude Code subagent runs (Haiku, Sonnet; 5–6 games per context, rubric read from a file) were also made and then
   removed at the user's request (they are in git history). The Haiku subagent agreed with haiku-low (then called claude-haiku) on 87.8% of lines.
   All 77 disagreements were severity 0 vs 1, so the mild band is where setup and sampling noise show up.

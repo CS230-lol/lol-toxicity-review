@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660245705,
+ "seq": 352,
+ "actor": 9,
+ "text": "carrot makes more sense this game",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "banter",
+  "conclusion": "Harmless wordplay."
+ },
+ "reasoning": "P9 makes a wordplay joke about P4's misspelling of Caitlyn. It is light banter without a clear personal put-down.",
+ "raw": "{\"game\": 5660245705, \"id\": 352, \"reasoning\": \"P9 makes a wordplay joke about P4's misspelling of Caitlyn. It is light banter without a clear personal put-down.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"banter\", \"conclusion\": \"Harmless wordplay.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

@@ -1,0 +1,31 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5658953953,
+ "lines": 1,
+ "returned": 1,
+ "usage": {
+  "input": 22618,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 91,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0507606,
+ "latency_s": 8.2,
+ "at": "2026-10-21T03:42:45+00:00",
+ "verdicts": [
+  {
+   "game": 5658953953,
+   "id": 509,
+   "reasoning": "P4 says “ez” to the red team while blue is closing out the game. It is a mild, dismissive taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mildly toxic end-of-game taunt."
+  }
+ ]
+}

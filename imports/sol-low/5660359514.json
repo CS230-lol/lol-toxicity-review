@@ -1,0 +1,131 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660359514,
+ "lines": 11,
+ "returned": 11,
+ "usage": {
+  "input": 6150,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 822,
+  "reasoning": 124
+ },
+ "api_equiv_usd": 0.02527536,
+ "latency_s": 21.0,
+ "at": "2026-10-21T03:46:19+00:00",
+ "verdicts": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "P8 comments on an expected balance change to Yasuo and Yone, not on the players using them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is non-toxic game commentary."
+  },
+  {
+   "game": 5660359514,
+   "id": 2,
+   "reasoning": "P8 corrects a typo in the previous message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a non-toxic correction."
+  },
+  {
+   "game": 5660359514,
+   "id": 3,
+   "reasoning": "P8 jokingly welcomes the expected nerf, without attacking either player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is non-toxic commentary."
+  },
+  {
+   "game": 5660359514,
+   "id": 4,
+   "reasoning": "P8 continues the joke about the expected patch, not a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is non-toxic banter."
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "P8 appears to call P3's Yasuo 'faker' sarcastically and mock a recent play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt at P3."
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "After P2 kills P8, P8 calls P2 a 'flash abuser,' lightly mocking their use of Flash.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt at P2."
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "P8 repeats 'flash abuser' shortly after P2 kills them again, continuing the mild mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt at P2."
+  },
+  {
+   "game": 5660359514,
+   "id": 222,
+   "reasoning": "P8 continues the Flash joke, apparently teasing P2 about not having it available.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt at P2."
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "P7 says 'GG' near the end of the game, with no insult or gloating in the line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a non-toxic sportsmanship message."
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "P1 replies 'gg,' which is a routine end-of-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "P10's playful emoticon has no clear target or insulting meaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is non-toxic."
+  }
+ ]
+}

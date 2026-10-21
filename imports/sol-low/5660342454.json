@@ -1,0 +1,41 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660342454,
+ "lines": 2,
+ "returned": 2,
+ "usage": {
+  "input": 10547,
+  "cache_write": 0,
+  "cache_read": 11648,
+  "output": 173,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.027668960000000003,
+ "latency_s": 9.8,
+ "at": "2026-10-21T03:45:08+00:00",
+ "verdicts": [
+  {
+   "game": 5660342454,
+   "id": 265,
+   "reasoning": "P10 says “lmao” after P4 kills them, without directing it at anyone or adding an insult. It reads as a reaction to the play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A brief laugh at the play is not toxic."
+  },
+  {
+   "game": 5660342454,
+   "id": 533,
+   "reasoning": "P8 asks whether P7 can get a pentakill after P7's quadra kill. This is about a teammate's possible achievement, not a put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "The pentakill question is not toxic."
+  }
+ ]
+}

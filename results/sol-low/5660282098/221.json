@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660282098,
+ "seq": 221,
+ "actor": 2,
+ "text": "YW",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "A non-toxic bantering reply."
+ },
+ "reasoning": "P2's “YW” plays along with P7's Baron comment rather than attacking anyone.",
+ "raw": "{\"game\": 5660282098, \"id\": 221, \"reasoning\": \"P2's “YW” plays along with P7's Baron comment rather than attacking anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"A non-toxic bantering reply.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

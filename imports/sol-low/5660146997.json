@@ -1,0 +1,281 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660146997,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 10458,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1901,
+  "reasoning": 287
+ },
+ "api_equiv_usd": 0.04662196,
+ "latency_s": 39.9,
+ "at": "2026-10-21T03:44:13+00:00",
+ "verdicts": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "P3 is criticizing teammate P2 for delaying the dragon. It is mild blame rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 115,
+   "reasoning": "P3 continues the complaint about P2, calling the delay embarrassing.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "P2 accuses a teammate, likely P3 amid their disagreement, of trolling.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Mild accusation aimed at a teammate."
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "P3 criticizes teammate P1's play after they both died. The question is pointed blame, not neutral strategy talk.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 205,
+   "reasoning": "P3 follows up by mocking P1 as if she were an AI player.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "A demeaning insult toward a teammate."
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "P2 asks everyone to report teammate P3, extending their argument.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "other",
+   "conclusion": "Targeted call to report a teammate."
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "P3's sarcastic reply is aimed at P2's call to report Lux. It is dismissive but relatively mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "banter",
+   "conclusion": "Mild sarcastic retort."
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "P8 compliments opposing mid laner P3 rather than insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "A compliment, not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 228,
+   "reasoning": "P8 says P3 is outplaying them. This is praise for P3 and self-deprecation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 230,
+   "reasoning": "P8 again acknowledges that P3 is outplaying them despite an expected matchup advantage.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "P3 mocks teammate P2 for supposedly fleeing whenever an enemy appears.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Direct teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 305,
+   "reasoning": "P3 continues mocking P2, saying even the opposing support frightened him.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Continued insulting teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "P8 laughs in agreement with P3's insult of P2, adding to the mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild participation in a targeted taunt."
+  },
+  {
+   "game": 5660146997,
+   "id": 309,
+   "reasoning": "P8 praises P3 while implying the rest of blue would lose badly without her.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt toward the opposing team."
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "P2 responds to the exchange with a direct demeaning insult, apparently aimed at P8.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "P3 starts describing a fight involving three players; this fragment alone contains no clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5660146997,
+   "id": 328,
+   "reasoning": "P3 continues counting players left in the fight. This fragment alone is not abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5660146997,
+   "id": 330,
+   "reasoning": "P3 explains that three teammates were left to fight Miss Fortune. It implies criticism but does not yet insult anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5660146997,
+   "id": 331,
+   "reasoning": "P3 repeats the number of players involved, without an insult in this line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5660146997,
+   "id": 332,
+   "reasoning": "P3 expresses disbelief that three teammates struggled against Miss Fortune, mildly blaming the blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild criticism of teammates."
+  },
+  {
+   "game": 5660146997,
+   "id": 337,
+   "reasoning": "P3 demeans the players on the server as unintelligent, using an ableist reference to lobotomy.",
+   "toxic": true,
+   "severity": 2,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "Demeaning insult toward the players."
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "P3 singles out teammate P5 for having only two items late in the game.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 446,
+   "reasoning": "P3 continues expressing disbelief about P5's lack of items, making the criticism pointed.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Continued mild teammate flame."
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "P1 reacts to the game outcome without attacking a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "P3 calls their own team the worst ever, directly disparaging the other blue players.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Direct insult toward teammates."
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "P8 gloats at the opposing team with 'GG EZ' as the game ends.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild end-of-game taunt."
+  }
+ ]
+}

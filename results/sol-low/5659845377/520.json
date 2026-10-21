@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659845377,
+ "seq": 520,
+ "actor": 9,
+ "text": "!",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "other",
+  "conclusion": "Mildly toxic emphasis on the report call."
+ },
+ "reasoning": "The exclamation mark immediately follows P9's call to report P8 and reinforces it. On its own it adds no insult, so the severity remains mild.",
+ "raw": "{\"game\": 5659845377, \"id\": 520, \"reasoning\": \"The exclamation mark immediately follows P9's call to report P8 and reinforces it. On its own it adds no insult, so the severity remains mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"other\", \"conclusion\": \"Mildly toxic emphasis on the report call.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

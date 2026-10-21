@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659792621,
+ "seq": 291,
+ "actor": 6,
+ "text": "DPM this dick in ur mouth",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "harassment",
+  "conclusion": "This is a targeted crude sexual remark."
+ },
+ "reasoning": "P6 directs a crude sexual put-down at the blue players discussing DPM.",
+ "raw": "{\"game\": 5659792621, \"id\": 291, \"reasoning\": \"P6 directs a crude sexual put-down at the blue players discussing DPM.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"harassment\", \"conclusion\": \"This is a targeted crude sexual remark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

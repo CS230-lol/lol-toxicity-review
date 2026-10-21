@@ -3,7 +3,8 @@ those subscriptions, not AWS). One call per game: the rubric replaces the CLI's 
 game (roster + all events + the chat ids to judge) goes on stdin, and a JSON schema forces {"verdicts": [...]}.
 
 usage: uv run python -m pipeline.cli haiku-low [--games 2 | --only <id> ...] [--workers 4]
-Runs (named <model>-<effort>): haiku-low, sonnet-low (claude -p); luna-low, luna-medium (codex exec, gpt-6-luna).
+Runs (named <model>-<effort>): haiku-low, sonnet-low (claude -p); luna-low, luna-medium (codex exec, gpt-6-luna);
+sol-low (codex exec, gpt-6-sol: the GPT-6 model at Sonnet's price).
 Each game's reply is cached in imports/<run>/<game>.json (rerun skips it), its verdicts are imported into results/<run>/,
 and usage goes to results/cli_ledger.jsonl (separate from the Bedrock ledger and its $3 cap).
 """
@@ -23,11 +24,13 @@ RUNS = {
     "sonnet-low": ("claude", "sonnet", "low"),
     "luna-low": ("codex", "gpt-6-luna", "low"),
     "luna-medium": ("codex", "gpt-6-luna", "medium"),
+    "sol-low": ("codex", "gpt-6-sol", "low"),
 }
 # API-equivalent USD per 1M tokens for codex runs, for the cost column only (nothing is billed per call): each model's
 # Bedrock us. rate card. Claude runs use the claude CLI's own total_cost_usd.
 CODEX_EQUIV = {
     "gpt-6-luna": {"input": 0.11, "cache_read": 0.011, "output": 0.55},
+    "gpt-6-sol": {"input": 2.2, "cache_read": 0.22, "output": 11.0},
 }
 
 RUBRIC = BATCH_RUBRIC.split("## Output")[0] + """## Output

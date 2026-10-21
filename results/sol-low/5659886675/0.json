@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 0,
+ "actor": 10,
+ "text": "I WILL **** YOUR FAMILIES",
+ "verdict": {
+  "toxic": true,
+  "severity": 3,
+  "target": "everyone",
+  "category": "threat",
+  "conclusion": "Severe threat toward players' families."
+ },
+ "reasoning": "P10 directs a censored threat at other players' families. The reference to their families makes it severe.",
+ "raw": "{\"game\": 5659886675, \"id\": 0, \"reasoning\": \"P10 directs a censored threat at other players' families. The reference to their families makes it severe.\", \"toxic\": true, \"severity\": 3, \"target\": \"everyone\", \"category\": \"threat\", \"conclusion\": \"Severe threat toward players' families.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

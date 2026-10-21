@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660260235,
+ "seq": 266,
+ "actor": 3,
+ "text": "pls",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "A mild continuation of the call to report P2."
+ },
+ "reasoning": "This “pls” completes P3's request to report P2. On its own it adds no new insult, but remains part of the targeted report call.",
+ "raw": "{\"game\": 5660260235, \"id\": 266, \"reasoning\": \"This “pls” completes P3's request to report P2. On its own it adds no new insult, but remains part of the targeted report call.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"A mild continuation of the call to report P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

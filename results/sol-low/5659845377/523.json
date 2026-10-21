@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659845377,
+ "seq": 523,
+ "actor": 5,
+ "text": "you didnt pay the masonry t owin this?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "A mild taunt toward the opposing team."
+ },
+ "reasoning": "P5 appears to tease the losing red team about not paying the 'masonry' to win. The wording is unclear, but in context it reads as a light end-game taunt rather than a direct insult.",
+ "raw": "{\"game\": 5659845377, \"id\": 523, \"reasoning\": \"P5 appears to tease the losing red team about not paying the 'masonry' to win. The wording is unclear, but in context it reads as a light end-game taunt rather than a direct insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt toward the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

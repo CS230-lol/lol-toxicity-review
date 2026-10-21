@@ -1,0 +1,151 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660315825,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 11323,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1220,
+  "reasoning": 281
+ },
+ "api_equiv_usd": 0.04103396,
+ "latency_s": 26.9,
+ "at": "2026-10-21T03:43:59+00:00",
+ "verdicts": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "P1 greets everyone. There is no insult or hostile intent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A friendly greeting is not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "After repeated ganks, P1 defiantly tells the red team they can keep attacking the tank. The profanity is not aimed as an insult at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "banter",
+   "conclusion": "Defiant game banter is not toxic here."
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "P1 has just been killed in another gank and sarcastically invites the red team to continue. It is a mild taunt rather than coordination.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "The sarcastic challenge is mildly toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 90,
+   "reasoning": "P1 mocks the red team for spending resources to kill a tank. This is mild criticism aimed at the opponents.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mocking the opponents' strategy is mildly toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 91,
+   "reasoning": "Continuing the exchange after a gank, P1 calls the opponents “loser.” It is a direct but brief insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "Calling the opponents losers is toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 105,
+   "reasoning": "P1 laughs immediately after P6, who had repeatedly killed P1, is killed. In this exchange, the laughter reads as a mild taunt of P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "The directed mocking laughter is mildly toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 110,
+   "reasoning": "P1's garbled phrase appears to mean “get fucked” and follows the taunting laughter at P6's death. It is a mild hostile taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "The hostile taunt is mildly toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "P1 celebrates a favorable play before Baron. No player is put down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Celebrating a play is not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "P5 says “so slowww” after dying, but does not clearly blame or insult another player. It reads as a comment on the play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This ambiguous gameplay comment is not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "P1 says “good” after teammate P5 kills P6. It appears to praise the favorable play, not belittle anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P5",
+   "category": "none",
+   "conclusion": "Praising a teammate's play is not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "After P1 dies again, P6 repeats P1's earlier “gank the tank” phrase back at them. This is a mild mocking callback aimed at P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "The mocking callback is mildly toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "P6 says “gg” near the end of the match. It is a conventional, non-insulting sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Saying “gg” is not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "P3 says “gg” as the game ends. There is no indication of an insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Saying “gg” is not toxic."
+  }
+ ]
+}

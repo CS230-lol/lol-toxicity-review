@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 83,
+ "actor": 2,
+ "text": "lmao",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Contextual laughter, not toxic speech."
+ },
+ "reasoning": "P2 laughs after P3 kills two red players. It is not clearly directed at or demeaning anyone.",
+ "raw": "{\"game\": 5660438990, \"id\": 83, \"reasoning\": \"P2 laughs after P3 kills two red players. It is not clearly directed at or demeaning anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Contextual laughter, not toxic speech.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

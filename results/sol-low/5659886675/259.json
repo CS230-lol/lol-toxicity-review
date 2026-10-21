@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 259,
+ "actor": 10,
+ "text": "REPORT APHELIOS",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "Mildly toxic call to report the ADC."
+ },
+ "reasoning": "P10 calls for everyone to report teammate P9, despite giving no reason.",
+ "raw": "{\"game\": 5659886675, \"id\": 259, \"reasoning\": \"P10 calls for everyone to report teammate P9, despite giving no reason.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"Mildly toxic call to report the ADC.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

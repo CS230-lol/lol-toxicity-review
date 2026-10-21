@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 27,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Mild snark toward P10."
+ },
+ "reasoning": "P6's question mark follows P10's heart and appears to challenge or mock their teammate. It is low-impact snark in the context of P6's earlier call to report Pyke.",
+ "raw": "{\"game\": 5660438990, \"id\": 27, \"reasoning\": \"P6's question mark follows P10's heart and appears to challenge or mock their teammate. It is low-impact snark in the context of P6's earlier call to report Pyke.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild snark toward P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660323725,
+ "seq": 343,
+ "actor": 7,
+ "text": "how is that obvious",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "A non-toxic disagreement about gameplay."
+ },
+ "reasoning": "P7 challenges P2's explanation, but asks about the timing rather than insulting P2.",
+ "raw": "{\"game\": 5660323725, \"id\": 343, \"reasoning\": \"P7 challenges P2's explanation, but asks about the timing rather than insulting P2.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"A non-toxic disagreement about gameplay.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

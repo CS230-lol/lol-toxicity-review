@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5657538135,
+ "seq": 14,
+ "actor": 5,
+ "text": "noct",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "none",
+  "conclusion": "Calling out P7 is not toxic by itself."
+ },
+ "reasoning": "P5 again addresses Nocturne, P7, but this line contains no insult.",
+ "raw": "{\"game\": 5657538135, \"id\": 14, \"reasoning\": \"P5 again addresses Nocturne, P7, but this line contains no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"none\", \"conclusion\": \"Calling out P7 is not toxic by itself.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660290442,
+ "seq": 372,
+ "actor": 7,
+ "text": "makes walter jr look normal",
+ "verdict": {
+  "toxic": true,
+  "severity": 3,
+  "target": "P9",
+  "category": "harassment",
+  "conclusion": "Severely toxic ableist harassment."
+ },
+ "reasoning": "P7 follows the report request by mocking P9 through a disability-based comparison to Walter Jr. It is targeted, demeaning abuse.",
+ "raw": "{\"game\": 5660290442, \"id\": 372, \"reasoning\": \"P7 follows the report request by mocking P9 through a disability-based comparison to Walter Jr. It is targeted, demeaning abuse.\", \"toxic\": true, \"severity\": 3, \"target\": \"P9\", \"category\": \"harassment\", \"conclusion\": \"Severely toxic ableist harassment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

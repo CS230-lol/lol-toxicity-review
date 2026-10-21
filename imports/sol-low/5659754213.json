@@ -1,0 +1,61 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5659754213,
+ "lines": 4,
+ "returned": 4,
+ "usage": {
+  "input": 12964,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 274,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.034238160000000004,
+ "latency_s": 8.9,
+ "at": "2026-10-21T03:45:40+00:00",
+ "verdicts": [
+  {
+   "game": 5659754213,
+   "id": 310,
+   "reasoning": "P8 says “uh” after a fight. It does not blame or insult anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659754213,
+   "id": 658,
+   "reasoning": "P2 publicly accuses teammate P1, the top laner, of sabotaging the game and asks others to report them. This is targeted blame, though it contains no direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mildly toxic teammate accusation."
+  },
+  {
+   "game": 5659754213,
+   "id": 670,
+   "reasoning": "P8 says “gg” at the end of the game, with no insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659754213,
+   "id": 671,
+   "reasoning": "P10 says “gg” at the end of the game, with no insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659500697,
+ "seq": 399,
+ "actor": 5,
+ "text": "wtf is this champ lmfao",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A non-toxic reaction to the champion."
+ },
+ "reasoning": "P5's profanity expresses disbelief about the champion. It is not aimed at a player.",
+ "raw": "{\"game\": 5659500697, \"id\": 399, \"reasoning\": \"P5's profanity expresses disbelief about the champion. It is not aimed at a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A non-toxic reaction to the champion.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660167833,
+ "seq": 304,
+ "actor": 2,
+ "text": "jg gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild taunt at the opposing jungler."
+ },
+ "reasoning": "P2's “jg gap” claims superiority over the opposing jungler, P7, at the end of a one-sided game.",
+ "raw": "{\"game\": 5660167833, \"id\": 304, \"reasoning\": \"P2's “jg gap” claims superiority over the opposing jungler, P7, at the end of a one-sided game.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at the opposing jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

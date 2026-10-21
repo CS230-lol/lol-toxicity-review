@@ -1,0 +1,41 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660234160,
+ "lines": 2,
+ "returned": 2,
+ "usage": {
+  "input": 21591,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 235,
+  "reasoning": 84
+ },
+ "api_equiv_usd": 0.0500852,
+ "latency_s": 9.6,
+ "at": "2026-10-21T03:43:33+00:00",
+ "verdicts": [
+  {
+   "game": 5660234160,
+   "id": 228,
+   "reasoning": "P3 sends “?” in all-chat shortly after killing P8. It reads as a mild taunt of that opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "A brief mocking taunt is mildly toxic."
+  },
+  {
+   "game": 5660234160,
+   "id": 460,
+   "reasoning": "P10 says “gg” at the end of the match, a conventional sportsmanlike sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is not toxic."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660065789,
+ "seq": 450,
+ "actor": 2,
+ "text": "cause you keep dying to us?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt about P8's deaths."
+ },
+ "reasoning": "P2 counters P8's insult by mocking P8 for dying to them.",
+ "raw": "{\"game\": 5660065789, \"id\": 450, \"reasoning\": \"P2 counters P8's insult by mocking P8 for dying to them.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt about P8's deaths.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

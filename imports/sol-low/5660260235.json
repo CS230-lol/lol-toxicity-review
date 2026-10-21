@@ -1,0 +1,181 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660260235,
+ "lines": 16,
+ "returned": 16,
+ "usage": {
+  "input": 7264,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1158,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.03142216,
+ "latency_s": 27.0,
+ "at": "2026-10-21T03:46:46+00:00",
+ "verdicts": [
+  {
+   "game": 5660260235,
+   "id": 210,
+   "reasoning": "P1 asks the other players to report teammate P2, the jungler, after P2 dies nearby. This publicly singles out and blames P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "A mild toxic call to report a teammate."
+  },
+  {
+   "game": 5660260235,
+   "id": 211,
+   "reasoning": "P1's sarcastic “ty” follows the call to report P2 and appears directed at the jungler. It adds mild blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "A mildly toxic, sarcastic remark to P2."
+  },
+  {
+   "game": 5660260235,
+   "id": 212,
+   "reasoning": "P1 calls teammate P2 “dogshit” amid complaints about the jungler. This is a direct insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "A moderately toxic insult toward P2."
+  },
+  {
+   "game": 5660260235,
+   "id": 213,
+   "reasoning": "P6's “xd?” responds to P1's complaint after P6 killed P1 and P2. In context it lightly mocks P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "A mild taunt aimed at P1."
+  },
+  {
+   "game": 5660260235,
+   "id": 216,
+   "reasoning": "P6 tells P1 they were beaten twice, referring to their recent fights. It mocks an opponent's play without a stronger insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "A mild taunt about P1's losses."
+  },
+  {
+   "game": 5660260235,
+   "id": 260,
+   "reasoning": "P1 repeats the earlier call to report teammate P2 after P2 dies again. It continues the public blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "A mildly toxic repeated call to report P2."
+  },
+  {
+   "game": 5660260235,
+   "id": 263,
+   "reasoning": "P3 agrees with P1's call to report the jungler, P2. This supports the blame but contains no direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Mildly toxic agreement with targeting P2 for reports."
+  },
+  {
+   "game": 5660260235,
+   "id": 265,
+   "reasoning": "P3 asks others to report P2, the teammate being discussed. It publicly targets P2 without giving a concrete misconduct reason.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "A mildly toxic call to report P2."
+  },
+  {
+   "game": 5660260235,
+   "id": 266,
+   "reasoning": "This “pls” completes P3's request to report P2. On its own it adds no new insult, but remains part of the targeted report call.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "A mild continuation of the call to report P2."
+  },
+  {
+   "game": 5660260235,
+   "id": 279,
+   "reasoning": "P1 says “blind” shortly after P2 dies, following earlier complaints about P2. In that context it appears to criticize the jungler's awareness.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "A mild jab at P2's play."
+  },
+  {
+   "game": 5660260235,
+   "id": 305,
+   "reasoning": "P3 comments on how fast someone is despite having tier-one boots. It reads as a gameplay observation rather than an attack on a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic gameplay comment."
+  },
+  {
+   "game": 5660260235,
+   "id": 306,
+   "reasoning": "P8 replies by explaining that an ability provides a lot of distance. This is neutral gameplay discussion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "A non-toxic gameplay explanation."
+  },
+  {
+   "game": 5660260235,
+   "id": 321,
+   "reasoning": "P4 says “Gg” at the end of the game. It is a customary sportsmanlike sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic end-of-game greeting."
+  },
+  {
+   "game": 5660260235,
+   "id": 322,
+   "reasoning": "P3 says “gg” at the end of the game. There is no insult or taunt in this line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic end-of-game greeting."
+  },
+  {
+   "game": 5660260235,
+   "id": 323,
+   "reasoning": "P1 says “GG!” as the game ends. Despite earlier complaints, this line itself is a standard sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic end-of-game greeting."
+  },
+  {
+   "game": 5660260235,
+   "id": 328,
+   "reasoning": "P8 says “gg” after the game ends. It is a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "A non-toxic end-of-game greeting."
+  }
+ ]
+}

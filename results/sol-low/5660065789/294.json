@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660065789,
+ "seq": 294,
+ "actor": 8,
+ "text": "look at ur champ lmao",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P5",
+  "category": "taunt",
+  "conclusion": "This is a mild personal taunt."
+ },
+ "reasoning": "P8 mocks P5 by pointing to their champion choice.",
+ "raw": "{\"game\": 5660065789, \"id\": 294, \"reasoning\": \"P8 mocks P5 by pointing to their champion choice.\", \"toxic\": true, \"severity\": 1, \"target\": \"P5\", \"category\": \"taunt\", \"conclusion\": \"This is a mild personal taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

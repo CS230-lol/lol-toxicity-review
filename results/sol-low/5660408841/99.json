@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660408841,
+ "seq": 99,
+ "actor": 1,
+ "text": "tent",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not toxic; this is a brief complaint about the situation."
+ },
+ "reasoning": "P1 says “tent” after being killed top with the enemy jungler assisting, likely complaining about being camped. It does not attack a player.",
+ "raw": "{\"game\": 5660408841, \"id\": 99, \"reasoning\": \"P1 says “tent” after being killed top with the enemy jungler assisting, likely complaining about being camped. It does not attack a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not toxic; this is a brief complaint about the situation.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

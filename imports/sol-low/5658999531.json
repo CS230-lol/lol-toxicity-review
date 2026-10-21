@@ -1,0 +1,261 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5658999531,
+ "lines": 24,
+ "returned": 24,
+ "usage": {
+  "input": 8146,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1407,
+  "reasoning": 91
+ },
+ "api_equiv_usd": 0.03610156,
+ "latency_s": 31.0,
+ "at": "2026-10-21T03:43:33+00:00",
+ "verdicts": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "P8 wishes everyone good luck and fun.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly greeting."
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "P4 returns the friendly greeting to everyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly greeting."
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "P3 appears to return the good-luck wish.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 4,
+   "reasoning": "P3 says they feel a little scared, without criticizing anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "P5 jokingly responds to the friendly opening, with no player as the butt of the joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Harmless joke."
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "P8's sad emoticon responds to the joke and attacks no one.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "P5 clarifies that the earlier remark was a joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "P3 says “GGwp” after being killed, without blaming P8.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Good-natured acknowledgment."
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "P8 responds with a heart rather than a taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Friendly response."
+  },
+  {
+   "game": 5658999531,
+   "id": 50,
+   "reasoning": "After repeated deaths to P6, P1 implies their jungler P2 should have ganked. This is mild blame rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame."
+  },
+  {
+   "game": 5658999531,
+   "id": 70,
+   "reasoning": "P1 says “np” after their team gets kills, apparently reassuring teammates.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 71,
+   "reasoning": "P1 credits teamwork after the fight.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Positive team comment."
+  },
+  {
+   "game": 5658999531,
+   "id": 318,
+   "reasoning": "P10 says “gg” late in the game without insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 320,
+   "reasoning": "P2 asks to forfeit because they need to leave for a doctor's appointment. It is not framed as blame or an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Non-abusive request to forfeit."
+  },
+  {
+   "game": 5658999531,
+   "id": 321,
+   "reasoning": "P2 explains that they have a foot injury, with no criticism of anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 323,
+   "reasoning": "P10 explains that they need to leave for a work meeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 338,
+   "reasoning": "P10 asks the opposing team to finish the game. The request does not mock or berate anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Non-abusive request to end the game."
+  },
+  {
+   "game": 5658999531,
+   "id": 359,
+   "reasoning": "P7 says “GG” near the end of the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 361,
+   "reasoning": "P1 asks about the unusual number of ADC champions; there is no clear personal criticism.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Neutral question about team composition."
+  },
+  {
+   "game": 5658999531,
+   "id": 371,
+   "reasoning": "P3 says “ggwp” after dying, without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Sportsmanlike closing."
+  },
+  {
+   "game": 5658999531,
+   "id": 372,
+   "reasoning": "P7 returns a standard “GG.”",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 373,
+   "reasoning": "P10 answers P1's question about the team composition.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 374,
+   "reasoning": "P3 says “NIce” without a clear target or indication of sarcasm.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 375,
+   "reasoning": "P5 says “gg” to close the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

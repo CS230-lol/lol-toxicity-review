@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 212,
+ "actor": 1,
+ "text": "report him because he is crying so much",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "harassment",
+  "conclusion": "Repeatedly targets P2 with a report call and mockery."
+ },
+ "reasoning": "P1 again urges others to report P2 and mocks him for crying. This prolongs the targeted criticism.",
+ "raw": "{\"game\": 5658612493, \"id\": 212, \"reasoning\": \"P1 again urges others to report P2 and mocks him for crying. This prolongs the targeted criticism.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"harassment\", \"conclusion\": \"Repeatedly targets P2 with a report call and mockery.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

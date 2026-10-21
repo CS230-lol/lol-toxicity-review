@@ -1,0 +1,411 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5657358954,
+ "lines": 39,
+ "returned": 39,
+ "usage": {
+  "input": 19741,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 2295,
+  "reasoning": 72
+ },
+ "api_equiv_usd": 0.0686752,
+ "latency_s": 46.8,
+ "at": "2026-10-21T03:43:24+00:00",
+ "verdicts": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "P1 wishes everyone a good game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Friendly greeting."
+  },
+  {
+   "game": 5657358954,
+   "id": 43,
+   "reasoning": "P10 gloats at the opposing team with 'EZ' after a fight.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 72,
+   "reasoning": "P10's unfinished line does not clearly target or demean anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 74,
+   "reasoning": "P10 merely completes the preceding unfinished message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 97,
+   "reasoning": "P1 tells opposing top laner P6 to go back, a mild in-game taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 99,
+   "reasoning": "P6 responds to P1 with a mocking question mark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 100,
+   "reasoning": "P6 mocks P1's 1/3 score in their ongoing exchange.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild score-based taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 124,
+   "reasoning": "P10 celebrates a favorable fight without clearly insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 125,
+   "reasoning": "P1's question mark mocks P10 after killing them.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild mocking taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 126,
+   "reasoning": "P1 points out that P10 still died, mocking their play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt about a death."
+  },
+  {
+   "game": 5657358954,
+   "id": 128,
+   "reasoning": "P6 dismisses their teammate P10 because they play Yuumi.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "flame_teammate",
+   "conclusion": "Mild put-down of a teammate."
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "P6 continues dismissing teammate P10 with 'who gaf.'",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate-directed contempt."
+  },
+  {
+   "game": 5657358954,
+   "id": 130,
+   "reasoning": "P10 celebrates their team's lead without demeaning an opponent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 131,
+   "reasoning": "P10 explains their own death as a support player, without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 137,
+   "reasoning": "P1 tells opposing top laner P6 they cannot talk and mocks them for hiding.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild opponent-directed mockery."
+  },
+  {
+   "game": 5657358954,
+   "id": 139,
+   "reasoning": "P10's 'LMAO OK BET' is a playful challenge in the ongoing exchange, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Non-toxic banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 140,
+   "reasoning": "P6 tells P1 to 'keep crying,' dismissing them as upset.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild personal taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 165,
+   "reasoning": "P10 acknowledges that their team's play went badly, without blaming a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 166,
+   "reasoning": "P6 acknowledges being beaten by P1 without insulting them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Good-natured acknowledgment."
+  },
+  {
+   "game": 5657358954,
+   "id": 173,
+   "reasoning": "P1 modestly attributes their win to killing Yuumi during their ultimate, rather than putting P10 down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 235,
+   "reasoning": "P1 playfully notes the reversal against P6 and calls them 'my friend.'",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Playful, non-toxic banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 236,
+   "reasoning": "P6's brief 'kk' acknowledges P1 without hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "P10 blames the red bottom lane's performance with 'bot dif,' despite being part of that lane; the target is ambiguous and may include their own play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild bot-lane blame."
+  },
+  {
+   "game": 5657358954,
+   "id": 253,
+   "reasoning": "P6 agrees with P10's 'bot dif' comment, endorsing blame of their bottom lane.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild agreement with teammate blame."
+  },
+  {
+   "game": 5657358954,
+   "id": 263,
+   "reasoning": "P5 laughs after a crowded fight, without clearly mocking a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 265,
+   "reasoning": "P5 comments on how much happened in the fight, without blaming anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 269,
+   "reasoning": "P10 expresses hope for their team's comeback without attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 272,
+   "reasoning": "P1's 'really?' skeptically challenges P10's comeback hope, but does not demean them.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "banter",
+   "conclusion": "Non-toxic banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "P1 jokes about having heard P10's comeback claim before; 'XD' signals a light tone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "banter",
+   "conclusion": "Playful, non-toxic banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 282,
+   "reasoning": "P10 replies 'same' to the ongoing joke without insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Non-toxic banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 285,
+   "reasoning": "P1 says 'gg,' a customary sportsmanlike closing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 288,
+   "reasoning": "P10 says 'gg' without a hostile addition.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 323,
+   "reasoning": "P6 sends a question mark after killing opposing top laner P1, mocking the play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 328,
+   "reasoning": "P6 acknowledges that P1's side got them, without insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Good-natured acknowledgment."
+  },
+  {
+   "game": 5657358954,
+   "id": 341,
+   "reasoning": "P5 says 'gg' with no personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 344,
+   "reasoning": "P10 says 'gg' without blaming anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 351,
+   "reasoning": "P6 blames teammates P9 and P10 for the loss and directly calls them 'shit pigs.'",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Moderate direct abuse of teammates."
+  },
+  {
+   "game": 5657358954,
+   "id": 355,
+   "reasoning": "P5 says 'gg' without hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 357,
+   "reasoning": "P1 says 'gg' as the game ends.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

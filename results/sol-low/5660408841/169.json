@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660408841,
+ "seq": 169,
+ "actor": 3,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "A mild taunt aimed at P8."
+ },
+ "reasoning": "P3 posts “?” immediately after killing the opposing mid laner, P8. In this context it mocks the opponent's play.",
+ "raw": "{\"game\": 5660408841, \"id\": 169, \"reasoning\": \"P3 posts “?” immediately after killing the opposing mid laner, P8. In this context it mocks the opponent's play.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt aimed at P8.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

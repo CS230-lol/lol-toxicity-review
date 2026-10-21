@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659150773,
+ "seq": 118,
+ "actor": 7,
+ "text": "ur doom dar",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mildly taunts P1."
+ },
+ "reasoning": "P7 addresses Darius, P1, and tells him he is doomed. In their ongoing dispute, this is mild gloating rather than a serious threat.",
+ "raw": "{\"game\": 5659150773, \"id\": 118, \"reasoning\": \"P7 addresses Darius, P1, and tells him he is doomed. In their ongoing dispute, this is mild gloating rather than a serious threat.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mildly taunts P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

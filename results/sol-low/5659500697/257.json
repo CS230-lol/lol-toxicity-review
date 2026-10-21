@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659500697,
+ "seq": 257,
+ "actor": 5,
+ "text": "game winning engage",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "A mild taunt about P7's engage."
+ },
+ "reasoning": "P5 sarcastically credits the opposing Jarvan's engage for blue's advantage. This continues the mockery of P7.",
+ "raw": "{\"game\": 5659500697, \"id\": 257, \"reasoning\": \"P5 sarcastically credits the opposing Jarvan's engage for blue's advantage. This continues the mockery of P7.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt about P7's engage.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

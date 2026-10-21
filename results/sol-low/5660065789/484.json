@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660065789,
+ "seq": 484,
+ "actor": 3,
+ "text": "loser",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "red",
+  "category": "insult",
+  "conclusion": "This is a direct insult."
+ },
+ "reasoning": "P3 calls an opponent a 'loser' in all-chat, though the exact opponent is unclear.",
+ "raw": "{\"game\": 5660065789, \"id\": 484, \"reasoning\": \"P3 calls an opponent a 'loser' in all-chat, though the exact opponent is unclear.\", \"toxic\": true, \"severity\": 2, \"target\": \"red\", \"category\": \"insult\", \"conclusion\": \"This is a direct insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

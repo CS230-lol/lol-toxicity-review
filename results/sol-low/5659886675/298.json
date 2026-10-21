@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 298,
+ "actor": 4,
+ "text": "im in your moms bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P10",
+  "category": "harassment",
+  "conclusion": "Repeated crude sexual remark at P10."
+ },
+ "reasoning": "P4 continues the targeted sexual joke about P10's mother.",
+ "raw": "{\"game\": 5659886675, \"id\": 298, \"reasoning\": \"P4 continues the targeted sexual joke about P10's mother.\", \"toxic\": true, \"severity\": 2, \"target\": \"P10\", \"category\": \"harassment\", \"conclusion\": \"Repeated crude sexual remark at P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

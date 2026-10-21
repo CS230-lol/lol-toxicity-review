@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 57,
+ "actor": 6,
+ "text": "sorry ashe that was pretty unlucky",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "none",
+  "conclusion": "Sympathetic, not toxic."
+ },
+ "reasoning": "P6 expresses sympathy to P1 after repeated deaths in top lane. It is not an insult.",
+ "raw": "{\"game\": 5658612493, \"id\": 57, \"reasoning\": \"P6 expresses sympathy to P1 after repeated deaths in top lane. It is not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"none\", \"conclusion\": \"Sympathetic, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

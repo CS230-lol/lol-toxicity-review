@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 120,
+ "actor": 6,
+ "text": "nice int",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P5",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic taunt at P5."
+ },
+ "reasoning": "P6 says 'nice int' just after P5 kills them while dying. It sarcastically accuses the opposing Morgana of intentionally dying.",
+ "raw": "{\"game\": 5660438990, \"id\": 120, \"reasoning\": \"P6 says 'nice int' just after P5 kills them while dying. It sarcastically accuses the opposing Morgana of intentionally dying.\", \"toxic\": true, \"severity\": 1, \"target\": \"P5\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic taunt at P5.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

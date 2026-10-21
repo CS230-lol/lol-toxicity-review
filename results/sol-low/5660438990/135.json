@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 135,
+ "actor": 6,
+ "text": "even without crits you lose buddy!",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P4",
+  "category": "taunt",
+  "conclusion": "Mild taunt about P4 losing."
+ },
+ "reasoning": "P6 tells P4 they would lose even without the lucky critical hits. This mocks P4's ability to win the fight.",
+ "raw": "{\"game\": 5660438990, \"id\": 135, \"reasoning\": \"P6 tells P4 they would lose even without the lucky critical hits. This mocks P4's ability to win the fight.\", \"toxic\": true, \"severity\": 1, \"target\": \"P4\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt about P4 losing.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

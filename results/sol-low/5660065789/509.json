@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660065789,
+ "seq": 509,
+ "actor": 8,
+ "text": "diff",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P5",
+  "category": "none",
+  "conclusion": "This is chiefly praise of P5."
+ },
+ "reasoning": "P8 corrects their typo to complete 'Thresh diff,' indicating P5 outplayed the opposing support.",
+ "raw": "{\"game\": 5660065789, \"id\": 509, \"reasoning\": \"P8 corrects their typo to complete 'Thresh diff,' indicating P5 outplayed the opposing support.\", \"toxic\": false, \"severity\": 0, \"target\": \"P5\", \"category\": \"none\", \"conclusion\": \"This is chiefly praise of P5.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

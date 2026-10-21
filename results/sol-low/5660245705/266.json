@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660245705,
+ "seq": 266,
+ "actor": 3,
+ "text": "ur following me around like a roach",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "A direct insult aimed at P7."
+ },
+ "reasoning": "After P7 kills P3, P3 compares P7 to a roach for repeatedly following them. The demeaning comparison is aimed at P7.",
+ "raw": "{\"game\": 5660245705, \"id\": 266, \"reasoning\": \"After P7 kills P3, P3 compares P7 to a roach for repeatedly following them. The demeaning comparison is aimed at P7.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"A direct insult aimed at P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

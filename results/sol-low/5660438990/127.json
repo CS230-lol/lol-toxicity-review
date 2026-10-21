@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660438990,
+ "seq": 127,
+ "actor": 4,
+ "text": "wow that was some lucky crits",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Complaint about game luck, not a player."
+ },
+ "reasoning": "P4 complains about lucky critical hits after P6 kills them. The complaint is about game luck rather than P6 as a person.",
+ "raw": "{\"game\": 5660438990, \"id\": 127, \"reasoning\": \"P4 complains about lucky critical hits after P6 kills them. The complaint is about game luck rather than P6 as a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Complaint about game luck, not a player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

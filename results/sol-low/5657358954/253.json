@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5657358954,
+ "seq": 253,
+ "actor": 6,
+ "text": "^",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "flame_teammate",
+  "conclusion": "Mild agreement with teammate blame."
+ },
+ "reasoning": "P6 agrees with P10's 'bot dif' comment, endorsing blame of their bottom lane.",
+ "raw": "{\"game\": 5657358954, \"id\": 253, \"reasoning\": \"P6 agrees with P10's 'bot dif' comment, endorsing blame of their bottom lane.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild agreement with teammate blame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

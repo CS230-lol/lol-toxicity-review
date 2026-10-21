@@ -1,0 +1,281 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5660290442,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 9051,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 1801,
+  "reasoning": 205
+ },
+ "api_equiv_usd": 0.042426559999999995,
+ "latency_s": 40.7,
+ "at": "2026-10-21T03:46:40+00:00",
+ "verdicts": [
+  {
+   "game": 5660290442,
+   "id": 54,
+   "reasoning": "P4 asks P9 about a TV show. There is no put-down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "P3 is laughing at the TV-show exchange, not attacking anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 56,
+   "reasoning": "P4 says which episode they are watching. It is ordinary conversation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 58,
+   "reasoning": "P7 compares P9 to a TV character in the ongoing show conversation. At this point it reads as a joke, not a clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 62,
+   "reasoning": "P4 reacts enthusiastically to the conversation without disparaging anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 102,
+   "reasoning": "P4 makes another TV-show reference. It does not clearly attack a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 107,
+   "reasoning": "P7 mocks teammate P9 by suggesting he has a disability. It is a demeaning, ableist insult rather than harmless show banter.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Moderately toxic disability-based insult."
+  },
+  {
+   "game": 5660290442,
+   "id": 120,
+   "reasoning": "P3's standalone profanity does not identify or clearly attack anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 151,
+   "reasoning": "P3 addresses P8 by champion name, without an insult or accusation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 156,
+   "reasoning": "P3 corrects the spelling of P8's champion name. The line alone is not abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 158,
+   "reasoning": "P3 asks opposing mid laner P8 a pointed question after killing them. It lightly mocks P8's ability to play the matchup.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 159,
+   "reasoning": "P3 continues teasing P8 about their spell choice. It is condescending but not a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 193,
+   "reasoning": "P4 calls to P9 without adding any criticism.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 221,
+   "reasoning": "After killing P8, P3 jokingly suggests reporting them too. It publicly singles out P8 without evidence of misconduct.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "Mildly toxic report callout."
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "P3 calls the contested dragon easy before it is taken. This is light gloating toward the red team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 370,
+   "reasoning": "P7 asks everyone to report their teammate P9. The public callout targets P9 without any stated misconduct.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Mildly toxic report callout."
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "P3 agrees with the request to report P9. This adds to the public callout of that player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Mildly toxic endorsement of a report callout."
+  },
+  {
+   "game": 5660290442,
+   "id": 372,
+   "reasoning": "P7 follows the report request by mocking P9 through a disability-based comparison to Walter Jr. It is targeted, demeaning abuse.",
+   "toxic": true,
+   "severity": 3,
+   "target": "P9",
+   "category": "harassment",
+   "conclusion": "Severely toxic ableist harassment."
+  },
+  {
+   "game": 5660290442,
+   "id": 375,
+   "reasoning": "P4 calls the preceding insult mean. This objects to the abuse rather than attacking a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "P4 makes a playful pun about P7's approaching multi-kill. It does not put P7 down.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 394,
+   "reasoning": "After P7's pentakill, P2 laughs and calls them a Yi player. It lightly dismisses the achievement through the champion stereotype.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 399,
+   "reasoning": "P7 asks to enjoy the pentakill in response to P2. It does not attack anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 421,
+   "reasoning": "P7 boasts about the pentakill with \"EZ\" after being killed. It is gloating toward the blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 422,
+   "reasoning": "P3 says \"ggwp\" to P7, acknowledging the play despite the earlier teasing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 423,
+   "reasoning": "P4 offers a standard friendly end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 428,
+   "reasoning": "P5 says \"gg\" at the end of the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

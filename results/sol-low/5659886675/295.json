@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659886675,
+ "seq": 295,
+ "actor": 9,
+ "text": "this gnar said i am a bot & hwei said bot canyon, like i cant bruh",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Non-toxic account of teammates' comments."
+ },
+ "reasoning": "P9 complains about being called a bot by P6 and about P8's 'bot canyon' comment. This reports their frustration rather than directly attacking them.",
+ "raw": "{\"game\": 5659886675, \"id\": 295, \"reasoning\": \"P9 complains about being called a bot by P6 and about P8's 'bot canyon' comment. This reports their frustration rather than directly attacking them.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Non-toxic account of teammates' comments.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

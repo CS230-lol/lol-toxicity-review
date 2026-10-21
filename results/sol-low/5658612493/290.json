@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5658612493,
+ "seq": 290,
+ "actor": 5,
+ "text": "thanks",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A harmless expression of thanks."
+ },
+ "reasoning": "P5 says thanks without an apparent sarcastic target. There is no clear toxicity.",
+ "raw": "{\"game\": 5658612493, \"id\": 290, \"reasoning\": \"P5 says thanks without an apparent sarcastic target. There is no clear toxicity.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A harmless expression of thanks.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:01+00:00"
+}

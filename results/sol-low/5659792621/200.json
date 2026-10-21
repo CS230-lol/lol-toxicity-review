@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5659792621,
+ "seq": 200,
+ "actor": 6,
+ "text": "these kids know what DP is",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "blue",
+  "category": "banter",
+  "conclusion": "This is not toxic."
+ },
+ "reasoning": "P6 comments on opponents knowing the term DP; the phrasing is teasing but not yet a clear insult.",
+ "raw": "{\"game\": 5659792621, \"id\": 200, \"reasoning\": \"P6 comments on opponents knowing the term DP; the phrasing is teasing but not yet a clear insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"blue\", \"category\": \"banter\", \"conclusion\": \"This is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

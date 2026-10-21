@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660170828,
+ "seq": 239,
+ "actor": 1,
+ "text": "ff",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "This is a mild surrender taunt."
+ },
+ "reasoning": "P1's team is winning, so “ff” in all-chat tells red to surrender rather than coordinating with teammates.",
+ "raw": "{\"game\": 5660170828, \"id\": 239, \"reasoning\": \"P1's team is winning, so “ff” in all-chat tells red to surrender rather than coordinating with teammates.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"This is a mild surrender taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

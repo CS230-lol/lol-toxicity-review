@@ -1,0 +1,29 @@
+{
+ "run": "sol-low",
+ "model": "codex CLI, model=gpt-6-sol, effort=low",
+ "game_id": 5660245705,
+ "seq": 500,
+ "actor": 3,
+ "text": "ggs",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P3 says “ggs” as the opposing team advances. It is a customary good-game message, not an attack.",
+ "raw": "{\"game\": 5660245705, \"id\": 500, \"reasoning\": \"P3 says “ggs” as the opposing team advances. It is a customary good-game message, not an attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:47:02+00:00"
+}

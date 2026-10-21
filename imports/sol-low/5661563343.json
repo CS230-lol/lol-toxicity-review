@@ -1,0 +1,81 @@
+{
+ "run": "sol-low",
+ "tool": "codex",
+ "model": "gpt-6-sol",
+ "effort": "low",
+ "game_id": 5661563343,
+ "lines": 6,
+ "returned": 6,
+ "usage": {
+  "input": 7781,
+  "cache_write": 0,
+  "cache_read": 12288,
+  "output": 521,
+  "reasoning": 79
+ },
+ "api_equiv_usd": 0.025552560000000002,
+ "latency_s": 16.2,
+ "at": "2026-10-21T03:45:31+00:00",
+ "verdicts": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "P1 says this after killing opposing top laner P6. It is a mild taunt aimed at P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "P1 appears to question opposing top laner P6's purchase. In the context of their lane rivalry, it mocks P6's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mildly toxic mockery."
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "P7 calls for reports against teammates P9 and P8, accusing them of being AFK. This publicly blames teammates, but the line does not contain a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "other",
+   "conclusion": "Mildly toxic call to report teammates."
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "P2 claims a jungle gap over opposing jungler P7. It is a mild boast at P7's expense.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "P4's “gg” is a routine end-of-game message, not an attack on anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "P1 adds “top gap” to “gg,” claiming superiority over opposing top laner P6. That makes it a mild end-of-game taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunt."
+  }
+ ]
+}
