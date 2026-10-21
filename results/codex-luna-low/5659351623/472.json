@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659351623,
+ "seq": 472,
+ "actor": 1,
+ "text": "our mid didnt wanna trade and i couldnt dodge",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "flame_teammate",
+  "conclusion": "This is a low-level blaming comment toward a teammate."
+ },
+ "reasoning": "P1 explains they could not dodge because their mid player did not want to trade; this is mild blame directed at their own mid, P3.",
+ "raw": "{\"game\": 5659351623, \"id\": 472, \"reasoning\": \"P1 explains they could not dodge because their mid player did not want to trade; this is mild blame directed at their own mid, P3.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"flame_teammate\", \"conclusion\": \"This is a low-level blaming comment toward a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660146997,
+ "seq": 519,
+ "actor": 1,
+ "text": "NO WAY",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P1 reacts to the game ending with 'NO WAY'. It is an exclamation, not aimed at anyone.",
+ "raw": "{\"game\": 5660146997, \"id\": 519, \"reasoning\": \"P1 reacts to the game ending with 'NO WAY'. It is an exclamation, not aimed at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658612493,
+ "seq": 316,
+ "actor": 7,
+ "text": "lolol",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "This is mild mockery."
+ },
+ "reasoning": "P7 follows with laughter after referring to Ashe top, which reads as mocking the pick.",
+ "raw": "{\"game\": 5658612493, \"id\": 316, \"reasoning\": \"P7 follows with laughter after referring to Ashe top, which reads as mocking the pick.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"This is mild mockery.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

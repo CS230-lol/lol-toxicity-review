@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 129,
+ "actor": 6,
+ "text": "who gaf",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild dismissive snark at P1."
+ },
+ "reasoning": "At 15:56 P6 (red top) dismisses P1 with 'who gaf' after P1's taunts. It is a dismissive jab, mild snark.",
+ "raw": "{\"game\": 5657358954, \"id\": 129, \"reasoning\": \"At 15:56 P6 (red top) dismisses P1 with 'who gaf' after P1's taunts. It is a dismissive jab, mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild dismissive snark at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

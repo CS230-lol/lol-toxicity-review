@@ -1,0 +1,151 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660315825,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 2,
+  "cache_write": 13758,
+  "cache_read": 2691,
+  "output": 2436,
+  "reasoning": 990
+ },
+ "api_equiv_usd": 0.00399671,
+ "latency_s": 12.3,
+ "at": "2026-10-21T00:47:37+00:00",
+ "verdicts": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "Friendly greeting to the lobby at 00:31 with no negativity toward anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral greeting, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "P1 is the Malphite tank, so 'gank the tank' is self-directed. 'idgaf' is a mild shrug aimed at no one.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-directed game talk with no one being attacked."
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "P1 is complaining about being repeatedly ganked by the enemy jungler (P7) at 12:37. It reads as self-directed frustration, not a demeaning remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Complaint about getting ganked, not a personal attack; not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 90,
+   "reasoning": "P1 is talking about their own tank role ('a tank' is P1 as Malphite) after being killed. It is self-deprecating and not aimed at another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-deprecating remark, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 91,
+   "reasoning": "Bare 'loser' typed right after P1's death at 12:45 with no clear target; it is a mild put-down that could be aimed at the enemy team or at themselves.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Low-impact mocking word, mild taunt at the enemy team."
+  },
+  {
+   "game": 5660315825,
+   "id": 105,
+   "reasoning": "Laughing spam at 13:35 after a kill, with no one targeted.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Laughter, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 110,
+   "reasoning": "Keyboard mash with no content aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Meaningless text, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "Excited hyperbole about Baron at 25:16, no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Excited game comment, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "'so slowww' at 29:00 complains about the game's pace rather than a specific person, which is a game complaint and not a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about game pace, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "Dry 'good.' at 32:43 after a bad stretch; no clear target and no insult, and the ambiguity resolves to not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Ambiguous dry remark with no clear insult, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "P6 (Anivia) is taunting the blue tank P1 (Malphite) with 'gank the tank' at 35:34 after a fight. It is a light jab at a player with no real harm intended.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Light mocking jab at the blue tank, mild taunt."
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "'gg' at the end of a fight, a neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'gg', not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "'gg' at game end from a blue player, neutral sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral 'gg', not toxic."
+  }
+ ]
+}

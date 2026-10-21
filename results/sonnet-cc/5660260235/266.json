@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660260235,
+ "seq": 266,
+ "actor": 3,
+ "text": "pls",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "Mild continuation of the report call."
+ },
+ "reasoning": "'pls' is the tail of P3's request to report him, which keeps up pressure on the same player.",
+ "raw": "{\"game\": 5660260235, \"id\": 266, \"reasoning\": \"'pls' is the tail of P3's request to report him, which keeps up pressure on the same player.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"Mild continuation of the report call.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

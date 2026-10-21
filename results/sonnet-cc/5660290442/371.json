@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 371,
+ "actor": 3,
+ "text": "foir sure",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "Mild: agreeing to report a specific player."
+ },
+ "reasoning": "P3 (blue) agrees ('for sure') with the request to report Jhin, endorsing the pile-on against P9.",
+ "raw": "{\"game\": 5660290442, \"id\": 371, \"reasoning\": \"P3 (blue) agrees ('for sure') with the request to report Jhin, endorsing the pile-on against P9.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"Mild: agreeing to report a specific player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

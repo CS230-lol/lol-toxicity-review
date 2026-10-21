@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 2,
+ "actor": 8,
+ "text": "lmao",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P5",
+  "category": "taunt",
+  "conclusion": "The brief rank-based mockery is mildly toxic."
+ },
+ "reasoning": "P8 laughs at the low rank P5 reported, lightly mocking P5.",
+ "raw": "{\"game\": 5659792621, \"id\": 2, \"reasoning\": \"P8 laughs at the low rank P5 reported, lightly mocking P5.\", \"toxic\": true, \"severity\": 1, \"target\": \"P5\", \"category\": \"taunt\", \"conclusion\": \"The brief rank-based mockery is mildly toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660146997,
+ "seq": 146,
+ "actor": 2,
+ "text": "uiur trolling",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "everyone",
+  "category": "taunt",
+  "conclusion": "A mildly toxic, vague accusation of trolling."
+ },
+ "reasoning": "P2 accuses an unspecified opponent of trolling, a mild personal accusation in the wake of the game’s action. No specific player is identifiable from the line.",
+ "raw": "{\"game\": 5660146997, \"id\": 146, \"reasoning\": \"P2 accuses an unspecified opponent of trolling, a mild personal accusation in the wake of the game’s action. No specific player is identifiable from the line.\", \"toxic\": true, \"severity\": 1, \"target\": \"everyone\", \"category\": \"taunt\", \"conclusion\": \"A mildly toxic, vague accusation of trolling.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 200,
+ "actor": 6,
+ "text": "these kids know what DP is",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild condescending mock of blue."
+ },
+ "reasoning": "P6 (red top) says these kids know what DP is, a condescending jab that mocks the blue team's knowledge. It is mild and aimed at blue.",
+ "raw": "{\"game\": 5659792621, \"id\": 200, \"reasoning\": \"P6 (red top) says these kids know what DP is, a condescending jab that mocks the blue team's knowledge. It is mild and aimed at blue.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild condescending mock of blue.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

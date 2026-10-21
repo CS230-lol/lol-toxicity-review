@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 264,
+ "actor": 2,
+ "text": "he doesnt have a support",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "Neutral explanation about P9's lane."
+ },
+ "reasoning": "P2 explains that P9 has no support. This is a factual observation in the discussion, not a put-down.",
+ "raw": "{\"game\": 5659886675, \"id\": 264, \"reasoning\": \"P2 explains that P9 has no support. This is a factual observation in the discussion, not a put-down.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"Neutral explanation about P9's lane.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

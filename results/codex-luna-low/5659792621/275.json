@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 275,
+ "actor": 6,
+ "text": "yall",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "This is a neutral fragment."
+ },
+ "reasoning": "P6 says “yall” to address the group, without a hostile statement.",
+ "raw": "{\"game\": 5659792621, \"id\": 275, \"reasoning\": \"P6 says “yall” to address the group, without a hostile statement.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"This is a neutral fragment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,131 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660359514,
+ "lines": 11,
+ "returned": 11,
+ "usage": {
+  "input": 6018,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 709,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.001188506,
+ "latency_s": 18.8,
+ "at": "2026-10-21T00:51:00+00:00",
+ "verdicts": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "P8 comments on the opposing Yone and the upcoming patch; it is a neutral game-related remark, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 2,
+   "reasoning": "P8 is correcting their own typo, with no hostile message or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 3,
+   "reasoning": "P8's “nature is healing” appears to be light commentary on the balance discussion, not a personal insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 4,
+   "reasoning": "P8 says “we are so back,” an upbeat, non-targeted remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "P8 mocks Yasuo's recent play with “faker what was that,” a mild jab aimed at P3.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mildly toxic mockery of P3's play."
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "P8 calls an opponent a “flash abuser,” a mildly derisive comment about their use of the summoner spell, likely aimed at P2 after the recent fight.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunting of P2."
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "P8 repeats “flash abuser,” continuing the targeted taunt at P2 after another fight involving P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mildly toxic repeated taunting of P2."
+  },
+  {
+   "game": 5660359514,
+   "id": 222,
+   "reasoning": "P8 mocks an opponent for not having Flash available, likely targeting P2 in light of the repeated Flash comments.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mildly toxic taunting of P2."
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "P7 says “GG,” a routine end-of-game greeting without a clear hostile target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "P1 replies “gg,” which is routine and non-hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "P10's tongue-out emoticon is playful and not clearly directed as an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660315825,
+ "seq": 105,
+ "actor": 1,
+ "text": "hahahahahahahahahahaha",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Laugh reaction, not toxic."
+ },
+ "reasoning": "P1 sends a string of laughs, a reaction with no target.",
+ "raw": "{\"game\": 5660315825, \"id\": 105, \"reasoning\": \"P1 sends a string of laughs, a reaction with no target.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Laugh reaction, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

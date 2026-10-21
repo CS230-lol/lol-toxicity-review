@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660146997,
+ "seq": 521,
+ "actor": 8,
+ "text": "GG EZ",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild gloating taunt at the defeated blue team."
+ },
+ "reasoning": "P8 (red mid, enemy) says 'GG EZ' after winning, a gloating taunt at the blue team.",
+ "raw": "{\"game\": 5660146997, \"id\": 521, \"reasoning\": \"P8 (red mid, enemy) says 'GG EZ' after winning, a gloating taunt at the blue team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating taunt at the defeated blue team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

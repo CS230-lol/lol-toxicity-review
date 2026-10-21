@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659494125,
+ "seq": 183,
+ "actor": 6,
+ "text": "28?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral question."
+ },
+ "reasoning": "P6 asks '28?' in reply to P2's LP comment. It is a neutral question, not abuse.",
+ "raw": "{\"game\": 5659494125, \"id\": 183, \"reasoning\": \"P6 asks '28?' in reply to P2's LP comment. It is a neutral question, not abuse.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral question.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 267,
+ "actor": 5,
+ "text": "that hard",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "Mild mocking agreement aimed at the enemy ADC."
+ },
+ "reasoning": "P5 says 'that hard' agreeing with P2's jab at P9, mild mocking.",
+ "raw": "{\"game\": 5659886675, \"id\": 267, \"reasoning\": \"P5 says 'that hard' agreeing with P2's jab at P9, mild mocking.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking agreement aimed at the enemy ADC.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

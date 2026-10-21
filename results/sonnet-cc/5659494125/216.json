@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659494125,
+ "seq": 216,
+ "actor": 2,
+ "text": "NICE SMITE",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild mocking of an enemy's failed smite."
+ },
+ "reasoning": "P7's Rengar smite failed just before when blue stole the dragon, so P2's 'NICE SMITE' reads as sarcastic mockery of P7's play.",
+ "raw": "{\"game\": 5659494125, \"id\": 216, \"reasoning\": \"P7's Rengar smite failed just before when blue stole the dragon, so P2's 'NICE SMITE' reads as sarcastic mockery of P7's play.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking of an enemy's failed smite.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659500697,
+ "seq": 265,
+ "actor": 7,
+ "text": "he deserve sloss",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mildly toxic taunting toward the opposing team."
+ },
+ "reasoning": "P7 says “he deserve sloss,” seemingly a typo-ridden, sarcastic remark about an opponent deserving a loss after their teamfight success. It is a mild taunt, but the target is unclear.",
+ "raw": "{\"game\": 5659500697, \"id\": 265, \"reasoning\": \"P7 says “he deserve sloss,” seemingly a typo-ridden, sarcastic remark about an opponent deserving a loss after their teamfight success. It is a mild taunt, but the target is unclear.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mildly toxic taunting toward the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

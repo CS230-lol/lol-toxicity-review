@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657358954,
+ "seq": 265,
+ "actor": 5,
+ "text": "that was a lot",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not toxic: neutral commentary."
+ },
+ "reasoning": "P5 says 'that was a lot' describing the fight.",
+ "raw": "{\"game\": 5657358954, \"id\": 265, \"reasoning\": \"P5 says 'that was a lot' describing the fight.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not toxic: neutral commentary.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

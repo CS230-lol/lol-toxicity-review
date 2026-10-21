@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660146997,
+ "seq": 331,
+ "actor": 3,
+ "text": "3",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Neutral count, not toxic."
+ },
+ "reasoning": "P3 posts a bare 3 continuing the count. It has no hostile content.",
+ "raw": "{\"game\": 5660146997, \"id\": 331, \"reasoning\": \"P3 posts a bare 3 continuing the count. It has no hostile content.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Neutral count, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

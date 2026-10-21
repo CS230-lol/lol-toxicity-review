@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660170828,
+ "seq": 317,
+ "actor": 1,
+ "text": "wp",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Compliment, not toxic."
+ },
+ "reasoning": "P1 says 'wp', a compliment to the opponents.",
+ "raw": "{\"game\": 5660170828, \"id\": 317, \"reasoning\": \"P1 says 'wp', a compliment to the opponents.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Compliment, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

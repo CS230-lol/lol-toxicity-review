@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658876434,
+ "seq": 417,
+ "actor": 3,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "This is neutral, non-toxic chat."
+ },
+ "reasoning": "P3 says “gg” to everyone near the end of the game, a conventional sportsmanlike sign-off.",
+ "raw": "{\"game\": 5658876434, \"id\": 417, \"reasoning\": \"P3 says “gg” to everyone near the end of the game, a conventional sportsmanlike sign-off.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"This is neutral, non-toxic chat.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

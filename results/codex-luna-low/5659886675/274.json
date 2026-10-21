@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 274,
+ "actor": 2,
+ "text": "adc is literally begging u get support",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P10",
+  "category": "none",
+  "conclusion": "Critical but not toxic explanation."
+ },
+ "reasoning": "P2 says the ADC is begging for support, pointing out P9's request to P10. It is critical but framed as an explanation of the lane problem, not an insult.",
+ "raw": "{\"game\": 5659886675, \"id\": 274, \"reasoning\": \"P2 says the ADC is begging for support, pointing out P9's request to P10. It is critical but framed as an explanation of the lane problem, not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P10\", \"category\": \"none\", \"conclusion\": \"Critical but not toxic explanation.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

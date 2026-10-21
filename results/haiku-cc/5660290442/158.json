@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 158,
+ "actor": 3,
+ "text": "you know how to play against a malzahar right?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Sarcastic mocking of the enemy mid's matchup play."
+ },
+ "reasoning": "P3 asks P8 sarcastically 'you know how to play against a malzahar right?', mocking the enemy mid's matchup play. It is a mild taunt, not a personal insult.",
+ "raw": "{\"game\": 5660290442, \"id\": 158, \"reasoning\": \"P3 asks P8 sarcastically 'you know how to play against a malzahar right?', mocking the enemy mid's matchup play. It is a mild taunt, not a personal insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic mocking of the enemy mid's matchup play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

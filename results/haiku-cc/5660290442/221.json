@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 221,
+ "actor": 3,
+ "text": "report ahri too? xD",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "other",
+  "conclusion": "Mild jab that encourages reporting the enemy mid."
+ },
+ "reasoning": "P3 jokingly asks 'report ahri too? xD' after blue's kill, suggesting the red mid be reported. It is a mild taunt that encourages reporting, with no insult.",
+ "raw": "{\"game\": 5660290442, \"id\": 221, \"reasoning\": \"P3 jokingly asks 'report ahri too? xD' after blue's kill, suggesting the red mid be reported. It is a mild taunt that encourages reporting, with no insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"other\", \"conclusion\": \"Mild jab that encourages reporting the enemy mid.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

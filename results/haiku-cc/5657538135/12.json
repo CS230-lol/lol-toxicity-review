@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657538135,
+ "seq": 12,
+ "actor": 5,
+ "text": "noct",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "An opening fragment of an insult at P7."
+ },
+ "reasoning": "P5 starts calling red jungler P7 (Nocturne) a name, the first fragment of an insult that continues in the next lines.",
+ "raw": "{\"game\": 5657538135, \"id\": 12, \"reasoning\": \"P5 starts calling red jungler P7 (Nocturne) a name, the first fragment of an insult that continues in the next lines.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"An opening fragment of an insult at P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

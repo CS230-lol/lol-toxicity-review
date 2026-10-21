@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 119,
+ "actor": 8,
+ "text": "that was beyond fucking stupid",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Berates a red teammate for a play."
+ },
+ "reasoning": "P8 says the play was beyond fucking stupid, flaming a teammate for their play. The last red death before this line was P10 (red support), so P10 is the likely target.",
+ "raw": "{\"game\": 5659792621, \"id\": 119, \"reasoning\": \"P8 says the play was beyond fucking stupid, flaming a teammate for their play. The last red death before this line was P10 (red support), so P10 is the likely target.\", \"toxic\": true, \"severity\": 2, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Berates a red teammate for a play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

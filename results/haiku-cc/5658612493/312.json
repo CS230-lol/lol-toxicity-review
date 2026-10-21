@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658612493,
+ "seq": 312,
+ "actor": 5,
+ "text": "just let us win",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Sarcastic mild taunt telling red to surrender."
+ },
+ "reasoning": "P5 says just let us win, a sarcastic jab telling red to give up. It is a mild taunt.",
+ "raw": "{\"game\": 5658612493, \"id\": 312, \"reasoning\": \"P5 says just let us win, a sarcastic jab telling red to give up. It is a mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic mild taunt telling red to surrender.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

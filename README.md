@@ -58,7 +58,24 @@ Add `--games 2` to try a couple of games first, or `--only <game_id>` for one. C
 cd ~/code/lol-toxicity-review && uv run python -m pipeline.report
 ```
 
-## 2b. Batch runs without Bedrock (ChatGPT by paste, Claude Code subagents)
+## 2b. Runs through the local `claude` and `codex` CLIs (what the current results use)
+
+While Bedrock access is blocked, the same rubric runs through the signed-in CLIs. They bill to those subscriptions, not
+AWS. Each game is one call: the rubric replaces the CLI's system prompt (`claude --system-prompt`, codex
+`model_instructions_file`), the game goes on stdin, and a JSON schema forces one verdict per chat line. Replies are cached
+per game in `imports/<run>/<game>.json`, so reruns skip finished games. Usage goes to `results/cli_ledger.jsonl`.
+
+```bash
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli claude-haiku
+```
+
+```bash
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli codex-luna-low
+```
+
+Also available: `claude-sonnet` and `codex-luna-medium`. Use `--only <game_id>` to run a single game.
+
+## 2c. Other batch runs (ChatGPT by paste, Claude Code subagents)
 
 Bedrock access to Haiku 5.5 / GPT-6 Luna is blocked on this account for now (see NOTES.md and
 [support-case.md](support-case.md)). Meanwhile the same rubric runs as whole-game batch prompts: each prompt holds the rubric,
@@ -101,7 +118,7 @@ Open http://127.0.0.1:5178. Labels save to `labels.json` on every keypress.
 
 - **Review**: pick a game on the left. Chat lines are the large rows; kills, objectives and buildings are the small grey
   lines between them (toggle event types with the chips; pings and shares are off by default). Each line shows a verdict
-  badge per run (H = haiku-low, L = luna-low, Lm = luna-medium; Hc / Sc = Haiku / Sonnet via Claude Code, G = ChatGPT): click one to see the conclusion and the model's thinking
+  badge per run (H / S = claude CLI Haiku / Sonnet, L / Lm = codex CLI GPT-6 Luna low / medium, Hs / Ss = Claude Code subagents, Hb / Lb = Bedrock API, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
   or reasoning summary. Untick **show model output** (or press `m`) to label blind.
 - Keys: `j`/`k` next/previous line · `0`–`3` severity (1+ means toxic) and advance · `y`/`n` toxic/not toxic and advance ·
   `x` clear · `e` note · `r` expand reasoning · `[`/`]` previous/next game.

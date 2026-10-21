@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660342454,
+ "seq": 533,
+ "actor": 8,
+ "text": "penta?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Excited question about a possible penta kill; not toxic."
+ },
+ "reasoning": "P8 (red Yone) asks \"penta?\" at 32:19, after P7 got a quadra kill. It is a hype question about a possible penta kill, aimed at no one and not demeaning anyone.",
+ "raw": "{\"game\": 5660342454, \"id\": 533, \"reasoning\": \"P8 (red Yone) asks \\\"penta?\\\" at 32:19, after P7 got a quadra kill. It is a hype question about a possible penta kill, aimed at no one and not demeaning anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Excited question about a possible penta kill; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659494125,
+ "seq": 151,
+ "actor": 2,
+ "text": "FREE WIN FOR YOU NO TEAM",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of his own team that signals giving up."
+ },
+ "reasoning": "P2 (blue jungle) says there is no team and that red gets a free win, blaming his own teammates for a bad stretch. This is light blame aimed at blue, not a direct insult.",
+ "raw": "{\"game\": 5659494125, \"id\": 151, \"reasoning\": \"P2 (blue jungle) says there is no team and that red gets a free win, blaming his own teammates for a bad stretch. This is light blame aimed at blue, not a direct insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of his own team that signals giving up.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

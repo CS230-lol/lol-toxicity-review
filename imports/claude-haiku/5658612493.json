@@ -1,0 +1,401 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5658612493,
+ "lines": 38,
+ "returned": 38,
+ "usage": {
+  "input": 2,
+  "cache_write": 8626,
+  "cache_read": 2691,
+  "output": 4001,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00375281,
+ "latency_s": 21.0,
+ "at": "2026-10-21T00:47:58+00:00",
+ "verdicts": [
+  {
+   "game": 5658612493,
+   "id": 53,
+   "reasoning": "P3 (blue mid) sends a bare '?' at 06:21, right after P10 (red utility) died and P2 killed Pantheon; it reads as a mild snark at a teammate's or enemy's death, low-impact.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "other",
+   "conclusion": "Bare '?' after a death is a mild, passive-aggressive jab."
+  },
+  {
+   "game": 5658612493,
+   "id": 57,
+   "reasoning": "P6 (red top) says sorry to Ashe (P1) about an unlucky play; this is friendly, not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Sympathetic apology, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 183,
+   "reasoning": "P1 (blue top, Ashe) asks the team to report Olaf (P2) at 15:44 after deaths; this is a call to report a teammate, which encourages reporting for play quality, aimed at a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Encouraging reports of a teammate for poor play is mild toxicity."
+  },
+  {
+   "game": 5658612493,
+   "id": 184,
+   "reasoning": "P7 (red jungle) mocks that the blue jungle Olaf is 6/5 at 15:51, a snark about an enemy's stats; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild taunt about opponent's KDA."
+  },
+  {
+   "game": 5658612493,
+   "id": 210,
+   "reasoning": "P1 (blue top) says '0 gank hes crying' at 22:17, about its jungle P2 not ganking, while mocking the teammate's emotional state; this is a mild-to-moderate insult aimed at a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mocking a teammate for not ganking and 'crying'."
+  },
+  {
+   "game": 5658612493,
+   "id": 212,
+   "reasoning": "P1 asks the team to report P2 because 'he is crying so much', a continued mocking aimed at a teammate, bordering on report-encouragement.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "harassment",
+   "conclusion": "Repeated mocking and report encouragement against a teammate."
+  },
+  {
+   "game": 5658612493,
+   "id": 220,
+   "reasoning": "P6 (red top) says 'ashe top kinda troll' about blue top P1, a mild jab at an opponent's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild snark about an opponent's troll pick."
+  },
+  {
+   "game": 5658612493,
+   "id": 230,
+   "reasoning": "P3 (blue mid) says 'very troll' referring to the Ashe top or a teammate's play; mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild snark aimed at a teammate's play."
+  },
+  {
+   "game": 5658612493,
+   "id": 242,
+   "reasoning": "P3 (blue mid) says 'she is just dying on repeat and never using ult' about Yuumi or a teammate who keeps dying; this is flaming a teammate for play.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Berating a teammate for repeated deaths and not using ult."
+  },
+  {
+   "game": 5658612493,
+   "id": 245,
+   "reasoning": "P3 repeats the criticism 'well never using ult well', continuing the flame at P5.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Continued mild flame at a teammate."
+  },
+  {
+   "game": 5658612493,
+   "id": 249,
+   "reasoning": "P3 says 'wtf w asthat' at 19:51, a profanity reaction to a play, not aimed at a person in a demeaning way.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Exclamation at a play, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 255,
+   "reasoning": "P6 (red top) defends Ashe P1 saying the enemy is good and it's not her fault; supportive, not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Defensive, friendly comment."
+  },
+  {
+   "game": 5658612493,
+   "id": 259,
+   "reasoning": "P4 (red bot) says the Rumble is against a very bad Ashe, a jab at P1's play; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt at the opposing top laner."
+  },
+  {
+   "game": 5658612493,
+   "id": 265,
+   "reasoning": "P6 says 'im 17 mil mastery' as a brag, a flex, not a jab at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-flex, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 266,
+   "reasoning": "P6 corrects '1.7 *', a brag about mastery; not aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-flex correction, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 273,
+   "reasoning": "P1 (blue top) complains about being ganked, a complaint about the game, not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-complaint about ganks, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 274,
+   "reasoning": "P5 (blue support) says 'let me live bub' as a self-directed request, not hostile.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 276,
+   "reasoning": "P5 says 'im just a lil guy', self-deprecation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-deprecation, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 278,
+   "reasoning": "P1 says 'while 0 ganking', blame aimed at teammate jungle P2 for not ganking; light blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Light blame of jungle for lack of ganks."
+  },
+  {
+   "game": 5658612493,
+   "id": 279,
+   "reasoning": "P6 says 'fairs tbh' in response to a complaint; agreeing with a mild jab, low impact.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral agreement, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 290,
+   "reasoning": "P5 says 'thanks' at 23:17, neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 292,
+   "reasoning": "P5 says 'i personally would K a cat', a joke about killing a cat (animal cruelty joke), not aimed at a person; a dark joke, not targeted at a player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Dark joke aimed at no player; not toxic under the criteria."
+  },
+  {
+   "game": 5658612493,
+   "id": 293,
+   "reasoning": "P5 corrects 'wouldnt*** omg', self-correction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 303,
+   "reasoning": "P5 says 'darn' after a death, self-directed frustration.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 307,
+   "reasoning": "P7 (red jungle) asks 'ff?' at 24:29 to blue, a request to surrender; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Telling the other team to surrender is mild negativity."
+  },
+  {
+   "game": 5658612493,
+   "id": 308,
+   "reasoning": "P4 replies 'no' to surrender; neutral refusal.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 310,
+   "reasoning": "P2 (blue jungle) says 'no they waste time brotha', a neutral reply to the surrender talk; not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 311,
+   "reasoning": "P4 says 'they need to learn', a mild jab at the opposing team; mostly neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 312,
+   "reasoning": "P5 says 'just let us win', neutral request.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 314,
+   "reasoning": "P5 says 'twin', a neutral reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 315,
+   "reasoning": "P7 (red jungle) says 'ashe top' aimed at P1, a mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild jab at the opposing Ashe."
+  },
+  {
+   "game": 5658612493,
+   "id": 316,
+   "reasoning": "P7 says 'lolol' with no clear target, after the jab.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5658612493,
+   "id": 317,
+   "reasoning": "P7 says 'maybe play bruiser', a mild snark at P1 for picking an assassin-style build; advice-like, low impact.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild snark at the top laner's pick."
+  },
+  {
+   "game": 5658612493,
+   "id": 319,
+   "reasoning": "P5 says 'open top let me push it', coordination, not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 320,
+   "reasoning": "P7 says 'so an assasin doesnt perma oneshot', a mild snark at P1 about a play, not a strong insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking of the opposing Ashe's play."
+  },
+  {
+   "game": 5658612493,
+   "id": 331,
+   "reasoning": "P9 (red bot) says 'ash bro', a short taunt aimed at blue ADC or top; low-impact.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt at the Ashe player."
+  },
+  {
+   "game": 5658612493,
+   "id": 335,
+   "reasoning": "P3 says 'jungle canyon gg' at 25:59, a neutral comment with mild blame of jungle; low impact.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 337,
+   "reasoning": "P5 jokes to never kill Yuumi for a funny push, a joke aimed at no one in particular.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Joke, not toxic."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660065789,
+ "seq": 294,
+ "actor": 8,
+ "text": "look at ur champ lmao",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild mocking."
+ },
+ "reasoning": "P8 mocks P2's champion ('look at ur champ lmao').",
+ "raw": "{\"game\": 5660065789, \"id\": 294, \"reasoning\": \"P8 mocks P2's champion ('look at ur champ lmao').\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

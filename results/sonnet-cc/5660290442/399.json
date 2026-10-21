@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 399,
+ "actor": 7,
+ "text": "let me have fun mann",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "banter",
+  "conclusion": "Harmless self-talk, not toxic."
+ },
+ "reasoning": "P7 says 'let me have fun mann', a lighthearted remark about his own pentakill.",
+ "raw": "{\"game\": 5660290442, \"id\": 399, \"reasoning\": \"P7 says 'let me have fun mann', a lighthearted remark about his own pentakill.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"banter\", \"conclusion\": \"Harmless self-talk, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660290442,
+ "seq": 156,
+ "actor": 3,
+ "text": "ahri",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Neutral callout of the enemy Ahri."
+ },
+ "reasoning": "P3 types 'ahri' right after another kill on the enemy mid, a repeated callout with no further insult.",
+ "raw": "{\"game\": 5660290442, \"id\": 156, \"reasoning\": \"P3 types 'ahri' right after another kill on the enemy mid, a repeated callout with no further insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Neutral callout of the enemy Ahri.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

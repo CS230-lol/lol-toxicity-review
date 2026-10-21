@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 71,
+ "actor": 1,
+ "text": "yo reg are you causing my lag spikes wtf",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "banter",
+  "conclusion": "Mild jab about lag at an unresolved player."
+ },
+ "reasoning": "P1 (blue top, Riven) asks an unresolved player named reg whether they are causing his lag spikes. This is a light accusation, probably at a teammate, with no slur.",
+ "raw": "{\"game\": 5659792621, \"id\": 71, \"reasoning\": \"P1 (blue top, Riven) asks an unresolved player named reg whether they are causing his lag spikes. This is a light accusation, probably at a teammate, with no slur.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"banter\", \"conclusion\": \"Mild jab about lag at an unresolved player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

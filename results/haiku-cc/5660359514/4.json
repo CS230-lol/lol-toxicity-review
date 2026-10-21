@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660359514,
+ "seq": 4,
+ "actor": 8,
+ "text": "we are so back",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Positive team talk, not toxic."
+ },
+ "reasoning": "P8 says 'we are so back' to their own side, an upbeat remark that attacks no one.",
+ "raw": "{\"game\": 5660359514, \"id\": 4, \"reasoning\": \"P8 says 'we are so back' to their own side, an upbeat remark that attacks no one.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Positive team talk, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

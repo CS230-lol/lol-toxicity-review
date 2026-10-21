@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 391,
+ "actor": 4,
+ "text": "penta krill",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Friendly joke, not toxic."
+ },
+ "reasoning": "P4 jokes 'penta krill' as P7 closes in on a pentakill; friendly banter between opponents.",
+ "raw": "{\"game\": 5660290442, \"id\": 391, \"reasoning\": \"P4 jokes 'penta krill' as P7 closes in on a pentakill; friendly banter between opponents.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Friendly joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

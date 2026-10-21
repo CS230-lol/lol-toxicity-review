@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 5,
+ "actor": 10,
+ "text": "ADC GAP",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of his own ADC."
+ },
+ "reasoning": "P10 yells 'ADC GAP' right after his own ADC P9 gave up first blood. It blames P9 for losing the lane.",
+ "raw": "{\"game\": 5659886675, \"id\": 5, \"reasoning\": \"P10 yells 'ADC GAP' right after his own ADC P9 gave up first blood. It blames P9 for losing the lane.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of his own ADC.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

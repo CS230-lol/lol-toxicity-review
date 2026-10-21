@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658612493,
+ "seq": 53,
+ "actor": 3,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "taunt",
+  "conclusion": "Mild mocking question aimed at the dead red support."
+ },
+ "reasoning": "P3 posts a bare question mark right after blue killed red's support P10, a mocking reaction aimed at P10. A bare question mark aimed at someone is a mild jab.",
+ "raw": "{\"game\": 5658612493, \"id\": 53, \"reasoning\": \"P3 posts a bare question mark right after blue killed red's support P10, a mocking reaction aimed at P10. A bare question mark aimed at someone is a mild jab.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking question aimed at the dead red support.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

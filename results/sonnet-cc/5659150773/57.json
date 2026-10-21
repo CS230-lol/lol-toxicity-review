@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659150773,
+ "seq": 57,
+ "actor": 1,
+ "text": "you suck mumu",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "Direct insult at an enemy player."
+ },
+ "reasoning": "P1 (blue Darius) tells enemy jungler P7 (Amumu) 'you suck' after a skirmish. It is a direct insult.",
+ "raw": "{\"game\": 5659150773, \"id\": 57, \"reasoning\": \"P1 (blue Darius) tells enemy jungler P7 (Amumu) 'you suck' after a skirmish. It is a direct insult.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"Direct insult at an enemy player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

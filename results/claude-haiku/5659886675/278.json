@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 278,
+ "actor": 2,
+ "text": "he got shaco",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "Mild mocking of the enemy ADC's support."
+ },
+ "reasoning": "P2 says 'he got shaco', a mild dig at enemy ADC P9's support.",
+ "raw": "{\"game\": 5659886675, \"id\": 278, \"reasoning\": \"P2 says 'he got shaco', a mild dig at enemy ADC P9's support.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking of the enemy ADC's support.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

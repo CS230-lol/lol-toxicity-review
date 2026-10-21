@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659886675,
+ "seq": 5,
+ "actor": 10,
+ "text": "ADC GAP",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "A light blame at teammate P9."
+ },
+ "reasoning": "P10 (red Shaco) says 'ADC gap' right after red ADC P9 died to first blood, a light blame aimed at a teammate.",
+ "raw": "{\"game\": 5659886675, \"id\": 5, \"reasoning\": \"P10 (red Shaco) says 'ADC gap' right after red ADC P9 died to first blood, a light blame aimed at a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"A light blame at teammate P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

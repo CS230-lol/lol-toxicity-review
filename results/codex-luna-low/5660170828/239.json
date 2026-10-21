@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660170828,
+ "seq": 239,
+ "actor": 1,
+ "text": "ff",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "This is mild surrender taunting toward red."
+ },
+ "reasoning": "P1 says “ff” while blue is pushing ahead, apparently urging red to surrender; this is mild taunting toward the opposing team.",
+ "raw": "{\"game\": 5660170828, \"id\": 239, \"reasoning\": \"P1 says “ff” while blue is pushing ahead, apparently urging red to surrender; this is mild taunting toward the opposing team.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"This is mild surrender taunting toward red.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

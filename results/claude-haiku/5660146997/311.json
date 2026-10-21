@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660146997,
+ "seq": 311,
+ "actor": 2,
+ "text": "lmao what a cuck",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P10",
+  "category": "insult",
+  "conclusion": "Demeaning insult aimed at an enemy player."
+ },
+ "reasoning": "P2 says 'lmao what a cuck' after an enemy's misplay. 'Cuck' is a demeaning insult aimed at an enemy, though not a slur, and likely aimed at the red player who misplayed.",
+ "raw": "{\"game\": 5660146997, \"id\": 311, \"reasoning\": \"P2 says 'lmao what a cuck' after an enemy's misplay. 'Cuck' is a demeaning insult aimed at an enemy, though not a slur, and likely aimed at the red player who misplayed.\", \"toxic\": true, \"severity\": 2, \"target\": \"P10\", \"category\": \"insult\", \"conclusion\": \"Demeaning insult aimed at an enemy player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

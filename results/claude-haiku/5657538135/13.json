@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657538135,
+ "seq": 13,
+ "actor": 5,
+ "text": "yo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "harassment",
+  "conclusion": "Part of a targeted sequence at P7; mild on its own."
+ },
+ "reasoning": "'yo' is an attention-getter in P5's sustained run aimed at P7.",
+ "raw": "{\"game\": 5657538135, \"id\": 13, \"reasoning\": \"'yo' is an attention-getter in P5's sustained run aimed at P7.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"harassment\", \"conclusion\": \"Part of a targeted sequence at P7; mild on its own.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

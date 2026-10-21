@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 313,
+ "actor": 8,
+ "text": "but gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P8 says 'but gg'. Neutral.",
+ "raw": "{\"game\": 5659792621, \"id\": 313, \"reasoning\": \"P8 says 'but gg'. Neutral.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

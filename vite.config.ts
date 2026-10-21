@@ -36,17 +36,21 @@ function loadResults() {
 }
 
 /** results/ledger.jsonl -> per-run totals (every billed call, including errors) */
+/** results/ledger.jsonl (Bedrock, one row per line, billed) + results/cli_ledger.jsonl (claude/codex CLI, one row per
+ *  game, subscription: cost 0, api_equiv_usd = what the same tokens would cost on the API) -> per-run totals */
 function loadLedger() {
-  const f = path.join(RESULTS, "ledger.jsonl");
   const runs: Record<string, Record<string, number>> = {};
-  if (!fs.existsSync(f)) return runs;
-  for (const line of fs.readFileSync(f, "utf8").split("\n")) {
-    if (!line.trim()) continue;
-    const r = JSON.parse(line);
-    const t = (runs[r.run] ??= { calls: 0, errors: 0, cost_usd: 0, input: 0, cache_write: 0, cache_read: 0, output: 0, reasoning: 0, latency_s: 0 });
-    t.calls++; if (r.error) t.errors++;
-    t.cost_usd += r.cost_usd ?? 0; t.latency_s += r.latency_s ?? 0;
-    for (const k of ["input", "cache_write", "cache_read", "output", "reasoning"]) t[k] += r.usage?.[k] ?? 0;
+  for (const name of ["ledger.jsonl", "cli_ledger.jsonl"]) {
+    const f = path.join(RESULTS, name);
+    if (!fs.existsSync(f)) continue;
+    for (const line of fs.readFileSync(f, "utf8").split("\n")) {
+      if (!line.trim()) continue;
+      const r = JSON.parse(line);
+      const t = (runs[r.run] ??= { calls: 0, lines: 0, errors: 0, cost_usd: 0, api_equiv_usd: 0, input: 0, cache_write: 0, cache_read: 0, output: 0, reasoning: 0, latency_s: 0 });
+      t.calls++; t.lines += r.lines ?? 1; if (r.error) t.errors++;
+      t.cost_usd += r.cost_usd ?? 0; t.api_equiv_usd += r.api_equiv_usd ?? r.cost_usd ?? 0; t.latency_s += r.latency_s ?? 0;
+      for (const k of ["input", "cache_write", "cache_read", "output", "reasoning"]) t[k] += r.usage?.[k] ?? 0;
+    }
   }
   return runs;
 }

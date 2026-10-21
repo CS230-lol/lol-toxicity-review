@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658998817,
+ "seq": 187,
+ "actor": 4,
+ "text": "ur butt better",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Mild childish retort at P6."
+ },
+ "reasoning": "At 20:49 P4 (blue bottom) answers P6's trash talk with 'ur butt better'. It is a childish tit-for-tat retort aimed at P6, and mild.",
+ "raw": "{\"game\": 5658998817, \"id\": 187, \"reasoning\": \"At 20:49 P4 (blue bottom) answers P6's trash talk with 'ur butt better'. It is a childish tit-for-tat retort aimed at P6, and mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Mild childish retort at P6.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

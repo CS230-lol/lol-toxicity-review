@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5656966810,
+ "seq": 9,
+ "actor": 1,
+ "text": "want a piece of this? ;3",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "banter",
+  "conclusion": "This is playful all-chat banter, not toxic."
+ },
+ "reasoning": "P1's playful challenge to opponents is light, flirtatious banter without a clear target or intent to hurt.",
+ "raw": "{\"game\": 5656966810, \"id\": 9, \"reasoning\": \"P1's playful challenge to opponents is light, flirtatious banter without a clear target or intent to hurt.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"banter\", \"conclusion\": \"This is playful all-chat banter, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

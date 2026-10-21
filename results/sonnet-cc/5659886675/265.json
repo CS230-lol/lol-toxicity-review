@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 265,
+ "actor": 9,
+ "text": "ty",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "Friendly thanks."
+ },
+ "reasoning": "P9 thanks P2 for understanding.",
+ "raw": "{\"game\": 5659886675, \"id\": 265, \"reasoning\": \"P9 thanks P2 for understanding.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"Friendly thanks.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

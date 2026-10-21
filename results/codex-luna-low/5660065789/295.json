@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660065789,
+ "seq": 295,
+ "actor": 2,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Mild toxic taunting."
+ },
+ "reasoning": "P2 responds with a question mark to P8's jab; it is a mild dismissive reaction in the ongoing argument.",
+ "raw": "{\"game\": 5660065789, \"id\": 295, \"reasoning\": \"P2 responds with a question mark to P8's jab; it is a mild dismissive reaction in the ongoing argument.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Mild toxic taunting.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

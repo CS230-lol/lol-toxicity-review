@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660438990,
+ "seq": 27,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame of teammate P9 after his death."
+ },
+ "reasoning": "Red top P6 types '?' right after red bot P9 died to P4 at 03:38. A bare '?' after a teammate's death is a mild flame aimed at P9.",
+ "raw": "{\"game\": 5660438990, \"id\": 27, \"reasoning\": \"Red top P6 types '?' right after red bot P9 died to P4 at 03:38. A bare '?' after a teammate's death is a mild flame aimed at P9.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame of teammate P9 after his death.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

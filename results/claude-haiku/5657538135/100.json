@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657538135,
+ "seq": 100,
+ "actor": 5,
+ "text": "you are ass still",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P4",
+  "category": "flame_teammate",
+  "conclusion": "Direct insult at teammate P4 for their play."
+ },
+ "reasoning": "P5 replies 'you are ass still' to P4 after P4 blamed the lane, a direct insult at a teammate for their play.",
+ "raw": "{\"game\": 5657538135, \"id\": 100, \"reasoning\": \"P5 replies 'you are ass still' to P4 after P4 blamed the lane, a direct insult at a teammate for their play.\", \"toxic\": true, \"severity\": 2, \"target\": \"P4\", \"category\": \"flame_teammate\", \"conclusion\": \"Direct insult at teammate P4 for their play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

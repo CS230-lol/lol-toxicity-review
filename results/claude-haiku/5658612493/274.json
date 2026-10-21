@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 274,
+ "actor": 5,
+ "text": "let me live bub",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P5 (blue support) says 'let me live bub' as a self-directed request, not hostile.",
+ "raw": "{\"game\": 5658612493, \"id\": 274, \"reasoning\": \"P5 (blue support) says 'let me live bub' as a self-directed request, not hostile.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

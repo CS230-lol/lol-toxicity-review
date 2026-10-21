@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660282098,
+ "seq": 307,
+ "actor": 10,
+ "text": "ggs",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Neutral end-of-game message, not toxic."
+ },
+ "reasoning": "P10 types 'ggs' at game end; it is neutral.",
+ "raw": "{\"game\": 5660282098, \"id\": 307, \"reasoning\": \"P10 types 'ggs' at game end; it is neutral.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Neutral end-of-game message, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

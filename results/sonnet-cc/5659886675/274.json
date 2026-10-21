@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 274,
+ "actor": 2,
+ "text": "adc is literally begging u get support",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P10",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P2 (blue) says the ADC is begging the support to help. It is a sympathetic nudge about the lack of support, not an insult.",
+ "raw": "{\"game\": 5659886675, \"id\": 274, \"reasoning\": \"P2 (blue) says the ADC is begging the support to help. It is a sympathetic nudge about the lack of support, not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P10\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

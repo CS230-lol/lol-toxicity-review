@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 268,
+ "actor": 4,
+ "text": "you can tell hes a good player. game just didnt go his way this time",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "Supportive compliment."
+ },
+ "reasoning": "P4 compliments P9 as a good player and reassures him that the game did not go his way. It is explicitly supportive.",
+ "raw": "{\"game\": 5659886675, \"id\": 268, \"reasoning\": \"P4 compliments P9 as a good player and reassures him that the game did not go his way. It is explicitly supportive.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"Supportive compliment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

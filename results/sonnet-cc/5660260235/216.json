@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660260235,
+ "seq": 216,
+ "actor": 6,
+ "text": "u got cooked twice",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild gloating at P1."
+ },
+ "reasoning": "P6 gloats that P1 'got cooked twice' after killing him in a double kill. Mocking an opponent.",
+ "raw": "{\"game\": 5660260235, \"id\": 216, \"reasoning\": \"P6 gloats that P1 'got cooked twice' after killing him in a double kill. Mocking an opponent.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 134,
+ "actor": 8,
+ "text": "nice flash",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic jab at P3."
+ },
+ "reasoning": "P8 says nice flash right after a blue Syndra flash, which reads as sarcasm aimed at P3. It is mild snark, like nice ult.",
+ "raw": "{\"game\": 5659792621, \"id\": 134, \"reasoning\": \"P8 says nice flash right after a blue Syndra flash, which reads as sarcasm aimed at P3. It is mild snark, like nice ult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic jab at P3.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

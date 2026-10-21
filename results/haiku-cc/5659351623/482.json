@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659351623,
+ "seq": 482,
+ "actor": 6,
+ "text": "now you lose bc u didnt dodge",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild taunt at the blue top laner."
+ },
+ "reasoning": "P6 says 'now you lose bc u didnt dodge' to P1 after P1's death. It is a mild taunt mocking P1's play.",
+ "raw": "{\"game\": 5659351623, \"id\": 482, \"reasoning\": \"P6 says 'now you lose bc u didnt dodge' to P1 after P1's death. It is a mild taunt mocking P1's play.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at the blue top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

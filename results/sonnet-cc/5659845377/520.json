@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659845377,
+ "seq": 520,
+ "actor": 9,
+ "text": "!",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Contentless punctuation, not toxic."
+ },
+ "reasoning": "P9 follows up with a lone '!', which is emphasis with no clear target or insult.",
+ "raw": "{\"game\": 5659845377, \"id\": 520, \"reasoning\": \"P9 follows up with a lone '!', which is emphasis with no clear target or insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Contentless punctuation, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

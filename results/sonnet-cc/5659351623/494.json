@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659351623,
+ "seq": 494,
+ "actor": 1,
+ "text": "jayce ur balls are scary",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Joking compliment, not toxic."
+ },
+ "reasoning": "P1 tells Jayce (P7) his 'balls are scary'; it reads as a joking compliment on his play.",
+ "raw": "{\"game\": 5659351623, \"id\": 494, \"reasoning\": \"P1 tells Jayce (P7) his 'balls are scary'; it reads as a joking compliment on his play.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Joking compliment, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

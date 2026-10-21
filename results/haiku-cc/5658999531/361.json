@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658999531,
+ "seq": 361,
+ "actor": 1,
+ "text": "why so many adc?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Comment on team composition, not toxic."
+ },
+ "reasoning": "P1 asks why so many ADCs, an observation about the red team's composition. It criticizes the game setup, not a person.",
+ "raw": "{\"game\": 5658999531, \"id\": 361, \"reasoning\": \"P1 asks why so many ADCs, an observation about the red team's composition. It criticizes the game setup, not a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Comment on team composition, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658612493,
+ "seq": 315,
+ "actor": 7,
+ "text": "ashe top",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild mocking."
+ },
+ "reasoning": "Enemy P7 starts mocking P1 for playing Ashe top.",
+ "raw": "{\"game\": 5658612493, \"id\": 315, \"reasoning\": \"Enemy P7 starts mocking P1 for playing Ashe top.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660245705,
+ "seq": 240,
+ "actor": 10,
+ "text": "when",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "banter",
+  "conclusion": "Neutral reply in banter."
+ },
+ "reasoning": "P10 (enemy support) replies 'when' to P3's joking; this is a neutral banter reply.",
+ "raw": "{\"game\": 5660245705, \"id\": 240, \"reasoning\": \"P10 (enemy support) replies 'when' to P3's joking; this is a neutral banter reply.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"banter\", \"conclusion\": \"Neutral reply in banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

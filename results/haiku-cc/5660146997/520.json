@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660146997,
+ "seq": 520,
+ "actor": 3,
+ "text": "hands down worse team ever",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild group-level blame of its own team."
+ },
+ "reasoning": "P3 says hands down worse team ever at game end, a group-level criticism of blue's own teammates. It is blame of the team rather than name-calling a person.",
+ "raw": "{\"game\": 5660146997, \"id\": 520, \"reasoning\": \"P3 says hands down worse team ever at game end, a group-level criticism of blue's own teammates. It is blame of the team rather than name-calling a person.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild group-level blame of its own team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

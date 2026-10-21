@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 173,
+ "actor": 1,
+ "text": "lwk I only won cuz I killed yuumi in my ult",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "banter",
+  "conclusion": "Self-deprecating joke, not toxic."
+ },
+ "reasoning": "P1 says he only won because he killed Yuumi in his ult, a modest, self-deprecating joke.",
+ "raw": "{\"game\": 5657358954, \"id\": 173, \"reasoning\": \"P1 says he only won because he killed Yuumi in his ult, a modest, self-deprecating joke.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"banter\", \"conclusion\": \"Self-deprecating joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

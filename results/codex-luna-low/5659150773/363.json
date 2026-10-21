@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659150773,
+ "seq": 363,
+ "actor": 3,
+ "text": "dog",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "insult",
+  "conclusion": "Moderate insult directed at P9."
+ },
+ "reasoning": "P3 completes the fragmented phrase with “dog,” a demeaning insult aimed at P9 (Karma).",
+ "raw": "{\"game\": 5659150773, \"id\": 363, \"reasoning\": \"P3 completes the fragmented phrase with “dog,” a demeaning insult aimed at P9 (Karma).\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"insult\", \"conclusion\": \"Moderate insult directed at P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

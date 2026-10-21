@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660260235,
+ "seq": 279,
+ "actor": 1,
+ "text": "blind",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild snark at a teammate."
+ },
+ "reasoning": "P1 asked for help repeatedly in the preceding pings and nobody came. 'blind' mocks a teammate, likely the jungler, for ignoring them.",
+ "raw": "{\"game\": 5660260235, \"id\": 279, \"reasoning\": \"P1 asked for help repeatedly in the preceding pings and nobody came. 'blind' mocks a teammate, likely the jungler, for ignoring them.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild snark at a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

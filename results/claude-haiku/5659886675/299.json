@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 299,
+ "actor": 10,
+ "text": "adc mid jg diff",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild gloating taunt at the blue team's lanes."
+ },
+ "reasoning": "P10 calls the blue team's lanes a 'diff' (adc mid jg diff), a taunt toward blue.",
+ "raw": "{\"game\": 5659886675, \"id\": 299, \"reasoning\": \"P10 calls the blue team's lanes a 'diff' (adc mid jg diff), a taunt toward blue.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating taunt at the blue team's lanes.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

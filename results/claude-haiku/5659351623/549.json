@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 549,
+ "actor": 10,
+ "text": "baron last hit u",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild gloating taunt at P2."
+ },
+ "reasoning": "Red utility P10 says 'baron last hit u' to P2 (blue jungle) after P2 died, a mild gloating jab.",
+ "raw": "{\"game\": 5659351623, \"id\": 549, \"reasoning\": \"Red utility P10 says 'baron last hit u' to P2 (blue jungle) after P2 died, a mild gloating jab.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating taunt at P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

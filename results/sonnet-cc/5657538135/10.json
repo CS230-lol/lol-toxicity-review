@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657538135,
+ "seq": 10,
+ "actor": 5,
+ "text": "your fuckign trash",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "Direct insult at the enemy jungler."
+ },
+ "reasoning": "P5 (blue Nasus) types 'your fuckign trash' right after enemy jungler P7 killed his ADC. The follow-up 'noct' lines show P7 is the target.",
+ "raw": "{\"game\": 5657538135, \"id\": 10, \"reasoning\": \"P5 (blue Nasus) types 'your fuckign trash' right after enemy jungler P7 killed his ADC. The follow-up 'noct' lines show P7 is the target.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"Direct insult at the enemy jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

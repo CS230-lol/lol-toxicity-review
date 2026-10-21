@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657358954,
+ "seq": 351,
+ "actor": 6,
+ "text": "maybe if my jinx n yuumi werent shit pigs",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Moderate flame and insult at teammates P9 and P10."
+ },
+ "reasoning": "P6 calls their own teammates' Jinx (P9) and Yuumi (P10) 'shit pigs', berating them for the loss. This is a direct insult at teammates.",
+ "raw": "{\"game\": 5657358954, \"id\": 351, \"reasoning\": \"P6 calls their own teammates' Jinx (P9) and Yuumi (P10) 'shit pigs', berating them for the loss. This is a direct insult at teammates.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Moderate flame and insult at teammates P9 and P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

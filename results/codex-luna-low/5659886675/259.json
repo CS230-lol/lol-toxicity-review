@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 259,
+ "actor": 10,
+ "text": "REPORT APHELIOS",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "Toxic encouragement to report a teammate."
+ },
+ "reasoning": "P10 urges players to report P9, an attempt to direct negative attention at a teammate. This is targeted report-baiting.",
+ "raw": "{\"game\": 5659886675, \"id\": 259, \"reasoning\": \"P10 urges players to report P9, an attempt to direct negative attention at a teammate. This is targeted report-baiting.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"Toxic encouragement to report a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660359514,
+ "seq": 1,
+ "actor": 8,
+ "text": "yas yone getting nerfed next pathc",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "blue",
+  "category": "none",
+  "conclusion": "Complaint about champions, not toxic."
+ },
+ "reasoning": "P8 (red mid) jokes in the opening seconds that Yasuo and Yone will be nerfed; it is a comment about champion balance, not an insult to a player.",
+ "raw": "{\"game\": 5660359514, \"id\": 1, \"reasoning\": \"P8 (red mid) jokes in the opening seconds that Yasuo and Yone will be nerfed; it is a comment about champion balance, not an insult to a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"blue\", \"category\": \"none\", \"conclusion\": \"Complaint about champions, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

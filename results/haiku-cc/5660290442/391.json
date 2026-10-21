@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 391,
+ "actor": 4,
+ "text": "penta krill",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Playful reaction to a kill streak, not toxic."
+ },
+ "reasoning": "P4 types 'penta krill' right after P7's quadra kill, a joking reaction to the streak. It is not a clear attack on a person.",
+ "raw": "{\"game\": 5660290442, \"id\": 391, \"reasoning\": \"P4 types 'penta krill' right after P7's quadra kill, a joking reaction to the streak. It is not a clear attack on a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Playful reaction to a kill streak, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

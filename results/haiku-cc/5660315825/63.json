@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660315825,
+ "seq": 63,
+ "actor": 1,
+ "text": "gank the tank, idgaf",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Self-directed joke, not toxic."
+ },
+ "reasoning": "P1 jokes gank the tank and says he does not care, a self-directed joke rather than an attack on another player.",
+ "raw": "{\"game\": 5660315825, \"id\": 63, \"reasoning\": \"P1 jokes gank the tank and says he does not care, a self-directed joke rather than an attack on another player.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Self-directed joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

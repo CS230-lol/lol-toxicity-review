@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 95,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild taunt via a bare '?' at an enemy."
+ },
+ "reasoning": "P6 (red Malphite) sends a bare '?' after P2 (blue Sejuani) executed a Glacial Prison/engage; a bare question mark at an opponent is mild snark.",
+ "raw": "{\"game\": 5659150773, \"id\": 95, \"reasoning\": \"P6 (red Malphite) sends a bare '?' after P2 (blue Sejuani) executed a Glacial Prison/engage; a bare question mark at an opponent is mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt via a bare '?' at an enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

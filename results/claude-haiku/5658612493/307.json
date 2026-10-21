@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 307,
+ "actor": 7,
+ "text": "ff?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Telling the other team to surrender is mild negativity."
+ },
+ "reasoning": "P7 (red jungle) asks 'ff?' at 24:29 to blue, a request to surrender; mild.",
+ "raw": "{\"game\": 5658612493, \"id\": 307, \"reasoning\": \"P7 (red jungle) asks 'ff?' at 24:29 to blue, a request to surrender; mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Telling the other team to surrender is mild negativity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

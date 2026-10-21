@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 291,
+ "actor": 6,
+ "text": "DPM this dick in ur mouth",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "harassment",
+  "conclusion": "Explicit crude sexual remark at a blue player."
+ },
+ "reasoning": "P6 says DPM this dick in your mouth, an explicit crude sexual remark. The chat does not name the player, so the target is blue.",
+ "raw": "{\"game\": 5659792621, \"id\": 291, \"reasoning\": \"P6 says DPM this dick in your mouth, an explicit crude sexual remark. The chat does not name the player, so the target is blue.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"harassment\", \"conclusion\": \"Explicit crude sexual remark at a blue player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

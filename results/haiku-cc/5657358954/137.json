@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 137,
+ "actor": 1,
+ "text": "gank you can't be talking you've been hiding since I was bron",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "insult",
+  "conclusion": "Mild mocking jab at P6's play."
+ },
+ "reasoning": "At 16:19 P1 (blue top) addresses P6 (Gangplank, nicknamed 'gank') and says P6 has been hiding since P1 was bronze. This is a mocking jab at P6's play, mild rather than a direct insult.",
+ "raw": "{\"game\": 5657358954, \"id\": 137, \"reasoning\": \"At 16:19 P1 (blue top) addresses P6 (Gangplank, nicknamed 'gank') and says P6 has been hiding since P1 was bronze. This is a mocking jab at P6's play, mild rather than a direct insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"insult\", \"conclusion\": \"Mild mocking jab at P6's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

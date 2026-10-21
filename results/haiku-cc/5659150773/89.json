@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659150773,
+ "seq": 89,
+ "actor": 9,
+ "text": "lmao",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A neutral laugh that is not toxic."
+ },
+ "reasoning": "P9 types only 'lmao' as a reaction with no target.",
+ "raw": "{\"game\": 5659150773, \"id\": 89, \"reasoning\": \"P9 types only 'lmao' as a reaction with no target.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A neutral laugh that is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

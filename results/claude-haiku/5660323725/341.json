@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660323725,
+ "seq": 341,
+ "actor": 7,
+ "text": "i spawned as u killed baron",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "none",
+  "conclusion": "Argumentative explanation of timing, not toxic."
+ },
+ "reasoning": "P7 says they spawned when P2 killed Baron, arguing about timing. It is a factual counter-argument about the game, not an insult.",
+ "raw": "{\"game\": 5660323725, \"id\": 341, \"reasoning\": \"P7 says they spawned when P2 killed Baron, arguing about timing. It is a factual counter-argument about the game, not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"none\", \"conclusion\": \"Argumentative explanation of timing, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

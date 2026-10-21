@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660146997,
+ "seq": 446,
+ "actor": 3,
+ "text": "how is this real",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Venting about the game, not toxic toward a person."
+ },
+ "reasoning": "P3 says 'how is this real' in reaction to the game state, expressing disbelief with no target.",
+ "raw": "{\"game\": 5660146997, \"id\": 446, \"reasoning\": \"P3 says 'how is this real' in reaction to the game state, expressing disbelief with no target.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Venting about the game, not toxic toward a person.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

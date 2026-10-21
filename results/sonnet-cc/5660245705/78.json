@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660245705,
+ "seq": 78,
+ "actor": 4,
+ "text": "faster back",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral game coordination."
+ },
+ "reasoning": "P4 died to the turret and tells the team to come back faster; this reads as coordination, not an attack on a person.",
+ "raw": "{\"game\": 5660245705, \"id\": 78, \"reasoning\": \"P4 died to the turret and tells the team to come back faster; this reads as coordination, not an attack on a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral game coordination.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

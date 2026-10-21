@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659792621,
+ "seq": 7,
+ "actor": 8,
+ "text": "1800 dpm average",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral stat."
+ },
+ "reasoning": "P8 states a '1800 dpm average' as a stat in the friendly rank conversation.",
+ "raw": "{\"game\": 5659792621, \"id\": 7, \"reasoning\": \"P8 states a '1800 dpm average' as a stat in the friendly rank conversation.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral stat.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

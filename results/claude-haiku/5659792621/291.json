@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 291,
+ "actor": 6,
+ "text": "DPM this dick in ur mouth",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "harassment",
+  "conclusion": "Crude sexual remark aimed at the blue team."
+ },
+ "reasoning": "P6 makes a crude sexual remark ('DPM this dick in ur mouth') at a blue player, aimed at a person.",
+ "raw": "{\"game\": 5659792621, \"id\": 291, \"reasoning\": \"P6 makes a crude sexual remark ('DPM this dick in ur mouth') at a blue player, aimed at a person.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"harassment\", \"conclusion\": \"Crude sexual remark aimed at the blue team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

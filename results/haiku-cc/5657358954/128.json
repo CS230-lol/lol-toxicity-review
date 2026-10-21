@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 128,
+ "actor": 6,
+ "text": "its yuumi",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P10",
+  "category": "banter",
+  "conclusion": "Short joke, not toxic."
+ },
+ "reasoning": "At 15:55 P6 (red top) replies 'its yuumi' to P1's jab. It is a short, ambiguous joke about P10 with no clear insult.",
+ "raw": "{\"game\": 5657358954, \"id\": 128, \"reasoning\": \"At 15:55 P6 (red top) replies 'its yuumi' to P1's jab. It is a short, ambiguous joke about P10 with no clear insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P10\", \"category\": \"banter\", \"conclusion\": \"Short joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

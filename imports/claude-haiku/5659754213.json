@@ -1,0 +1,61 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5659754213,
+ "lines": 4,
+ "returned": 4,
+ "usage": {
+  "input": 4,
+  "cache_write": 17832,
+  "cache_read": 21458,
+  "output": 1947,
+  "reasoning": 790
+ },
+ "api_equiv_usd": 0.0047548799999999995,
+ "latency_s": 18.0,
+ "at": "2026-10-21T00:49:14+00:00",
+ "verdicts": [
+  {
+   "game": 5659754213,
+   "id": 310,
+   "reasoning": "P8 (red mid) types \"uh\" with no target or emotional charge, and nothing in the surrounding events makes it an insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Meaningless filler word, not toxic."
+  },
+  {
+   "game": 5659754213,
+   "id": 658,
+   "reasoning": "P2 (blue jungle) tells everyone to report the top laner for \"sabotage\" and stealing camps. The top lane is blue's own top (P1), who has died many times, so this reads as blaming a teammate and encouraging reports. The target is ambiguous, so I chose the lower severity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "other",
+   "conclusion": "Mild toxicity: the jungler blames the top laner for sabotage and encourages reporting them."
+  },
+  {
+   "game": 5659754213,
+   "id": 670,
+   "reasoning": "P8 says \"gg\" at game end, which is a neutral closing remark with no negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  },
+  {
+   "game": 5659754213,
+   "id": 671,
+   "reasoning": "P10 says \"gg\" at game end, a neutral sign-off with no insult or taunt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  }
+ ]
+}

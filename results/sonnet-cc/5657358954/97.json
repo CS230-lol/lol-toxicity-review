@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 97,
+ "actor": 1,
+ "text": "go back",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "none",
+  "conclusion": "Short instruction, not an insult."
+ },
+ "reasoning": "P1 tells the opposing laner 'go back', a short lane instruction or light jab with no insult.",
+ "raw": "{\"game\": 5657358954, \"id\": 97, \"reasoning\": \"P1 tells the opposing laner 'go back', a short lane instruction or light jab with no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"none\", \"conclusion\": \"Short instruction, not an insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

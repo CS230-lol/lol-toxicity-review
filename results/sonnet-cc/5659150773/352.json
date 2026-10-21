@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659150773,
+ "seq": 352,
+ "actor": 2,
+ "text": "how you guys in gold with your team comp",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild snark at the enemy team."
+ },
+ "reasoning": "P2 (blue) sarcastically asks how the red players are 'in gold with your team comp'. Snarky mockery of the enemy team's rank and draft.",
+ "raw": "{\"game\": 5659150773, \"id\": 352, \"reasoning\": \"P2 (blue) sarcastically asks how the red players are 'in gold with your team comp'. Snarky mockery of the enemy team's rank and draft.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at the enemy team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

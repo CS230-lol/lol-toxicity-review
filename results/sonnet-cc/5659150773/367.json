@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659150773,
+ "seq": 367,
+ "actor": 2,
+ "text": "well you couuld be this leo with",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Itemization commentary, not toxic."
+ },
+ "reasoning": "P2 says the opponents could have been tankier with armor. This reads as game talk and light banter, not an attack.",
+ "raw": "{\"game\": 5659150773, \"id\": 367, \"reasoning\": \"P2 says the opponents could have been tankier with armor. This reads as game talk and light banter, not an attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Itemization commentary, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

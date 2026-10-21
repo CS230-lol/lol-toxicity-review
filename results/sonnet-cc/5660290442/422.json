@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 422,
+ "actor": 3,
+ "text": "ggwp yoi",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Friendly gg, not toxic."
+ },
+ "reasoning": "P3 says 'ggwp' to the enemy team at the end.",
+ "raw": "{\"game\": 5660290442, \"id\": 422, \"reasoning\": \"P3 says 'ggwp' to the enemy team at the end.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Friendly gg, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

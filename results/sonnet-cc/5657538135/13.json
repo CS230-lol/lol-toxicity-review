@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657538135,
+ "seq": 13,
+ "actor": 5,
+ "text": "yo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "harassment",
+  "conclusion": "Mild spam directed at P7."
+ },
+ "reasoning": "P5 types 'yo', another split piece of the message to P7. Part of chat-spam abuse.",
+ "raw": "{\"game\": 5657538135, \"id\": 13, \"reasoning\": \"P5 types 'yo', another split piece of the message to P7. Part of chat-spam abuse.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"harassment\", \"conclusion\": \"Mild spam directed at P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

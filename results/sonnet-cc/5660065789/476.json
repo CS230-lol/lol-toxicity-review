@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660065789,
+ "seq": 476,
+ "actor": 2,
+ "text": "and the ults",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Mild taunt."
+ },
+ "reasoning": "P2 adds 'and the ults', mocking P8's wasted ults.",
+ "raw": "{\"game\": 5660065789, \"id\": 476, \"reasoning\": \"P2 adds 'and the ults', mocking P8's wasted ults.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 317,
+ "actor": 7,
+ "text": "maybe play bruiser",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild snark at the top laner's pick."
+ },
+ "reasoning": "P7 says 'maybe play bruiser', a mild snark at P1 for picking an assassin-style build; advice-like, low impact.",
+ "raw": "{\"game\": 5658612493, \"id\": 317, \"reasoning\": \"P7 says 'maybe play bruiser', a mild snark at P1 for picking an assassin-style build; advice-like, low impact.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at the top laner's pick.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

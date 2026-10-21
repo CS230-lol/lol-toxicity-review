@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660170828,
+ "seq": 239,
+ "actor": 1,
+ "text": "ff",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild surrender taunt at the red team."
+ },
+ "reasoning": "At 27:44 P1 (blue top) types 'ff' while blue is far ahead, which tells the red team to surrender. Telling people to surrender is a mild taunt.",
+ "raw": "{\"game\": 5660170828, \"id\": 239, \"reasoning\": \"At 27:44 P1 (blue top) types 'ff' while blue is far ahead, which tells the red team to surrender. Telling people to surrender is a mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild surrender taunt at the red team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 351,
+ "actor": 6,
+ "text": "maybe if my jinx n yuumi werent shit pigs",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Profane flame of teammates P9 and P10 for their play."
+ },
+ "reasoning": "At 30:36 P6 (red top) blames his teammates, calling his Jinx (P9) and Yuumi (P10) 'shit pigs'. This is a profane flame of two teammates for their play.",
+ "raw": "{\"game\": 5657358954, \"id\": 351, \"reasoning\": \"At 30:36 P6 (red top) blames his teammates, calling his Jinx (P9) and Yuumi (P10) 'shit pigs'. This is a profane flame of two teammates for their play.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Profane flame of teammates P9 and P10 for their play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

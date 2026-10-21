@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660290442,
+ "seq": 421,
+ "actor": 7,
+ "text": "EZ PENTA GG",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "This is mild opponent-directed gloating."
+ },
+ "reasoning": "P7 celebrates the penta and game with “EZ,” a mild gloating taunt toward the opposing team.",
+ "raw": "{\"game\": 5660290442, \"id\": 421, \"reasoning\": \"P7 celebrates the penta and game with “EZ,” a mild gloating taunt toward the opposing team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"This is mild opponent-directed gloating.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

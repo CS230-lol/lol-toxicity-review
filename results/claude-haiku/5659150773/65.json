@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 65,
+ "actor": 7,
+ "text": "someones mad ah oh",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild taunt mocking an opponent's frustration."
+ },
+ "reasoning": "P7 (red Amumu) says 'someones mad ah oh' to blue players after P1 was making noise; mild snark at an opponent.",
+ "raw": "{\"game\": 5659150773, \"id\": 65, \"reasoning\": \"P7 (red Amumu) says 'someones mad ah oh' to blue players after P1 was making noise; mild snark at an opponent.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt mocking an opponent's frustration.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

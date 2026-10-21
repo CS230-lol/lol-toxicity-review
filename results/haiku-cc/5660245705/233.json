@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660245705,
+ "seq": 233,
+ "actor": 3,
+ "text": "why r u not respecting lockes dmg",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild taunt at the opposing team."
+ },
+ "reasoning": "P3 says the other side is not respecting Locke's damage, a mocking question with no clearly named target. Since the addressee is unclear, it is judged as a mild jab at the opposing team.",
+ "raw": "{\"game\": 5660245705, \"id\": 233, \"reasoning\": \"P3 says the other side is not respecting Locke's damage, a mocking question with no clearly named target. Since the addressee is unclear, it is judged as a mild jab at the opposing team.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

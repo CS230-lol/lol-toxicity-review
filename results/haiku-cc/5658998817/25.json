@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658998817,
+ "seq": 25,
+ "actor": 8,
+ "text": "too skillful",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "taunt",
+  "conclusion": "Sarcastic mockery of the enemy mid's play."
+ },
+ "reasoning": "At 05:03 P8 (red mid) writes 'too skillful' sarcastically, after the 'lux mid' callout and P3's kill on P8. It mocks P3's play, a mild taunt.",
+ "raw": "{\"game\": 5658998817, \"id\": 25, \"reasoning\": \"At 05:03 P8 (red mid) writes 'too skillful' sarcastically, after the 'lux mid' callout and P3's kill on P8. It mocks P3's play, a mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic mockery of the enemy mid's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

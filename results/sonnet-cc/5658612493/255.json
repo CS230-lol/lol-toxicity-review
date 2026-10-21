@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658612493,
+ "seq": 255,
+ "actor": 6,
+ "text": "I mean she trying to be fair. not her fault she against a really good rumble",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild condescending taunt."
+ },
+ "reasoning": "Enemy P6 backhandedly says P1 isn't at fault because she faces a really good Rumble. It is condescending gloating.",
+ "raw": "{\"game\": 5658612493, \"id\": 255, \"reasoning\": \"Enemy P6 backhandedly says P1 isn't at fault because she faces a really good Rumble. It is condescending gloating.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild condescending taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

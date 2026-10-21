@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660245705,
+ "seq": 342,
+ "actor": 4,
+ "text": "thank u cairt",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "Sarcastic mockery of the enemy bot laner."
+ },
+ "reasoning": "P4 (blue bot) thanks the enemy Caitlyn (P9) right after P3 killed her with P4's assist. The thanks is sarcastic, a mild taunt aimed at P9.",
+ "raw": "{\"game\": 5660245705, \"id\": 342, \"reasoning\": \"P4 (blue bot) thanks the enemy Caitlyn (P9) right after P3 killed her with P4's assist. The thanks is sarcastic, a mild taunt aimed at P9.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic mockery of the enemy bot laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

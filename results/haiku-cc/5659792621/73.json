@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 73,
+ "actor": 1,
+ "text": "hes terrible",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "insult",
+  "conclusion": "Mild insult about an opponent's play."
+ },
+ "reasoning": "P1 says hes terrible about P6 (red top Renekton) after a kill. It is a direct but third-person insult about ability, and P6 accepts it as a bad game, so the lower severity applies.",
+ "raw": "{\"game\": 5659792621, \"id\": 73, \"reasoning\": \"P1 says hes terrible about P6 (red top Renekton) after a kill. It is a direct but third-person insult about ability, and P6 accepts it as a bad game, so the lower severity applies.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"insult\", \"conclusion\": \"Mild insult about an opponent's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

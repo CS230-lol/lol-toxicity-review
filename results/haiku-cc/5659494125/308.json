@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659494125,
+ "seq": 308,
+ "actor": 2,
+ "text": "STUPID TEAM",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Direct insult of his own team."
+ },
+ "reasoning": "P2 calls the team stupid, a direct insult aimed at his blue teammates.",
+ "raw": "{\"game\": 5659494125, \"id\": 308, \"reasoning\": \"P2 calls the team stupid, a direct insult aimed at his blue teammates.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Direct insult of his own team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

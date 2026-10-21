@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660438990,
+ "seq": 134,
+ "actor": 4,
+ "text": "3 crits on 25% is isane",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "This is not directed toxic speech."
+ },
+ "reasoning": "P4 continues complaining about critical-hit odds, without attacking a player.",
+ "raw": "{\"game\": 5660438990, \"id\": 134, \"reasoning\": \"P4 continues complaining about critical-hit odds, without attacking a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"This is not directed toxic speech.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

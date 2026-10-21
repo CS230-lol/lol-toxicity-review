@@ -1,0 +1,291 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5659351623,
+ "lines": 27,
+ "returned": 27,
+ "usage": {
+  "input": 2,
+  "cache_write": 14340,
+  "cache_read": 2691,
+  "output": 5265,
+  "reasoning": 2323
+ },
+ "api_equiv_usd": 0.0055276100000000005,
+ "latency_s": 27.2,
+ "at": "2026-10-21T00:49:32+00:00",
+ "verdicts": [
+  {
+   "game": 5659351623,
+   "id": 303,
+   "reasoning": "P1 (blue top) says 'welp' after losing ground, a resigned self-remark aimed at no one. Not directed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Resigned self-remark with no target; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 304,
+   "reasoning": "P1 types 'uh' with no target or hostile content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Filler word; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 305,
+   "reasoning": "P1 says 'bye' after a loss, a sign of leaving the chat, not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral farewell; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 444,
+   "reasoning": "Red top P6 uses 'cunt' during an ongoing argument with blue top P1 after P1 killed P6 and the lane fight is going badly. The term is a demeaning insult aimed at a person.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct gendered insult at the opposing top laner; moderate toxicity."
+  },
+  {
+   "game": 5659351623,
+   "id": 449,
+   "reasoning": "P1 says 'lol' with no hostile content and no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Context-free 'lol'; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 450,
+   "reasoning": "Red top P6 mocks P1 with sarcastic 'ty for yummy lp' after P1 has been winning fights, a gloating jab at the opponent's gains.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic gloating at the enemy top laner."
+  },
+  {
+   "game": 5659351623,
+   "id": 455,
+   "reasoning": "P1 retorts to P6's jab with 'im not the one giving it to u', a defensive comeback with only mild snark and no real insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Defensive retort at most; not clearly toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 456,
+   "reasoning": "P6 calls P1 a 'massive pussy' after the top lane exchanges, a demeaning gendered insult directed at the opposing top laner.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct demeaning insult at P1 mid-argument."
+  },
+  {
+   "game": 5659351623,
+   "id": 459,
+   "reasoning": "P1 says 'im filled!' to report being filled into a role, which is game coordination.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Role-fill statement; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 462,
+   "reasoning": "P1 says 'i asked for mid' as a statement of role preference and mild frustration about team comp, not a personal attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Role preference statement; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 464,
+   "reasoning": "P6 says 'my bad' as an apology, which is not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Apology; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 465,
+   "reasoning": "P6 repeats the gendered insult 'gigantic pussy' aimed at P1 after the lane fight, continuing the harassment of the same player.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Repeated demeaning insult at P1 in the same argument."
+  },
+  {
+   "game": 5659351623,
+   "id": 466,
+   "reasoning": "P1 says 'lmao' with no target or hostile content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Laughing reaction; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 467,
+   "reasoning": "P1 says 'im an otp' as a self-described one-trick remark, with no one as target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Self-referential; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 470,
+   "reasoning": "P6 tells P1 to 'dodge', effectively telling the opponent to surrender while P6's team is ahead, which is mild passive-aggressive taunting.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild surrender-telling taunt aimed at P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 472,
+   "reasoning": "P1 blames 'our mid' for not trading and says they could not dodge, a mild blame of blue mid P3 for the loss.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of teammate mid, no insult."
+  },
+  {
+   "game": 5659351623,
+   "id": 482,
+   "reasoning": "P6 taunts P1 with 'now you lose bc u didnt dodge', a mild gloating jab about the loss.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt at P1."
+  },
+  {
+   "game": 5659351623,
+   "id": 483,
+   "reasoning": "P1 blames blue mid P3 for the loss and rates them '1/10 mid', berating a teammate's play in a way that is meant to demean.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Flames a teammate for their play with a demeaning rating."
+  },
+  {
+   "game": 5659351623,
+   "id": 494,
+   "reasoning": "P1 jokes at Jayce (P7) with a crude remark 'jayce ur balls are scary' during ongoing trash talk. It is crude but reads as mild banter.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Crude but mild jab at the enemy jungler."
+  },
+  {
+   "game": 5659351623,
+   "id": 547,
+   "reasoning": "Blue jungle P2 asks how they were killed in hourglass, a frustrated question about the game rather than an attack on a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Frustrated question about the game; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 549,
+   "reasoning": "Red utility P10 says 'baron last hit u' to P2 (blue jungle) after P2 died, a mild gloating jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt at P2."
+  },
+  {
+   "game": 5659351623,
+   "id": 587,
+   "reasoning": "Red bottom P9 says 'safe to say geeg' as a light victory remark to the room. It is gloating but not personal.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Light end-game remark; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 602,
+   "reasoning": "P9 types 'ggs' at the end of the game, a neutral closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral gg; not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 606,
+   "reasoning": "P9 blames blue jungle P2 (Nocturne) for the loss, a mild blame aimed at an opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild blame and snark aimed at P2."
+  },
+  {
+   "game": 5659351623,
+   "id": 609,
+   "reasoning": "P9 calls the Nocturne player 'dog shit' after the game, a demeaning insult aimed at P2.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Direct demeaning insult at P2."
+  },
+  {
+   "game": 5659351623,
+   "id": 613,
+   "reasoning": "P6 types 'GGEZ' after winning, a gloating taunt directed at the blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild 'ez' taunt at the blue team."
+  },
+  {
+   "game": 5659351623,
+   "id": 615,
+   "reasoning": "P10 types 'gg' as a neutral closing message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral gg; not toxic."
+  }
+ ]
+}

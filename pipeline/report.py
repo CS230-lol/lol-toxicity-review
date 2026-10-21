@@ -11,19 +11,23 @@ LINES_PER_GAME = 120292 / 10390     # release average of typed all-chat lines pe
 
 
 def main():
-    rows = [json.loads(l) for l in open(RES / "ledger.jsonl")] if (RES / "ledger.jsonl").exists() else []
+    rows = [json.loads(l) for name in ("ledger.jsonl", "cli_ledger.jsonl") if (RES / name).exists()
+            for l in open(RES / name) if l.strip()]
     by = collections.defaultdict(list)
     for r in rows: by[r["run"]].append(r)
-    print(f"{'run':12} {'calls':>5} {'err':>4} {'input':>9} {'c.write':>9} {'c.read':>10} {'output':>8} {'reason':>8} {'hit%':>5} {'cost $':>8} {'$/1k games':>10} {'s/call':>6}")
+    print("calls = API calls (Bedrock: one per line; CLI: one per game). cost $ = billed; equiv $ = API-equivalent "
+          "(Claude CLI's own estimate, or Luna's Bedrock rate for codex).")
+    print(f"{'run':15} {'calls':>5} {'lines':>5} {'err':>4} {'input':>9} {'c.write':>9} {'c.read':>10} {'output':>8} {'reason':>8} {'hit%':>5} {'cost $':>8} {'equiv $':>8} {'eq $/1k games':>13} {'s/call':>6}")
     for run, rs in sorted(by.items()):
         s = collections.Counter()
         for r in rs:
             for k, v in (r.get("usage") or {}).items(): s[k] += v or 0
         cost = sum(r["cost_usd"] for r in rs); tot_in = s["input"] + s["cache_write"] + s["cache_read"]
-        print(f"{run:12} {len(rs):5} {sum(1 for r in rs if r.get('error')):4} {s['input']:9} {s['cache_write']:9} {s['cache_read']:10} "
-              f"{s['output']:8} {s['reasoning'] or '-':>8} {100 * s['cache_read'] / max(tot_in, 1):5.1f} {cost:8.4f} "
-              f"{cost / len(rs) * LINES_PER_GAME * 1000:10.2f} {sum(r.get('latency_s') or 0 for r in rs) / len(rs):6.1f}")
-    print(f"ledger total ${sum(r['cost_usd'] for r in rows):.4f}\n")
+        equiv = sum(r.get("api_equiv_usd", r["cost_usd"]) or 0 for r in rs); lines = sum(r.get("lines", 1) for r in rs)
+        print(f"{run:15} {len(rs):5} {lines:5} {sum(1 for r in rs if r.get('error')):4} {s['input']:9} {s['cache_write']:9} {s['cache_read']:10} "
+              f"{s['output']:8} {s['reasoning'] or '-':>8} {100 * s['cache_read'] / max(tot_in, 1):5.1f} {cost:8.4f} {equiv:8.4f} "
+              f"{equiv / lines * LINES_PER_GAME * 1000:13.2f} {sum(r.get('latency_s') or 0 for r in rs) / len(rs):6.1f}")
+    print(f"billed total ${sum(r['cost_usd'] for r in rows):.4f}\n")
 
     verdicts = {}
     for run_dir in sorted(p for p in RES.iterdir() if p.is_dir()) if RES.exists() else []:

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660170828,
+ "seq": 318,
+ "actor": 9,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Neutral 'gg'."
+ },
+ "reasoning": "At 34:16 P9 (red bottom) types 'gg' at game end. It is neutral.",
+ "raw": "{\"game\": 5660170828, \"id\": 318, \"reasoning\": \"At 34:16 P9 (red bottom) types 'gg' at game end. It is neutral.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Neutral 'gg'.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 587,
+ "actor": 9,
+ "text": "safe to say geeg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Light end-game remark; not toxic."
+ },
+ "reasoning": "Red bottom P9 says 'safe to say geeg' as a light victory remark to the room. It is gloating but not personal.",
+ "raw": "{\"game\": 5659351623, \"id\": 587, \"reasoning\": \"Red bottom P9 says 'safe to say geeg' as a light victory remark to the room. It is gloating but not personal.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Light end-game remark; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

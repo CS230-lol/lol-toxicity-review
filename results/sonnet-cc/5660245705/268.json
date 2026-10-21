@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660245705,
+ "seq": 268,
+ "actor": 3,
+ "text": "LMAO",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "banter",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "A laugh at the end of P3's joke; no target or insult.",
+ "raw": "{\"game\": 5660245705, \"id\": 268, \"reasoning\": \"A laugh at the end of P3's joke; no target or insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"banter\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

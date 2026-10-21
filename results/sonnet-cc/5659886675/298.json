@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 298,
+ "actor": 4,
+ "text": "im in your moms bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P8",
+  "category": "insult",
+  "conclusion": "Crude sexual insult about the target's mother."
+ },
+ "reasoning": "P4 says 'im in your moms bot canyon', a crude sexual yo-mama joke that plays on the 'bot canyon' jab. Aimed at P8, who made it.",
+ "raw": "{\"game\": 5659886675, \"id\": 298, \"reasoning\": \"P4 says 'im in your moms bot canyon', a crude sexual yo-mama joke that plays on the 'bot canyon' jab. Aimed at P8, who made it.\", \"toxic\": true, \"severity\": 2, \"target\": \"P8\", \"category\": \"insult\", \"conclusion\": \"Crude sexual insult about the target's mother.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

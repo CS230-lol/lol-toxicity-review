@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660323725,
+ "seq": 336,
+ "actor": 7,
+ "text": "holy fuck",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Profanity not aimed at anyone."
+ },
+ "reasoning": "P7 types 'holy fuck' with no target. Profanity alone is not toxic.",
+ "raw": "{\"game\": 5660323725, \"id\": 336, \"reasoning\": \"P7 types 'holy fuck' with no target. Profanity alone is not toxic.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Profanity not aimed at anyone.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658850101,
+ "seq": 493,
+ "actor": 2,
+ "text": "hoily",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "An unclear word that is not toxic."
+ },
+ "reasoning": "P2 types 'hoily' after 'ez' with no clear meaning or target, so it is not counted as toxic.",
+ "raw": "{\"game\": 5658850101, \"id\": 493, \"reasoning\": \"P2 types 'hoily' after 'ez' with no clear meaning or target, so it is not counted as toxic.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"An unclear word that is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

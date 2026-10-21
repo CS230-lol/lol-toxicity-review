@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659494125,
+ "seq": 204,
+ "actor": 2,
+ "text": "TEAM TRASH+}}}",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Repeated direct insult toward teammates."
+ },
+ "reasoning": "P2 calls their team trash again, continuing the ongoing abuse of blue teammates.",
+ "raw": "{\"game\": 5659494125, \"id\": 204, \"reasoning\": \"P2 calls their team trash again, continuing the ongoing abuse of blue teammates.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Repeated direct insult toward teammates.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

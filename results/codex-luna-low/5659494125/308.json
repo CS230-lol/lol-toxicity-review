@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659494125,
+ "seq": 308,
+ "actor": 2,
+ "text": "STUPID TEAM",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Direct insult toward teammates."
+ },
+ "reasoning": "P2 calls the team stupid again, continuing repeated direct abuse of blue teammates.",
+ "raw": "{\"game\": 5659494125, \"id\": 308, \"reasoning\": \"P2 calls the team stupid again, continuing repeated direct abuse of blue teammates.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Direct insult toward teammates.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

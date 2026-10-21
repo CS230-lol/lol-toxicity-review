@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660438990,
+ "seq": 25,
+ "actor": 10,
+ "text": "<3",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Playful reply, not toxic."
+ },
+ "reasoning": "P10 answers P6's report call with a heart, a playful non-hostile reply.",
+ "raw": "{\"game\": 5660438990, \"id\": 25, \"reasoning\": \"P10 answers P6's report call with a heart, a playful non-hostile reply.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Playful reply, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 421,
+ "actor": 7,
+ "text": "EZ PENTA GG",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "blue",
+  "category": "banter",
+  "conclusion": "Celebratory banter in a friendly lobby, not toxic."
+ },
+ "reasoning": "P7 says 'EZ PENTA GG' after his pentakill in a lobby that is joking around together; it is celebratory banter that both sides are enjoying.",
+ "raw": "{\"game\": 5660290442, \"id\": 421, \"reasoning\": \"P7 says 'EZ PENTA GG' after his pentakill in a lobby that is joking around together; it is celebratory banter that both sides are enjoying.\", \"toxic\": false, \"severity\": 0, \"target\": \"blue\", \"category\": \"banter\", \"conclusion\": \"Celebratory banter in a friendly lobby, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

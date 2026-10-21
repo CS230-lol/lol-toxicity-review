@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660245705,
+ "seq": 235,
+ "actor": 3,
+ "text": "please",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Ambiguous plea with no clear hostility, not toxic."
+ },
+ "reasoning": "P3 posts a bare 'please' right after the previous line. There is no clear hostility or addressee.",
+ "raw": "{\"game\": 5660245705, \"id\": 235, \"reasoning\": \"P3 posts a bare 'please' right after the previous line. There is no clear hostility or addressee.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Ambiguous plea with no clear hostility, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

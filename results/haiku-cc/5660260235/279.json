@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660260235,
+ "seq": 279,
+ "actor": 1,
+ "text": "blind",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Ambiguous one-word comment with no clear target."
+ },
+ "reasoning": "P1 says 'blind' with no named target; it could be a jab at red top P6 about to die to a turret or a comment on vision. It is context-free, so it gets the lower rating.",
+ "raw": "{\"game\": 5660260235, \"id\": 279, \"reasoning\": \"P1 says 'blind' with no named target; it could be a jab at red top P6 about to die to a turret or a comment on vision. It is context-free, so it gets the lower rating.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Ambiguous one-word comment with no clear target.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

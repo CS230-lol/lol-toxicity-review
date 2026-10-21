@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660359514,
+ "seq": 2,
+ "actor": 8,
+ "text": "patch",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral continuation of the balance joke."
+ },
+ "reasoning": "P8 follows up with 'patch' as part of the same balance joke. No target and no insult.",
+ "raw": "{\"game\": 5660359514, \"id\": 2, \"reasoning\": \"P8 follows up with 'patch' as part of the same balance joke. No target and no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral continuation of the balance joke.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

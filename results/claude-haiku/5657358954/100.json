@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657358954,
+ "seq": 100,
+ "actor": 6,
+ "text": "ur 1/3",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild mocking of P1's deaths."
+ },
+ "reasoning": "P6 mocks P1's KDA 'ur 1/3' right after P1 has died several times. Mocking a stat is snark aimed at P1.",
+ "raw": "{\"game\": 5657358954, \"id\": 100, \"reasoning\": \"P6 mocks P1's KDA 'ur 1/3' right after P1 has died several times. Mocking a stat is snark aimed at P1.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking of P1's deaths.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

@@ -64,21 +64,21 @@ export default function Summary({ games, runs, results, labels, ledger, texts, j
         <h2 className="text-lg font-semibold mb-1">Cost and tokens</h2>
         <table className="text-sm bg-white border rounded">
           <thead className="text-slate-500 text-xs"><tr>
-            {["run", "calls", "errors", "input", "cache write", "cache read", "output", "reasoning", "cache hit", "cost", "$/line", "$/1k games*", "s/call"].map((h) => <th key={h} className="px-2 py-1 text-right first:text-left">{h}</th>)}
+            {["run", "calls", "lines", "errors", "input", "cache write", "cache read", "output", "reasoning", "cache hit", "billed $", "API-equiv $", "equiv $/line", "equiv $/1k games*", "s/call"].map((h) => <th key={h} className="px-2 py-1 text-right first:text-left">{h}</th>)}
           </tr></thead>
           <tbody>
             {Object.entries(ledger).map(([run, t]) => {
               const totalIn = t.input + t.cache_write + t.cache_read;
-              const perLine = t.calls ? t.cost_usd / t.calls : 0;
+              const perLine = t.lines ? t.api_equiv_usd / t.lines : 0;
               return (
                 <tr key={run} className="border-t mono text-right">
                   <td className="px-2 py-1 text-left font-sans font-medium">{run}</td>
-                  <td className="px-2">{t.calls}</td><td className="px-2">{t.errors}</td>
+                  <td className="px-2">{t.calls}</td><td className="px-2">{t.lines}</td><td className="px-2">{t.errors}</td>
                   <td className="px-2">{t.input.toLocaleString()}</td><td className="px-2">{t.cache_write.toLocaleString()}</td>
                   <td className="px-2">{t.cache_read.toLocaleString()}</td><td className="px-2">{t.output.toLocaleString()}</td>
                   <td className="px-2">{t.reasoning ? t.reasoning.toLocaleString() : "–"}</td>
                   <td className="px-2">{pct(totalIn ? t.cache_read / totalIn : null)}</td>
-                  <td className="px-2">${t.cost_usd.toFixed(4)}</td><td className="px-2">${perLine.toFixed(6)}</td>
+                  <td className="px-2">${t.cost_usd.toFixed(4)}</td><td className="px-2">${t.api_equiv_usd.toFixed(4)}</td><td className="px-2">${perLine.toFixed(6)}</td>
                   <td className="px-2">${(perLine * RELEASE_LINES_PER_GAME * 1000).toFixed(2)}</td>
                   <td className="px-2">{t.calls ? (t.latency_s / t.calls).toFixed(1) : "–"}</td>
                 </tr>
@@ -86,7 +86,7 @@ export default function Summary({ games, runs, results, labels, ledger, texts, j
             })}
           </tbody>
         </table>
-        <p className="text-xs text-slate-500 mt-1">* $/line × {RELEASE_LINES_PER_GAME.toFixed(1)} typed lines per game (release average) × 1000. Prefix length also grows with game length and pings, so treat it as a rough projection. Haiku's output includes thinking tokens; it reports no separate reasoning count. Batch runs (-cc subagents, pasted ChatGPT) aren't billed per call and don't appear here.</p>
+        <p className="text-xs text-slate-500 mt-1">* $/line × {RELEASE_LINES_PER_GAME.toFixed(1)} typed lines per game (release average) × 1000. Prefix length also grows with game length and pings, so treat it as a rough projection. Bedrock Haiku's output includes thinking tokens with no separate count; the claude CLI reports thinking tokens. CLI runs (claude -p, codex exec) make one call per game and bill to the subscription (billed $0). API-equiv uses each CLI's reported cost for Claude, and Luna's Bedrock rate for codex. Their input includes each CLI's fixed tool/system overhead (~8–15k tokens per call). Subagent and pasted runs have no usage and don't appear.</p>
       </section>
 
       <section>

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660146997,
+ "seq": 230,
+ "actor": 8,
+ "text": "im yone i should have advantage but shes cooking",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Self-directed frustration, not toxic."
+ },
+ "reasoning": "P8 says 'im yone i should have advantage but shes cooking', self-deprecating complaint about losing to Lux. No insult to anyone.",
+ "raw": "{\"game\": 5660146997, \"id\": 230, \"reasoning\": \"P8 says 'im yone i should have advantage but shes cooking', self-deprecating complaint about losing to Lux. No insult to anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Self-directed frustration, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

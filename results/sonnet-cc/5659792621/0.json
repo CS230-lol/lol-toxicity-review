@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659792621,
+ "seq": 0,
+ "actor": 8,
+ "text": "what rank's ur main jinx",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "banter",
+  "conclusion": "Curious banter, no abuse."
+ },
+ "reasoning": "P8 asks what rank P4's Jinx main is, a curious question in friendly pre-game banter.",
+ "raw": "{\"game\": 5659792621, \"id\": 0, \"reasoning\": \"P8 asks what rank P4's Jinx main is, a curious question in friendly pre-game banter.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"banter\", \"conclusion\": \"Curious banter, no abuse.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

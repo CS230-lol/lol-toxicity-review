@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658612493,
+ "seq": 255,
+ "actor": 6,
+ "text": "I mean she trying to be fair. not her fault she against a really good rumble",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "none",
+  "conclusion": "This is a supportive, non-toxic comment."
+ },
+ "reasoning": "P6 defends Ashe, saying she is trying and facing a strong Rumble; it is not hostile toward her.",
+ "raw": "{\"game\": 5658612493, \"id\": 255, \"reasoning\": \"P6 defends Ashe, saying she is trying and facing a strong Rumble; it is not hostile toward her.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"none\", \"conclusion\": \"This is a supportive, non-toxic comment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660315825,
+ "seq": 380,
+ "actor": 5,
+ "text": "so slowww",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of slow teammates."
+ },
+ "reasoning": "P5 (blue support) says so slowww right after dying, a light jab at slow teammates who did not help. It is mild blame.",
+ "raw": "{\"game\": 5660315825, \"id\": 380, \"reasoning\": \"P5 (blue support) says so slowww right after dying, a light jab at slow teammates who did not help. It is mild blame.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of slow teammates.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

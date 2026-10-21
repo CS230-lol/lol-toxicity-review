@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657392040,
+ "seq": 307,
+ "actor": 5,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Standard gg, not toxic."
+ },
+ "reasoning": "P5 says 'gg' at the end of the game, a standard courtesy.",
+ "raw": "{\"game\": 5657392040, \"id\": 307, \"reasoning\": \"P5 says 'gg' at the end of the game, a standard courtesy.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Standard gg, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

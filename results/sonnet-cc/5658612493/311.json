@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658612493,
+ "seq": 311,
+ "actor": 4,
+ "text": "they need to learn",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P4 says the enemy needs to learn. It is a mildly defiant remark, not a personal attack.",
+ "raw": "{\"game\": 5658612493, \"id\": 311, \"reasoning\": \"P4 says the enemy needs to learn. It is a mildly defiant remark, not a personal attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

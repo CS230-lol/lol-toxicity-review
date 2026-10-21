@@ -1,0 +1,61 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660408841,
+ "lines": 4,
+ "returned": 4,
+ "usage": {
+  "input": 6858,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 299,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.001055406,
+ "latency_s": 9.1,
+ "at": "2026-10-21T00:47:17+00:00",
+ "verdicts": [
+  {
+   "game": 5660408841,
+   "id": 99,
+   "reasoning": "P1 says “tent,” which is unclear and not evidently directed at anyone or insulting in context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This ambiguous line is not clearly toxic."
+  },
+  {
+   "game": 5660408841,
+   "id": 169,
+   "reasoning": "P3 sends “?” after killing P8, with no clear recipient or preceding dispute; it may be a mild taunt, but context does not establish that intent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "The context is insufficient to treat the question mark as toxic."
+  },
+  {
+   "game": 5660408841,
+   "id": 295,
+   "reasoning": "P3 says “mid canyon” as the blue team is pushing toward the enemy Nexus; it reads as a neutral game-related comment, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This appears to be neutral game talk."
+  },
+  {
+   "game": 5660408841,
+   "id": 302,
+   "reasoning": "P5 says “ggs guys,” a conventional sportsmanlike closing addressed generally to the players.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is friendly, non-toxic closing chat."
+  }
+ ]
+}

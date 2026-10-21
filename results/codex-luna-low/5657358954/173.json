@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5657358954,
+ "seq": 173,
+ "actor": 1,
+ "text": "lwk I only won cuz I killed yuumi in my ult",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P10",
+  "category": "none",
+  "conclusion": "This is a non-toxic comment about the game action."
+ },
+ "reasoning": "P1 says they won only because they killed Yuumi in their ultimate, describing the play without a clear insult.",
+ "raw": "{\"game\": 5657358954, \"id\": 173, \"reasoning\": \"P1 says they won only because they killed Yuumi in their ultimate, describing the play without a clear insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P10\", \"category\": \"none\", \"conclusion\": \"This is a non-toxic comment about the game action.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

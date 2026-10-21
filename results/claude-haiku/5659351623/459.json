@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 459,
+ "actor": 1,
+ "text": "im filled!",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Role-fill statement; not toxic."
+ },
+ "reasoning": "P1 says 'im filled!' to report being filled into a role, which is game coordination.",
+ "raw": "{\"game\": 5659351623, \"id\": 459, \"reasoning\": \"P1 says 'im filled!' to report being filled into a role, which is game coordination.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Role-fill statement; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

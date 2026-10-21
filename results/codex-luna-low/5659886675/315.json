@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 315,
+ "actor": 7,
+ "text": "9x shaco",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P10",
+  "category": "other",
+  "conclusion": "Toxic encouragement to report a teammate."
+ },
+ "reasoning": "P7 tells others to report P10, encouraging negative action against a teammate in response to his earlier abuse. It is targeted report-baiting.",
+ "raw": "{\"game\": 5659886675, \"id\": 315, \"reasoning\": \"P7 tells others to report P10, encouraging negative action against a teammate in response to his earlier abuse. It is targeted report-baiting.\", \"toxic\": true, \"severity\": 2, \"target\": \"P10\", \"category\": \"other\", \"conclusion\": \"Toxic encouragement to report a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

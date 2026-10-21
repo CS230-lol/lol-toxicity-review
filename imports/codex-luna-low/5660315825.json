@@ -1,0 +1,151 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5660315825,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 23607,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 915,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0031000199999999998,
+ "latency_s": 26.9,
+ "at": "2026-10-21T00:48:24+00:00",
+ "verdicts": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "P1 greets everyone with a friendly “howdy,” without targeting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a friendly greeting, not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "After P1 has been repeatedly killed by Anivia, “gank the tank” is a light, self-directed comment about being targeted.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This reads as self-referential humor rather than an attack."
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "P1 complains to the opposing team about repeatedly ganking them, but does not insult anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "This is a gameplay complaint, not toxic speech."
+  },
+  {
+   "game": 5660315825,
+   "id": 90,
+   "reasoning": "P1 continues complaining about the opponents using resources to kill them; the phrasing is sarcastic but not personally demeaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "This is a complaint about gameplay rather than an attack on a person."
+  },
+  {
+   "game": 5660315825,
+   "id": 91,
+   "reasoning": "P1 calls the opposing team “loser” amid the ongoing exchange about repeated ganks.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is a mild, directed taunt at the opposing team."
+  },
+  {
+   "game": 5660315825,
+   "id": 105,
+   "reasoning": "After P5 kills P6, P1 laughs in all-chat; it can be read as gloating at the opponent who just died.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "The laughter mocks an opponent immediately after their death."
+  },
+  {
+   "game": 5660315825,
+   "id": 110,
+   "reasoning": "P1 sends an unintelligible string with no clear target or meaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "There is no discernible toxic content."
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "After blue secures a Baron, P1 celebrates with “HYYYYUGE,” without directing it at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is celebratory, non-targeted speech."
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "P5 says “so slowww” after blue’s recent team fight; there is no clear personal target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is ambiguous commentary, not clearly directed toxic speech."
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "P1 says “good.” after blue kills P6, but the brief remark is not clearly mocking or aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is too ambiguous to classify as a taunt."
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "P6 echoes P1’s earlier “gank the tank” after red has killed P1 repeatedly; it is a light, reciprocal gameplay taunt, not a personal insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "This reads as mild banter about the repeated ganks."
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "P6 says “gg” near the end of the game, a conventional sportsmanlike message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is standard, non-toxic game chat."
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "P3 says “gg” at the end of the game, with no hostile or demeaning content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is standard, non-toxic game chat."
+  }
+ ]
+}

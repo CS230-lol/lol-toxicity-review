@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660323725,
+ "seq": 334,
+ "actor": 7,
+ "text": "am i walking on wards everywhere I go?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "blue",
+  "category": "none",
+  "conclusion": "Complaint about enemy wards, not toxic."
+ },
+ "reasoning": "P7 complains 'am i walking on wards everywhere I go?' about enemy vision. This is a complaint about the game, not an attack on a person.",
+ "raw": "{\"game\": 5660323725, \"id\": 334, \"reasoning\": \"P7 complains 'am i walking on wards everywhere I go?' about enemy vision. This is a complaint about the game, not an attack on a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"blue\", \"category\": \"none\", \"conclusion\": \"Complaint about enemy wards, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

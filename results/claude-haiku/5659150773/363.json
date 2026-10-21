@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 363,
+ "actor": 3,
+ "text": "dog",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "insult",
+  "conclusion": "Mild insult aimed at P9 completing the taunt."
+ },
+ "reasoning": "P3 ends the taunt with 'dog' aimed at P9; mild insult completing the 'sit down dog' sequence.",
+ "raw": "{\"game\": 5659150773, \"id\": 363, \"reasoning\": \"P3 ends the taunt with 'dog' aimed at P9; mild insult completing the 'sit down dog' sequence.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"insult\", \"conclusion\": \"Mild insult aimed at P9 completing the taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

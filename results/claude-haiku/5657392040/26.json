@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657392040,
+ "seq": 26,
+ "actor": 6,
+ "text": "keys pussys",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "insult",
+  "conclusion": "Crude, demeaning insult aimed at the blue team after P6 died, which is moderate toxicity."
+ },
+ "reasoning": "P6 (red top Tryndamere) says 'keys pussys' at 05:23, right after dying to P1 (blue top Jax). It is a sexual/demeaning slur-like insult aimed at the opposing team, which is crude and meant to demean; the 'pussys' term used as an insult toward the enemy players is crude sexual language directed at others.",
+ "raw": "{\"game\": 5657392040, \"id\": 26, \"reasoning\": \"P6 (red top Tryndamere) says 'keys pussys' at 05:23, right after dying to P1 (blue top Jax). It is a sexual/demeaning slur-like insult aimed at the opposing team, which is crude and meant to demean; the 'pussys' term used as an insult toward the enemy players is crude sexual language directed at others.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"insult\", \"conclusion\": \"Crude, demeaning insult aimed at the blue team after P6 died, which is moderate toxicity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

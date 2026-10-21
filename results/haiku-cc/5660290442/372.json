@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 372,
+ "actor": 7,
+ "text": "makes walter jr look normal",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Demeaning comparison that insults teammate P9."
+ },
+ "reasoning": "P7 says P9 'makes walter jr look normal', a demeaning comparison that continues the attack on their own bot right after the report exchange. It reads as a direct insult to a teammate.",
+ "raw": "{\"game\": 5660290442, \"id\": 372, \"reasoning\": \"P7 says P9 'makes walter jr look normal', a demeaning comparison that continues the attack on their own bot right after the report exchange. It reads as a direct insult to a teammate.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Demeaning comparison that insults teammate P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

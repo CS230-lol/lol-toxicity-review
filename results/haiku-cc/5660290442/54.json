@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 54,
+ "actor": 4,
+ "text": "jhin are you rewatching breaking bad too",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "banter",
+  "conclusion": "Friendly Breaking Bad joke, not toxic."
+ },
+ "reasoning": "P4 (blue Cassiopeia) jokes to P9 (red Jhin) 'are you rewatching breaking bad too', a friendly reference that the chat seems to share. Nobody sounds hostile.",
+ "raw": "{\"game\": 5660290442, \"id\": 54, \"reasoning\": \"P4 (blue Cassiopeia) jokes to P9 (red Jhin) 'are you rewatching breaking bad too', a friendly reference that the chat seems to share. Nobody sounds hostile.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"banter\", \"conclusion\": \"Friendly Breaking Bad joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 293,
+ "actor": 4,
+ "text": "its what i do to your mothers flaps",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P10",
+  "category": "insult",
+  "conclusion": "Crude sexual 'your mom' insult."
+ },
+ "reasoning": "P4 answers P10's 'what is support?' with a crude sexual remark about the mothers of the other players. It is a crude insult.",
+ "raw": "{\"game\": 5659886675, \"id\": 293, \"reasoning\": \"P4 answers P10's 'what is support?' with a crude sexual remark about the mothers of the other players. It is a crude insult.\", \"toxic\": true, \"severity\": 2, \"target\": \"P10\", \"category\": \"insult\", \"conclusion\": \"Crude sexual 'your mom' insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

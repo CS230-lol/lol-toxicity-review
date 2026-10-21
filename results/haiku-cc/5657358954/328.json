@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 328,
+ "actor": 6,
+ "text": "got me",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Self-referential admission, not toxic."
+ },
+ "reasoning": "At 29:58 P6 (red top) says 'got me' after being killed by P2. It is a self-referential admission.",
+ "raw": "{\"game\": 5657358954, \"id\": 328, \"reasoning\": \"At 29:58 P6 (red top) says 'got me' after being killed by P2. It is a self-referential admission.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Self-referential admission, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

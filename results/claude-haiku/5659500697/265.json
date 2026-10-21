@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659500697,
+ "seq": 265,
+ "actor": 7,
+ "text": "he deserve sloss",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame wishing a loss on a teammate; the target is ambiguous, so kept at low severity."
+ },
+ "reasoning": "P7 (red jungle) says \"he deserve sloss\" at 26:49, wishing a loss on an unnamed player, most likely a red teammate who was dying, so it reads as a flame.",
+ "raw": "{\"game\": 5659500697, \"id\": 265, \"reasoning\": \"P7 (red jungle) says \\\"he deserve sloss\\\" at 26:49, wishing a loss on an unnamed player, most likely a red teammate who was dying, so it reads as a flame.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame wishing a loss on a teammate; the target is ambiguous, so kept at low severity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

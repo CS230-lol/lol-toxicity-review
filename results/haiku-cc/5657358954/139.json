@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 139,
+ "actor": 10,
+ "text": "LMAO OK BET",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild derisive reply to P1."
+ },
+ "reasoning": "At 16:32 P10 (red utility) answers P1 with 'LMAO OK BET', a derisive dismissal aimed at P1.",
+ "raw": "{\"game\": 5657358954, \"id\": 139, \"reasoning\": \"At 16:32 P10 (red utility) answers P1 with 'LMAO OK BET', a derisive dismissal aimed at P1.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild derisive reply to P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

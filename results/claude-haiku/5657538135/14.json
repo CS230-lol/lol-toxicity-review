@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657538135,
+ "seq": 14,
+ "actor": 5,
+ "text": "noct",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "harassment",
+  "conclusion": "Repeated targeting of P7 as part of harassment."
+ },
+ "reasoning": "Repeated 'noct' from P5 continues the targeted run at P7 that is building into an insult.",
+ "raw": "{\"game\": 5657538135, \"id\": 14, \"reasoning\": \"Repeated 'noct' from P5 continues the targeted run at P7 that is building into an insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"harassment\", \"conclusion\": \"Repeated targeting of P7 as part of harassment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

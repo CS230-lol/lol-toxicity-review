@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660065789,
+ "seq": 377,
+ "actor": 8,
+ "text": "ur so  bunz ahha",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "insult",
+  "conclusion": "Direct insult in sustained harassment."
+ },
+ "reasoning": "P8 tells someone, most likely P2, 'ur so bunz', a direct insult of skill. It continues his harassment of P2.",
+ "raw": "{\"game\": 5660065789, \"id\": 377, \"reasoning\": \"P8 tells someone, most likely P2, 'ur so bunz', a direct insult of skill. It continues his harassment of P2.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"insult\", \"conclusion\": \"Direct insult in sustained harassment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

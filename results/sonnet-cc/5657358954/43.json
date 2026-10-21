@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 43,
+ "actor": 10,
+ "text": "WE WON EZ",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild gloating 'ez' at the enemy team."
+ },
+ "reasoning": "P10 (red support) shouts 'WE WON EZ' at 7 minutes with nothing decided, gloating at the blue team in a joking persona. 'ez' is a mild taunt.",
+ "raw": "{\"game\": 5657358954, \"id\": 43, \"reasoning\": \"P10 (red support) shouts 'WE WON EZ' at 7 minutes with nothing decided, gloating at the blue team in a joking persona. 'ez' is a mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating 'ez' at the enemy team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

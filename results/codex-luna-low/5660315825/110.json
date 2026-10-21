@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660315825,
+ "seq": 110,
+ "actor": 1,
+ "text": "getfkdfgyt",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "There is no discernible toxic content."
+ },
+ "reasoning": "P1 sends an unintelligible string with no clear target or meaning.",
+ "raw": "{\"game\": 5660315825, \"id\": 110, \"reasoning\": \"P1 sends an unintelligible string with no clear target or meaning.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"There is no discernible toxic content.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

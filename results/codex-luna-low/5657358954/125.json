@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5657358954,
+ "seq": 125,
+ "actor": 1,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt aimed at P10."
+ },
+ "reasoning": "P1 posts a question mark after P10 died, apparently mocking P10's death.",
+ "raw": "{\"game\": 5657358954, \"id\": 125, \"reasoning\": \"P1 posts a question mark after P10 died, apparently mocking P10's death.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt aimed at P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

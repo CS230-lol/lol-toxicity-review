@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 274,
+ "actor": 8,
+ "text": "this is why you got solo'd by riven 5x as her hardest counter",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Flames a red teammate for losing lane."
+ },
+ "reasoning": "P8 (red mid) tells P6 (red top) that this is why he got solo'd by Riven five times, berating his own teammate for his lane play. This is flaming a teammate.",
+ "raw": "{\"game\": 5659792621, \"id\": 274, \"reasoning\": \"P8 (red mid) tells P6 (red top) that this is why he got solo'd by Riven five times, berating his own teammate for his lane play. This is flaming a teammate.\", \"toxic\": true, \"severity\": 2, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Flames a red teammate for losing lane.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

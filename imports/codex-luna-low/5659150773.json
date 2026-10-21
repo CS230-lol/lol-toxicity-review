@@ -1,0 +1,261 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5659150773,
+ "lines": 24,
+ "returned": 24,
+ "usage": {
+  "input": 8255,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 1683,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.001970276,
+ "latency_s": 39.7,
+ "at": "2026-10-21T00:49:52+00:00",
+ "verdicts": [
+  {
+   "game": 5659150773,
+   "id": 43,
+   "reasoning": "P9 directs a demeaning command at an opponent after P3 killed P10. It is a brief but pointed taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mild taunting directed at P3."
+  },
+  {
+   "game": 5659150773,
+   "id": 47,
+   "reasoning": "P3 says “lol” without a clear target or harmful meaning; it follows P9's taunt but does not itself insult anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 57,
+   "reasoning": "P1 insults P7 with “you suck” after the exchange of kills involving them. This is direct, low-level name-calling.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Mild insult aimed at P7."
+  },
+  {
+   "game": 5659150773,
+   "id": 62,
+   "reasoning": "P1 blames P7 for staying top and mocks their ability to climb. The pointed personal criticism is more than ordinary game commentary.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Moderate personal insult directed at P7."
+  },
+  {
+   "game": 5659150773,
+   "id": 65,
+   "reasoning": "P7 mocks P1's anger in response to P1's earlier insults. This is a mild retaliatory taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt aimed at P1."
+  },
+  {
+   "game": 5659150773,
+   "id": 67,
+   "reasoning": "P1 says “keep coming top” in the context of taunting P7 about top lane; it is gloating, but not a personal insult by itself.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild taunting directed at P7."
+  },
+  {
+   "game": 5659150773,
+   "id": 74,
+   "reasoning": "P7 calls P1 a “nub” and says top is over, mocking P1's play after their earlier exchange. This is a mild direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Mild insult aimed at P1."
+  },
+  {
+   "game": 5659150773,
+   "id": 88,
+   "reasoning": "P9 says they are feeding their Ahri, a self-deprecating or joking comment rather than an attack on another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 89,
+   "reasoning": "P9 follows with “lmao,” with no clear target or abusive content.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 95,
+   "reasoning": "P6's “?” is an ambiguous reaction after P3 used an ultimate; there is no clear evidence it is directed as blame or mockery.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 112,
+   "reasoning": "P7 calls P1 a “nub” after P7 killed them. This is a mild mocking insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Mild insult aimed at P1."
+  },
+  {
+   "game": 5659150773,
+   "id": 118,
+   "reasoning": "“ur doom dar” appears to be taunting P1 (Darius) after P7 killed them, but the phrase is unclear and not an explicit insult. Given the apparent boastful taunt, this is mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt aimed at P1."
+  },
+  {
+   "game": 5659150773,
+   "id": 303,
+   "reasoning": "P1 boasts that the game is easy, gloating generally at the opposing team without singling out a player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild team-directed taunting."
+  },
+  {
+   "game": 5659150773,
+   "id": 352,
+   "reasoning": "P2 mocks the opposing team for being in gold despite their team composition. This is a broad, low-impact taunt about rank.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunting directed at the red team."
+  },
+  {
+   "game": 5659150773,
+   "id": 356,
+   "reasoning": "P8 comments that the unexpected Karma ADC surprised their team; this is a neutral observation about the composition, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 358,
+   "reasoning": "P3 begins a fragmented insult aimed at the opposing Karma, following the taunt about the unusual Karma ADC.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Moderate insult directed at P9."
+  },
+  {
+   "game": 5659150773,
+   "id": 359,
+   "reasoning": "This is a continuation of P3's fragmented message to P9; read with the adjacent fragments, the words form “karma st[...].”",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Part of a moderate insult directed at P9."
+  },
+  {
+   "game": 5659150773,
+   "id": 360,
+   "reasoning": "This continues the insult begun in the adjacent chat fragments, apparently forming “karma [..] down dog.” It is demeaning language aimed at P9.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Part of a moderate insult directed at P9."
+  },
+  {
+   "game": 5659150773,
+   "id": 363,
+   "reasoning": "P3 completes the fragmented phrase with “dog,” a demeaning insult aimed at P9 (Karma).",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Moderate insult directed at P9."
+  },
+  {
+   "game": 5659150773,
+   "id": 366,
+   "reasoning": "P8's “lol right” is a dismissive response to P2's earlier boast about rank and armor, but it contains no clear direct insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 367,
+   "reasoning": "P2 begins a fragmented comparison about the other team having a Leona with armor. It is game-related commentary, not an attack on a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 370,
+   "reasoning": "P2 continues the fragmented comment about Leona's armor; it remains a neutral observation about the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 372,
+   "reasoning": "P2 continues the armor comparison, referring to Fizz's build. There is no personal attack or clear hostile intent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 384,
+   "reasoning": "P5 says “gg” near the end of the game, a conventional neutral or sportsmanlike message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

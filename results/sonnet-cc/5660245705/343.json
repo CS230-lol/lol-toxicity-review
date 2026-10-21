@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660245705,
+ "seq": 343,
+ "actor": 4,
+ "text": "cait***",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "Typo correction, not toxic."
+ },
+ "reasoning": "P4 just corrects the typo in the previous line ('cait***'), which adds no new content.",
+ "raw": "{\"game\": 5660245705, \"id\": 343, \"reasoning\": \"P4 just corrects the typo in the previous line ('cait***'), which adds no new content.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"Typo correction, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

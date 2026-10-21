@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659886675,
+ "seq": 278,
+ "actor": 2,
+ "text": "he got shaco",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "taunt",
+  "conclusion": "A mild mocking jab at P10's pick."
+ },
+ "reasoning": "P2 (blue Nocturne) mocks red support P10 for picking Shaco, a mild jab at the pick.",
+ "raw": "{\"game\": 5659886675, \"id\": 278, \"reasoning\": \"P2 (blue Nocturne) mocks red support P10 for picking Shaco, a mild jab at the pick.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"taunt\", \"conclusion\": \"A mild mocking jab at P10's pick.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

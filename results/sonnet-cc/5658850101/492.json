@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658850101,
+ "seq": 492,
+ "actor": 2,
+ "text": "ez",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild 'ez' taunt after the game."
+ },
+ "reasoning": "P2 (blue) types 'ez' right after the win. It is a mild gloat at the losing red team.",
+ "raw": "{\"game\": 5658850101, \"id\": 492, \"reasoning\": \"P2 (blue) types 'ez' right after the win. It is a mild gloat at the losing red team.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild 'ez' taunt after the game.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5661563343,
+ "seq": 359,
+ "actor": 1,
+ "text": "gg top gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "A mild gloating taunt at P6."
+ },
+ "reasoning": "P1 (blue Sion) says 'gg top gap' after the game, a mild gloating taunt about beating red top P6.",
+ "raw": "{\"game\": 5661563343, \"id\": 359, \"reasoning\": \"P1 (blue Sion) says 'gg top gap' after the game, a mild gloating taunt about beating red top P6.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"A mild gloating taunt at P6.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

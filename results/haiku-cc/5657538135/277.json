@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657538135,
+ "seq": 277,
+ "actor": 1,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A bare question mark that is not toxic."
+ },
+ "reasoning": "P1 (blue Kled) types a bare question mark after killing P6, with no clear target, so it is not counted as a flame.",
+ "raw": "{\"game\": 5657538135, \"id\": 277, \"reasoning\": \"P1 (blue Kled) types a bare question mark after killing P6, with no clear target, so it is not counted as a flame.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A bare question mark that is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

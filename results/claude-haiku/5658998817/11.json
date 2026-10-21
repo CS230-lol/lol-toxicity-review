@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658998817,
+ "seq": 11,
+ "actor": 6,
+ "text": "Nice try",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic taunt at a blue player after a kill."
+ },
+ "reasoning": "P6 (red Teemo) says 'Nice try' right after killing P1's teammate P2 at 03:18 area; sarcastic mockery of a failed play aimed at the blue side, mild snark.",
+ "raw": "{\"game\": 5658998817, \"id\": 11, \"reasoning\": \"P6 (red Teemo) says 'Nice try' right after killing P1's teammate P2 at 03:18 area; sarcastic mockery of a failed play aimed at the blue side, mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic taunt at a blue player after a kill.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

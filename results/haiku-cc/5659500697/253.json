@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659500697,
+ "seq": 253,
+ "actor": 5,
+ "text": "wp",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "none",
+  "conclusion": "Compliment to a teammate."
+ },
+ "reasoning": "P5 (blue utility) says 'wp' after P4's double kill. It is a compliment to a teammate.",
+ "raw": "{\"game\": 5659500697, \"id\": 253, \"reasoning\": \"P5 (blue utility) says 'wp' after P4's double kill. It is a compliment to a teammate.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"none\", \"conclusion\": \"Compliment to a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

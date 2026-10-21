@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 370,
+ "actor": 7,
+ "text": "report the jhin please",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Calls for reporting a teammate in all-chat, a direct flame at P9."
+ },
+ "reasoning": "P7 (red jungler) asks the enemies to 'report the jhin please' in all-chat, calling for a report on their own bot P9 after P9 keeps dying. This berates a teammate and encourages others to report him.",
+ "raw": "{\"game\": 5660290442, \"id\": 370, \"reasoning\": \"P7 (red jungler) asks the enemies to 'report the jhin please' in all-chat, calling for a report on their own bot P9 after P9 keeps dying. This berates a teammate and encourages others to report him.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Calls for reporting a teammate in all-chat, a direct flame at P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

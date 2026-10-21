@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 9,
+ "actor": 8,
+ "text": "only 4 games total",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "none",
+  "conclusion": "This is not toxic."
+ },
+ "reasoning": "P8 clarifies that P4 has played only four games; it is factual context, not an insult.",
+ "raw": "{\"game\": 5659792621, \"id\": 9, \"reasoning\": \"P8 clarifies that P4 has played only four games; it is factual context, not an insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"none\", \"conclusion\": \"This is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660438990,
+ "seq": 157,
+ "actor": 6,
+ "text": "LOL",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "In context, the laughter is part of a mild taunt at P1."
+ },
+ "reasoning": "P6's laughter follows their taunt at P1 and reinforces the mockery.",
+ "raw": "{\"game\": 5660438990, \"id\": 157, \"reasoning\": \"P6's laughter follows their taunt at P1 and reinforces the mockery.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"In context, the laughter is part of a mild taunt at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

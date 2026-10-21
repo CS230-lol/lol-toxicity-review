@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 120,
+ "actor": 6,
+ "text": "nice int",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "none",
+  "category": "flame_teammate",
+  "conclusion": "Sarcastic 'nice int' blames a teammate for throwing, a moderate flame."
+ },
+ "reasoning": "P6 (Draven) says 'nice int' at 10:07 to a teammate who just died or made a bad play (P4 killed P6 earlier, P6 died to P4 at 10:59 but 10:07 context implies a teammate throw). Sarcastic blame aimed at a player's play, a moderate flame.",
+ "raw": "{\"game\": 5660438990, \"id\": 120, \"reasoning\": \"P6 (Draven) says 'nice int' at 10:07 to a teammate who just died or made a bad play (P4 killed P6 earlier, P6 died to P4 at 10:59 but 10:07 context implies a teammate throw). Sarcastic blame aimed at a player's play, a moderate flame.\", \"toxic\": true, \"severity\": 2, \"target\": \"none\", \"category\": \"flame_teammate\", \"conclusion\": \"Sarcastic 'nice int' blames a teammate for throwing, a moderate flame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

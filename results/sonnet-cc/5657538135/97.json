@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657538135,
+ "seq": 97,
+ "actor": 4,
+ "text": "why gank a losing lane",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild snark at the enemy jungler."
+ },
+ "reasoning": "P4 (blue ADC) asks 'why gank a losing lane' right after P7 killed him. It is mild snark at the enemy jungler.",
+ "raw": "{\"game\": 5657538135, \"id\": 97, \"reasoning\": \"P4 (blue ADC) asks 'why gank a losing lane' right after P7 killed him. It is mild snark at the enemy jungler.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at the enemy jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

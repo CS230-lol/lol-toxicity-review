@@ -1,0 +1,411 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5657358954,
+ "lines": 39,
+ "returned": 39,
+ "usage": {
+  "input": 20432,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 2517,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0036318699999999997,
+ "latency_s": 55.4,
+ "at": "2026-10-21T00:47:57+00:00",
+ "verdicts": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "P1 offers a standard friendly greeting to both teams.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5657358954,
+   "id": 43,
+   "reasoning": "P10 gloats that the red team won easily after killing P2, though the game is still underway.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt toward the opposing team."
+  },
+  {
+   "game": 5657358954,
+   "id": 72,
+   "reasoning": "P10 appears to start a boast or complaint, but the incomplete phrase has no clear target or toxic meaning.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This fragment is not clearly toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 74,
+   "reasoning": "P10 completes the earlier fragment as “IT,” without forming a clear insulting or hostile statement.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This fragment is not clearly toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 97,
+   "reasoning": "P1 tells P6 to retreat after their lane interaction; this is a terse, mildly dismissive taunt rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P6."
+  },
+  {
+   "game": 5657358954,
+   "id": 99,
+   "reasoning": "P6 sends a question mark after P1 killed them, using it to mock P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is a mild mocking taunt at P1."
+  },
+  {
+   "game": 5657358954,
+   "id": 100,
+   "reasoning": "P6 mocks P1's 1/3 score after P1's recent kill, making a pointed dig at their performance.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P1."
+  },
+  {
+   "game": 5657358954,
+   "id": 124,
+   "reasoning": "P10 celebrates having killed P1, continuing the competitive exchange without a clear personal insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is ordinary celebratory banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 125,
+   "reasoning": "P1 posts a question mark after P10 died, apparently mocking P10's death.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P10."
+  },
+  {
+   "game": 5657358954,
+   "id": 126,
+   "reasoning": "P1 points out that P10 still died after boasting, which is a pointed but relatively light taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P10."
+  },
+  {
+   "game": 5657358954,
+   "id": 128,
+   "reasoning": "P6 says P10 is Yuumi, dismissing P10's death because Yuumi is a support champion; it is a mild put-down.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "This is a mild dismissive taunt at P10."
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "P6 dismissively says nobody cares in response to P10, but there is no explicit personal attack beyond the snub.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "This is a mild dismissive taunt at P10."
+  },
+  {
+   "game": 5657358954,
+   "id": 130,
+   "reasoning": "P10 boasts that their team took the lead; it is competitive gloating rather than a personal attack.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt toward the opposing team."
+  },
+  {
+   "game": 5657358954,
+   "id": 131,
+   "reasoning": "P10 explains that supports die, apparently defending their own death without attacking another player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is a self-directed explanation, not toxic speech."
+  },
+  {
+   "game": 5657358954,
+   "id": 137,
+   "reasoning": "P1 tells P6 they cannot talk because they have been hiding since P1 was bronze, mocking P6's play and status.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "This is a direct, moderate put-down aimed at P6."
+  },
+  {
+   "game": 5657358954,
+   "id": 139,
+   "reasoning": "P10 reacts with laughter and accepts P1's challenge without adding an insult or threat.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a non-toxic reaction."
+  },
+  {
+   "game": 5657358954,
+   "id": 140,
+   "reasoning": "P6 tells P1 to keep crying, a dismissive personal taunt during their argument.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P1."
+  },
+  {
+   "game": 5657358954,
+   "id": 165,
+   "reasoning": "P10 says the play went badly after being killed; it is a reaction to their own misfortune, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is a non-toxic self-directed reaction."
+  },
+  {
+   "game": 5657358954,
+   "id": 166,
+   "reasoning": "P6 admits P1 got them, with no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is a neutral acknowledgment."
+  },
+  {
+   "game": 5657358954,
+   "id": 173,
+   "reasoning": "P1 says they won only because they killed Yuumi in their ultimate, describing the play without a clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "none",
+   "conclusion": "This is a non-toxic comment about the game action."
+  },
+  {
+   "game": 5657358954,
+   "id": 235,
+   "reasoning": "P1 says the tables have turned and calls P6 a friend, a playful reversal in their earlier exchange.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "This is non-toxic playful banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 236,
+   "reasoning": "P6 replies “kk,” a neutral acknowledgment.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is non-toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "P10 says “GG BOT DIF,” blaming or mocking the opposing bot lane after their losses.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild team-directed taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 253,
+   "reasoning": "P6 echoes P10's bot-difference taunt with a caret, reinforcing the dig at the blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "This is a mild team-directed taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 263,
+   "reasoning": "P5 says “lmao” after a large burst of abilities and kills, with no clear target or hostile context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not clearly toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 265,
+   "reasoning": "P5 remarks that the preceding fight involved a lot, without directing blame at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral comment."
+  },
+  {
+   "game": 5657358954,
+   "id": 269,
+   "reasoning": "P10 says there is still hope, a neutral comment about their team's game prospects.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is non-toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 272,
+   "reasoning": "P1 asks “really?” after the red team takes a tower; it is an ambiguous reaction without a clear target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is not clearly toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "P1 jokes that P10's “there is hope” line is familiar, a light callback rather than a hurtful attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "banter",
+   "conclusion": "This is non-toxic banter."
+  },
+  {
+   "game": 5657358954,
+   "id": 282,
+   "reasoning": "P10 says “same,” apparently agreeing with P1's preceding joke, with no insult or hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is non-toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 285,
+   "reasoning": "P1 says “gg,” a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5657358954,
+   "id": 288,
+   "reasoning": "P10 also says “gg,” a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5657358954,
+   "id": 323,
+   "reasoning": "P6 sends a question mark after P1 killed them, using it to express frustration or mock P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt aimed at P1."
+  },
+  {
+   "game": 5657358954,
+   "id": 328,
+   "reasoning": "P6 acknowledges that P2 killed them without insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "This is a neutral acknowledgment."
+  },
+  {
+   "game": 5657358954,
+   "id": 341,
+   "reasoning": "P5 says “gg,” a conventional good-game message as the match nears its end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5657358954,
+   "id": 344,
+   "reasoning": "P10 says “gg,” a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5657358954,
+   "id": 351,
+   "reasoning": "P6 calls their Jinx and Yuumi “shit pigs,” directly insulting two teammates after losing the game.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "flame_teammate",
+   "conclusion": "This is moderate teammate-directed flaming toward P9 and P10."
+  },
+  {
+   "game": 5657358954,
+   "id": 355,
+   "reasoning": "P5 says “gg,” a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  },
+  {
+   "game": 5657358954,
+   "id": 357,
+   "reasoning": "P1 says “gg,” a conventional good-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is non-toxic sportsmanship."
+  }
+ ]
+}

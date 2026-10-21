@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658998817,
+ "seq": 355,
+ "actor": 4,
+ "text": "TEEMO U LITTLE **********",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P6",
+  "category": "insult",
+  "conclusion": "Direct profane insult at the enemy top laner."
+ },
+ "reasoning": "At 34:37 P4 (blue bottom) types a profane insult at P6 (Teemo, red top), who had assisted on P4's death. Judged by intent, the censored wording is a direct demeaning insult.",
+ "raw": "{\"game\": 5658998817, \"id\": 355, \"reasoning\": \"At 34:37 P4 (blue bottom) types a profane insult at P6 (Teemo, red top), who had assisted on P4's death. Judged by intent, the censored wording is a direct demeaning insult.\", \"toxic\": true, \"severity\": 2, \"target\": \"P6\", \"category\": \"insult\", \"conclusion\": \"Direct profane insult at the enemy top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

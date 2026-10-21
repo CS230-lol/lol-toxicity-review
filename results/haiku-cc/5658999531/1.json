@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658999531,
+ "seq": 1,
+ "actor": 4,
+ "text": "glhf",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Friendly greeting."
+ },
+ "reasoning": "P4 (blue bottom) says glhf, a friendly greeting to everyone.",
+ "raw": "{\"game\": 5658999531, \"id\": 1, \"reasoning\": \"P4 (blue bottom) says glhf, a friendly greeting to everyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Friendly greeting.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

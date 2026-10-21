@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660065789,
+ "seq": 288,
+ "actor": 2,
+ "text": "what now?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P8",
+  "category": "none",
+  "conclusion": "Challenge without an insult, not toxic."
+ },
+ "reasoning": "P2 asks what now? in response to P8's jab. It is a challenge without a direct insult.",
+ "raw": "{\"game\": 5660065789, \"id\": 288, \"reasoning\": \"P2 asks what now? in response to P8's jab. It is a challenge without a direct insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P8\", \"category\": \"none\", \"conclusion\": \"Challenge without an insult, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

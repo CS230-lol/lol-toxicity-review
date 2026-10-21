@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660245705,
+ "seq": 266,
+ "actor": 3,
+ "text": "ur following me around like a roach",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Mild jokey insult at the enemy jungler."
+ },
+ "reasoning": "P3, just killed by Master Yi (P7), compares the chasing enemy to a roach. It is a mild jokey insult at an opponent.",
+ "raw": "{\"game\": 5660245705, \"id\": 266, \"reasoning\": \"P3, just killed by Master Yi (P7), compares the chasing enemy to a roach. It is a mild jokey insult at an opponent.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Mild jokey insult at the enemy jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

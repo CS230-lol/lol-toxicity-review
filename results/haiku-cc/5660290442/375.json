@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 375,
+ "actor": 4,
+ "text": "mean!",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "none",
+  "conclusion": "Light reaction, not toxic."
+ },
+ "reasoning": "P4 reacts 'mean!' to P7's joke, a playful reaction with no real hostility from P4.",
+ "raw": "{\"game\": 5660290442, \"id\": 375, \"reasoning\": \"P4 reacts 'mean!' to P7's joke, a playful reaction with no real hostility from P4.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"none\", \"conclusion\": \"Light reaction, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659792621,
+ "seq": 236,
+ "actor": 3,
+ "text": "?????",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "none",
+  "conclusion": "Disbelief, not clear abuse."
+ },
+ "reasoning": "P3 reacts with '?????' to P6's confusion. It is mostly disbelief and is not clearly abusive on its own.",
+ "raw": "{\"game\": 5659792621, \"id\": 236, \"reasoning\": \"P3 reacts with '?????' to P6's confusion. It is mostly disbelief and is not clearly abusive on its own.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"none\", \"conclusion\": \"Disbelief, not clear abuse.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

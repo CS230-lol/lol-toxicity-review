@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660315825,
+ "seq": 1,
+ "actor": 1,
+ "text": "hOWDY!",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Friendly greeting."
+ },
+ "reasoning": "P1 says 'hOWDY!' as a friendly greeting.",
+ "raw": "{\"game\": 5660315825, \"id\": 1, \"reasoning\": \"P1 says 'hOWDY!' as a friendly greeting.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Friendly greeting.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

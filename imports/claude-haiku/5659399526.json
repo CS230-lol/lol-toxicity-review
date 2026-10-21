@@ -1,0 +1,51 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5659399526,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 2,
+  "cache_write": 17043,
+  "cache_read": 2691,
+  "output": 604,
+  "reasoning": 164
+ },
+ "api_equiv_usd": 0.00373771,
+ "latency_s": 9.4,
+ "at": "2026-10-21T00:49:37+00:00",
+ "verdicts": [
+  {
+   "game": 5659399526,
+   "id": 412,
+   "reasoning": "P3 (blue mid) complains 'wtf are these ults' at 14:07 while the red team's ultimates are landing. This is a complaint about the enemy's abilities and game state, not an insult or taunt aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic exasperation about enemy ultimates; no one is targeted."
+  },
+  {
+   "game": 5659399526,
+   "id": 750,
+   "reasoning": "P10 (red utility) types 'gg' at game end. This is a neutral closing message with no target or negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Standard 'gg' sign-off, not toxic."
+  },
+  {
+   "game": 5659399526,
+   "id": 752,
+   "reasoning": "P4 (blue bottom) types 'gg' at game end. This is a neutral closing message with no target or negativity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Standard 'gg' sign-off, not toxic."
+  }
+ ]
+}

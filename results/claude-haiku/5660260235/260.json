@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660260235,
+ "seq": 260,
+ "actor": 1,
+ "text": "rep",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "other",
+  "conclusion": "Mild encouragement to report a player, target unclear."
+ },
+ "reasoning": "P1 posts 'rep' at 11:55, which encourages reporting an unnamed player after a rough stretch. The target is unclear, so it is kept at mild.",
+ "raw": "{\"game\": 5660260235, \"id\": 260, \"reasoning\": \"P1 posts 'rep' at 11:55, which encourages reporting an unnamed player after a rough stretch. The target is unclear, so it is kept at mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"other\", \"conclusion\": \"Mild encouragement to report a player, target unclear.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

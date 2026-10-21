@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660167833,
+ "seq": 168,
+ "actor": 2,
+ "text": "oh thanks",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral thanks, not toxic."
+ },
+ "reasoning": "P2 says oh thanks in a neutral way after a play. It is not aimed at anyone hostilely.",
+ "raw": "{\"game\": 5660167833, \"id\": 168, \"reasoning\": \"P2 says oh thanks in a neutral way after a play. It is not aimed at anyone hostilely.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral thanks, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

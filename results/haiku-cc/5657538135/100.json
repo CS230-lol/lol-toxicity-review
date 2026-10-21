@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657538135,
+ "seq": 100,
+ "actor": 5,
+ "text": "you are ass still",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "A direct insult at P7."
+ },
+ "reasoning": "P5 tells P7 (red Nocturne) they are still ass, a direct insult that continues P5's earlier insults at P7.",
+ "raw": "{\"game\": 5657538135, \"id\": 100, \"reasoning\": \"P5 tells P7 (red Nocturne) they are still ass, a direct insult that continues P5's earlier insults at P7.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"A direct insult at P7.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

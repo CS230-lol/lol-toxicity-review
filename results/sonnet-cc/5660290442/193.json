@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 193,
+ "actor": 4,
+ "text": "jhin",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "Just a name, not toxic."
+ },
+ "reasoning": "P4 types 'jhin', just calling out to the enemy Jhin in the friendly cross-team chat.",
+ "raw": "{\"game\": 5660290442, \"id\": 193, \"reasoning\": \"P4 types 'jhin', just calling out to the enemy Jhin in the friendly cross-team chat.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"Just a name, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

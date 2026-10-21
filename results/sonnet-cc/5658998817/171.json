@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658998817,
+ "seq": 171,
+ "actor": 1,
+ "text": "what are u doıng on top",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "none",
+  "conclusion": "A question about the opponent's roam, not toxic."
+ },
+ "reasoning": "P1 (blue top) asks 'what are u doing on top' right after naming Xerath who roamed top, a question about the enemy's position with no insult.",
+ "raw": "{\"game\": 5658998817, \"id\": 171, \"reasoning\": \"P1 (blue top) asks 'what are u doing on top' right after naming Xerath who roamed top, a question about the enemy's position with no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"none\", \"conclusion\": \"A question about the opponent's roam, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

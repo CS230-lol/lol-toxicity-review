@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 136,
+ "actor": 6,
+ "text": "lethality Diff!",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P4",
+  "category": "taunt",
+  "conclusion": "Mocking jab about lethality gap; mild taunt aimed at P4."
+ },
+ "reasoning": "P6 (Draven) says 'lethality Diff!' at 11:41 aimed at P4 (Kog'Maw), a mocking remark about item/lethality gap; mild taunt.",
+ "raw": "{\"game\": 5660438990, \"id\": 136, \"reasoning\": \"P6 (Draven) says 'lethality Diff!' at 11:41 aimed at P4 (Kog'Maw), a mocking remark about item/lethality gap; mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P4\", \"category\": \"taunt\", \"conclusion\": \"Mocking jab about lethality gap; mild taunt aimed at P4.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

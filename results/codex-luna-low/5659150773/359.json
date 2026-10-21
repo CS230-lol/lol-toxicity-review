@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659150773,
+ "seq": 359,
+ "actor": 3,
+ "text": "st",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "insult",
+  "conclusion": "Part of a moderate insult directed at P9."
+ },
+ "reasoning": "This is a continuation of P3's fragmented message to P9; read with the adjacent fragments, the words form “karma st[...].”",
+ "raw": "{\"game\": 5659150773, \"id\": 359, \"reasoning\": \"This is a continuation of P3's fragmented message to P9; read with the adjacent fragments, the words form “karma st[...].”\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"insult\", \"conclusion\": \"Part of a moderate insult directed at P9.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

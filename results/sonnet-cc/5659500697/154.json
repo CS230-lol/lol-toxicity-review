@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659500697,
+ "seq": 154,
+ "actor": 9,
+ "text": ".i.",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Unclear, not toxic."
+ },
+ "reasoning": "P9 types '.i.' after a kill; it has no clear meaning or insult.",
+ "raw": "{\"game\": 5659500697, \"id\": 154, \"reasoning\": \"P9 types '.i.' after a kill; it has no clear meaning or insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Unclear, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

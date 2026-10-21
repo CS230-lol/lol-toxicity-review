@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660245705,
+ "seq": 556,
+ "actor": 9,
+ "text": "ez",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild gloating 'ez' at the losing blue team."
+ },
+ "reasoning": "P9 says 'ez' at 38:06 right after winning the game, aimed at the blue team. This is mild gloating.",
+ "raw": "{\"game\": 5660245705, \"id\": 556, \"reasoning\": \"P9 says 'ez' at 38:06 right after winning the game, aimed at the blue team. This is mild gloating.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating 'ez' at the losing blue team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

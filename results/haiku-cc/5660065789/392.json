@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660065789,
+ "seq": 392,
+ "actor": 8,
+ "text": "lmao ok wtv u say ape",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "insult",
+  "conclusion": "Dehumanizing insult at P2."
+ },
+ "reasoning": "P8 calls P2 an ape in a dismissive reply. It is a dehumanizing insult aimed at a person.",
+ "raw": "{\"game\": 5660065789, \"id\": 392, \"reasoning\": \"P8 calls P2 an ape in a dismissive reply. It is a dehumanizing insult aimed at a person.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"insult\", \"conclusion\": \"Dehumanizing insult at P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

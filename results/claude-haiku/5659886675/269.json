@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 269,
+ "actor": 2,
+ "text": "to 1v2",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "Mild taunt at the enemy ADC."
+ },
+ "reasoning": "P2 writes 'to 1v2', a jab at the enemy ADC's laning situation.",
+ "raw": "{\"game\": 5659886675, \"id\": 269, \"reasoning\": \"P2 writes 'to 1v2', a jab at the enemy ADC's laning situation.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at the enemy ADC.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

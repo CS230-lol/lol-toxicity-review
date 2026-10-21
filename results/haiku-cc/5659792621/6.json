@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 6,
+ "actor": 7,
+ "text": "you guys wanna kiss",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "harassment",
+  "conclusion": "Mild unsolicited sexual joke at blue players."
+ },
+ "reasoning": "P7 (red jungle) sends the unsolicited sexual teasing line you guys wanna kiss at the two blue players who were chatting. It is mild, with no threat or sustained abuse.",
+ "raw": "{\"game\": 5659792621, \"id\": 6, \"reasoning\": \"P7 (red jungle) sends the unsolicited sexual teasing line you guys wanna kiss at the two blue players who were chatting. It is mild, with no threat or sustained abuse.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"harassment\", \"conclusion\": \"Mild unsolicited sexual joke at blue players.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

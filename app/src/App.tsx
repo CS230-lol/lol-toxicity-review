@@ -25,6 +25,8 @@ export default function App() {
   const [onlyStopped, setOnlyStopped] = useState(false);
   const [onlyUnlabeled, setOnlyUnlabeled] = useState(false);
   const [saveErr, setSaveErr] = useState<string | null>(null);
+  const [hiddenRuns, setHiddenRuns] = useState<string[]>(() => pref("tox.hiddenRuns", []));
+  useEffect(() => savePref("tox.hiddenRuns", hiddenRuns), [hiddenRuns]);
 
   const reload = useCallback(() => {
     get<Results>("/api/results").then(setResults);
@@ -43,10 +45,11 @@ export default function App() {
     if (sel !== null && !events[sel]) get<GameEvent[]>(`/api/events/${sel}`).then((ev) => setEvents((m) => ({ ...m, [sel]: ev })));
   }, [sel, events]);
 
-  const runs = useMemo(() => {
+  const allRuns = useMemo(() => {
     const order = Object.keys(RUN_SHORT);
     return Object.keys(results).sort((a, b) => (order.indexOf(a) + 99 * +!order.includes(a)) - (order.indexOf(b) + 99 * +!order.includes(b)));
   }, [results]);
+  const runs = useMemo(() => allRuns.filter((r) => !hiddenRuns.includes(r)), [allRuns, hiddenRuns]);
 
   // per-game counts: lines, labeled, hand-toxic, toxic per run, disagreements
   const counts = useMemo(() => {
@@ -113,7 +116,15 @@ export default function App() {
           <input type="checkbox" checked={showModels} onChange={(e) => setShowModels(e.target.checked)} /> show model output (m)
         </label>
         <span className="text-sm text-slate-300">{nLabeled}/{Object.keys(texts).length} labeled</span>
-        <span className="text-sm text-slate-400">runs: {runs.length ? runs.map((r) => `${runShort(r)}=${r}`).join(", ") : "none yet"}</span>
+        <span className="text-sm text-slate-400 flex items-center gap-1 flex-wrap">runs:
+          {allRuns.length ? allRuns.map((r) => (
+            <button key={r} title={hiddenRuns.includes(r) ? "show this run" : "hide this run"}
+              onClick={() => setHiddenRuns((h) => (h.includes(r) ? h.filter((x) => x !== r) : [...h, r]))}
+              className={`text-xs px-1.5 rounded border ${hiddenRuns.includes(r) ? "border-slate-600 text-slate-500 line-through" : "border-slate-400 text-white"}`}>
+              {runShort(r)}={r}
+            </button>
+          )) : "none yet"}
+        </span>
         <button onClick={reload} className="text-xs text-slate-300 underline">reload results</button>
         {saveErr && <span className="text-sm text-red-300">label save failed: {saveErr}</span>}
       </header>
@@ -177,7 +188,7 @@ function GameRow({ g, c, runs, showModels, selected, onClick }: {
         <span className="text-slate-500" title="towers destroyed blue–red">T{g.towers.blue}–{g.towers.red}</span>
         <span className={g.ended_by === "nexus" ? "text-slate-400" : "text-amber-700"}>{g.ended_by === "surrender" ? "ff" : g.ended_by === "early_surrender" ? "early ff" : "nexus"}</span>
       </div>
-      <div className="flex items-center gap-1.5 mt-0.5 pl-5">
+      <div className="flex flex-wrap items-center gap-x-1.5 mt-0.5 pl-5 whitespace-nowrap">
         <span title="typed all-chat lines">💬 {g.chat_lines}</span>
         {showModels && runs.map((r) => <span key={r} title={`${r}: toxic lines`} className={c?.run[r] ? "text-red-700 font-semibold" : "text-slate-400"}>{runShort(r)} {c?.run[r] ?? 0}</span>)}
         <span title="hand-labeled toxic / labeled" className={c?.hand ? "text-red-700 font-semibold" : "text-slate-500"}>✋ {c?.hand ?? 0}</span>

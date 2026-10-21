@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 97,
+ "actor": 1,
+ "text": "go back",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild dismissive taunt at P6."
+ },
+ "reasoning": "At 12:28 P1 (blue top) tells red top P6 to 'go back' right after P6 used Flash in. It is a dismissive command toward the enemy top laner and the start of a mild back-and-forth.",
+ "raw": "{\"game\": 5657358954, \"id\": 97, \"reasoning\": \"At 12:28 P1 (blue top) tells red top P6 to 'go back' right after P6 used Flash in. It is a dismissive command toward the enemy top laner and the start of a mild back-and-forth.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild dismissive taunt at P6.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660438990,
+ "seq": 127,
+ "actor": 4,
+ "text": "wow that was some lucky crits",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild snark about lucky crits; low-impact negativity."
+ },
+ "reasoning": "P4 (Kog'Maw) says 'wow that was some lucky crits' at 11:10 to P6 (Draven) after P6 killed P5, which reads as a mild snark at the opposing player's luck.",
+ "raw": "{\"game\": 5660438990, \"id\": 127, \"reasoning\": \"P4 (Kog'Maw) says 'wow that was some lucky crits' at 11:10 to P6 (Draven) after P6 killed P5, which reads as a mild snark at the opposing player's luck.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild snark about lucky crits; low-impact negativity.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

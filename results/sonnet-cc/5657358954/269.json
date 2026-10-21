@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 269,
+ "actor": 10,
+ "text": "WAIT THERE IS HOPE",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "banter",
+  "conclusion": "Hopeful joke, not toxic."
+ },
+ "reasoning": "P10 says 'WAIT THERE IS HOPE' after his team stops an 8-kill streak, a hopeful comment.",
+ "raw": "{\"game\": 5657358954, \"id\": 269, \"reasoning\": \"P10 says 'WAIT THERE IS HOPE' after his team stops an 8-kill streak, a hopeful comment.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"banter\", \"conclusion\": \"Hopeful joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

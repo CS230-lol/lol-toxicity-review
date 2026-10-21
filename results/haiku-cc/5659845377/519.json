@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659845377,
+ "seq": 519,
+ "actor": 9,
+ "text": "report mid",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "other",
+  "conclusion": "Mild call to report a teammate, pointing blame at the red mid."
+ },
+ "reasoning": "P9 (red bot) tells the team to report 'mid', most likely their own red mid P8 after the loss. It is a short blame call that encourages reporting a teammate, with no insult.",
+ "raw": "{\"game\": 5659845377, \"id\": 519, \"reasoning\": \"P9 (red bot) tells the team to report 'mid', most likely their own red mid P8 after the loss. It is a short blame call that encourages reporting a teammate, with no insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"other\", \"conclusion\": \"Mild call to report a teammate, pointing blame at the red mid.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

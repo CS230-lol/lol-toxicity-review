@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660315825,
+ "seq": 91,
+ "actor": 1,
+ "text": "loser",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "Direct insult at the enemy jungler."
+ },
+ "reasoning": "P1 calls the enemy a 'loser' right after mocking them, a direct insult in a growing rant.",
+ "raw": "{\"game\": 5660315825, \"id\": 91, \"reasoning\": \"P1 calls the enemy a 'loser' right after mocking them, a direct insult in a growing rant.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"Direct insult at the enemy jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

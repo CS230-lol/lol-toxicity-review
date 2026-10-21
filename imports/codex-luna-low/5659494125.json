@@ -1,0 +1,231 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5659494125,
+ "lines": 21,
+ "returned": 21,
+ "usage": {
+  "input": 25354,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 1363,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0035385900000000003,
+ "latency_s": 30.4,
+ "at": "2026-10-21T00:47:47+00:00",
+ "verdicts": [
+  {
+   "game": 5659494125,
+   "id": 151,
+   "reasoning": "P2, the blue jungler, blames their team after repeatedly requesting help and dying; the line expresses frustration toward the blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild team-directed blame."
+  },
+  {
+   "game": 5659494125,
+   "id": 153,
+   "reasoning": "P2 calls their own team stupid, directed at blue teammates amid their ongoing frustration.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Directly insults teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 178,
+   "reasoning": "P2 tells others to report their team, continuing the targeted blame of blue teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Encourages reporting teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 179,
+   "reasoning": "P2 calls their own team stupid again, part of repeated team-directed abuse.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 180,
+   "reasoning": "P2 boasts about gaining LP while addressing the opponents, a gloating taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mildly taunts the opposing team."
+  },
+  {
+   "game": 5659494125,
+   "id": 181,
+   "reasoning": "P7 tells the opposing jungler to stay in their jungle, a mildly dismissive, gameplay-related taunt aimed at P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mildly mocks P2's play."
+  },
+  {
+   "game": 5659494125,
+   "id": 182,
+   "reasoning": "P2 again calls their own team stupid, continuing the repeated insults toward blue teammates.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 183,
+   "reasoning": "P6 asks “28?” in response to P2's LP boast; it is a neutral question, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Neutral question."
+  },
+  {
+   "game": 5659494125,
+   "id": 184,
+   "reasoning": "P2 calls their own team trash, continuing the repeated team-directed insults.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Directly demeans teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 186,
+   "reasoning": "P2 calls the opposing players egotistical and trash, directly insulting the red team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "Direct insult toward the opposing team."
+  },
+  {
+   "game": 5659494125,
+   "id": 204,
+   "reasoning": "P2 calls their team trash again, continuing the ongoing abuse of blue teammates.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Repeated direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 207,
+   "reasoning": "P2 calls their team zero-IQ, a demeaning insult aimed at blue teammates.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 216,
+   "reasoning": "P2 says “nice smite” after the red team steals the dragon, sarcastically mocking the blue team's smite use.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild sarcastic blame of teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 270,
+   "reasoning": "P2 calls the team trash, continuing the repeated blame of blue teammates.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 296,
+   "reasoning": "P2 tells others to report their team, continuing the pattern of directing hostility at blue teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Encourages reporting teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 297,
+   "reasoning": "“TRASJ” appears to be a typo for “trash,” aimed at P2's own team amid repeated complaints.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Likely a direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 308,
+   "reasoning": "P2 calls the team stupid again, continuing repeated direct abuse of blue teammates.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Direct insult toward teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 439,
+   "reasoning": "P9 calls an opponent a “rat,” apparently aimed at Ekko after P2's repeated pursuit and recent fights; it is a mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mildly insults the opposing player."
+  },
+  {
+   "game": 5659494125,
+   "id": 707,
+   "reasoning": "P2 calls the opposing team noobs, a demeaning gameplay-based taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mildly mocks the opposing team."
+  },
+  {
+   "game": 5659494125,
+   "id": 710,
+   "reasoning": "P1 says “gg” as the game nears its end; this is conventional sportsmanship, not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral good-game message."
+  },
+  {
+   "game": 5659494125,
+   "id": 711,
+   "reasoning": "P7 says the team is disorganized, a mild criticism of their own red teammates after a difficult game.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild team-directed criticism."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660342454,
+ "seq": 265,
+ "actor": 10,
+ "text": "lmao",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P10 (red Pyke) types 'lmao' after being killed by P4. He is laughing at his own death, not at anyone else.",
+ "raw": "{\"game\": 5660342454, \"id\": 265, \"reasoning\": \"P10 (red Pyke) types 'lmao' after being killed by P4. He is laughing at his own death, not at anyone else.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 125,
+ "actor": 1,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P10",
+  "category": "banter",
+  "conclusion": "Bare question mark in a playful exchange."
+ },
+ "reasoning": "P1 replies with a bare '?' to P10's 'SEEE'; the snark comes in the next line, and the exchange is playful.",
+ "raw": "{\"game\": 5657358954, \"id\": 125, \"reasoning\": \"P1 replies with a bare '?' to P10's 'SEEE'; the snark comes in the next line, and the exchange is playful.\", \"toxic\": false, \"severity\": 0, \"target\": \"P10\", \"category\": \"banter\", \"conclusion\": \"Bare question mark in a playful exchange.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

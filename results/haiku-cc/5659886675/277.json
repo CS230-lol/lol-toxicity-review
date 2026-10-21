@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659886675,
+ "seq": 277,
+ "actor": 9,
+ "text": "omg ppl with brains tysm",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "A sarcastic, implied flame at teammate P10."
+ },
+ "reasoning": "P9 (red Aphelios) sarcastically thanks blue for 'people with brains', an implied insult that calls their own support P10 brainless.",
+ "raw": "{\"game\": 5659886675, \"id\": 277, \"reasoning\": \"P9 (red Aphelios) sarcastically thanks blue for 'people with brains', an implied insult that calls their own support P10 brainless.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"A sarcastic, implied flame at teammate P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

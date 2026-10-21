@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 230,
+ "actor": 3,
+ "text": "very troll",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "Mild snark aimed at a teammate's play."
+ },
+ "reasoning": "P3 (blue mid) says 'very troll' referring to the Ashe top or a teammate's play; mild snark.",
+ "raw": "{\"game\": 5658612493, \"id\": 230, \"reasoning\": \"P3 (blue mid) says 'very troll' referring to the Ashe top or a teammate's play; mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild snark aimed at a teammate's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

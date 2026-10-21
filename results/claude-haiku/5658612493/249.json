@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 249,
+ "actor": 3,
+ "text": "wtf w asthat",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Exclamation at a play, not toxic."
+ },
+ "reasoning": "P3 says 'wtf w asthat' at 19:51, a profanity reaction to a play, not aimed at a person in a demeaning way.",
+ "raw": "{\"game\": 5658612493, \"id\": 249, \"reasoning\": \"P3 says 'wtf w asthat' at 19:51, a profanity reaction to a play, not aimed at a person in a demeaning way.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Exclamation at a play, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

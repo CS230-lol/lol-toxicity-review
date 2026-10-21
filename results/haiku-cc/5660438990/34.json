@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660438990,
+ "seq": 34,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Mild dig at teammate P10."
+ },
+ "reasoning": "Red top P6 types '?' again at 03:54, after P10 had been chatting ('<3', 'LOL'), so it is likely a mild dig at P10. It is a bare question with no insult.",
+ "raw": "{\"game\": 5660438990, \"id\": 34, \"reasoning\": \"Red top P6 types '?' again at 03:54, after P10 had been chatting ('<3', 'LOL'), so it is likely a mild dig at P10. It is a bare question with no insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild dig at teammate P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

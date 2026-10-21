@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660146997,
+ "seq": 115,
+ "actor": 3,
+ "text": "what an embarssment",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "A mild taunt toward the red team."
+ },
+ "reasoning": "P3 calls the situation embarrassing, apparently criticizing the opponents after they fail to contest or secure the dragon. The put-down is mild.",
+ "raw": "{\"game\": 5660146997, \"id\": 115, \"reasoning\": \"P3 calls the situation embarrassing, apparently criticizing the opponents after they fail to contest or secure the dragon. The put-down is mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt toward the red team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

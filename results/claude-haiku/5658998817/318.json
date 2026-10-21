@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658998817,
+ "seq": 318,
+ "actor": 8,
+ "text": "hes inting",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "flame_teammate",
+  "conclusion": "Accuses teammate Briar of intentional feeding, moderate flame."
+ },
+ "reasoning": "P8 says 'hes inting' about P7 (red Briar), accusing a teammate of intentionally feeding; a flame of a teammate's play.",
+ "raw": "{\"game\": 5658998817, \"id\": 318, \"reasoning\": \"P8 says 'hes inting' about P7 (red Briar), accusing a teammate of intentionally feeding; a flame of a teammate's play.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"flame_teammate\", \"conclusion\": \"Accuses teammate Briar of intentional feeding, moderate flame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

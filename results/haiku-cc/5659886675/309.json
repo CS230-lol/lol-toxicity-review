@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659886675,
+ "seq": 309,
+ "actor": 9,
+ "text": "yea",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A neutral agreement that is not toxic."
+ },
+ "reasoning": "P9 (red Aphelios) says 'yea', a neutral agreement.",
+ "raw": "{\"game\": 5659886675, \"id\": 309, \"reasoning\": \"P9 (red Aphelios) says 'yea', a neutral agreement.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A neutral agreement that is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

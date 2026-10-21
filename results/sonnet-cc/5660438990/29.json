@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660438990,
+ "seq": 29,
+ "actor": 10,
+ "text": "LOL",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Laughing it off, not toxic."
+ },
+ "reasoning": "P10 laughs in reply to P6's '?'. No insult.",
+ "raw": "{\"game\": 5660438990, \"id\": 29, \"reasoning\": \"P10 laughs in reply to P6's '?'. No insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Laughing it off, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

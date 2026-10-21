@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660146997,
+ "seq": 110,
+ "actor": 3,
+ "text": "this dudes procrastinating getting a dragon",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of a teammate over objective timing."
+ },
+ "reasoning": "P3 mocks his own jungler P2 for delaying the dragon. It is light public blame of a teammate.",
+ "raw": "{\"game\": 5660146997, \"id\": 110, \"reasoning\": \"P3 mocks his own jungler P2 for delaying the dragon. It is light public blame of a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of a teammate over objective timing.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

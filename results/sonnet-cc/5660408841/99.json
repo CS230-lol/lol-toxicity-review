@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660408841,
+ "seq": 99,
+ "actor": 1,
+ "text": "tent",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Unclear short word, not toxic."
+ },
+ "reasoning": "P1 types 'tent' right after dying; it is unclear and has no visible insult or target.",
+ "raw": "{\"game\": 5660408841, \"id\": 99, \"reasoning\": \"P1 types 'tent' right after dying; it is unclear and has no visible insult or target.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Unclear short word, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

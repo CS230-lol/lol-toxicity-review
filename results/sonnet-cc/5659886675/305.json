@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 305,
+ "actor": 2,
+ "text": "i get the most pissed when im adc lol bc i have to hope i get a decent support",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P2 says he gets pissed when playing ADC without a decent support. This is self-reflection and complaint about the situation.",
+ "raw": "{\"game\": 5659886675, \"id\": 305, \"reasoning\": \"P2 says he gets pissed when playing ADC without a decent support. This is self-reflection and complaint about the situation.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

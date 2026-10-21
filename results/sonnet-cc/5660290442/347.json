@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 347,
+ "actor": 3,
+ "text": "drake ez pz",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild 'ez' gloating at the enemy team."
+ },
+ "reasoning": "P3 (blue, ahead after taking Baron) says 'drake ez pz', gloating about an uncontested objective in all chat.",
+ "raw": "{\"game\": 5660290442, \"id\": 347, \"reasoning\": \"P3 (blue, ahead after taking Baron) says 'drake ez pz', gloating about an uncontested objective in all chat.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild 'ez' gloating at the enemy team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

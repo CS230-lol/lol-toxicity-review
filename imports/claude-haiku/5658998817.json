@@ -1,0 +1,151 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5658998817,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 2,
+  "cache_write": 9349,
+  "cache_read": 2691,
+  "output": 1653,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00272341,
+ "latency_s": 10.1,
+ "at": "2026-10-21T00:47:10+00:00",
+ "verdicts": [
+  {
+   "game": 5658998817,
+   "id": 11,
+   "reasoning": "P6 (red Teemo) says 'Nice try' right after killing P1's teammate P2 at 03:18 area; sarcastic mockery of a failed play aimed at the blue side, mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt at a blue player after a kill."
+  },
+  {
+   "game": 5658998817,
+   "id": 21,
+   "reasoning": "P8 (red Sylas) comments 'lux mid' after P3 (blue Lux) killed them; neutral callout about the enemy mid, no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Neutral identification of the enemy champion."
+  },
+  {
+   "game": 5658998817,
+   "id": 22,
+   "reasoning": "'lol' right after the prior line is a context-free reaction with no clear target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Non-toxic filler."
+  },
+  {
+   "game": 5658998817,
+   "id": 25,
+   "reasoning": "'too skillful' after P3 killed P8 is sarcastic mockery of the enemy Lux's play, a mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Light sarcastic snark at the blue mid's play."
+  },
+  {
+   "game": 5658998817,
+   "id": 59,
+   "reasoning": "P8 says 'report briar' after P1 killed P6 and P7 was involved in prior deaths; telling others to report a teammate is encouragement to report, a mild 'other' toxicity aimed at P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "other",
+   "conclusion": "Encourages reporting teammate Briar, mild toxicity."
+  },
+  {
+   "game": 5658998817,
+   "id": 168,
+   "reasoning": "P1 (blue Caitlyn) says 'xerath' at 19:05 as a callout of the enemy bot laner, neutral information.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Neutral callout of enemy champion."
+  },
+  {
+   "game": 5658998817,
+   "id": 171,
+   "reasoning": "P1 asks what the enemy top laner is doing on top; a mildly passive-aggressive question aimed at P6 (red Teemo) who is in their lane area, but it reads as a question rather than an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Question with no insult; not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 179,
+   "reasoning": "P6 (red Teemo) says 'i was taking that butt' after P1 killed them; self-justifying with a crude 'butt' term aimed at P1, a mild jab at a teammate-free opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild crude jab at blue top after a trade."
+  },
+  {
+   "game": 5658998817,
+   "id": 187,
+   "reasoning": "P4 (blue Ashe) replies 'ur butt better' to P6's jab, a crude back-and-forth banter between opponents.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Mild crude banter aimed at the red top laner."
+  },
+  {
+   "game": 5658998817,
+   "id": 294,
+   "reasoning": "P4 asks '3 top?' during a red Baron setup, a question/callout with no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Coordination question, not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 317,
+   "reasoning": "P8 says 'report briar' again at 31:15 aimed at P7 after repeated deaths, encouraging others to report a teammate; mild toxicity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "other",
+   "conclusion": "Encourages reporting teammate Briar, mild toxicity."
+  },
+  {
+   "game": 5658998817,
+   "id": 318,
+   "reasoning": "P8 says 'hes inting' about P7 (red Briar), accusing a teammate of intentionally feeding; a flame of a teammate's play.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "flame_teammate",
+   "conclusion": "Accuses teammate Briar of intentional feeding, moderate flame."
+  },
+  {
+   "game": 5658998817,
+   "id": 355,
+   "reasoning": "P4 (blue Ashe) writes 'TEEMO U LITTLE' plus a censored slur-like word aimed at P6 (red Teemo) after taking a kill; a demeaning insult meant to hurt, with crude language.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "Demeaning insult at the red top laner with crude language."
+  }
+ ]
+}

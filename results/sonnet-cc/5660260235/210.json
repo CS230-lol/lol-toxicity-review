@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660260235,
+ "seq": 210,
+ "actor": 1,
+ "text": "rep jg",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of the jungler, urging a report."
+ },
+ "reasoning": "P1 just died twice and jungler P2 died right beforehand; 'rep jg' tells people to report his own jungler. Blame and report call at a teammate.",
+ "raw": "{\"game\": 5660260235, \"id\": 210, \"reasoning\": \"P1 just died twice and jungler P2 died right beforehand; 'rep jg' tells people to report his own jungler. Blame and report call at a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of the jungler, urging a report.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

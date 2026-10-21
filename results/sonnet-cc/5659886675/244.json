@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 244,
+ "actor": 8,
+ "text": "bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame at his own bot laner."
+ },
+ "reasoning": "P8 (red mid) says 'bot canyon' as red falls behind. P9 later says P8 called him this, so it is a jab that bot lane has a huge gap.",
+ "raw": "{\"game\": 5659886675, \"id\": 244, \"reasoning\": \"P8 (red mid) says 'bot canyon' as red falls behind. P9 later says P8 called him this, so it is a jab that bot lane has a huge gap.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame at his own bot laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

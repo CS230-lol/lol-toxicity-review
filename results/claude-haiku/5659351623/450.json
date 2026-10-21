@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659351623,
+ "seq": 450,
+ "actor": 6,
+ "text": "ty for yummy lp",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic gloating at the enemy top laner."
+ },
+ "reasoning": "Red top P6 mocks P1 with sarcastic 'ty for yummy lp' after P1 has been winning fights, a gloating jab at the opponent's gains.",
+ "raw": "{\"game\": 5659351623, \"id\": 450, \"reasoning\": \"Red top P6 mocks P1 with sarcastic 'ty for yummy lp' after P1 has been winning fights, a gloating jab at the opponent's gains.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic gloating at the enemy top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

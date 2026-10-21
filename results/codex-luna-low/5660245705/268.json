@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660245705,
+ "seq": 268,
+ "actor": 3,
+ "text": "LMAO",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "In context, this is laughter at P8’s expense."
+ },
+ "reasoning": "P3’s “LMAO” follows the insult and dismissal of P8, so it reads as mocking them rather than neutral laughter. It is a mild taunt.",
+ "raw": "{\"game\": 5660245705, \"id\": 268, \"reasoning\": \"P3’s “LMAO” follows the insult and dismissal of P8, so it reads as mocking them rather than neutral laughter. It is a mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"In context, this is laughter at P8’s expense.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

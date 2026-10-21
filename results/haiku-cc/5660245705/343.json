@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660245705,
+ "seq": 343,
+ "actor": 4,
+ "text": "cait***",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "insult",
+  "conclusion": "Mild censored insult at the enemy bot laner."
+ },
+ "reasoning": "P4 follows up with 'cait***', a censored word aimed at P9. The intent looks like a mild profanity insult directed at the enemy bot laner.",
+ "raw": "{\"game\": 5660245705, \"id\": 343, \"reasoning\": \"P4 follows up with 'cait***', a censored word aimed at P9. The intent looks like a mild profanity insult directed at the enemy bot laner.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"insult\", \"conclusion\": \"Mild censored insult at the enemy bot laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5657358954,
+ "seq": 137,
+ "actor": 1,
+ "text": "gank you can't be talking you've been hiding since I was bron",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P6",
+  "category": "insult",
+  "conclusion": "This is a direct, moderate put-down aimed at P6."
+ },
+ "reasoning": "P1 tells P6 they cannot talk because they have been hiding since P1 was bronze, mocking P6's play and status.",
+ "raw": "{\"game\": 5657358954, \"id\": 137, \"reasoning\": \"P1 tells P6 they cannot talk because they have been hiding since P1 was bronze, mocking P6's play and status.\", \"toxic\": true, \"severity\": 2, \"target\": \"P6\", \"category\": \"insult\", \"conclusion\": \"This is a direct, moderate put-down aimed at P6.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

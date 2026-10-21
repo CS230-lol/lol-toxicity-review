@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657538135,
+ "seq": 290,
+ "actor": 5,
+ "text": "HAHAHA",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mocking laughter at the red team."
+ },
+ "reasoning": "P5 laughs at the enemy team after the insult, mocking them.",
+ "raw": "{\"game\": 5657538135, \"id\": 290, \"reasoning\": \"P5 laughs at the enemy team after the insult, mocking them.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mocking laughter at the red team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

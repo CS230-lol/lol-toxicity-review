@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659150773,
+ "seq": 352,
+ "actor": 2,
+ "text": "how you guys in gold with your team comp",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild snark at the enemy team's rank and comp."
+ },
+ "reasoning": "P2 (blue Sejuani) asks the red team how they are in gold with that comp, a mild rank-based jab at the enemy team.",
+ "raw": "{\"game\": 5659150773, \"id\": 352, \"reasoning\": \"P2 (blue Sejuani) asks the red team how they are in gold with that comp, a mild rank-based jab at the enemy team.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at the enemy team's rank and comp.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

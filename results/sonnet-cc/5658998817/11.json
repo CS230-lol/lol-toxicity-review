@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658998817,
+ "seq": 11,
+ "actor": 6,
+ "text": "Nice try",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild mocking of the jungler's failed gank."
+ },
+ "reasoning": "P6 (red top) just killed P1 and then P2 (who came to gank) and says 'Nice try', a mocking comment at the failed gank.",
+ "raw": "{\"game\": 5658998817, \"id\": 11, \"reasoning\": \"P6 (red top) just killed P1 and then P2 (who came to gank) and says 'Nice try', a mocking comment at the failed gank.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking of the jungler's failed gank.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

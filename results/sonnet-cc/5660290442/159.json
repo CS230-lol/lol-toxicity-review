@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 159,
+ "actor": 3,
+ "text": "shouldve brought ignite fella",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Mild mocking of an opponent's build."
+ },
+ "reasoning": "P3 tells P8 they should have brought Ignite, continuing the mocking tone toward the enemy Ahri.",
+ "raw": "{\"game\": 5660290442, \"id\": 159, \"reasoning\": \"P3 tells P8 they should have brought Ignite, continuing the mocking tone toward the enemy Ahri.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking of an opponent's build.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

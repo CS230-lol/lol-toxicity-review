@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659351623,
+ "seq": 609,
+ "actor": 9,
+ "text": "That guy is dog shit wallah",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "insult",
+  "conclusion": "Direct insult at an enemy player."
+ },
+ "reasoning": "P9 says the enemy Nocturne (P2) is 'dog shit', a direct insult about his play.",
+ "raw": "{\"game\": 5659351623, \"id\": 609, \"reasoning\": \"P9 says the enemy Nocturne (P2) is 'dog shit', a direct insult about his play.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"insult\", \"conclusion\": \"Direct insult at an enemy player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

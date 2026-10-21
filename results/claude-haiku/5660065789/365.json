@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660065789,
+ "seq": 365,
+ "actor": 2,
+ "text": "youre projecting yas",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "insult",
+  "conclusion": "Mild dismissive insult at P8."
+ },
+ "reasoning": "P2 tells P8 'youre projecting yas', a dismissive insult.",
+ "raw": "{\"game\": 5660065789, \"id\": 365, \"reasoning\": \"P2 tells P8 'youre projecting yas', a dismissive insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"insult\", \"conclusion\": \"Mild dismissive insult at P8.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

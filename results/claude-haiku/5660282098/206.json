@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660282098,
+ "seq": 206,
+ "actor": 10,
+ "text": "nice flash varus",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mildly mocking sarcasm toward Varus after a failed Flash, severity 1."
+ },
+ "reasoning": "P10 says 'nice flash varus' at 23:42 right after P1 was killed; the sarcasm is aimed at the blue top laner P1 for a flash that failed, which is mild mocking.",
+ "raw": "{\"game\": 5660282098, \"id\": 206, \"reasoning\": \"P10 says 'nice flash varus' at 23:42 right after P1 was killed; the sarcasm is aimed at the blue top laner P1 for a flash that failed, which is mild mocking.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mildly mocking sarcasm toward Varus after a failed Flash, severity 1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

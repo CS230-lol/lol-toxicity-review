@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659150773,
+ "seq": 118,
+ "actor": 7,
+ "text": "ur doom dar",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild taunt at an enemy."
+ },
+ "reasoning": "P7 tells Darius (P1) 'ur doom dar', a taunt predicting P1's death. Continues the top and jungle trash talk.",
+ "raw": "{\"game\": 5659150773, \"id\": 118, \"reasoning\": \"P7 tells Darius (P1) 'ur doom dar', a taunt predicting P1's death. Continues the top and jungle trash talk.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at an enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

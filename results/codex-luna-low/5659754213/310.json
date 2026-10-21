@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659754213,
+ "seq": 310,
+ "actor": 8,
+ "text": "uh",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "This is a non-toxic, context-free reaction."
+ },
+ "reasoning": "P8’s “uh” has no clear target and reads as a reaction to the chaotic fight rather than an attack on a player.",
+ "raw": "{\"game\": 5659754213, \"id\": 310, \"reasoning\": \"P8’s “uh” has no clear target and reads as a reaction to the chaotic fight rather than an attack on a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"This is a non-toxic, context-free reaction.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

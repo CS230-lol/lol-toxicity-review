@@ -1,0 +1,291 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660438990,
+ "lines": 27,
+ "returned": 27,
+ "usage": {
+  "input": 2,
+  "cache_write": 5318,
+  "cache_read": 2691,
+  "output": 3562,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.00287171,
+ "latency_s": 23.1,
+ "at": "2026-10-21T00:49:59+00:00",
+ "verdicts": [
+  {
+   "game": 5660438990,
+   "id": 4,
+   "reasoning": "P1 (Garen) says 'ruderr' right after getting first blood killed by P6 at 01:11 is a self-directed or light mock; no clear insult aimed at anyone, it reads as a typo-ish taunt at an early death. Too ambiguous to call toxic; pick lower severity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Early-game ambiguous text with no clear target or insult; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 5,
+   "reasoning": "P1 says 'ill get u' to P6 (Draven), who just killed them. This is a mild threat of revenge in-game, a normal trash-talk line about a kill, not an offer to grief or harm the player's experience.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild revenge trash talk aimed at the Draven player; low-impact negativity."
+  },
+  {
+   "game": 5660438990,
+   "id": 16,
+   "reasoning": "P6 (Draven) tells the team to report Pyke (P10) at 02:54, after P10 has been involved in kills; this encourages reporting a specific player, which counts as 'other' toxicity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "other",
+   "conclusion": "Encouraging reporting of an opponent is mildly toxic and aimed at P10."
+  },
+  {
+   "game": 5660438990,
+   "id": 25,
+   "reasoning": "P10 (Pyke) sends '<3' to all chat at 03:34, after a friendly-looking exchange; no negativity or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Friendly heart emoticon; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 27,
+   "reasoning": "P6 (Draven) sends a single '?' at 03:38 right after P4 killed P9 (their own teammate); this is a mild jab at a teammate's death or at the opposing team's play, reads as a passive-aggressive flame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "flame_teammate",
+   "conclusion": "Lone '?' after a teammate's death is a mild passive-aggressive flame."
+  },
+  {
+   "game": 5660438990,
+   "id": 29,
+   "reasoning": "P10 (Pyke) replies 'LOL' at 03:40 to the prior '?' and to a kill situation; no clear target or insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Lone 'LOL' with no target; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 34,
+   "reasoning": "P6 (Draven) sends another '?' at 03:54 aimed at teammates or the team's play, following an earlier '?'; repeated low-level passive-aggressive jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "flame_teammate",
+   "conclusion": "Repeated lone '?' is a mild passive-aggressive flame."
+  },
+  {
+   "game": 5660438990,
+   "id": 63,
+   "reasoning": "P6 (Draven) types 'OKAY' at 05:21 during a retreat ping sequence; this is coordination or a flat acknowledgement, not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral acknowledgement; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 83,
+   "reasoning": "P2 (Graves) says 'lmao' at 07:14 after a kill; no target, just laughter.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral laughter with no target; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 90,
+   "reasoning": "P6 (Draven) says 'trash' at 07:57 right after killing P1 and being killed by P1 and P2; this reads as a derogatory label aimed at the opposing player(s) for their play, a direct insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct insult calling the Garen player trash after a trade."
+  },
+  {
+   "game": 5660438990,
+   "id": 91,
+   "reasoning": "P6 (Draven) says 'ty for the stacks.' at 07:59 aimed at the opponents, sarcastically referencing the Adoration stacks. Mild gloating about their own stacks; passive-aggressive snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "taunt",
+   "conclusion": "Sarcastic jab about stacks; mild taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 117,
+   "reasoning": "P10 (Pyke) sends '<3' at 10:00 to all chat; friendly, no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Friendly heart emoticon; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 119,
+   "reasoning": "P6 (Draven) types '>?' at 10:01, a mocking question-style jab aimed at teammates or the opponents after the team fight dynamics; passive-aggressive.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "flame_teammate",
+   "conclusion": "Mocking '>?' is a mild passive-aggressive flame."
+  },
+  {
+   "game": 5660438990,
+   "id": 120,
+   "reasoning": "P6 (Draven) says 'nice int' at 10:07 to a teammate who just died or made a bad play (P4 killed P6 earlier, P6 died to P4 at 10:59 but 10:07 context implies a teammate throw). Sarcastic blame aimed at a player's play, a moderate flame.",
+   "toxic": true,
+   "severity": 2,
+   "target": "none",
+   "category": "flame_teammate",
+   "conclusion": "Sarcastic 'nice int' blames a teammate for throwing, a moderate flame."
+  },
+  {
+   "game": 5660438990,
+   "id": 127,
+   "reasoning": "P4 (Kog'Maw) says 'wow that was some lucky crits' at 11:10 to P6 (Draven) after P6 killed P5, which reads as a mild snark at the opposing player's luck.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild snark about lucky crits; low-impact negativity."
+  },
+  {
+   "game": 5660438990,
+   "id": 134,
+   "reasoning": "P4 (Kog'Maw) says '3 crits on 25% is isane' at 11:33; an exclamation about a play, mild commentary with no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Reaction about crit damage; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 135,
+   "reasoning": "P6 (Draven) says 'even without crits you lose buddy!' at 11:39 aimed at P4 (Kog'Maw), a condescending, gloating jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "Condescending gloat aimed at the Kog'Maw player; mild."
+  },
+  {
+   "game": 5660438990,
+   "id": 136,
+   "reasoning": "P6 (Draven) says 'lethality Diff!' at 11:41 aimed at P4 (Kog'Maw), a mocking remark about item/lethality gap; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "Mocking jab about lethality gap; mild taunt aimed at P4."
+  },
+  {
+   "game": 5660438990,
+   "id": 156,
+   "reasoning": "P6 (Draven) says at 13:15 'wow your first actual kill on me and thats when im not fightiong you' aimed at P1, a sarcastic snark about the kill; mild gloating mock.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Sarcastic snark at the Garen player's kill; mild."
+  },
+  {
+   "game": 5660438990,
+   "id": 157,
+   "reasoning": "P6 (Draven) says 'LOL' at 13:16 after the preceding line; mocking laugh aimed at P1, supporting the snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mocking 'LOL' following the snark at P1; mild."
+  },
+  {
+   "game": 5660438990,
+   "id": 186,
+   "reasoning": "P4 (Kog'Maw) says 'gg 2v5' at 15:09 at game end, mildly snarky at the opposing team for disconnect/numbers but not an insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "banter",
+   "conclusion": "End-of-game gg with a light numbers jab; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 187,
+   "reasoning": "P6 (Draven) says 'ERZ' at 15:11, a gloating or mocking shorthand at the end of the game.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Gloating end-game shorthand; mild taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 188,
+   "reasoning": "P7 (Nasus) says 'g' at 15:11, a neutral gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gg; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 189,
+   "reasoning": "P10 (Pyke) says 'GG' at 15:11, a neutral sportsmanlike gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gg; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 191,
+   "reasoning": "P6 (Draven) says 'EZ' at 15:12, gloating at the opposing team's loss; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Gloating 'EZ' at the end of game; mild taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 192,
+   "reasoning": "P8 (Katarina) says 'gg' at 15:12, a neutral gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral gg; not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 193,
+   "reasoning": "P6 (Draven) repeats 'EZ' at 15:12, gloating at the opposing team; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Repeated gloating 'EZ'; mild taunt."
+  }
+ ]
+}

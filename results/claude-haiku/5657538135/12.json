@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657538135,
+ "seq": 12,
+ "actor": 5,
+ "text": "noct",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "harassment",
+  "conclusion": "Opening of a targeted harassment sequence at P7; mild alone."
+ },
+ "reasoning": "'noct' is the start of a run of abuse by P5 aimed at the red jungler P7 (Nocturne); on its own it is a name callout.",
+ "raw": "{\"game\": 5657538135, \"id\": 12, \"reasoning\": \"'noct' is the start of a run of abuse by P5 aimed at the red jungler P7 (Nocturne); on its own it is a name callout.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"harassment\", \"conclusion\": \"Opening of a targeted harassment sequence at P7; mild alone.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

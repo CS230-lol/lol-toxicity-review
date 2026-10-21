@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 255,
+ "actor": 6,
+ "text": "who the fuck measures by minute",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Rhetorical complaint, not toxic."
+ },
+ "reasoning": "P6 says who the fuck measures by minute, a rhetorical profane complaint about the DPM idea rather than a person.",
+ "raw": "{\"game\": 5659792621, \"id\": 255, \"reasoning\": \"P6 says who the fuck measures by minute, a rhetorical profane complaint about the DPM idea rather than a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Rhetorical complaint, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

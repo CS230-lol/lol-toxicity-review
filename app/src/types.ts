@@ -39,7 +39,7 @@ export const isLabeled = (l?: Label): l is Label & FullLabel => !!l && typeof l.
 export type Labels = Record<string, Label>;
 
 export type LedgerTotals = Record<string, {
-  calls: number; errors: number; cost_usd: number; input: number; cache_write: number; cache_read: number;
+  calls: number; lines: number; errors: number; cost_usd: number; api_equiv_usd: number; input: number; cache_write: number; cache_read: number;
   output: number; reasoning: number; latency_s: number;
 }>;
 
@@ -47,7 +47,10 @@ export const key = (gid: number, seq: number) => `${gid}:${seq}`;
 
 /** Badge names. -cc runs are Claude Code subagents and chatgpt is pasted ChatGPT output; both use whole-game batch prompts. */
 export const RUN_SHORT: Record<string, string> = {
-  "haiku-low": "H", "luna-low": "L", "luna-medium": "Lm", "haiku-cc": "Hc", "sonnet-cc": "Sc", chatgpt: "G",
+  "claude-haiku": "H", "claude-sonnet": "S", "codex-luna-low": "L", "codex-luna-medium": "Lm",   // claude / codex CLI
+  "haiku-cc": "Hs", "sonnet-cc": "Ss",                                                            // Claude Code subagents
+  "haiku-low": "Hb", "luna-low": "Lb", "luna-medium": "Lbm",                                      // Bedrock API
+  chatgpt: "G",
 };
 export const runShort = (r: string) => RUN_SHORT[r] ?? r;
 

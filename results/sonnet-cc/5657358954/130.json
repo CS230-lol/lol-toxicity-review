@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 130,
+ "actor": 10,
+ "text": "WE TOOK LEAD",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Celebration, not toxic."
+ },
+ "reasoning": "P10 cheers 'WE TOOK LEAD', celebrating his team's progress.",
+ "raw": "{\"game\": 5657358954, \"id\": 130, \"reasoning\": \"P10 cheers 'WE TOOK LEAD', celebrating his team's progress.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Celebration, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

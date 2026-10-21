@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660359514,
+ "seq": 4,
+ "actor": 8,
+ "text": "we are so back",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "banter",
+  "conclusion": "Harmless meme, not toxic."
+ },
+ "reasoning": "P8 says 'we are so back', a meme about their own side.",
+ "raw": "{\"game\": 5660359514, \"id\": 4, \"reasoning\": \"P8 says 'we are so back', a meme about their own side.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"banter\", \"conclusion\": \"Harmless meme, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659792621,
+ "seq": 1,
+ "actor": 5,
+ "text": "IRON 2",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "banter",
+  "conclusion": "Playful rank joke."
+ },
+ "reasoning": "P5 answers the rank question with 'IRON 2' as a joke about his teammate's rank.",
+ "raw": "{\"game\": 5659792621, \"id\": 1, \"reasoning\": \"P5 answers the rank question with 'IRON 2' as a joke about his teammate's rank.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"banter\", \"conclusion\": \"Playful rank joke.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

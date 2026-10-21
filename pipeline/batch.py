@@ -77,10 +77,15 @@ def parse_lines(text):
     if s.startswith("["):
         try: return json.loads(s)
         except json.JSONDecodeError: pass
-    out = []
-    for m in re.finditer(r"\{[^{}]*\}", text):
-        try: out.append(json.loads(m.group(0)))
-        except json.JSONDecodeError: pass
+    # scan with raw_decode so braces inside strings (chat like ":}") don't break objects
+    out, dec, i = [], json.JSONDecoder(), 0
+    while (i := text.find("{", i)) != -1:
+        try:
+            o, end = dec.raw_decode(text, i)
+            if isinstance(o, dict): out.append(o)
+            i = end
+        except json.JSONDecodeError:
+            i += 1
     return out
 
 

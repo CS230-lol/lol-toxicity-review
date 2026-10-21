@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 370,
+ "actor": 2,
+ "text": "with armro",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild mocking snark continuing the taunt."
+ },
+ "reasoning": "P2 continues 'with armro' mocking enemy players' itemization; mild snark.",
+ "raw": "{\"game\": 5659150773, \"id\": 370, \"reasoning\": \"P2 continues 'with armro' mocking enemy players' itemization; mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking snark continuing the taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

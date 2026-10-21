@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 165,
+ "actor": 10,
+ "text": "THAT WENT BAD",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Complaint about a fight, not toxic."
+ },
+ "reasoning": "At 17:28 P10 (red utility) says 'THAT WENT BAD' about a lost fight. It is a complaint about the play, not aimed at a person.",
+ "raw": "{\"game\": 5657358954, \"id\": 165, \"reasoning\": \"At 17:28 P10 (red utility) says 'THAT WENT BAD' about a lost fight. It is a complaint about the play, not aimed at a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Complaint about a fight, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

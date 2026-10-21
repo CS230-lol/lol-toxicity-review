@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658999531,
+ "seq": 3,
+ "actor": 3,
+ "text": "too",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral chatter."
+ },
+ "reasoning": "P3 types 'too' in a lighthearted pre-game exchange. No negativity at anyone.",
+ "raw": "{\"game\": 5658999531, \"id\": 3, \"reasoning\": \"P3 types 'too' in a lighthearted pre-game exchange. No negativity at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral chatter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660065789,
+ "seq": 320,
+ "actor": 3,
+ "text": "go get kills off everyone else",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "Mild toxic taunt."
+ },
+ "reasoning": "P3 tells P8 to get kills off everyone else, criticizing their play in a hostile exchange.",
+ "raw": "{\"game\": 5660065789, \"id\": 320, \"reasoning\": \"P3 tells P8 to get kills off everyone else, criticizing their play in a hostile exchange.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"Mild toxic taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

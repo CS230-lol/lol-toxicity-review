@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 58,
+ "actor": 7,
+ "text": "jhin is todd",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "banter",
+  "conclusion": "Playful teasing within a friendly joke thread."
+ },
+ "reasoning": "P7 (red Master Yi) teases P9 with 'jhin is todd', a Breaking Bad-style joke in a thread that looks friendly to both sides. It is not a real attack.",
+ "raw": "{\"game\": 5660290442, \"id\": 58, \"reasoning\": \"P7 (red Master Yi) teases P9 with 'jhin is todd', a Breaking Bad-style joke in a thread that looks friendly to both sides. It is not a real attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"banter\", \"conclusion\": \"Playful teasing within a friendly joke thread.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

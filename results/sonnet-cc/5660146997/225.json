@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660146997,
+ "seq": 225,
+ "actor": 8,
+ "text": "lux ur best player",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "none",
+  "conclusion": "Compliment, not toxic."
+ },
+ "reasoning": "Enemy mid P8 compliments Lux as the best player. It reads as a sincere compliment.",
+ "raw": "{\"game\": 5660146997, \"id\": 225, \"reasoning\": \"Enemy mid P8 compliments Lux as the best player. It reads as a sincere compliment.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"none\", \"conclusion\": \"Compliment, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

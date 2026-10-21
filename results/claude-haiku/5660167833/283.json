@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660167833,
+ "seq": 283,
+ "actor": 2,
+ "text": "do yall think ur gonna win this im confuised",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "banter",
+  "conclusion": "Mildly teasing rhetorical question with no insult; not toxic."
+ },
+ "reasoning": "'do yall think ur gonna win this im confuised' at 22:56 is a mildly snarky, rhetorical jab at both teams while P2 is ahead; it's aimed at the group without a real insult.",
+ "raw": "{\"game\": 5660167833, \"id\": 283, \"reasoning\": \"'do yall think ur gonna win this im confuised' at 22:56 is a mildly snarky, rhetorical jab at both teams while P2 is ahead; it's aimed at the group without a real insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"banter\", \"conclusion\": \"Mildly teasing rhetorical question with no insult; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

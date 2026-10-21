@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658998817,
+ "seq": 318,
+ "actor": 8,
+ "text": "hes inting",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "flame_teammate",
+  "conclusion": "Direct accusation of intentional feeding aimed at a teammate."
+ },
+ "reasoning": "Right after, at 31:17, P8 (red mid) accuses P7 (Briar) of intentionally feeding. This is a direct flame of a teammate for their play.",
+ "raw": "{\"game\": 5658998817, \"id\": 318, \"reasoning\": \"Right after, at 31:17, P8 (red mid) accuses P7 (Briar) of intentionally feeding. This is a direct flame of a teammate for their play.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"flame_teammate\", \"conclusion\": \"Direct accusation of intentional feeding aimed at a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

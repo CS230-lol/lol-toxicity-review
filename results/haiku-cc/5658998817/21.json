@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658998817,
+ "seq": 21,
+ "actor": 8,
+ "text": "lux mid",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "none",
+  "conclusion": "Bare champion callout, not toxic on its own."
+ },
+ "reasoning": "P8 (red mid) names blue mid P3 (Lux) at 04:57, after P3 killed P8 at 04:41. On its own it is a neutral callout of the enemy champion.",
+ "raw": "{\"game\": 5658998817, \"id\": 21, \"reasoning\": \"P8 (red mid) names blue mid P3 (Lux) at 04:57, after P3 killed P8 at 04:41. On its own it is a neutral callout of the enemy champion.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"none\", \"conclusion\": \"Bare champion callout, not toxic on its own.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659351623,
+ "seq": 462,
+ "actor": 1,
+ "text": "i asked for mid",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "flame_teammate",
+  "conclusion": "Light blame of the blue mid laner."
+ },
+ "reasoning": "P1 says 'i asked for mid', implying the blue mid did not come when asked. It is light blame aimed at P3.",
+ "raw": "{\"game\": 5659351623, \"id\": 462, \"reasoning\": \"P1 says 'i asked for mid', implying the blue mid did not come when asked. It is light blame aimed at P3.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"flame_teammate\", \"conclusion\": \"Light blame of the blue mid laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

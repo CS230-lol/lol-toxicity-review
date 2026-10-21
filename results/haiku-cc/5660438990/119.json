@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660438990,
+ "seq": 119,
+ "actor": 6,
+ "text": ">?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Mild mocking reply to teammate P10."
+ },
+ "reasoning": "Red top P6 replies '>?' right after P10's '<3', a mocking question aimed at P10. It is mild, the same pattern as his other '?' lines.",
+ "raw": "{\"game\": 5660438990, \"id\": 119, \"reasoning\": \"Red top P6 replies '>?' right after P10's '<3', a mocking question aimed at P10. It is mild, the same pattern as his other '?' lines.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild mocking reply to teammate P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658998817,
+ "seq": 11,
+ "actor": 6,
+ "text": "Nice try",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild condescending taunt at the blue team."
+ },
+ "reasoning": "P6 (red top) replies 'Nice try' at 03:18 after killing P1 and P2, dismissing a blue attempt in a condescending way. This is a mild taunt, not a personal insult.",
+ "raw": "{\"game\": 5658998817, \"id\": 11, \"reasoning\": \"P6 (red top) replies 'Nice try' at 03:18 after killing P1 and P2, dismissing a blue attempt in a condescending way. This is a mild taunt, not a personal insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild condescending taunt at the blue team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

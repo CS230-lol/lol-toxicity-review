@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660260235,
+ "seq": 260,
+ "actor": 1,
+ "text": "rep",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "other",
+  "conclusion": "Mild call to report an unnamed player."
+ },
+ "reasoning": "Blue top P1 types 'rep' right after blue lost P5 and P2 to the red bot and support, which is a call to report someone. The reported player is not named in the file, so the target is red as the likely side; it is a mild call-out, not an insult.",
+ "raw": "{\"game\": 5660260235, \"id\": 260, \"reasoning\": \"Blue top P1 types 'rep' right after blue lost P5 and P2 to the red bot and support, which is a call to report someone. The reported player is not named in the file, so the target is red as the likely side; it is a mild call-out, not an insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"other\", \"conclusion\": \"Mild call to report an unnamed player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

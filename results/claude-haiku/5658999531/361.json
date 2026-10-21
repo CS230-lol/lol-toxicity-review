@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658999531,
+ "seq": 361,
+ "actor": 1,
+ "text": "why so many adc?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Light snark mocking the enemy team's ADC-heavy comp."
+ },
+ "reasoning": "At 29:44 P1 mocks the red team's composition ('why so many adc?'). Light snark aimed at the enemy team, not a personal insult.",
+ "raw": "{\"game\": 5658999531, \"id\": 361, \"reasoning\": \"At 29:44 P1 mocks the red team's composition ('why so many adc?'). Light snark aimed at the enemy team, not a personal insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Light snark mocking the enemy team's ADC-heavy comp.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

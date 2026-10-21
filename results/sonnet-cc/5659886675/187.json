@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 187,
+ "actor": 10,
+ "text": "top mid gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of his own laners."
+ },
+ "reasoning": "P10 says 'top mid gap' after red lost lane and tower pressure. It blames his own top and mid for losing.",
+ "raw": "{\"game\": 5659886675, \"id\": 187, \"reasoning\": \"P10 says 'top mid gap' after red lost lane and tower pressure. It blames his own top and mid for losing.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of his own laners.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

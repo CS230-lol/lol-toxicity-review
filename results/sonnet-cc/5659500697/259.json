@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659500697,
+ "seq": 259,
+ "actor": 7,
+ "text": "look at my top",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of a teammate."
+ },
+ "reasoning": "P7 (red jungle) points at his own top laner P6 after a lost fight, blaming him in all chat.",
+ "raw": "{\"game\": 5659500697, \"id\": 259, \"reasoning\": \"P7 (red jungle) points at his own top laner P6 after a lost fight, blaming him in all chat.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

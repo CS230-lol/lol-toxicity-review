@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 234,
+ "actor": 4,
+ "text": "0.0",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild snide reply to P6."
+ },
+ "reasoning": "P4 (blue bottom) replies 0.0 to P6's DPS question. It is a snide jab at P6's knowledge with no slur.",
+ "raw": "{\"game\": 5659792621, \"id\": 234, \"reasoning\": \"P4 (blue bottom) replies 0.0 to P6's DPS question. It is a snide jab at P6's knowledge with no slur.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild snide reply to P6.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

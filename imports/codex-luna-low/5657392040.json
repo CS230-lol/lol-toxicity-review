@@ -1,0 +1,71 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5657392040,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 19288,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 374,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0023273799999999996,
+ "latency_s": 11.8,
+ "at": "2026-10-21T00:47:13+00:00",
+ "verdicts": [
+  {
+   "game": 5657392040,
+   "id": 2,
+   "reasoning": "P8's comment suggests someone is being mean, but it is phrased as a complaint rather than an attack on a player. No specific target or clear harmful intent is established.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a non-toxic complaint about the tone of the game."
+  },
+  {
+   "game": 5657392040,
+   "id": 26,
+   "reasoning": "P6 uses a censored vulgar insult apparently directed at the opposing team after early deaths. It is a crude taunt aimed at the blue team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "This is a moderate vulgar insult toward the opposing team."
+  },
+  {
+   "game": 5657392040,
+   "id": 304,
+   "reasoning": "P8 says “gg” as the game is ending, a conventional sportsmanlike message with no insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral end-of-game greeting."
+  },
+  {
+   "game": 5657392040,
+   "id": 306,
+   "reasoning": "P1's “gg” is a routine end-of-game message and is not aimed at anyone negatively.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral end-of-game greeting."
+  },
+  {
+   "game": 5657392040,
+   "id": 307,
+   "reasoning": "P5 says “gg” after the match, with no indication of hostility or mockery.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral end-of-game greeting."
+  }
+ ]
+}

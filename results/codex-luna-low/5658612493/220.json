@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658612493,
+ "seq": 220,
+ "actor": 6,
+ "text": "i mean ashe top kinda troll",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "This is mild criticism directed at Ashe."
+ },
+ "reasoning": "P6 criticizes P1's Ashe top pick as troll, a mild negative judgment of the opponent's choice.",
+ "raw": "{\"game\": 5658612493, \"id\": 220, \"reasoning\": \"P6 criticizes P1's Ashe top pick as troll, a mild negative judgment of the opponent's choice.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"This is mild criticism directed at Ashe.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

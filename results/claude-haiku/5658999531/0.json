@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658999531,
+ "seq": 0,
+ "actor": 8,
+ "text": "glhf <3",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Friendly greeting, not toxic."
+ },
+ "reasoning": "Friendly opener 'glhf <3' with no target negativity.",
+ "raw": "{\"game\": 5658999531, \"id\": 0, \"reasoning\": \"Friendly opener 'glhf <3' with no target negativity.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Friendly greeting, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

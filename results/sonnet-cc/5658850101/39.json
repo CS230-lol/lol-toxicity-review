@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658850101,
+ "seq": 39,
+ "actor": 1,
+ "text": "What is the cd on your q",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral question."
+ },
+ "reasoning": "P1 (blue top) asks 'What is the cd on your q', a neutral game question.",
+ "raw": "{\"game\": 5658850101, \"id\": 39, \"reasoning\": \"P1 (blue top) asks 'What is the cd on your q', a neutral game question.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral question.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

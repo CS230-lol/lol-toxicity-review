@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659792621,
+ "seq": 204,
+ "actor": 6,
+ "text": "fuck yall doin here",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "insult",
+  "conclusion": "Profane insult aimed at the blue players."
+ },
+ "reasoning": "P6 says fuck yall doin here at the blue team, a profane insult aimed at the group that tells them they do not belong.",
+ "raw": "{\"game\": 5659792621, \"id\": 204, \"reasoning\": \"P6 says fuck yall doin here at the blue team, a profane insult aimed at the group that tells them they do not belong.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"insult\", \"conclusion\": \"Profane insult aimed at the blue players.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

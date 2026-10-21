@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5658999531,
+ "seq": 361,
+ "actor": 1,
+ "text": "why so many adc?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Neutral question about team composition; not toxic."
+ },
+ "reasoning": "P1 asks why there are so many ADCs after the enemy lineup's unusual champion selections; it is a neutral question, not directed abuse.",
+ "raw": "{\"game\": 5658999531, \"id\": 361, \"reasoning\": \"P1 asks why there are so many ADCs after the enemy lineup's unusual champion selections; it is a neutral question, not directed abuse.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Neutral question about team composition; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

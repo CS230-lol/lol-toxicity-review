@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660065789,
+ "seq": 354,
+ "actor": 2,
+ "text": "???????????",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P8",
+  "category": "none",
+  "conclusion": "Not clearly toxic."
+ },
+ "reasoning": "P2 responds with many question marks to P8's insult. It is a confused defensive reaction.",
+ "raw": "{\"game\": 5660065789, \"id\": 354, \"reasoning\": \"P2 responds with many question marks to P8's insult. It is a confused defensive reaction.\", \"toxic\": false, \"severity\": 0, \"target\": \"P8\", \"category\": \"none\", \"conclusion\": \"Not clearly toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

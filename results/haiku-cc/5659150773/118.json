@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659150773,
+ "seq": 118,
+ "actor": 7,
+ "text": "ur doom dar",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "A mild taunt at P1."
+ },
+ "reasoning": "P7 tells P1 they are doomed, a mocking taunt aimed at P1 with no real insult or threat.",
+ "raw": "{\"game\": 5659150773, \"id\": 118, \"reasoning\": \"P7 tells P1 they are doomed, a mocking taunt aimed at P1 with no real insult or threat.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"A mild taunt at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

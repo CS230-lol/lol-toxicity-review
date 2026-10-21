@@ -1,0 +1,31 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5658953953,
+ "lines": 1,
+ "returned": 1,
+ "usage": {
+  "input": 2,
+  "cache_write": 12559,
+  "cache_read": 2691,
+  "output": 327,
+  "reasoning": 95
+ },
+ "api_equiv_usd": 0.00270241,
+ "latency_s": 4.5,
+ "at": "2026-10-21T00:47:05+00:00",
+ "verdicts": [
+  {
+   "game": 5658953953,
+   "id": 509,
+   "reasoning": "At 39:08, blue's P4 typed \"ez\" right after destroying red's nexus turret to win the game. It is gloating aimed at the defeated red team, which the study counts as mild taunting, though it is not a personal insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunt (\"ez\") at the losing red team after blue closed out the game; low-impact negativity, severity 1."
+  }
+ ]
+}

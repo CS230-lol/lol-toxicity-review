@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660290442,
+ "seq": 158,
+ "actor": 3,
+ "text": "you know how to play against a malzahar right?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt aimed at Ahri."
+ },
+ "reasoning": "P3 sarcastically asks Ahri if they know how to play against Malzahar, gloating after their encounters.",
+ "raw": "{\"game\": 5660290442, \"id\": 158, \"reasoning\": \"P3 sarcastically asks Ahri if they know how to play against Malzahar, gloating after their encounters.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt aimed at Ahri.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

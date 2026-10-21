@@ -197,7 +197,7 @@ function Reasoning({ run, res }: { run: string; res?: Result }) {
         <b>{run}</b>
         {res.verdict && <span>toxic={String(res.verdict.toxic)} · sev {res.verdict.severity} · {res.verdict.category} · target {res.verdict.target}</span>}
         <span className="text-xs text-slate-400 ml-auto mono">
-          in {u?.input ?? 0} · cw {u?.cache_write ?? 0} · cr {u?.cache_read ?? 0} · out {u?.output ?? 0}{u?.reasoning != null ? ` (reas ${u.reasoning})` : ""} · ${res.cost_usd?.toFixed(5)} · {res.latency_s}s
+          {!(u?.input || u?.cache_read || u?.output) ? "whole-game batch call (usage per game in the ledger)" : <>in {u?.input ?? 0} · cw {u?.cache_write ?? 0} · cr {u?.cache_read ?? 0} · out {u?.output ?? 0}{u?.reasoning != null ? ` (reas ${u.reasoning})` : ""} · ${res.cost_usd?.toFixed(5)} · {res.latency_s}s</>}
         </span>
       </div>
       {res.verdict && <div className="mt-1 font-medium">{res.verdict.conclusion}</div>}

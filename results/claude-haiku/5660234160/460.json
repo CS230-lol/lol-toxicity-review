@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660234160,
+ "seq": 460,
+ "actor": 10,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A plain \"gg\" at game end is not toxic."
+ },
+ "reasoning": "P10 (Tahm Kench, red support) types \"gg\" at game end, which is a neutral closing remark with no insult or blame.",
+ "raw": "{\"game\": 5660234160, \"id\": 460, \"reasoning\": \"P10 (Tahm Kench, red support) types \\\"gg\\\" at game end, which is a neutral closing remark with no insult or blame.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A plain \\\"gg\\\" at game end is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

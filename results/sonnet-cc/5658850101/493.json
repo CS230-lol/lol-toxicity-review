@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658850101,
+ "seq": 493,
+ "actor": 2,
+ "text": "hoily",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Exclamation, not toxic."
+ },
+ "reasoning": "P2 types 'hoily', meaning 'holy', as a reaction to the game ending. Not aimed at anyone.",
+ "raw": "{\"game\": 5658850101, \"id\": 493, \"reasoning\": \"P2 types 'hoily', meaning 'holy', as a reaction to the game ending. Not aimed at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Exclamation, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

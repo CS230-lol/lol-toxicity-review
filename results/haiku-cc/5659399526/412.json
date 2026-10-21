@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659399526,
+ "seq": 412,
+ "actor": 3,
+ "text": "wtf are these ults",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Complaint about game abilities, not toxic."
+ },
+ "reasoning": "P3 (blue mid) types 'wtf are these ults' after red's ultimates. It complains about the game's abilities, not a person.",
+ "raw": "{\"game\": 5659399526, \"id\": 412, \"reasoning\": \"P3 (blue mid) types 'wtf are these ults' after red's ultimates. It complains about the game's abilities, not a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Complaint about game abilities, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

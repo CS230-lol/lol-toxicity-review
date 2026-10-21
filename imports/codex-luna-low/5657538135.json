@@ -1,0 +1,221 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5657538135,
+ "lines": 20,
+ "returned": 20,
+ "usage": {
+  "input": 6771,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 1315,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0016046360000000002,
+ "latency_s": 31.8,
+ "at": "2026-10-21T00:50:24+00:00",
+ "verdicts": [
+  {
+   "game": 5657538135,
+   "id": 10,
+   "reasoning": "P5 directs a demeaning insult at an opponent; P4 and P5 had just killed P10 and P9.",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "This is a direct insult aimed at the opposing team."
+  },
+  {
+   "game": 5657538135,
+   "id": 12,
+   "reasoning": "P5 begins calling out Nocturne, P7, shortly after the opponent team killed P4.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This is only a name/callout and is not toxic by itself."
+  },
+  {
+   "game": 5657538135,
+   "id": 13,
+   "reasoning": "P5 says “yo” while addressing P7, with no abusive content in this line alone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This is a neutral attention-getter."
+  },
+  {
+   "game": 5657538135,
+   "id": 14,
+   "reasoning": "P5 repeats the callout to P7 without adding a negative remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This line alone is not toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 15,
+   "reasoning": "P5 continues the fragmented address to P7; the insult is completed in a later line, which is not used as context here.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This fragment is not toxic on its own."
+  },
+  {
+   "game": 5657538135,
+   "id": 16,
+   "reasoning": "P5 continues the fragmented address to P7 without an insult in this line.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "This fragment is not toxic on its own."
+  },
+  {
+   "game": 5657538135,
+   "id": 17,
+   "reasoning": "P5 completes the direct insult toward P7, calling him garbage.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "This is a direct personal insult."
+  },
+  {
+   "game": 5657538135,
+   "id": 18,
+   "reasoning": "P8 laughs after P5's insult, with no clear indication that the laughter is directed at a specific player.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "The laughter is not clearly targeted abuse."
+  },
+  {
+   "game": 5657538135,
+   "id": 97,
+   "reasoning": "P4 complains that the opponents ganked a losing lane, apparently criticizing the opposing team's play rather than insulting a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "This is a gameplay complaint, not toxic speech."
+  },
+  {
+   "game": 5657538135,
+   "id": 99,
+   "reasoning": "P5 says “fr” in agreement with P4's complaint, without adding an insult or blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is a neutral agreement."
+  },
+  {
+   "game": 5657538135,
+   "id": 100,
+   "reasoning": "P5 directly calls the opponent “ass,” continuing the exchange after P4's complaint.",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "This is a direct personal insult."
+  },
+  {
+   "game": 5657538135,
+   "id": 277,
+   "reasoning": "P1 sends a question mark after the blue team has advanced and taken several structures, but no specific target or immediately preceding mistake is apparent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "The isolated question mark is not clearly toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 286,
+   "reasoning": "P1 taunts the opponent with “top gap,” mocking the top matchup after P1 killed P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "This is a mild, targeted taunt."
+  },
+  {
+   "game": 5657538135,
+   "id": 287,
+   "reasoning": "P5's yell follows the team's kills, but it contains no clear insult or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "This is an untargeted exclamation."
+  },
+  {
+   "game": 5657538135,
+   "id": 288,
+   "reasoning": "P5 calls the opposing players mad, gloating after the blue team takes down opponents.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is mild gloating directed at the opposing team."
+  },
+  {
+   "game": 5657538135,
+   "id": 289,
+   "reasoning": "P5 calls P7 a loser, continuing a targeted pattern of abuse after P7's death.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "This is a direct personal insult."
+  },
+  {
+   "game": 5657538135,
+   "id": 290,
+   "reasoning": "P5 laughs in the middle of the taunting exchange, apparently gloating at the opposing players.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "In context, this is mild targeted gloating."
+  },
+  {
+   "game": 5657538135,
+   "id": 291,
+   "reasoning": "P5 again calls an opponent a loser, sustaining the personal taunting.",
+   "toxic": true,
+   "severity": 2,
+   "target": "red",
+   "category": "insult",
+   "conclusion": "This is a repeated direct insult."
+  },
+  {
+   "game": 5657538135,
+   "id": 292,
+   "reasoning": "P4 says “gg,” a conventional, non-hostile end-of-game message.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is neutral sportsmanship."
+  },
+  {
+   "game": 5657538135,
+   "id": 293,
+   "reasoning": "P5 calls the opponent team a “fat L,” a derisive way of gloating about their loss.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "This is a mild taunt toward the opposing team."
+  }
+ ]
+}

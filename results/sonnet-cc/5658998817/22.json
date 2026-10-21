@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658998817,
+ "seq": 22,
+ "actor": 8,
+ "text": "lol",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Harmless reaction."
+ },
+ "reasoning": "P8 follows with 'lol' after dying in lane; it is a reaction with no target or insult.",
+ "raw": "{\"game\": 5658998817, \"id\": 22, \"reasoning\": \"P8 follows with 'lol' after dying in lane; it is a reaction with no target or insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Harmless reaction.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

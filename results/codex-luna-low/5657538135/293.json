@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5657538135,
+ "seq": 293,
+ "actor": 5,
+ "text": "FAT L",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "This is a mild taunt toward the opposing team."
+ },
+ "reasoning": "P5 calls the opponent team a “fat L,” a derisive way of gloating about their loss.",
+ "raw": "{\"game\": 5657538135, \"id\": 293, \"reasoning\": \"P5 calls the opponent team a “fat L,” a derisive way of gloating about their loss.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"This is a mild taunt toward the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

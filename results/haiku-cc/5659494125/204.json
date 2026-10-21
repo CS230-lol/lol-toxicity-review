@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659494125,
+ "seq": 204,
+ "actor": 2,
+ "text": "TEAM TRASH+}}}",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Direct insult of his own team."
+ },
+ "reasoning": "P2 says the team is trash, a direct insult aimed at blue teammates.",
+ "raw": "{\"game\": 5659494125, \"id\": 204, \"reasoning\": \"P2 says the team is trash, a direct insult aimed at blue teammates.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Direct insult of his own team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658998817,
+ "seq": 294,
+ "actor": 4,
+ "text": "3 top?`",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Game coordination, not toxic."
+ },
+ "reasoning": "P4 asks '3 top?' to check enemy positions after dying, a coordination question.",
+ "raw": "{\"game\": 5658998817, \"id\": 294, \"reasoning\": \"P4 asks '3 top?' to check enemy positions after dying, a coordination question.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Game coordination, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659886675,
+ "seq": 298,
+ "actor": 4,
+ "text": "im in your moms bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "insult",
+  "conclusion": "Mild 'your mom' insult at the red team."
+ },
+ "reasoning": "P4 taunts the red team with a 'your mom' style insult ('im in your moms bot canyon').",
+ "raw": "{\"game\": 5659886675, \"id\": 298, \"reasoning\": \"P4 taunts the red team with a 'your mom' style insult ('im in your moms bot canyon').\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"insult\", \"conclusion\": \"Mild 'your mom' insult at the red team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

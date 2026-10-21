@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659351623,
+ "seq": 613,
+ "actor": 6,
+ "text": "GGEZ",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild end-of-game gloating."
+ },
+ "reasoning": "P6 (red) types 'GGEZ' as the blue nexus falls, gloating at the enemy team.",
+ "raw": "{\"game\": 5659351623, \"id\": 613, \"reasoning\": \"P6 (red) types 'GGEZ' as the blue nexus falls, gloating at the enemy team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild end-of-game gloating.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659792621,
+ "seq": 11,
+ "actor": 4,
+ "text": "is that good ahahahaha",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "banter",
+  "conclusion": "Friendly banter."
+ },
+ "reasoning": "P4 laughs and asks if the stat is good, friendly.",
+ "raw": "{\"game\": 5659792621, \"id\": 11, \"reasoning\": \"P4 laughs and asks if the stat is good, friendly.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"banter\", \"conclusion\": \"Friendly banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660065789,
+ "seq": 398,
+ "actor": 4,
+ "text": "look at the bromance",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P2",
+  "category": "banter",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P4 calls attention to the argument as “bromance”; this reads as light teasing rather than an attack.",
+ "raw": "{\"game\": 5660065789, \"id\": 398, \"reasoning\": \"P4 calls attention to the argument as “bromance”; this reads as light teasing rather than an attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P2\", \"category\": \"banter\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

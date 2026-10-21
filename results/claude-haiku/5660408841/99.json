@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660408841,
+ "seq": 99,
+ "actor": 1,
+ "text": "tent",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral one-word comment with no target; not toxic."
+ },
+ "reasoning": "P1 (K'Sante, blue top) types 'tent' at 11:59, right after P7 killed them at 11:57. It's a short, neutral remark about the tent/ward or a comment on the death, with no insult aimed at anyone.",
+ "raw": "{\"game\": 5660408841, \"id\": 99, \"reasoning\": \"P1 (K'Sante, blue top) types 'tent' at 11:59, right after P7 killed them at 11:57. It's a short, neutral remark about the tent/ward or a comment on the death, with no insult aimed at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral one-word comment with no target; not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

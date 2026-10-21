@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660290442,
+ "seq": 394,
+ "actor": 2,
+ "text": "XD yi player",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Good-natured banter, not toxic."
+ },
+ "reasoning": "P2 (blue) laughs 'XD yi player' after losing fights to P7's pentakill; light-hearted resignation in a friendly lobby.",
+ "raw": "{\"game\": 5660290442, \"id\": 394, \"reasoning\": \"P2 (blue) laughs 'XD yi player' after losing fights to P7's pentakill; light-hearted resignation in a friendly lobby.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Good-natured banter, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

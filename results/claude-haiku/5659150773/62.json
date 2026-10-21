@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 62,
+ "actor": 1,
+ "text": "literally been top side for the last 5 minutes no wonder why you cant climb",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Flames teammates for poor play and mocks their ability to climb."
+ },
+ "reasoning": "P1 blames P5 (blue Leona? no: aimed at teammates) for not climbing; P1 is blue top and the message 'you cant climb' is aimed at a player's skill. Context: P1 is top-side, the target is likely a teammate, blaming the team for poor play; berating teammate 'no wonder why you cant climb' is a flame.",
+ "raw": "{\"game\": 5659150773, \"id\": 62, \"reasoning\": \"P1 blames P5 (blue Leona? no: aimed at teammates) for not climbing; P1 is blue top and the message 'you cant climb' is aimed at a player's skill. Context: P1 is top-side, the target is likely a teammate, blaming the team for poor play; berating teammate 'no wonder why you cant climb' is a flame.\", \"toxic\": true, \"severity\": 2, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Flames teammates for poor play and mocks their ability to climb.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

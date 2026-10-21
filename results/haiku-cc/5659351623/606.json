@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659351623,
+ "seq": 606,
+ "actor": 9,
+ "text": "Blame ur nocturne'",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild blame taunt at the blue jungler."
+ },
+ "reasoning": "P9 tells the blue team to blame their Nocturne, aimed at P2, the blue jungler, right after P2 died. It is a mild blame taunt.",
+ "raw": "{\"game\": 5659351623, \"id\": 606, \"reasoning\": \"P9 tells the blue team to blame their Nocturne, aimed at P2, the blue jungler, right after P2 died. It is a mild blame taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild blame taunt at the blue jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

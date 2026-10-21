@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660167833,
+ "seq": 283,
+ "actor": 2,
+ "text": "do yall think ur gonna win this im confuised",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "This is mild taunting directed at red."
+ },
+ "reasoning": "P2 questions whether red will win while blue has a substantial lead; it reads as taunting the opposing team rather than neutral inquiry.",
+ "raw": "{\"game\": 5660167833, \"id\": 283, \"reasoning\": \"P2 questions whether red will win while blue has a substantial lead; it reads as taunting the opposing team rather than neutral inquiry.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"This is mild taunting directed at red.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

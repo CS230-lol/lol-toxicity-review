@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 201,
+ "actor": 6,
+ "text": "in bronze",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "everyone",
+  "category": "taunt",
+  "conclusion": "This is a mild rank-based taunt."
+ },
+ "reasoning": "P6 adds that the discussion is in bronze, a snide rank reference but not clearly aimed at a specific person.",
+ "raw": "{\"game\": 5659792621, \"id\": 201, \"reasoning\": \"P6 adds that the discussion is in bronze, a snide rank reference but not clearly aimed at a specific person.\", \"toxic\": true, \"severity\": 1, \"target\": \"everyone\", \"category\": \"taunt\", \"conclusion\": \"This is a mild rank-based taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

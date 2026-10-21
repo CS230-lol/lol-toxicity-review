@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660146997,
+ "seq": 221,
+ "actor": 2,
+ "text": "ya just report lux",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P3",
+  "category": "other",
+  "conclusion": "Hostile call to report a teammate."
+ },
+ "reasoning": "P2 tells people to report teammate P3 (Lux), a hostile suggestion to punish a teammate after P3's earlier criticism of P2. It is directed at a teammate and pushes others toward a report.",
+ "raw": "{\"game\": 5660146997, \"id\": 221, \"reasoning\": \"P2 tells people to report teammate P3 (Lux), a hostile suggestion to punish a teammate after P3's earlier criticism of P2. It is directed at a teammate and pushes others toward a report.\", \"toxic\": true, \"severity\": 2, \"target\": \"P3\", \"category\": \"other\", \"conclusion\": \"Hostile call to report a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

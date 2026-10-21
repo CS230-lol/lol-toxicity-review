@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658998817,
+ "seq": 179,
+ "actor": 6,
+ "text": "i was taking that butt",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "banter",
+  "conclusion": "Silly remark, not aimed at hurting anyone."
+ },
+ "reasoning": "P6 (red top) says 'i was taking that butt' after a kill exchange in lane, an odd, silly remark with no clear target or hostility.",
+ "raw": "{\"game\": 5658998817, \"id\": 179, \"reasoning\": \"P6 (red top) says 'i was taking that butt' after a kill exchange in lane, an odd, silly remark with no clear target or hostility.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"banter\", \"conclusion\": \"Silly remark, not aimed at hurting anyone.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

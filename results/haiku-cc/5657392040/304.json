@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657392040,
+ "seq": 304,
+ "actor": 8,
+ "text": "gg",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "everyone",
+  "category": "none",
+  "conclusion": "Neutral 'gg'."
+ },
+ "reasoning": "P8 (red mid) types 'gg' at the end of the game, a standard closing message for both teams.",
+ "raw": "{\"game\": 5657392040, \"id\": 304, \"reasoning\": \"P8 (red mid) types 'gg' at the end of the game, a standard closing message for both teams.\", \"toxic\": false, \"severity\": 0, \"target\": \"everyone\", \"category\": \"none\", \"conclusion\": \"Neutral 'gg'.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

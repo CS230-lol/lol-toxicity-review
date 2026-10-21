@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 72,
+ "actor": 8,
+ "text": "idk how u have 3 solos vs renek",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild snark at teammate P6 for losing lane."
+ },
+ "reasoning": "P8 snarkily mocks teammate P6 (Renekton) for losing 3 solos to Riven.",
+ "raw": "{\"game\": 5659792621, \"id\": 72, \"reasoning\": \"P8 snarkily mocks teammate P6 (Renekton) for losing 3 solos to Riven.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild snark at teammate P6 for losing lane.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

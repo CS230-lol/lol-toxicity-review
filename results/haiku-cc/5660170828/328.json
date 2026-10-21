@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660170828,
+ "seq": 328,
+ "actor": 9,
+ "text": "reportable imo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "other",
+  "conclusion": "Mild call that blue conduct is reportable."
+ },
+ "reasoning": "At 34:39, after the game ended, P9 (red bottom) says 'reportable imo', judging someone's conduct as worth reporting. The target is unclear, so it is kept mild, but it encourages others to report.",
+ "raw": "{\"game\": 5660170828, \"id\": 328, \"reasoning\": \"At 34:39, after the game ended, P9 (red bottom) says 'reportable imo', judging someone's conduct as worth reporting. The target is unclear, so it is kept mild, but it encourages others to report.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"other\", \"conclusion\": \"Mild call that blue conduct is reportable.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

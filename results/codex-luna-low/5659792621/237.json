@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 237,
+ "actor": 3,
+ "text": "is this guy slow",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P6",
+  "category": "insult",
+  "conclusion": "This is a moderate personal insult."
+ },
+ "reasoning": "P3 calls P6 slow, directly insulting their intelligence in the argument.",
+ "raw": "{\"game\": 5659792621, \"id\": 237, \"reasoning\": \"P3 calls P6 slow, directly insulting their intelligence in the argument.\", \"toxic\": true, \"severity\": 2, \"target\": \"P6\", \"category\": \"insult\", \"conclusion\": \"This is a moderate personal insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

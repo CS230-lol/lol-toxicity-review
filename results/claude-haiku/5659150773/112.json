@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659150773,
+ "seq": 112,
+ "actor": 7,
+ "text": "nub",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "insult",
+  "conclusion": "Mild insult ('nub') at an enemy top laner."
+ },
+ "reasoning": "P7 (red Amumu) says 'nub' after P7 died-to-be-killed context; mild insult aimed at P1 or at blue team; right after P1 killed P7 region at 09:18 so aimed at P1 (blue Darius).",
+ "raw": "{\"game\": 5659150773, \"id\": 112, \"reasoning\": \"P7 (red Amumu) says 'nub' after P7 died-to-be-killed context; mild insult aimed at P1 or at blue team; right after P1 killed P7 region at 09:18 so aimed at P1 (blue Darius).\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"insult\", \"conclusion\": \"Mild insult ('nub') at an enemy top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

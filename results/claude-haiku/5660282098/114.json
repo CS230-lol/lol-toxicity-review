@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660282098,
+ "seq": 114,
+ "actor": 2,
+ "text": "lol what",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Bare reaction with no target, not toxic."
+ },
+ "reasoning": "P2 types 'lol what' at 16:31 right after P5 died to P9, with no clear target or insult; it reads as a reaction, not an attack.",
+ "raw": "{\"game\": 5660282098, \"id\": 114, \"reasoning\": \"P2 types 'lol what' at 16:31 right after P5 died to P9, with no clear target or insult; it reads as a reaction, not an attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Bare reaction with no target, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

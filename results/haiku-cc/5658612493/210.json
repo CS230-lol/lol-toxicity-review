@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658612493,
+ "seq": 210,
+ "actor": 1,
+ "text": "0 gank hes crying",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mocks a teammate for zero ganks and complaining."
+ },
+ "reasoning": "P1 blames the jungler for zero ganks and says he is crying, mocking P2. It is a light blame and a mocking jab at a teammate.",
+ "raw": "{\"game\": 5658612493, \"id\": 210, \"reasoning\": \"P1 blames the jungler for zero ganks and says he is crying, mocking P2. It is a light blame and a mocking jab at a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mocks a teammate for zero ganks and complaining.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

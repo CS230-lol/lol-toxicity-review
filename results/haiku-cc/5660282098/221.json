@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660282098,
+ "seq": 221,
+ "actor": 2,
+ "text": "YW",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "none",
+  "conclusion": "Neutral reply, not toxic."
+ },
+ "reasoning": "P2 replies YW to the Baron remark. It is a neutral reply with no insult.",
+ "raw": "{\"game\": 5660282098, \"id\": 221, \"reasoning\": \"P2 replies YW to the Baron remark. It is a neutral reply with no insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"none\", \"conclusion\": \"Neutral reply, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

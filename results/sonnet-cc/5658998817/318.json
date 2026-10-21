@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658998817,
+ "seq": 318,
+ "actor": 8,
+ "text": "hes inting",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "flame_teammate",
+  "conclusion": "Repeated accusation of inting aimed at one teammate."
+ },
+ "reasoning": "P8 follows 'report briar' with 'hes inting', accusing teammate P7 of intentionally feeding for the second time in the game.",
+ "raw": "{\"game\": 5658998817, \"id\": 318, \"reasoning\": \"P8 follows 'report briar' with 'hes inting', accusing teammate P7 of intentionally feeding for the second time in the game.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"flame_teammate\", \"conclusion\": \"Repeated accusation of inting aimed at one teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

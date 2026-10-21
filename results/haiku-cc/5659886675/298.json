@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659886675,
+ "seq": 298,
+ "actor": 4,
+ "text": "im in your moms bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P8",
+  "category": "harassment",
+  "conclusion": "A crude sexual remark at P8."
+ },
+ "reasoning": "P4 (blue Yunara) answers P8's 'bot canyon' with a crude sexual yo-mama joke aimed at P8.",
+ "raw": "{\"game\": 5659886675, \"id\": 298, \"reasoning\": \"P4 (blue Yunara) answers P8's 'bot canyon' with a crude sexual yo-mama joke aimed at P8.\", \"toxic\": true, \"severity\": 2, \"target\": \"P8\", \"category\": \"harassment\", \"conclusion\": \"A crude sexual remark at P8.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

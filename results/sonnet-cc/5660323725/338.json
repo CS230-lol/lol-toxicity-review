@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660323725,
+ "seq": 338,
+ "actor": 2,
+ "text": "its obvious",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "none",
+  "conclusion": "Mildly dismissive explanation, not toxic."
+ },
+ "reasoning": "P2 says 'its obvious' explaining how he tracked P7; slightly dismissive but it is an answer to a gameplay question.",
+ "raw": "{\"game\": 5660323725, \"id\": 338, \"reasoning\": \"P2 says 'its obvious' explaining how he tracked P7; slightly dismissive but it is an answer to a gameplay question.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"none\", \"conclusion\": \"Mildly dismissive explanation, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

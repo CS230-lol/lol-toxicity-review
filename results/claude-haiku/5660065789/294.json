@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660065789,
+ "seq": 294,
+ "actor": 8,
+ "text": "look at ur champ lmao",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P5",
+  "category": "insult",
+  "conclusion": "Mild mocking of the Thresh player."
+ },
+ "reasoning": "P8 mocks P5's champion with 'look at ur champ lmao'. Snark aimed at a person.",
+ "raw": "{\"game\": 5660065789, \"id\": 294, \"reasoning\": \"P8 mocks P5's champion with 'look at ur champ lmao'. Snark aimed at a person.\", \"toxic\": true, \"severity\": 1, \"target\": \"P5\", \"category\": \"insult\", \"conclusion\": \"Mild mocking of the Thresh player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

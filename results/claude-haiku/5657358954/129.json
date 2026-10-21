@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5657358954,
+ "seq": 129,
+ "actor": 6,
+ "text": "who gaf",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not clearly toxic: dismissive but low impact."
+ },
+ "reasoning": "P6 says 'who gaf' dismissively, in reply to P10's 'WE TOOK LEAD'. It is low-impact and not a clear insult.",
+ "raw": "{\"game\": 5657358954, \"id\": 129, \"reasoning\": \"P6 says 'who gaf' dismissively, in reply to P10's 'WE TOOK LEAD'. It is low-impact and not a clear insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not clearly toxic: dismissive but low impact.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

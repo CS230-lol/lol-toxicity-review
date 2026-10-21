@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659886675,
+ "seq": 274,
+ "actor": 2,
+ "text": "adc is literally begging u get support",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "taunt",
+  "conclusion": "A mild mocking jab at P10."
+ },
+ "reasoning": "P2 (blue Nocturne) says the red ADC is begging for a support, a mocking jab at red support P10 for not supporting.",
+ "raw": "{\"game\": 5659886675, \"id\": 274, \"reasoning\": \"P2 (blue Nocturne) says the red ADC is begging for a support, a mocking jab at red support P10 for not supporting.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"taunt\", \"conclusion\": \"A mild mocking jab at P10.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

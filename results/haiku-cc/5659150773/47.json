@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659150773,
+ "seq": 47,
+ "actor": 3,
+ "text": "lol",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "A context-free laugh that is not toxic."
+ },
+ "reasoning": "P3 types only 'lol' with no target, which is a neutral reaction.",
+ "raw": "{\"game\": 5659150773, \"id\": 47, \"reasoning\": \"P3 types only 'lol' with no target, which is a neutral reaction.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"A context-free laugh that is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

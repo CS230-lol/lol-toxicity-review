@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660260235,
+ "seq": 216,
+ "actor": 6,
+ "text": "u got cooked twice",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "P6 mildly mocks P1’s performance."
+ },
+ "reasoning": "P6 taunts P1 after P1 has repeatedly died to P6 and P7, mocking their poor performance.",
+ "raw": "{\"game\": 5660260235, \"id\": 216, \"reasoning\": \"P6 taunts P1 after P1 has repeatedly died to P6 and P7, mocking their poor performance.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"P6 mildly mocks P1’s performance.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

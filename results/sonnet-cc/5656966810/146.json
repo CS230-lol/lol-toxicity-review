@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5656966810,
+ "seq": 146,
+ "actor": 5,
+ "text": "every game its a jg gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Light blame of the team's jungler."
+ },
+ "reasoning": "P5 complains that every game has a 'jg gap' after the enemy jungler dominated, which blames his own jungler P2 lightly.",
+ "raw": "{\"game\": 5656966810, \"id\": 146, \"reasoning\": \"P5 complains that every game has a 'jg gap' after the enemy jungler dominated, which blames his own jungler P2 lightly.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Light blame of the team's jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

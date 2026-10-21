@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659886675,
+ "seq": 248,
+ "actor": 2,
+ "text": "i pathed bot",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Neutral explanation."
+ },
+ "reasoning": "P2 explains 'i pathed bot' as his jungle route. Neutral game talk.",
+ "raw": "{\"game\": 5659886675, \"id\": 248, \"reasoning\": \"P2 explains 'i pathed bot' as his jungle route. Neutral game talk.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Neutral explanation.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

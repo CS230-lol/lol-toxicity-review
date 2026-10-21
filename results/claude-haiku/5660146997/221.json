@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660146997,
+ "seq": 221,
+ "actor": 2,
+ "text": "ya just report lux",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "other",
+  "conclusion": "Mild jab encouraging a report of a teammate."
+ },
+ "reasoning": "P2 tells the team to report teammate P3 (Lux) after P3 died. Encouraging a report of a teammate is a hostile jab, though not a sustained attack.",
+ "raw": "{\"game\": 5660146997, \"id\": 221, \"reasoning\": \"P2 tells the team to report teammate P3 (Lux) after P3 died. Encouraging a report of a teammate is a hostile jab, though not a sustained attack.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"other\", \"conclusion\": \"Mild jab encouraging a report of a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

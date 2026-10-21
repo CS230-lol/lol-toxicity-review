@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 265,
+ "actor": 5,
+ "text": "that was a lot",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral reaction, not toxic."
+ },
+ "reasoning": "At 25:17 P5 (blue utility) says 'that was a lot' about a fight that went badly. It is a neutral reaction.",
+ "raw": "{\"game\": 5657358954, \"id\": 265, \"reasoning\": \"At 25:17 P5 (blue utility) says 'that was a lot' about a fight that went badly. It is a neutral reaction.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral reaction, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

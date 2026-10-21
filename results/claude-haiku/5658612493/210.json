@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5658612493,
+ "seq": 210,
+ "actor": 1,
+ "text": "0 gank hes crying",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mocking a teammate for not ganking and 'crying'."
+ },
+ "reasoning": "P1 (blue top) says '0 gank hes crying' at 22:17, about its jungle P2 not ganking, while mocking the teammate's emotional state; this is a mild-to-moderate insult aimed at a teammate.",
+ "raw": "{\"game\": 5658612493, \"id\": 210, \"reasoning\": \"P1 (blue top) says '0 gank hes crying' at 22:17, about its jungle P2 not ganking, while mocking the teammate's emotional state; this is a mild-to-moderate insult aimed at a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mocking a teammate for not ganking and 'crying'.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

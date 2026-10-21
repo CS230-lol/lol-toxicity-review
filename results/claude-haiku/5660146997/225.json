@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660146997,
+ "seq": 225,
+ "actor": 8,
+ "text": "lux ur best player",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "taunt",
+  "conclusion": "Sarcastic enemy taunt at Lux."
+ },
+ "reasoning": "P8 (red mid, enemy) sarcastically says 'lux ur best player' to enemy Lux (P3) while being outplayed. It is mocking taunt with low impact.",
+ "raw": "{\"game\": 5660146997, \"id\": 225, \"reasoning\": \"P8 (red mid, enemy) sarcastically says 'lux ur best player' to enemy Lux (P3) while being outplayed. It is mocking taunt with low impact.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic enemy taunt at Lux.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

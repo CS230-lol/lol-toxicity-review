@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659150773,
+ "seq": 95,
+ "actor": 6,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Ambiguous '?' with no clear target, treated as not toxic."
+ },
+ "reasoning": "P6 types '?' just after the enemy jungler used his ultimate. No death or clear target, so it reads as confusion.",
+ "raw": "{\"game\": 5659150773, \"id\": 95, \"reasoning\": \"P6 types '?' just after the enemy jungler used his ultimate. No death or clear target, so it reads as confusion.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Ambiguous '?' with no clear target, treated as not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-04.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

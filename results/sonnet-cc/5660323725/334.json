@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660323725,
+ "seq": 334,
+ "actor": 7,
+ "text": "am i walking on wards everywhere I go?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Gameplay question, not toxic."
+ },
+ "reasoning": "P7 asks if he is walking on wards everywhere, a question about the game state.",
+ "raw": "{\"game\": 5660323725, \"id\": 334, \"reasoning\": \"P7 asks if he is walking on wards everywhere, a question about the game state.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Gameplay question, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

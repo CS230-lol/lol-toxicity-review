@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5658612493,
+ "seq": 266,
+ "actor": 6,
+ "text": "1.7 *",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Neutral self correction."
+ },
+ "reasoning": "P6 corrects the mastery figure to 1.7 million. It is a neutral correction.",
+ "raw": "{\"game\": 5658612493, \"id\": 266, \"reasoning\": \"P6 corrects the mastery figure to 1.7 million. It is a neutral correction.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Neutral self correction.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

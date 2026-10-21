@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659494125,
+ "seq": 186,
+ "actor": 2,
+ "text": "SO MUCH EGO AND TRASH",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "red",
+  "category": "insult",
+  "conclusion": "Direct insult toward the opposing team."
+ },
+ "reasoning": "P2 calls the opposing players egotistical and trash, directly insulting the red team.",
+ "raw": "{\"game\": 5659494125, \"id\": 186, \"reasoning\": \"P2 calls the opposing players egotistical and trash, directly insulting the red team.\", \"toxic\": true, \"severity\": 2, \"target\": \"red\", \"category\": \"insult\", \"conclusion\": \"Direct insult toward the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

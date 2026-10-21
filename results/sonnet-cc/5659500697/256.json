@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659500697,
+ "seq": 256,
+ "actor": 5,
+ "text": "honor j4",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic mocking of the enemy jungler."
+ },
+ "reasoning": "P5 says 'honor j4' about enemy jungler Jarvan IV (P7), who had just died in a fight. It reads as sarcasm.",
+ "raw": "{\"game\": 5659500697, \"id\": 256, \"reasoning\": \"P5 says 'honor j4' about enemy jungler Jarvan IV (P7), who had just died in a fight. It reads as sarcasm.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic mocking of the enemy jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

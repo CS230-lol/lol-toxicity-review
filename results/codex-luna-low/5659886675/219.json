@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 219,
+ "actor": 8,
+ "text": "tough",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild taunt after the fight."
+ },
+ "reasoning": "P8 says “tough” after the fight, which reads as a brief, mild taunt toward the recently defeated opponents.",
+ "raw": "{\"game\": 5659886675, \"id\": 219, \"reasoning\": \"P8 says “tough” after the fight, which reads as a brief, mild taunt toward the recently defeated opponents.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt after the fight.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

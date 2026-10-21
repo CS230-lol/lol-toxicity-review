@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660245705,
+ "seq": 243,
+ "actor": 3,
+ "text": "ur flash",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild mockery of the enemy's flash use."
+ },
+ "reasoning": "P3 says 'ur flash' right after the enemy Master Yi used Flash. It is a mild mocking taunt at the opposing side.",
+ "raw": "{\"game\": 5660245705, \"id\": 243, \"reasoning\": \"P3 says 'ur flash' right after the enemy Master Yi used Flash. It is a mild mocking taunt at the opposing side.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild mockery of the enemy's flash use.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

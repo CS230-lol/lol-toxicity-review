@@ -1,0 +1,181 @@
+{
+ "run": "claude-haiku",
+ "tool": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "game_id": 5660260235,
+ "lines": 16,
+ "returned": 16,
+ "usage": {
+  "input": 2,
+  "cache_write": 7928,
+  "cache_read": 2691,
+  "output": 3829,
+  "reasoning": 2019
+ },
+ "api_equiv_usd": 0.00352721,
+ "latency_s": 26.1,
+ "at": "2026-10-21T00:49:58+00:00",
+ "verdicts": [
+  {
+   "game": 5660260235,
+   "id": 210,
+   "reasoning": "P1 (blue top) tells the team to 'rep jg' right after P2 Olaf died, urging others to report their own jungler. This encourages reporting a teammate, which is mild toxicity aimed at P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Mild toxicity: encourages reporting the blue jungler after a death."
+  },
+  {
+   "game": 5660260235,
+   "id": 211,
+   "reasoning": "'ty' is a neutral thank-you with no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral thanks, not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 212,
+   "reasoning": "Right after 'rep jg', P1 calls 'dogshit' at 10:00, which reads as an insult to their jungler P2 Olaf's play after a death.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Flames a teammate's jungle play with a demeaning insult."
+  },
+  {
+   "game": 5660260235,
+   "id": 213,
+   "reasoning": "Red top P6 Gangplank mocks blue top P1 with 'xd?' after P1 died and was flamed, a light taunt aimed at an opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking taunt at an enemy."
+  },
+  {
+   "game": 5660260235,
+   "id": 216,
+   "reasoning": "P6 gloats to P1 that they 'got cooked twice', mocking the blue top laner's deaths to Gangplank.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild gloating taunt at an enemy laner."
+  },
+  {
+   "game": 5660260235,
+   "id": 260,
+   "reasoning": "P1 posts 'rep' at 11:55, which encourages reporting an unnamed player after a rough stretch. The target is unclear, so it is kept at mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Mild encouragement to report a player, target unclear."
+  },
+  {
+   "game": 5660260235,
+   "id": 263,
+   "reasoning": "P3 replies 'yes' to P1's reporting push. A bare agreement with no insult, so it is kept at not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Bare agreement with no clear target or insult."
+  },
+  {
+   "game": 5660260235,
+   "id": 265,
+   "reasoning": "P3 says 'reporty him', explicitly urging the team to report a specific player. This is toxic encouragement of reporting, target is unclear but likely a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Encourages reporting a specific player, mild toxicity."
+  },
+  {
+   "game": 5660260235,
+   "id": 266,
+   "reasoning": "'pls' is a bare continuation of the reporting request. Too little content to be sure it's an insult, so it is kept at not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Bare filler, not clearly toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 279,
+   "reasoning": "P1 says 'blind' at 13:03, a possibly snarky remark about someone's missed play. Ambiguous target and no clear intent to hurt, so it is kept at not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Ambiguous one-word remark, not clearly toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 305,
+   "reasoning": "P3 Nasus comments that someone is 'fast as hell with t1 boots', a neutral observation about an opponent's movement speed with no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral comment about movement speed."
+  },
+  {
+   "game": 5660260235,
+   "id": 306,
+   "reasoning": "P8 Akali complains that a teammate's E gives the enemy too much distance, a passive criticism of a teammate's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "Mild passive-aggressive criticism of a teammate's play."
+  },
+  {
+   "game": 5660260235,
+   "id": 321,
+   "reasoning": "'Gg' is a standard end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 322,
+   "reasoning": "'gg' is a standard end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 323,
+   "reasoning": "'GG!' is a standard end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 328,
+   "reasoning": "'gg' is a standard end-of-game greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  }
+ ]
+}

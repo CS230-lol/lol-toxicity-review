@@ -1,0 +1,51 @@
+{
+ "run": "codex-luna-low",
+ "tool": "codex",
+ "model": "gpt-6-luna",
+ "effort": "low",
+ "game_id": 5656966810,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 7308,
+  "cache_write": 0,
+  "cache_read": 12416,
+  "output": 236,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0010702560000000001,
+ "latency_s": 13.8,
+ "at": "2026-10-21T00:50:39+00:00",
+ "verdicts": [
+  {
+   "game": 5656966810,
+   "id": 9,
+   "reasoning": "P1's playful challenge to opponents is light, flirtatious banter without a clear target or intent to hurt.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "This is playful all-chat banter, not toxic."
+  },
+  {
+   "game": 5656966810,
+   "id": 146,
+   "reasoning": "P5 complains that their jungle role keeps underperforming, likely criticizing their own jungler P2 after repeated deaths and unfavorable exchanges. It is mild blame rather than a direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "This is a mild teammate-directed complaint."
+  },
+  {
+   "game": 5656966810,
+   "id": 336,
+   "reasoning": "P7 says a routine good game to everyone at the end, with no insult or hostile context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "This is a neutral sportsmanship message."
+  }
+ ]
+}

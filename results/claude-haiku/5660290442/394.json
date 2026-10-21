@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660290442,
+ "seq": 394,
+ "actor": 2,
+ "text": "XD yi player",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Light mocking jab at the enemy Yi player."
+ },
+ "reasoning": "P2 says 'XD yi player' after P7 (Yi) got kills, a mild jab at the enemy Yi player.",
+ "raw": "{\"game\": 5660290442, \"id\": 394, \"reasoning\": \"P2 says 'XD yi player' after P7 (Yi) got kills, a mild jab at the enemy Yi player.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Light mocking jab at the enemy Yi player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

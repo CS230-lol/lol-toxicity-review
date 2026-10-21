@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660315825,
+ "seq": 493,
+ "actor": 6,
+ "text": "gank the tank",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "none",
+  "conclusion": "Running joke, not toxic."
+ },
+ "reasoning": "P6 (red top) repeats the gank the tank meme right after P1 died. It is a running joke that P1 himself has used, so it is not a serious attack.",
+ "raw": "{\"game\": 5660315825, \"id\": 493, \"reasoning\": \"P6 (red top) repeats the gank the tank meme right after P1 died. It is a running joke that P1 himself has used, so it is not a serious attack.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"none\", \"conclusion\": \"Running joke, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

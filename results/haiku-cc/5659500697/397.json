@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5659500697,
+ "seq": 397,
+ "actor": 5,
+ "text": "someone nerf locke",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Balance joke aimed at no one, not toxic."
+ },
+ "reasoning": "P5 says 'someone nerf locke', a joke about the champion's strength. It complains about the game rather than a person.",
+ "raw": "{\"game\": 5659500697, \"id\": 397, \"reasoning\": \"P5 says 'someone nerf locke', a joke about the champion's strength. It complains about the game rather than a person.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Balance joke aimed at no one, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

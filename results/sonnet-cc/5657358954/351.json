@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 351,
+ "actor": 6,
+ "text": "maybe if my jinx n yuumi werent shit pigs",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Direct insult of his own bot lane teammates (P9 and P10)."
+ },
+ "reasoning": "P6 (red top) blames his own bot lane, saying 'maybe if my jinx n yuumi werent shit pigs', insulting teammates P9 and P10 after losing.",
+ "raw": "{\"game\": 5657358954, \"id\": 351, \"reasoning\": \"P6 (red top) blames his own bot lane, saying 'maybe if my jinx n yuumi werent shit pigs', insulting teammates P9 and P10 after losing.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Direct insult of his own bot lane teammates (P9 and P10).\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

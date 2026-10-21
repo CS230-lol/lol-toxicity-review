@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 0,
+ "actor": 8,
+ "text": "what rank's ur main jinx",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "none",
+  "conclusion": "A straightforward question is not toxic."
+ },
+ "reasoning": "P8 asks P4 about their main's rank; this is a neutral question.",
+ "raw": "{\"game\": 5659792621, \"id\": 0, \"reasoning\": \"P8 asks P4 about their main's rank; this is a neutral question.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"none\", \"conclusion\": \"A straightforward question is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

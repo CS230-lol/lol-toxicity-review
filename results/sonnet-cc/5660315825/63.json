@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5660315825,
+ "seq": 63,
+ "actor": 1,
+ "text": "gank the tank, idgaf",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild passive-aggressive blame of the jungler."
+ },
+ "reasoning": "P1 (top) has died repeatedly to the enemy laner and snaps 'gank the tank, idgaf', a passive-aggressive blame of his jungler P2.",
+ "raw": "{\"game\": 5660315825, \"id\": 63, \"reasoning\": \"P1 (top) has died repeatedly to the enemy laner and snaps 'gank the tank, idgaf', a passive-aggressive blame of his jungler P2.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild passive-aggressive blame of the jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

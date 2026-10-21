@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5659792621,
+ "seq": 128,
+ "actor": 6,
+ "text": "gtfo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild hostile dismissal of P1."
+ },
+ "reasoning": "P6 tells P1 'gtfo' after P1 killed them. Hostile dismissal of an opponent.",
+ "raw": "{\"game\": 5659792621, \"id\": 128, \"reasoning\": \"P6 tells P1 'gtfo' after P1 killed them. Hostile dismissal of an opponent.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild hostile dismissal of P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:00+00:00"
+}

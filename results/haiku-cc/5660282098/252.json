@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660282098,
+ "seq": 252,
+ "actor": 7,
+ "text": "ruuuun",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild taunt at blue's retreat."
+ },
+ "reasoning": "P7 tells blue to run, a taunt that mocks their retreat.",
+ "raw": "{\"game\": 5660282098, \"id\": 252, \"reasoning\": \"P7 tells blue to run, a taunt that mocks their retreat.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at blue's retreat.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

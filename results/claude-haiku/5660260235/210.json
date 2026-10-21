@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660260235,
+ "seq": 210,
+ "actor": 1,
+ "text": "rep jg",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "Mild toxicity: encourages reporting the blue jungler after a death."
+ },
+ "reasoning": "P1 (blue top) tells the team to 'rep jg' right after P2 Olaf died, urging others to report their own jungler. This encourages reporting a teammate, which is mild toxicity aimed at P2.",
+ "raw": "{\"game\": 5660260235, \"id\": 210, \"reasoning\": \"P1 (blue top) tells the team to 'rep jg' right after P2 Olaf died, urging others to report their own jungler. This encourages reporting a teammate, which is mild toxicity aimed at P2.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"Mild toxicity: encourages reporting the blue jungler after a death.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

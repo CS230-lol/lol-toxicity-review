@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659351623,
+ "seq": 450,
+ "actor": 6,
+ "text": "ty for yummy lp",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild gloating at an enemy."
+ },
+ "reasoning": "P6 thanks P1 for 'yummy lp', gloating about P1's loss right after insulting him.",
+ "raw": "{\"game\": 5659351623, \"id\": 450, \"reasoning\": \"P6 thanks P1 for 'yummy lp', gloating about P1's loss right after insulting him.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild gloating at an enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-05.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

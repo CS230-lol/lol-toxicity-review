@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5660342454,
+ "seq": 533,
+ "actor": 8,
+ "text": "penta?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "This playful comment is not toxic."
+ },
+ "reasoning": "P8 asks “penta?” after P7's quadra kill, apparently hoping P7 gets a pentakill; it is light game-related banter, not an attack on a player.",
+ "raw": "{\"game\": 5660342454, \"id\": 533, \"reasoning\": \"P8 asks “penta?” after P7's quadra kill, apparently hoping P7 gets a pentakill; it is light game-related banter, not an attack on a player.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"This playful comment is not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

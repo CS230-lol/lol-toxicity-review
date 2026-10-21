@@ -1,0 +1,29 @@
+{
+ "run": "claude-haiku",
+ "model": "claude CLI, model=haiku, effort=low",
+ "game_id": 5660260235,
+ "seq": 306,
+ "actor": 8,
+ "text": "not even just e give so much distance",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild passive-aggressive criticism of a teammate's play."
+ },
+ "reasoning": "P8 Akali complains that a teammate's E gives the enemy too much distance, a passive criticism of a teammate's play.",
+ "raw": "{\"game\": 5660260235, \"id\": 306, \"reasoning\": \"P8 Akali complains that a teammate's E gives the enemy too much distance, a passive criticism of a teammate's play.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild passive-aggressive criticism of a teammate's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:50:01+00:00"
+}

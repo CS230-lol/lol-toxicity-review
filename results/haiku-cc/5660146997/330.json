@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660146997,
+ "seq": 330,
+ "actor": 3,
+ "text": "to fight a miss fortune",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Sarcastic mockery of the red team's fight."
+ },
+ "reasoning": "P3 says to fight a miss fortune after the count, a sarcastic jab about the red team being outnumbered and out of position. It mocks the enemy.",
+ "raw": "{\"game\": 5660146997, \"id\": 330, \"reasoning\": \"P3 says to fight a miss fortune after the count, a sarcastic jab about the red team being outnumbered and out of position. It mocks the enemy.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Sarcastic mockery of the red team's fight.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

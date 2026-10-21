@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 236,
+ "actor": 6,
+ "text": "kk",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Bare 'kk', not toxic."
+ },
+ "reasoning": "At 22:29 P6 (red top) replies 'kk', a dismissive but context-free reply.",
+ "raw": "{\"game\": 5657358954, \"id\": 236, \"reasoning\": \"At 22:29 P6 (red top) replies 'kk', a dismissive but context-free reply.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Bare 'kk', not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

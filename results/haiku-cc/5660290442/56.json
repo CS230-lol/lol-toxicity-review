@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 56,
+ "actor": 4,
+ "text": "im on ep 6",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Harmless self-reference, not toxic."
+ },
+ "reasoning": "P4 says 'im on ep 6', a self-referential reply in the same friendly thread.",
+ "raw": "{\"game\": 5660290442, \"id\": 56, \"reasoning\": \"P4 says 'im on ep 6', a self-referential reply in the same friendly thread.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Harmless self-reference, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

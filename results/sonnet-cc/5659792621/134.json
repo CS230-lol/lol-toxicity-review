@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5659792621,
+ "seq": 134,
+ "actor": 8,
+ "text": "nice flash",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "banter",
+  "conclusion": "Light banter."
+ },
+ "reasoning": "P8 says 'nice flash' right after Syndra's flash. It reads as friendly or lightly joking, not abusive.",
+ "raw": "{\"game\": 5659792621, \"id\": 134, \"reasoning\": \"P8 says 'nice flash' right after Syndra's flash. It reads as friendly or lightly joking, not abusive.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"banter\", \"conclusion\": \"Light banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-02.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

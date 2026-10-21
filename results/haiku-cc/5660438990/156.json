@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660438990,
+ "seq": 156,
+ "actor": 6,
+ "text": "wow your first actual kill on me and thats when im not fightiong you",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic jab at P1."
+ },
+ "reasoning": "Red top P6 mocks P1 with 'wow your first actual kill on me and thats when im not fightiong you', a sarcastic jab at P1's kill at 13:04. It is a mild taunt.",
+ "raw": "{\"game\": 5660438990, \"id\": 156, \"reasoning\": \"Red top P6 mocks P1 with 'wow your first actual kill on me and thats when im not fightiong you', a sarcastic jab at P1's kill at 13:04. It is a mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic jab at P1.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-07.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

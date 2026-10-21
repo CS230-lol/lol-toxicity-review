@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5657358954,
+ "seq": 130,
+ "actor": 10,
+ "text": "WE TOOK LEAD",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "none",
+  "conclusion": "Team celebration, not toxic."
+ },
+ "reasoning": "At 15:56 P10 (red utility) says 'WE TOOK LEAD' after a team gain. It celebrates the team's position and attacks no one.",
+ "raw": "{\"game\": 5657358954, \"id\": 130, \"reasoning\": \"At 15:56 P10 (red utility) says 'WE TOOK LEAD' after a team gain. It celebrates the team's position and attacks no one.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"none\", \"conclusion\": \"Team celebration, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:44:50+00:00"
+}

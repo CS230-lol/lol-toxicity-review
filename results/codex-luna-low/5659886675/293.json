@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659886675,
+ "seq": 293,
+ "actor": 4,
+ "text": "its what i do to your mothers flaps",
+ "verdict": {
+  "toxic": true,
+  "severity": 3,
+  "target": "red",
+  "category": "harassment",
+  "conclusion": "Severe crude sexual harassment toward the opposing team."
+ },
+ "reasoning": "P4 makes a crude sexual remark about the opponents' mothers. It is sexualized personal abuse directed at the other team.",
+ "raw": "{\"game\": 5659886675, \"id\": 293, \"reasoning\": \"P4 makes a crude sexual remark about the opponents' mothers. It is sexualized personal abuse directed at the other team.\", \"toxic\": true, \"severity\": 3, \"target\": \"red\", \"category\": \"harassment\", \"conclusion\": \"Severe crude sexual harassment toward the opposing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}

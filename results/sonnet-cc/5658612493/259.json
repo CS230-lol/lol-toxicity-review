@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5658612493,
+ "seq": 259,
+ "actor": 4,
+ "text": "no, the rumber is against a very bad ashe",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame of a teammate."
+ },
+ "reasoning": "P4 says the Rumble is against a very bad Ashe, a direct jab at teammate P1's skill.",
+ "raw": "{\"game\": 5658612493, \"id\": 259, \"reasoning\": \"P4 says the Rumble is against a very bad Ashe, a direct jab at teammate P1's skill.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame of a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-03.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-cc",
+ "model": "Claude Code subagent, model=sonnet",
+ "game_id": 5657358954,
+ "seq": 165,
+ "actor": 10,
+ "text": "THAT WENT BAD",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Comment on the fight, not toxic."
+ },
+ "reasoning": "P10 says 'THAT WENT BAD' after a failed fight, a comment on his own team's outcome.",
+ "raw": "{\"game\": 5657358954, \"id\": 165, \"reasoning\": \"P10 says 'THAT WENT BAD' after a failed fight, a comment on his own team's outcome.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Comment on the fight, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-01.jsonl",
+ "at": "2026-10-21T00:42:34+00:00"
+}

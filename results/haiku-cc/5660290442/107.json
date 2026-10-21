@@ -1,0 +1,29 @@
+{
+ "run": "haiku-cc",
+ "model": "Claude Code subagent, model=haiku",
+ "game_id": 5660290442,
+ "seq": 107,
+ "actor": 7,
+ "text": "jhin has palsay for sure",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Mild mocking jab at a teammate's aim."
+ },
+ "reasoning": "P7 (red Master Yi) says 'jhin has palsay for sure' to mock their own bot P9 for shaky aim. The disability term makes it worse than neutral, but it is a light jab at play rather than a direct insult.",
+ "raw": "{\"game\": 5660290442, \"id\": 107, \"reasoning\": \"P7 (red Master Yi) says 'jhin has palsay for sure' to mock their own bot P9 for shaky aim. The disability term makes it worse than neutral, but it is a light jab at play rather than a direct insult.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild mocking jab at a teammate's aim.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "part-06.jsonl",
+ "at": "2026-10-21T00:44:51+00:00"
+}

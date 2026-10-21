@@ -1,0 +1,29 @@
+{
+ "run": "codex-luna-low",
+ "model": "codex CLI, model=gpt-6-luna, effort=low",
+ "game_id": 5659792621,
+ "seq": 136,
+ "actor": 1,
+ "text": "could never be your fault right, games busted",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "This is a complaint about the game rather than toxic speech."
+ },
+ "reasoning": "P1 accuses the game of being broken and appears to address P8's criticism; the complaint is aimed primarily at the game.",
+ "raw": "{\"game\": 5659792621, \"id\": 136, \"reasoning\": \"P1 accuses the game of being broken and appears to address P8's criticism; the complaint is aimed primarily at the game.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"This is a complaint about the game rather than toxic speech.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T00:53:07+00:00"
+}
