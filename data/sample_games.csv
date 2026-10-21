@@ -1,0 +1,39 @@
+game_id,why,med_tier,queue_id,duration_s,ended_by,typed,flag,stars,tracked
+5658953953,IRON low-chat,IRON,420,2350,nexus,1,0,0,continues
+5657392040,IRON mid-chat,IRON,420,1943,nexus,5,0,0,continues
+5658998817,typed ***,IRON,420,2254,nexus,13,2,1,ends
+5657358954,IRON high-chat,IRON,420,1856,nexus,39,1,0,continues
+5660408841,BRONZE low-chat,BRONZE,420,1533,nexus,4,0,0,continues
+5660170828,BRONZE mid-chat,BRONZE,420,2081,nexus,7,1,0,continues
+5659494125,heavy flagged chat,BRONZE,420,2379,nexus,21,11,0,continues
+5658999531,BRONZE high-chat,BRONZE,420,1822,nexus,24,0,0,continues
+5659792621,heavy flagged chat,BRONZE,420,1320,surrender,84,8,0,ends
+5660234160,SILVER low-chat,SILVER,420,2035,nexus,2,0,0,ends
+5660315825,SILVER mid-chat,SILVER,420,2472,nexus,13,1,0,continues
+5660146997,SILVER high-chat,SILVER,420,2439,nexus,26,1,0,continues
+5658612493,typed ***,SILVER,420,1632,nexus,38,2,1,ends
+5660065789,typed ***,SILVER,420,2014,nexus,65,2,1,continues
+5658226850,GOLD low-chat,GOLD,420,1440,nexus,0,0,0,continues
+5658876434,queue 400,GOLD,400,1955,surrender,3,0,0,continues
+5660167833,GOLD mid-chat,GOLD,420,1465,surrender,7,0,0,continues
+5660282098,queue 440,GOLD,440,1865,nexus,12,0,0,continues
+5659150773,GOLD high-chat,GOLD,420,1553,surrender,24,2,0,ends
+5659886675,typed ***,GOLD,420,1617,nexus,40,2,2,continues
+5660342454,PLATINUM low-chat,PLATINUM,420,1971,nexus,2,0,0,unknown
+5658850101,queue 440,PLATINUM,440,2928,nexus,5,0,0,continues
+5661563343,PLATINUM mid-chat,PLATINUM,420,1989,nexus,6,1,0,continues
+5657538135,PLATINUM high-chat,PLATINUM,420,1874,surrender,20,3,0,none
+5660245705,typed ***,PLATINUM,420,2287,nexus,22,0,1,continues
+5659754213,EMERALD low-chat,EMERALD,420,2382,nexus,4,1,0,continues
+5659500697,EMERALD mid-chat,EMERALD,420,2143,nexus,14,0,0,continues
+5659351623,EMERALD high-chat,EMERALD,420,1804,nexus,27,2,0,ends
+5656966810,DIAMOND low-chat,DIAMOND,420,1198,surrender,3,0,0,continues
+5659845377,DIAMOND mid-chat,DIAMOND,420,1746,nexus,5,1,0,none
+5660359514,queue 400,DIAMOND,400,1151,surrender,11,0,0,continues
+5660290442,DIAMOND high-chat,DIAMOND,420,1508,nexus,26,2,0,continues
+5657504352,no typed chat (control),MASTER+,420,921,surrender,0,0,0,none
+5659476480,no typed chat (control),MASTER+,420,1617,nexus,0,0,0,continues
+5659399526,MASTER+ low-chat,MASTER+,420,1436,nexus,3,0,0,ends
+5660323725,MASTER+ mid-chat,MASTER+,420,1853,nexus,14,1,0,continues
+5660260235,MASTER+ high-chat,MASTER+,420,918,surrender,16,2,0,continues
+5660438990,queue 480,,480,913,surrender,27,2,0,continues
