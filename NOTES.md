@@ -41,3 +41,25 @@ The brief's $0.10 / $0.01 / $0.50 are the `global.` numbers. The `us.` profile w
   `cache_write_tokens`, `output_tokens_details.reasoning_tokens`.
 
 (Findings from the actual runs are appended below.)
+
+## Still blocked after the agreements (2026-10-20 17:28 PT)
+
+- 6+ minutes after both agreements read AVAILABLE (and authorization, entitlement and region all AVAILABLE), every call to
+  `us.anthropic.claude-haiku-5-5` and `us.openai.gpt-6-luna` still returns 403 "<model> is not available for this account …
+  contact AWS Sales". The account is on the PAID plan. Haiku 4.5 and gpt-oss work.
+- Service Quotas (us-west-2) show an account-level restriction:
+
+  | Quota | Code | Account | AWS default |
+  |---|---|---|---|
+  | Cross-region tokens/min, Claude Haiku 5.5 | L-47520EB7 | **0** | 10,000,000 |
+  | Global cross-region tokens/min, Claude Haiku 5.5 | L-F26CA8D1 | **0** | 10,000,000 |
+  | Cross-region tokens/min, GPT-6 Luna | L-AB39D760 | 4,000,000 | 4,000,000 |
+  | Global cross-region tokens/day, GPT-6 Luna | L-C0FA489B | 216,000,000 | 5,760,000,000 |
+  | Model invocation max tokens/day, GPT-6 Luna | L-F3D482FA | 108,000,000 | 2,880,000,000 |
+
+- AWS documents this message as an extra per-account access check that Marketplace agreements don't grant
+  (https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html). AWS can lower an account's defaults based on
+  account age, usage and payment history (https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html). Community cases
+  with the same message were cleared through an AWS Support case. Quota-increase requests alone got template denials.
+- The Anthropic one-time use-case form has never been submitted. AWS says it's required before using Anthropic models. A
+  missing form normally returns `FTUFormNotFilled`, though, so it is likely not the (only) cause.
