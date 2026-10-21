@@ -4,8 +4,10 @@ Two cheap Bedrock LLMs (Claude Haiku 5.5, GPT-6 Luna) judge every typed all-chat
 the same lines in a local app, and it compares the models with your labels. Design: [SPEC.md](SPEC.md); Bedrock details
 and gaps: [NOTES.md](NOTES.md).
 
-The repo holds unmasked chat text (players are P1–P10; no Riot names, tags or puuids). It's local-only: don't push it
-anywhere public.
+**Private team repo** ([CS230-lol/lol-toxicity-review](https://github.com/CS230-lol/lol-toxicity-review)): keep it private and
+share it only with the team. Players appear only as P1–P10 (no Riot names, tags or puuids), but it holds unmasked chat text,
+and the Riot match IDs let anyone with Riot API access look up who played. `data/built/` (which does have names) and
+`labels.json` are not in git.
 
 ## Setup (once)
 

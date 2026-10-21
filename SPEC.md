@@ -33,7 +33,7 @@ cd "$DS" && python3 -I tools/build_dataset.py <repo>/data/built <gameId ...>
 game's 10 Riot names (and `name#tag`) become `P#`. Non-chat text (pings "has targeted <name> - (Champ)", system lines,
 disconnects) is scrubbed by plain substring; chat text by whole-word, case-insensitive match (so a name like "previous"
 doesn't eat normal words). Disconnect/reconnect lines are re-rendered from `target`, not from their text. The user agreed to
-send chat text to Bedrock. The repo is local-only and still holds unmasked chat: do not push it anywhere public.
+send chat text to Bedrock. The repo is a private team repo (CS230-lol/lol-toxicity-review) and still holds unmasked chat: keep it private.
 
 ## 2. Models (all billing through AWS Bedrock, us-west-2)
 
