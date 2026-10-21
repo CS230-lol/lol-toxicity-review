@@ -77,8 +77,8 @@ Also available: `claude-sonnet` and `codex-luna-medium`. Use `--only <game_id>` 
 
 ## 2c. Pasting into ChatGPT (optional)
 
-Bedrock access to Haiku 5.5 / GPT-6 Luna is blocked on this account for now (see NOTES.md and
-[support-case.md](support-case.md)). Meanwhile the same rubric runs as whole-game batch prompts: each prompt holds the rubric,
+Bedrock access to Haiku 5.5 / GPT-6 Luna is blocked on this account (see NOTES.md), so the models run through the local
+CLIs instead (section 2b). The same rubric runs as whole-game batch prompts: each prompt holds the rubric,
 then for each game the roster, every event, and the list of chat-line ids to judge. The model is told to judge each line
 only from what happened up to that line, but unlike the per-line API prompts it can see the rest of the game.
 

@@ -87,4 +87,5 @@ lines, 0 errors or parse failures, and 0 toxic/severity mismatches. None of it w
   write price), which is in its cost figure. Codex at effort low reported 0 reasoning tokens.
 - Codex prints enterprise-policy warnings (`windows.sandbox`, `approval_policy` falling back to required values); harmless.
 - Bedrock: the 20-minute retry loop after the agreements never got a 200. The Support API needs a Premium plan
-  (`SubscriptionRequiredException` on CreateCase), so the case must be filed in the console: see support-case.md.
+  (`SubscriptionRequiredException` on CreateCase), so a case would have to be filed in the console. Not pursued: the models
+  run through the local claude and codex CLIs instead.
