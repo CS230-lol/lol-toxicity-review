@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660260235,
+ "seq": 210,
+ "actor": 1,
+ "text": "rep jg",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of jungler."
+ },
+ "reasoning": "P1 asks to report own jungler (P2) after deaths; encourages reports.",
+ "raw": "{\"game\": 5660260235, \"id\": 210, \"reasoning\": \"P1 asks to report own jungler (P2) after deaths; encourages reports.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of jungler.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

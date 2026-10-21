@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 204,
+ "actor": 6,
+ "text": "fuck yall doin here",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild."
+ },
+ "reasoning": "Hostile at blue.",
+ "raw": "{\"game\": 5659792621, \"id\": 204, \"reasoning\": \"Hostile at blue.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

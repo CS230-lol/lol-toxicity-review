@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659886675,
+ "seq": 315,
+ "actor": 7,
+ "text": "9x shaco",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame."
+ },
+ "reasoning": "Blames Shaco after game end.",
+ "raw": "{\"game\": 5659886675, \"id\": 315, \"reasoning\": \"Blames Shaco after game end.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

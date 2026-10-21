@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659500697,
+ "seq": 275,
+ "actor": 5,
+ "text": "honor j4",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild repeated mocking."
+ },
+ "reasoning": "Repeated sarcastic 'honor j4' after enemy won a fight, mocking P7.",
+ "raw": "{\"game\": 5659500697, \"id\": 275, \"reasoning\": \"Repeated sarcastic 'honor j4' after enemy won a fight, mocking P7.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild repeated mocking.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

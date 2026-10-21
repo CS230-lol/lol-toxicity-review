@@ -1,0 +1,41 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660234160,
+ "lines": 2,
+ "returned": 2,
+ "usage": {
+  "input": 2,
+  "cache_write": 10796,
+  "cache_read": 2691,
+  "output": 297,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0464271,
+ "latency_s": 12.0,
+ "at": "2026-10-21T03:34:52+00:00",
+ "verdicts": [
+  {
+   "game": 5660234160,
+   "id": 228,
+   "reasoning": "P3 (blue mid) sends a lone '?' at 17:16, right after teammates P5 and P2 died in a fight. It's most likely aimed at the team's plays or at the enemies, and it's low impact. Mild at most.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild '?' after teammate deaths, a low-level flame."
+  },
+  {
+   "game": 5660234160,
+   "id": 460,
+   "reasoning": "P10 says 'gg' at game end, which is a normal sign-off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Standard gg, not toxic."
+  }
+ ]
+}

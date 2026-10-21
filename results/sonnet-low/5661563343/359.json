@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5661563343,
+ "seq": 359,
+ "actor": 1,
+ "text": "gg top gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild gloat at the enemy top laner."
+ },
+ "reasoning": "P1 says 'gg top gap' after the game, a gloat about beating the enemy top laner, P6. It is mild and reads as banter.",
+ "raw": "{\"game\": 5661563343, \"id\": 359, \"reasoning\": \"P1 says 'gg top gap' after the game, a gloat about beating the enemy top laner, P6. It is mild and reads as banter.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild gloat at the enemy top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

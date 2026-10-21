@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660146997,
+ "seq": 521,
+ "actor": 8,
+ "text": "GG EZ",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild taunt."
+ },
+ "reasoning": "Gloating 'GG EZ' at the losing team.",
+ "raw": "{\"game\": 5660146997, \"id\": 521, \"reasoning\": \"Gloating 'GG EZ' at the losing team.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

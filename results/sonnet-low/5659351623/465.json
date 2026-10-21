@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659351623,
+ "seq": 465,
+ "actor": 6,
+ "text": "gigantic pussy",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P1",
+  "category": "harassment",
+  "conclusion": "Repeated insult."
+ },
+ "reasoning": "Repeated insult at P1, continuing harassment.",
+ "raw": "{\"game\": 5659351623, \"id\": 465, \"reasoning\": \"Repeated insult at P1, continuing harassment.\", \"toxic\": true, \"severity\": 2, \"target\": \"P1\", \"category\": \"harassment\", \"conclusion\": \"Repeated insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

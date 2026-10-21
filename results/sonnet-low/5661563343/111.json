@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5661563343,
+ "seq": 111,
+ "actor": 1,
+ "text": "mad bro?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild taunt at the enemy top laner."
+ },
+ "reasoning": "P1 (blue top) taunts the enemy after killing P6 (Olaf) with 'mad bro?', mocking the opponent.",
+ "raw": "{\"game\": 5661563343, \"id\": 111, \"reasoning\": \"P1 (blue top) taunts the enemy after killing P6 (Olaf) with 'mad bro?', mocking the opponent.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt at the enemy top laner.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

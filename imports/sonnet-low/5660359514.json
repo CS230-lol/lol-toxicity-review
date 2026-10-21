@@ -1,0 +1,131 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660359514,
+ "lines": 11,
+ "returned": 11,
+ "usage": {
+  "input": 2,
+  "cache_write": 6298,
+  "cache_read": 2691,
+  "output": 918,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0346451,
+ "latency_s": 10.4,
+ "at": "2026-10-21T03:36:14+00:00",
+ "verdicts": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "P8 comments on Yone/Yasuo getting nerfed; general game talk, mild jab at champions.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 2,
+   "reasoning": "Typo correction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 3,
+   "reasoning": "Joke about nerfs, no person targeted.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 4,
+   "reasoning": "Hype comment about their own side.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "P8 sarcastically calls an opponent 'faker' asking what that was after a play; mild mocking.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mild mocking of enemy."
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "Calls enemy flash abuser after being outplayed; mild snark at Yasuo/Yone player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "Repeats 'flash abuser' jab at opponents.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mild repeated snark."
+  },
+  {
+   "game": 5660359514,
+   "id": 222,
+   "reasoning": "Mocks an enemy for lacking flash, after killing/dying; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "Playful emoticon at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

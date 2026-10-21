@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 74,
+ "actor": 6,
+ "text": "yeah i was slamming Q",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "Self-deprecating.",
+ "raw": "{\"game\": 5659792621, \"id\": 74, \"reasoning\": \"Self-deprecating.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

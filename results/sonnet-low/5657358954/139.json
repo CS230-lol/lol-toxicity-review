@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5657358954,
+ "seq": 139,
+ "actor": 10,
+ "text": "LMAO OK BET",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P1",
+  "category": "banter",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "Banter reply.",
+ "raw": "{\"game\": 5657358954, \"id\": 139, \"reasoning\": \"Banter reply.\", \"toxic\": false, \"severity\": 0, \"target\": \"P1\", \"category\": \"banter\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

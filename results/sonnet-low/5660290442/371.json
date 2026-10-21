@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660290442,
+ "seq": 371,
+ "actor": 3,
+ "text": "foir sure",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "Mild, joking agreement."
+ },
+ "reasoning": "Agreeing with the joke.",
+ "raw": "{\"game\": 5660290442, \"id\": 371, \"reasoning\": \"Agreeing with the joke.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"Mild, joking agreement.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

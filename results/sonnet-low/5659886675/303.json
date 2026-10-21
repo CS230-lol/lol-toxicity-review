@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659886675,
+ "seq": 303,
+ "actor": 10,
+ "text": "actually",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame."
+ },
+ "reasoning": "Self-aggrandizing comment, blames team implicitly.",
+ "raw": "{\"game\": 5659886675, \"id\": 303, \"reasoning\": \"Self-aggrandizing comment, blames team implicitly.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

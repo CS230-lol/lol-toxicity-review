@@ -1,0 +1,261 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659150773,
+ "lines": 24,
+ "returned": 24,
+ "usage": {
+  "input": 2,
+  "cache_write": 9620,
+  "cache_read": 2691,
+  "output": 1967,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.058423100000000006,
+ "latency_s": 13.6,
+ "at": "2026-10-21T03:35:31+00:00",
+ "verdicts": [
+  {
+   "game": 5659150773,
+   "id": 43,
+   "reasoning": "P9 calls P3 'dog' after killing them; demeaning taunt.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P3",
+   "category": "insult",
+   "conclusion": "Insulting taunt at enemy."
+  },
+  {
+   "game": 5659150773,
+   "id": 47,
+   "reasoning": "Just 'lol' reply, nothing aimed.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 57,
+   "reasoning": "P1 insults enemy jungler P7 after dying.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5659150773,
+   "id": 62,
+   "reasoning": "P1 mocks P7's rank/ability.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Mocking rank."
+  },
+  {
+   "game": 5659150773,
+   "id": 65,
+   "reasoning": "Mild mocking reply, 'someone's mad'.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659150773,
+   "id": 67,
+   "reasoning": "P1 taunts the enemy jungler to keep ganking top where P1 is winning.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659150773,
+   "id": 74,
+   "reasoning": "P7 calls P1 'nub' and says it's over.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5659150773,
+   "id": 88,
+   "reasoning": "P9 gloats about feeding Ahri, mocking blue team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659150773,
+   "id": 89,
+   "reasoning": "Laughing continuation of gloat.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659150773,
+   "id": 95,
+   "reasoning": "'?' after Sejuani ult, mild mocking at enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild '?'."
+  },
+  {
+   "game": 5659150773,
+   "id": 112,
+   "reasoning": "P7 calls P1 'nub' after kill.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5659150773,
+   "id": 118,
+   "reasoning": "Taunt at Darius, saying he's doomed/ 'ur doom'.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659150773,
+   "id": 303,
+   "reasoning": "P1 gloats the game is easy; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloat."
+  },
+  {
+   "game": 5659150773,
+   "id": 352,
+   "reasoning": "P2 mocks enemies' rank and comp.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5659150773,
+   "id": 356,
+   "reasoning": "P8 comments on Karma adc, mild banter/blaming.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 358,
+   "reasoning": "P3 starts a spelled-out insult to Karma P9 ('karma st down dog').",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Part of mild insult."
+  },
+  {
+   "game": 5659150773,
+   "id": 359,
+   "reasoning": "'st' part of 'sit down dog' retort at P9.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Mild retort."
+  },
+  {
+   "game": 5659150773,
+   "id": 360,
+   "reasoning": "'down' completes 'sit down dog' at P9.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Mild retort."
+  },
+  {
+   "game": 5659150773,
+   "id": 363,
+   "reasoning": "'dog' at P9, returning earlier insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5659150773,
+   "id": 366,
+   "reasoning": "Agreeing with banter, no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 367,
+   "reasoning": "P2 mocks the enemy's play, implying they could be better.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5659150773,
+   "id": 370,
+   "reasoning": "Continuation of build snark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5659150773,
+   "id": 372,
+   "reasoning": "Continuation of build comment about Fizz.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659150773,
+   "id": 384,
+   "reasoning": "Plain gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

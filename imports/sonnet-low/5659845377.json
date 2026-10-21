@@ -1,0 +1,71 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659845377,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 2,
+  "cache_write": 12678,
+  "cache_read": 2691,
+  "output": 540,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0563851,
+ "latency_s": 9.3,
+ "at": "2026-10-21T03:36:11+00:00",
+ "verdicts": [
+  {
+   "game": 5659845377,
+   "id": 516,
+   "reasoning": "P9 on losing red team says gg as nexus falls; neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Plain gg, not toxic."
+  },
+  {
+   "game": 5659845377,
+   "id": 519,
+   "reasoning": "P9 says 'report mid', encouraging reports against a player (likely own mid P8 or enemy P3 Yasuo). Encouraging reports is flagged as other, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "Mild call to report a player."
+  },
+  {
+   "game": 5659845377,
+   "id": 520,
+   "reasoning": "A lone '!' following the report call; emphasis, no clear extra toxicity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic on its own."
+  },
+  {
+   "game": 5659845377,
+   "id": 523,
+   "reasoning": "P5 (winning team) sarcastically mocks the enemy for losing, implying they didn't pay for a win. Mild taunt at red.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt at the losing team."
+  },
+  {
+   "game": 5659845377,
+   "id": 536,
+   "reasoning": "P3 says GG at end; sportsmanlike.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

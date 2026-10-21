@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660323725,
+ "seq": 494,
+ "actor": 7,
+ "text": "EVERYONE HAVIN A FIELD DAY IN MY JG",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "none",
+  "conclusion": "Venting, not toxic."
+ },
+ "reasoning": "Sarcastic complaint in caps about enemies farming his jungle; mild self-directed frustration.",
+ "raw": "{\"game\": 5660323725, \"id\": 494, \"reasoning\": \"Sarcastic complaint in caps about enemies farming his jungle; mild self-directed frustration.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"none\", \"conclusion\": \"Venting, not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

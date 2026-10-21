@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5656966810,
+ "seq": 146,
+ "actor": 5,
+ "text": "every game its a jg gap",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Mild teammate blame about jungle."
+ },
+ "reasoning": "P5 (blue support) blames the jungle gap, likely their own jungler P2 who is being outplayed, after repeated deaths. Mild blame of a teammate.",
+ "raw": "{\"game\": 5656966810, \"id\": 146, \"reasoning\": \"P5 (blue support) blames the jungle gap, likely their own jungler P2 who is being outplayed, after repeated deaths. Mild blame of a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild teammate blame about jungle.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

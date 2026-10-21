@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659886675,
+ "seq": 293,
+ "actor": 4,
+ "text": "its what i do to your mothers flaps",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "red",
+  "category": "insult",
+  "conclusion": "Crude sexual remark."
+ },
+ "reasoning": "Crude sexual 'your mothers' joke at opponents, banter.",
+ "raw": "{\"game\": 5659886675, \"id\": 293, \"reasoning\": \"Crude sexual 'your mothers' joke at opponents, banter.\", \"toxic\": true, \"severity\": 2, \"target\": \"red\", \"category\": \"insult\", \"conclusion\": \"Crude sexual remark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

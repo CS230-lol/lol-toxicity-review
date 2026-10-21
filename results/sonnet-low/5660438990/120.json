@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660438990,
+ "seq": 120,
+ "actor": 6,
+ "text": "nice int",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "flame_teammate",
+  "conclusion": "Sarcastic blame."
+ },
+ "reasoning": "P6 'nice int' sarcastic, likely at own team P10 or enemy; P6 died; target ambiguous, flame at teammate.",
+ "raw": "{\"game\": 5660438990, \"id\": 120, \"reasoning\": \"P6 'nice int' sarcastic, likely at own team P10 or enemy; P6 died; target ambiguous, flame at teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"flame_teammate\", \"conclusion\": \"Sarcastic blame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

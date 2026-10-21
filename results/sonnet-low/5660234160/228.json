@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660234160,
+ "seq": 228,
+ "actor": 3,
+ "text": "?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild '?' after teammate deaths, a low-level flame."
+ },
+ "reasoning": "P3 (blue mid) sends a lone '?' at 17:16, right after teammates P5 and P2 died in a fight. It's most likely aimed at the team's plays or at the enemies, and it's low impact. Mild at most.",
+ "raw": "{\"game\": 5660234160, \"id\": 228, \"reasoning\": \"P3 (blue mid) sends a lone '?' at 17:16, right after teammates P5 and P2 died in a fight. It's most likely aimed at the team's plays or at the enemies, and it's low impact. Mild at most.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild '?' after teammate deaths, a low-level flame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

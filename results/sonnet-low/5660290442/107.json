@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660290442,
+ "seq": 107,
+ "actor": 7,
+ "text": "jhin has palsay for sure",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "banter",
+  "conclusion": "Mild mocking joke."
+ },
+ "reasoning": "Joking that Jhin has palsy, referencing the character; mildly ableist mocking of a teammate-of-opponent but within the show joke.",
+ "raw": "{\"game\": 5660290442, \"id\": 107, \"reasoning\": \"Joking that Jhin has palsy, referencing the character; mildly ableist mocking of a teammate-of-opponent but within the show joke.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"banter\", \"conclusion\": \"Mild mocking joke.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

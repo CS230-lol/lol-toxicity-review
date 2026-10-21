@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658612493,
+ "seq": 265,
+ "actor": 6,
+ "text": "im 17 mil mastery",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "self",
+  "category": "banter",
+  "conclusion": "Harmless brag."
+ },
+ "reasoning": "Brag about mastery.",
+ "raw": "{\"game\": 5658612493, \"id\": 265, \"reasoning\": \"Brag about mastery.\", \"toxic\": false, \"severity\": 0, \"target\": \"self\", \"category\": \"banter\", \"conclusion\": \"Harmless brag.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

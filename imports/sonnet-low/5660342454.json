@@ -1,0 +1,41 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660342454,
+ "lines": 2,
+ "returned": 2,
+ "usage": {
+  "input": 2,
+  "cache_write": 12772,
+  "cache_read": 2691,
+  "output": 268,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0540411,
+ "latency_s": 4.7,
+ "at": "2026-10-21T03:35:27+00:00",
+ "verdicts": [
+  {
+   "game": 5660342454,
+   "id": 265,
+   "reasoning": "P10 (red) says 'lmao' right after dying to Ashe. It's a laugh with no clear target and no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660342454,
+   "id": 533,
+   "reasoning": "P8 (red) says 'penta?' while P7 has a quadra kill and the red team is winning. It reads as hype or excitement about the kill streak, not an insult to anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

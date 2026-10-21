@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659150773,
+ "seq": 43,
+ "actor": 9,
+ "text": "SIT DOWN DOG",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P3",
+  "category": "insult",
+  "conclusion": "Insulting taunt at enemy."
+ },
+ "reasoning": "P9 calls P3 'dog' after killing them; demeaning taunt.",
+ "raw": "{\"game\": 5659150773, \"id\": 43, \"reasoning\": \"P9 calls P3 'dog' after killing them; demeaning taunt.\", \"toxic\": true, \"severity\": 2, \"target\": \"P3\", \"category\": \"insult\", \"conclusion\": \"Insulting taunt at enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

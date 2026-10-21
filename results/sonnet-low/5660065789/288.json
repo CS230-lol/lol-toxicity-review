@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660065789,
+ "seq": 288,
+ "actor": 2,
+ "text": "what now?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P8",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "Question responding to the insult.",
+ "raw": "{\"game\": 5660065789, \"id\": 288, \"reasoning\": \"Question responding to the insult.\", \"toxic\": false, \"severity\": 0, \"target\": \"P8\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

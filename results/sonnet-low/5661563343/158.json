@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5661563343,
+ "seq": 158,
+ "actor": 1,
+ "text": "what did you even back to buy",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild snark about someone's recall or purchase."
+ },
+ "reasoning": "P1 asks what a teammate even went back to buy. It is snarky blame, but the target is unclear. It could be a teammate or an enemy, and P1 has been fighting P6 and P7 on the other team.",
+ "raw": "{\"game\": 5661563343, \"id\": 158, \"reasoning\": \"P1 asks what a teammate even went back to buy. It is snarky blame, but the target is unclear. It could be a teammate or an enemy, and P1 has been fighting P6 and P7 on the other team.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild snark about someone's recall or purchase.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

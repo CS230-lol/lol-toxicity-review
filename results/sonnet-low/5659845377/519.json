@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659845377,
+ "seq": 519,
+ "actor": 9,
+ "text": "report mid",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "other",
+  "conclusion": "Mild call to report a player."
+ },
+ "reasoning": "P9 says 'report mid', encouraging reports against a player (likely own mid P8 or enemy P3 Yasuo). Encouraging reports is flagged as other, mild.",
+ "raw": "{\"game\": 5659845377, \"id\": 519, \"reasoning\": \"P9 says 'report mid', encouraging reports against a player (likely own mid P8 or enemy P3 Yasuo). Encouraging reports is flagged as other, mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"other\", \"conclusion\": \"Mild call to report a player.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

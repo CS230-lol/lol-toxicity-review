@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660146997,
+ "seq": 230,
+ "actor": 8,
+ "text": "im yone i should have advantage but shes cooking",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "banter",
+  "conclusion": "Friendly."
+ },
+ "reasoning": "Self-deprecating/complimenting.",
+ "raw": "{\"game\": 5660146997, \"id\": 230, \"reasoning\": \"Self-deprecating/complimenting.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"banter\", \"conclusion\": \"Friendly.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

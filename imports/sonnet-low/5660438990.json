@@ -1,0 +1,291 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660438990,
+ "lines": 27,
+ "returned": 27,
+ "usage": {
+  "input": 2,
+  "cache_write": 5321,
+  "cache_read": 2691,
+  "output": 2222,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0437771,
+ "latency_s": 17.8,
+ "at": "2026-10-21T03:36:37+00:00",
+ "verdicts": [
+  {
+   "game": 5660438990,
+   "id": 4,
+   "reasoning": "P1 typing a garbled word after dying; unclear, no clear insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not clearly toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 5,
+   "reasoning": "P1 says 'ill get u' to P6 after dying; mild trash talk.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Mild threat-like banter."
+  },
+  {
+   "game": 5660438990,
+   "id": 16,
+   "reasoning": "P6 tells people to report Pyke, encouraging reports on an opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "other",
+   "conclusion": "Encourages reporting P10."
+  },
+  {
+   "game": 5660438990,
+   "id": 25,
+   "reasoning": "P10 sends a heart to enemies; playful.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Friendly/playful emote."
+  },
+  {
+   "game": 5660438990,
+   "id": 27,
+   "reasoning": "P6 '?' after Pyke heart and kill; mild annoyed taunt at P10.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild '?' at opponent."
+  },
+  {
+   "game": 5660438990,
+   "id": 29,
+   "reasoning": "P10 laughing; mild gloating in context but mostly playful.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 34,
+   "reasoning": "P6 '?' again at the enemy/teammate, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild '?'."
+  },
+  {
+   "game": 5660438990,
+   "id": 63,
+   "reasoning": "P6 says OKAY after spamming retreat pings; mild frustration, not clearly aimed.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 83,
+   "reasoning": "P2 laughing after a kill; no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 90,
+   "reasoning": "P6 calls someone trash after killing P1 and then dying; insult at P1.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5660438990,
+   "id": 91,
+   "reasoning": "P6 mocking P1 for giving Draven stacks.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mocking taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 117,
+   "reasoning": "P10 heart emote, playful.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 119,
+   "reasoning": "P6 '>?' at enemies after dying, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild '?'."
+  },
+  {
+   "game": 5660438990,
+   "id": 120,
+   "reasoning": "P6 'nice int' sarcastic, likely at own team P10 or enemy; P6 died; target ambiguous, flame at teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "flame_teammate",
+   "conclusion": "Sarcastic blame."
+  },
+  {
+   "game": 5660438990,
+   "id": 127,
+   "reasoning": "P4 complaining about P6's lucky crits; mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5660438990,
+   "id": 134,
+   "reasoning": "P4 continuing complaint about crits; game complaint.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 135,
+   "reasoning": "P6 mocks P4 'you lose buddy'.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 136,
+   "reasoning": "P6 mocking item diff.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 156,
+   "reasoning": "P6 mocking P1's kill, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660438990,
+   "id": 157,
+   "reasoning": "P6 'LOL' continuing mocking.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660438990,
+   "id": 186,
+   "reasoning": "P4 'gg 2v5' complaining about teammates, mild blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660438990,
+   "id": 187,
+   "reasoning": "P6 'ERZ' is 'EZ' typo at enemies.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "EZ taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 188,
+   "reasoning": "'g' short for gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 189,
+   "reasoning": "GG, neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 191,
+   "reasoning": "P6 EZ at the enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "EZ taunt."
+  },
+  {
+   "game": 5660438990,
+   "id": 192,
+   "reasoning": "gg, neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660438990,
+   "id": 193,
+   "reasoning": "P6 repeated EZ.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "EZ taunt."
+  }
+ ]
+}

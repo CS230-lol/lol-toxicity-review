@@ -1,0 +1,281 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660290442,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 2,
+  "cache_write": 10344,
+  "cache_read": 2691,
+  "output": 2054,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.062189100000000004,
+ "latency_s": 15.3,
+ "at": "2026-10-21T03:36:22+00:00",
+ "verdicts": [
+  {
+   "game": 5660290442,
+   "id": 54,
+   "reasoning": "Friendly chat about a TV show with an opponent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Friendly banter."
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "Laughing reaction, harmless.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 56,
+   "reasoning": "Show talk.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 58,
+   "reasoning": "Show joke comparing Jhin to a character, playful in friendly chat.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "Playful joke."
+  },
+  {
+   "game": 5660290442,
+   "id": 62,
+   "reasoning": "Excited reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 102,
+   "reasoning": "Show reference joke, continuing the running bit.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "Playful."
+  },
+  {
+   "game": 5660290442,
+   "id": 107,
+   "reasoning": "Joking that Jhin has palsy, referencing the character; mildly ableist mocking of a teammate-of-opponent but within the show joke.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "Mild mocking joke."
+  },
+  {
+   "game": 5660290442,
+   "id": 120,
+   "reasoning": "Profanity reaction to game events, no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 151,
+   "reasoning": "Typo of Ahri, likely calling out the enemy mid; no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 156,
+   "reasoning": "Repeats Ahri name, mild callout.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 158,
+   "reasoning": "Sarcastic jab at enemy Ahri who keeps dying to Malzahar.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 159,
+   "reasoning": "Snarky advice mocking Ahri for lacking ignite.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660290442,
+   "id": 193,
+   "reasoning": "Just a name callout, friendly context.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P9",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 221,
+   "reasoning": "Suggests reporting Ahri, jokingly; encourages reporting an opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "other",
+   "conclusion": "Mild report joke."
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "Mild gloating about the dragon.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloat."
+  },
+  {
+   "game": 5660290442,
+   "id": 370,
+   "reasoning": "Asks to report Jhin, though in a joking show context; encourages reporting.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Mild report call."
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "Agreeing with the joke.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "other",
+   "conclusion": "Mild, joking agreement."
+  },
+  {
+   "game": 5660290442,
+   "id": 372,
+   "reasoning": "Joke comparing Jhin to a character, playful.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "banter",
+   "conclusion": "Mild mocking joke."
+  },
+  {
+   "game": 5660290442,
+   "id": 375,
+   "reasoning": "Playful reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "Joking pun on penta kill, self-aware.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 394,
+   "reasoning": "Light joke about Yi player after penta.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Friendly banter."
+  },
+  {
+   "game": 5660290442,
+   "id": 399,
+   "reasoning": "Asks to have fun.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 421,
+   "reasoning": "Gloating about penta after a loss at the end; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild gloat."
+  },
+  {
+   "game": 5660290442,
+   "id": 422,
+   "reasoning": "Friendly gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 423,
+   "reasoning": "Friendly gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660290442,
+   "id": 428,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

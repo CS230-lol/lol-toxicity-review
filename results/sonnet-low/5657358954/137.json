@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5657358954,
+ "seq": 137,
+ "actor": 1,
+ "text": "gank you can't be talking you've been hiding since I was bron",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "insult",
+  "conclusion": "Mild insult."
+ },
+ "reasoning": "Insulting P10 as hiding and bad; mild-moderate jab.",
+ "raw": "{\"game\": 5657358954, \"id\": 137, \"reasoning\": \"Insulting P10 as hiding and bad; mild-moderate jab.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"insult\", \"conclusion\": \"Mild insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

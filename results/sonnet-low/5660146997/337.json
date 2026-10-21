@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660146997,
+ "seq": 337,
+ "actor": 3,
+ "text": "actual bronze lobotmy server",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "everyone",
+  "category": "insult",
+  "conclusion": "Demeaning insult."
+ },
+ "reasoning": "'Bronze lobotomy server' demeans players' ability.",
+ "raw": "{\"game\": 5660146997, \"id\": 337, \"reasoning\": \"'Bronze lobotomy server' demeans players' ability.\", \"toxic\": true, \"severity\": 2, \"target\": \"everyone\", \"category\": \"insult\", \"conclusion\": \"Demeaning insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

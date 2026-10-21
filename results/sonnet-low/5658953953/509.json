@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658953953,
+ "seq": 509,
+ "actor": 4,
+ "text": "ez",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild end-of-game \"ez\" gloat aimed at the red team."
+ },
+ "reasoning": "P4 says \"ez\" at game end, as blue destroys the red nexus tower. It is gloating at the red team, but the game was a long, back-and-forth one. That makes it mild.",
+ "raw": "{\"game\": 5658953953, \"id\": 509, \"reasoning\": \"P4 says \\\"ez\\\" at game end, as blue destroys the red nexus tower. It is gloating at the red team, but the game was a long, back-and-forth one. That makes it mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild end-of-game \\\"ez\\\" gloat aimed at the red team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

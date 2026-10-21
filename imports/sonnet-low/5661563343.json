@@ -1,0 +1,81 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5661563343,
+ "lines": 6,
+ "returned": 6,
+ "usage": {
+  "input": 2,
+  "cache_write": 8824,
+  "cache_read": 2691,
+  "output": 735,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0429191,
+ "latency_s": 13.6,
+ "at": "2026-10-21T03:35:44+00:00",
+ "verdicts": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "P1 (blue top) taunts the enemy after killing P6 (Olaf) with 'mad bro?', mocking the opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild taunt at the enemy top laner."
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "P1 asks what a teammate even went back to buy. It is snarky blame, but the target is unclear. It could be a teammate or an enemy, and P1 has been fighting P6 and P7 on the other team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild snark about someone's recall or purchase."
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "P7, on the losing red team, tells teammates to report P9 (Lucian) and P8 (Veigar) for AFK. This encourages reporting and blames teammates.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "flame_teammate",
+   "conclusion": "Blames teammates and urges reports against them."
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "P2 says 'jung diff' to the enemy jungler, P7, who is losing. It is a mild jab at the opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild taunt at the enemy jungler."
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "A plain 'gg' at the end of the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "P1 says 'gg top gap' after the game, a gloat about beating the enemy top laner, P6. It is mild and reads as banter.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild gloat at the enemy top laner."
+  }
+ ]
+}

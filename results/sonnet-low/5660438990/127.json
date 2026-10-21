@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660438990,
+ "seq": 127,
+ "actor": 4,
+ "text": "wow that was some lucky crits",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Mild snark."
+ },
+ "reasoning": "P4 complaining about P6's lucky crits; mild snark.",
+ "raw": "{\"game\": 5660438990, \"id\": 127, \"reasoning\": \"P4 complaining about P6's lucky crits; mild snark.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Mild snark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

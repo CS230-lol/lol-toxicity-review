@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660170828,
+ "seq": 240,
+ "actor": 1,
+ "text": "?",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "P1 says '?' after 'ff' while winning; mild confusion/sarcasm, not clearly aimed at anyone.",
+ "raw": "{\"game\": 5660170828, \"id\": 240, \"reasoning\": \"P1 says '?' after 'ff' while winning; mild confusion/sarcasm, not clearly aimed at anyone.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

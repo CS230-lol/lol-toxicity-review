@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660315825,
+ "seq": 90,
+ "actor": 1,
+ "text": "sending resources to kill a tank\\",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "taunt",
+  "conclusion": "Mild mocking."
+ },
+ "reasoning": "Sarcastic mocking of enemy jungle for ganking a tank.",
+ "raw": "{\"game\": 5660315825, \"id\": 90, \"reasoning\": \"Sarcastic mocking of enemy jungle for ganking a tank.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

@@ -1,0 +1,91 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660167833,
+ "lines": 7,
+ "returned": 7,
+ "usage": {
+  "input": 2,
+  "cache_write": 7472,
+  "cache_read": 2691,
+  "output": 656,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0367211,
+ "latency_s": 6.4,
+ "at": "2026-10-21T03:35:20+00:00",
+ "verdicts": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "Single stray character from P3, no meaning or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 115,
+   "reasoning": "Stray character, no meaning or target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 168,
+   "reasoning": "P2 says 'oh thanks' after a kill; likely sarcastic or thanking teammates, unclear and low impact. Treated as neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Ambiguous, treated as not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 283,
+   "reasoning": "P2, winning, asks the enemy if they think they'll win; mild mocking of the red team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunt at red."
+  },
+  {
+   "game": 5660167833,
+   "id": 291,
+   "reasoning": "Neutral 'ok', no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 299,
+   "reasoning": "Polite gg from the losing side.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660167833,
+   "id": 304,
+   "reasoning": "P2 (blue jungler) says 'jg gap' at the end, mocking enemy jungler P7 after winning.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild taunt at enemy jungle."
+  }
+ ]
+}

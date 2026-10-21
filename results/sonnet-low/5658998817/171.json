@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658998817,
+ "seq": 171,
+ "actor": 1,
+ "text": "what are u doıng on top",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "taunt",
+  "conclusion": "Mild snark."
+ },
+ "reasoning": "P1 asks Teemo what he's doing on top, mildly snarky but a question.",
+ "raw": "{\"game\": 5658998817, \"id\": 171, \"reasoning\": \"P1 asks Teemo what he's doing on top, mildly snarky but a question.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"taunt\", \"conclusion\": \"Mild snark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

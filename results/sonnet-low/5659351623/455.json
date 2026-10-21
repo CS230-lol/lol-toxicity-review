@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659351623,
+ "seq": 455,
+ "actor": 1,
+ "text": "im not the one giving it to u",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "banter",
+  "conclusion": "Mild snark."
+ },
+ "reasoning": "Mild retort to taunt.",
+ "raw": "{\"game\": 5659351623, \"id\": 455, \"reasoning\": \"Mild retort to taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"banter\", \"conclusion\": \"Mild snark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

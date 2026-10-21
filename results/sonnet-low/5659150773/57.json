@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659150773,
+ "seq": 57,
+ "actor": 1,
+ "text": "you suck mumu",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P7",
+  "category": "insult",
+  "conclusion": "Direct insult."
+ },
+ "reasoning": "P1 insults enemy jungler P7 after dying.",
+ "raw": "{\"game\": 5659150773, \"id\": 57, \"reasoning\": \"P1 insults enemy jungler P7 after dying.\", \"toxic\": true, \"severity\": 2, \"target\": \"P7\", \"category\": \"insult\", \"conclusion\": \"Direct insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

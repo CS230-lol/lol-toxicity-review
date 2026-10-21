@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 9,
+ "actor": 8,
+ "text": "only 4 games total",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P4",
+  "category": "banter",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "Joking jab.",
+ "raw": "{\"game\": 5659792621, \"id\": 9, \"reasoning\": \"Joking jab.\", \"toxic\": false, \"severity\": 0, \"target\": \"P4\", \"category\": \"banter\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

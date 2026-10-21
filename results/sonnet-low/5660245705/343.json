@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660245705,
+ "seq": 343,
+ "actor": 4,
+ "text": "cait***",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "taunt",
+  "conclusion": "Mild snark continuation."
+ },
+ "reasoning": "Typo correction of the previous line.",
+ "raw": "{\"game\": 5660245705, \"id\": 343, \"reasoning\": \"Typo correction of the previous line.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"taunt\", \"conclusion\": \"Mild snark continuation.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

@@ -1,0 +1,671 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660065789,
+ "lines": 65,
+ "returned": 65,
+ "usage": {
+  "input": 2,
+  "cache_write": 12544,
+  "cache_read": 2691,
+  "output": 4598,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.09642909999999999,
+ "latency_s": 30.3,
+ "at": "2026-10-21T03:35:36+00:00",
+ "verdicts": [
+  {
+   "game": 5660065789,
+   "id": 149,
+   "reasoning": "Complaint about exhaust summoner, game-related.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 250,
+   "reasoning": "P2 defending teammate Yone, mild sarcasm to enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5660065789,
+   "id": 252,
+   "reasoning": "Mild snark at enemy for killing a downed player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 254,
+   "reasoning": "Dismissive 'ew' at opponent.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "banter",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 255,
+   "reasoning": "Returned 'ew', mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "banter",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 286,
+   "reasoning": "Calls Thresh (P5) a pedophile, a demeaning accusation.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Insulting accusation."
+  },
+  {
+   "game": 5660065789,
+   "id": 288,
+   "reasoning": "Question responding to the insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 294,
+   "reasoning": "Mocking the champion/player choice.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660065789,
+   "id": 295,
+   "reasoning": "Confused '?' reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 296,
+   "reasoning": "Calls player disgusting.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 297,
+   "reasoning": "Insult 'single' at P8, mild retaliation.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 314,
+   "reasoning": "Confusion, mild.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 316,
+   "reasoning": "Plain '?'.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 319,
+   "reasoning": "Telling P8 they're bad.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 320,
+   "reasoning": "Mocking P8's performance.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 322,
+   "reasoning": "Snark telling P8 to read a book.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 333,
+   "reasoning": "Insulting enemy team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 341,
+   "reasoning": "Taunt about dying.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 352,
+   "reasoning": "Mocks P2 as chronically online.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 354,
+   "reasoning": "Confusion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 355,
+   "reasoning": "Mocking level.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 356,
+   "reasoning": "Uses 'sped kid', ableist insult.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Ableist insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 359,
+   "reasoning": "Start of 'buy a rope' suicide suggestion.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Setup."
+  },
+  {
+   "game": 5660065789,
+   "id": 360,
+   "reasoning": "Telling P2 to buy a rope, suicide encouragement.",
+   "toxic": true,
+   "severity": 3,
+   "target": "P2",
+   "category": "harassment",
+   "conclusion": "Suicide encouragement."
+  },
+  {
+   "game": 5660065789,
+   "id": 361,
+   "reasoning": "Insult using Thresh as insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 364,
+   "reasoning": "Teammate praise, taunting enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660065789,
+   "id": 365,
+   "reasoning": "Retort.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 377,
+   "reasoning": "Insulting P2 as bad.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 384,
+   "reasoning": "Mocks P8 dying.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 388,
+   "reasoning": "Gloating after kill.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 392,
+   "reasoning": "Calls P2 'ape'.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 393,
+   "reasoning": "Mocking P8 as gray screen.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 394,
+   "reasoning": "Retort.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 396,
+   "reasoning": "Mild retort.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 397,
+   "reasoning": "Mocking P2.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 398,
+   "reasoning": "Joking comment.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 399,
+   "reasoning": "Condescending jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 400,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 403,
+   "reasoning": "Crude sexual remark mocking P8.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Crude sexual insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 439,
+   "reasoning": "Claims they're AI/bots, insulting.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 440,
+   "reasoning": "Laugh.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 444,
+   "reasoning": "Question mark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 450,
+   "reasoning": "Snarky retort.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 453,
+   "reasoning": "Snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 454,
+   "reasoning": "Dismissive.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 455,
+   "reasoning": "Just 'xd'.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 456,
+   "reasoning": "Sarcastic.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 459,
+   "reasoning": "Praise of teammate.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 469,
+   "reasoning": "Thanks for kill, neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 472,
+   "reasoning": "Sarcastic taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 473,
+   "reasoning": "Correction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 476,
+   "reasoning": "Sarcastic taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 484,
+   "reasoning": "Calls P8 loser.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5660065789,
+   "id": 485,
+   "reasoning": "Typo of next line, telling to lay off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 486,
+   "reasoning": "Asking to lay off.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 502,
+   "reasoning": "Mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P4",
+   "category": "flame_teammate",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 503,
+   "reasoning": "Questioning.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 504,
+   "reasoning": "Questioning absence.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 506,
+   "reasoning": "Complaint about being carried.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 508,
+   "reasoning": "Blames Thresh diff.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 509,
+   "reasoning": "Diff comment.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 513,
+   "reasoning": "Supp diff.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660065789,
+   "id": 514,
+   "reasoning": "Nonsense.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 516,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660065789,
+   "id": 517,
+   "reasoning": "gw luck.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

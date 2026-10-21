@@ -1,0 +1,91 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660170828,
+ "lines": 7,
+ "returned": 7,
+ "usage": {
+  "input": 2,
+  "cache_write": 8325,
+  "cache_read": 2691,
+  "output": 677,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.04034310000000001,
+ "latency_s": 8.8,
+ "at": "2026-10-21T03:34:38+00:00",
+ "verdicts": [
+  {
+   "game": 5660170828,
+   "id": 70,
+   "reasoning": "P3 says 'wp' after killing/trading; neutral or friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 239,
+   "reasoning": "P1 suggests ff while their team is winning heavily; odd but just a surrender suggestion, likely sarcastic or not meaningful.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild: ff suggestion that reads as sarcasm."
+  },
+  {
+   "game": 5660170828,
+   "id": 240,
+   "reasoning": "P1 says '?' after 'ff' while winning; mild confusion/sarcasm, not clearly aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 316,
+   "reasoning": "Standard gg at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 317,
+   "reasoning": "Standard wp, polite.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 318,
+   "reasoning": "Standard gg from opponent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660170828,
+   "id": 328,
+   "reasoning": "P9 says 'reportable imo' after the game, likely about a player on their own team or opponent; vague but calls for reporting, mild negativity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "none",
+   "category": "other",
+   "conclusion": "Mild: suggests someone is reportable."
+  }
+ ]
+}

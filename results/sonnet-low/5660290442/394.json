@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660290442,
+ "seq": 394,
+ "actor": 2,
+ "text": "XD yi player",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P7",
+  "category": "banter",
+  "conclusion": "Friendly banter."
+ },
+ "reasoning": "Light joke about Yi player after penta.",
+ "raw": "{\"game\": 5660290442, \"id\": 394, \"reasoning\": \"Light joke about Yi player after penta.\", \"toxic\": false, \"severity\": 0, \"target\": \"P7\", \"category\": \"banter\", \"conclusion\": \"Friendly banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

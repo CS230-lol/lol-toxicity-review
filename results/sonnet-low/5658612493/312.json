@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658612493,
+ "seq": 312,
+ "actor": 5,
+ "text": "just let us win",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "red",
+  "category": "banter",
+  "conclusion": "Banter."
+ },
+ "reasoning": "Joking.",
+ "raw": "{\"game\": 5658612493, \"id\": 312, \"reasoning\": \"Joking.\", \"toxic\": false, \"severity\": 0, \"target\": \"red\", \"category\": \"banter\", \"conclusion\": \"Banter.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

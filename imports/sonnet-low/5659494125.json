@@ -1,0 +1,231 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659494125,
+ "lines": 21,
+ "returned": 21,
+ "usage": {
+  "input": 2,
+  "cache_write": 16213,
+  "cache_read": 2691,
+  "output": 1706,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.08218510000000001,
+ "latency_s": 16.4,
+ "at": "2026-10-21T03:34:49+00:00",
+ "verdicts": [
+  {
+   "game": 5659494125,
+   "id": 151,
+   "reasoning": "P2 tells enemies it's a free win and says own team is no team; blames teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame of own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 153,
+   "reasoning": "P2 calls own team stupid.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insulting own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 178,
+   "reasoning": "P2 urges reporting, with context of flaming own team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Encourages reports against teammates."
+  },
+  {
+   "game": 5659494125,
+   "id": 179,
+   "reasoning": "Calls team stupid.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult at own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 180,
+   "reasoning": "Sarcastic gloating to enemies about LP gain, while undermining own team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659494125,
+   "id": 181,
+   "reasoning": "P7 snarkily tells P2 to stay in jungle; mild jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild snark at P2."
+  },
+  {
+   "game": 5659494125,
+   "id": 182,
+   "reasoning": "Repeats insult at own team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insulting own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 183,
+   "reasoning": "P6 confused question about LP, not an attack.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659494125,
+   "id": 184,
+   "reasoning": "Calls team trash.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult at own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 186,
+   "reasoning": "Insults team as ego and trash.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult at own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 204,
+   "reasoning": "Team trash again, sustained.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Sustained flaming."
+  },
+  {
+   "game": 5659494125,
+   "id": 207,
+   "reasoning": "Says team 0 IQ.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult at own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 216,
+   "reasoning": "Sarcastic remark about smite, likely at teammate or enemy after stolen dragon; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Mild sarcasm after lost dragon."
+  },
+  {
+   "game": 5659494125,
+   "id": 270,
+   "reasoning": "Team trash.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult at own team."
+  },
+  {
+   "game": 5659494125,
+   "id": 296,
+   "reasoning": "Calls for reporting team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "other",
+   "conclusion": "Encourages reporting teammates amid abuse."
+  },
+  {
+   "game": 5659494125,
+   "id": 297,
+   "reasoning": "Calls team trash.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5659494125,
+   "id": 308,
+   "reasoning": "Stupid team.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5659494125,
+   "id": 439,
+   "reasoning": "P9 calls someone (likely Ekko) a rat; mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5659494125,
+   "id": 707,
+   "reasoning": "P2 calls others noobs at end.",
+   "toxic": true,
+   "severity": 1,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5659494125,
+   "id": 710,
+   "reasoning": "Plain gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659494125,
+   "id": 711,
+   "reasoning": "Complaint about enemy team's organization; mild criticism of own team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of own team."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658998817,
+ "seq": 355,
+ "actor": 4,
+ "text": "TEEMO U LITTLE **********",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P6",
+  "category": "insult",
+  "conclusion": "Direct insult at Teemo."
+ },
+ "reasoning": "P4 yells at Teemo with a censored expletive insult after dying.",
+ "raw": "{\"game\": 5658998817, \"id\": 355, \"reasoning\": \"P4 yells at Teemo with a censored expletive insult after dying.\", \"toxic\": true, \"severity\": 2, \"target\": \"P6\", \"category\": \"insult\", \"conclusion\": \"Direct insult at Teemo.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

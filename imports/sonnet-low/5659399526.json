@@ -1,0 +1,51 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659399526,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 2,
+  "cache_write": 17045,
+  "cache_read": 2691,
+  "output": 312,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0715731,
+ "latency_s": 8.3,
+ "at": "2026-10-21T03:36:19+00:00",
+ "verdicts": [
+  {
+   "game": 5659399526,
+   "id": 412,
+   "reasoning": "P3 complains about the enemy ults (Qiyana R just used). It's about game mechanics, not aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Complaint about ults, not toxic."
+  },
+  {
+   "game": 5659399526,
+   "id": 750,
+   "reasoning": "Standard end-of-game 'gg' from P10.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral gg."
+  },
+  {
+   "game": 5659399526,
+   "id": 752,
+   "reasoning": "Standard 'gg' reply from P4.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Neutral gg."
+  }
+ ]
+}

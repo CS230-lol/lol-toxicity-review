@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660290442,
+ "seq": 370,
+ "actor": 7,
+ "text": "report the jhin please",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "other",
+  "conclusion": "Mild report call."
+ },
+ "reasoning": "Asks to report Jhin, though in a joking show context; encourages reporting.",
+ "raw": "{\"game\": 5660290442, \"id\": 370, \"reasoning\": \"Asks to report Jhin, though in a joking show context; encourages reporting.\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"other\", \"conclusion\": \"Mild report call.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

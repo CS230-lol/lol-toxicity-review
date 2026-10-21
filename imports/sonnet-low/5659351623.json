@@ -1,0 +1,291 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659351623,
+ "lines": 27,
+ "returned": 27,
+ "usage": {
+  "input": 2,
+  "cache_write": 14335,
+  "cache_read": 2691,
+  "output": 2009,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0777031,
+ "latency_s": 20.2,
+ "at": "2026-10-21T03:36:12+00:00",
+ "verdicts": [
+  {
+   "game": 5659351623,
+   "id": 303,
+   "reasoning": "Resigned comment after lost fight.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 304,
+   "reasoning": "Filler word.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 305,
+   "reasoning": "Leaving remark, no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 444,
+   "reasoning": "Sexually-charged gendered insult 'cunt' aimed at enemy top laner P1.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5659351623,
+   "id": 449,
+   "reasoning": "Neutral reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 450,
+   "reasoning": "Gloating about LP gained from beating P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659351623,
+   "id": 455,
+   "reasoning": "Mild retort to taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5659351623,
+   "id": 456,
+   "reasoning": "Insult 'massive pussy' directed at P1, mocking.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5659351623,
+   "id": 459,
+   "reasoning": "Explains being filled; not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 462,
+   "reasoning": "Explanation of role.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 464,
+   "reasoning": "Sarcastic dismissal, mild.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 465,
+   "reasoning": "Repeated insult at P1, continuing harassment.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P1",
+   "category": "harassment",
+   "conclusion": "Repeated insult."
+  },
+  {
+   "game": 5659351623,
+   "id": 466,
+   "reasoning": "Laughing reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 467,
+   "reasoning": "Self-statement.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 470,
+   "reasoning": "Telling P1 they should have dodged; mild jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild jab."
+  },
+  {
+   "game": 5659351623,
+   "id": 472,
+   "reasoning": "Blames own mid mildly in explanation.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5659351623,
+   "id": 482,
+   "reasoning": "Mocking P1's loss.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659351623,
+   "id": 483,
+   "reasoning": "Blames teammate mid as '1/10'.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame."
+  },
+  {
+   "game": 5659351623,
+   "id": 494,
+   "reasoning": "Joking comment to opponent.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 547,
+   "reasoning": "Complaint/question about a death, mild.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 549,
+   "reasoning": "Mild gloat about steal/last hit.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659351623,
+   "id": 587,
+   "reasoning": "Game-end remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 602,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659351623,
+   "id": 606,
+   "reasoning": "Telling enemy to blame their Nocturne; mild blame-shifting.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659351623,
+   "id": 609,
+   "reasoning": "Insults enemy Nocturne as dog shit.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "insult",
+   "conclusion": "Insult."
+  },
+  {
+   "game": 5659351623,
+   "id": 613,
+   "reasoning": "GGEZ gloat.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659351623,
+   "id": 615,
+   "reasoning": "Plain gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

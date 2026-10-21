@@ -1,0 +1,401 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5658612493,
+ "lines": 38,
+ "returned": 38,
+ "usage": {
+  "input": 2,
+  "cache_write": 8623,
+  "cache_read": 2691,
+  "output": 2937,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0641351,
+ "latency_s": 21.6,
+ "at": "2026-10-21T03:35:13+00:00",
+ "verdicts": [
+  {
+   "game": 5658612493,
+   "id": 53,
+   "reasoning": "P3 '?' after killing LeBlanc/Pantheon death; ambiguous, likely at a teammate or enemy, low impact.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Ambiguous '?', not clearly toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 57,
+   "reasoning": "P6 sympathetic to Ashe, friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Sympathetic, not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 183,
+   "reasoning": "P1 asks to report own jungler Olaf, blaming a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame and report request."
+  },
+  {
+   "game": 5658612493,
+   "id": 184,
+   "reasoning": "P7 states Olaf's score, neutral/mild jab at the blue team.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Factual remark."
+  },
+  {
+   "game": 5658612493,
+   "id": 210,
+   "reasoning": "P1 blames jungler for no ganks, says he's crying.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate flame."
+  },
+  {
+   "game": 5658612493,
+   "id": 212,
+   "reasoning": "P1 encourages reporting teammate Olaf.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Encouraging reports against a teammate."
+  },
+  {
+   "game": 5658612493,
+   "id": 220,
+   "reasoning": "P6 calls enemy Ashe top a troll.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5658612493,
+   "id": 230,
+   "reasoning": "P3 agrees Ashe is trolling, blaming own teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame."
+  },
+  {
+   "game": 5658612493,
+   "id": 242,
+   "reasoning": "P3 criticizes Ashe for dying and not using ult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame."
+  },
+  {
+   "game": 5658612493,
+   "id": 245,
+   "reasoning": "Continuation of criticism of Ashe.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame."
+  },
+  {
+   "game": 5658612493,
+   "id": 249,
+   "reasoning": "Confusion about something, no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 255,
+   "reasoning": "P6 defends Ashe while praising himself; friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Light banter."
+  },
+  {
+   "game": 5658612493,
+   "id": 259,
+   "reasoning": "P4 retorts that Ashe is bad, mild jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate dig."
+  },
+  {
+   "game": 5658612493,
+   "id": 265,
+   "reasoning": "Brag about mastery.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "banter",
+   "conclusion": "Harmless brag."
+  },
+  {
+   "game": 5658612493,
+   "id": 266,
+   "reasoning": "Correction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 273,
+   "reasoning": "Self-defense.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 274,
+   "reasoning": "Joking plea.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 276,
+   "reasoning": "Self-deprecating joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 278,
+   "reasoning": "P1 jabs jungler for no ganks.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5658612493,
+   "id": 279,
+   "reasoning": "Agreement, friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 290,
+   "reasoning": "Thanks, harmless.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 292,
+   "reasoning": "Joke, self-corrected.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 293,
+   "reasoning": "Correction of joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 303,
+   "reasoning": "Mild exclamation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 307,
+   "reasoning": "Enemy suggests ff while winning; mild.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 308,
+   "reasoning": "Refusal to ff.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 310,
+   "reasoning": "Playful reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 311,
+   "reasoning": "Mild snark at enemy, playful.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "banter",
+   "conclusion": "Banter."
+  },
+  {
+   "game": 5658612493,
+   "id": 312,
+   "reasoning": "Joking.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "banter",
+   "conclusion": "Banter."
+  },
+  {
+   "game": 5658612493,
+   "id": 314,
+   "reasoning": "Meme word.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 315,
+   "reasoning": "P7 mocks Ashe top again.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5658612493,
+   "id": 316,
+   "reasoning": "Laughing, continuing mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5658612493,
+   "id": 317,
+   "reasoning": "Snarky advice to Ashe.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5658612493,
+   "id": 319,
+   "reasoning": "Joking request.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 320,
+   "reasoning": "Sarcastic continuation about Ashe.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5658612493,
+   "id": 331,
+   "reasoning": "Friendly address.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658612493,
+   "id": 335,
+   "reasoning": "P3 blames jungler Kayn/Olaf; 'jungle canyon gg' mild complaint.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5658612493,
+   "id": 337,
+   "reasoning": "Joking request.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "banter",
+   "conclusion": "Banter."
+  }
+ ]
+}

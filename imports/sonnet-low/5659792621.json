@@ -1,0 +1,861 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659792621,
+ "lines": 84,
+ "returned": 84,
+ "usage": {
+  "input": 2,
+  "cache_write": 8353,
+  "cache_read": 2691,
+  "output": 5684,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0905251,
+ "latency_s": 36.0,
+ "at": "2026-10-21T03:35:14+00:00",
+ "verdicts": [
+  {
+   "game": 5659792621,
+   "id": 0,
+   "reasoning": "Question about rank.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "none",
+   "conclusion": "Neutral."
+  },
+  {
+   "game": 5659792621,
+   "id": 1,
+   "reasoning": "Answer/joke about rank.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Neutral."
+  },
+  {
+   "game": 5659792621,
+   "id": 2,
+   "reasoning": "Laughing at rank answer, mild.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P5",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 3,
+   "reasoning": "Self statement.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 4,
+   "reasoning": "Self question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 5,
+   "reasoning": "Friendly banter.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P8",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 6,
+   "reasoning": "Joking, odd but playful.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 7,
+   "reasoning": "Joke stat.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 8,
+   "reasoning": "Joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 9,
+   "reasoning": "Joking jab.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P4",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 10,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 11,
+   "reasoning": "Joking.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 12,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 18,
+   "reasoning": "Excuse after dying to tower; complaint.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 71,
+   "reasoning": "Joking accusation about lag.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 72,
+   "reasoning": "Teammate-ish comment about Renekton; mild jab at P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5659792621,
+   "id": 73,
+   "reasoning": "Calling P6 terrible, mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5659792621,
+   "id": 74,
+   "reasoning": "Self-deprecating.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 75,
+   "reasoning": "Self-deprecating.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 78,
+   "reasoning": "Rank talk.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 79,
+   "reasoning": "Rank talk.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 80,
+   "reasoning": "Joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 81,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 82,
+   "reasoning": "Mild rank jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 84,
+   "reasoning": "Answer.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 93,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 109,
+   "reasoning": "Frustration after a play, not clearly aimed; profanity.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 111,
+   "reasoning": "Complaint about CC.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P5",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 112,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 116,
+   "reasoning": "Direct 'fuck you' at opponent.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5659792621,
+   "id": 117,
+   "reasoning": "Complaint about game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 119,
+   "reasoning": "Calls play stupid, aimed at a player.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "insult",
+   "conclusion": "Mild flame."
+  },
+  {
+   "game": 5659792621,
+   "id": 128,
+   "reasoning": "'gtfo' dismissive.",
+   "toxic": true,
+   "severity": 1,
+   "target": "everyone",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 129,
+   "reasoning": "Laughing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 134,
+   "reasoning": "Sarcastic at own teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "flame_teammate",
+   "conclusion": "Snark."
+  },
+  {
+   "game": 5659792621,
+   "id": 136,
+   "reasoning": "Sarcastic jab at P6/teammate blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Snark."
+  },
+  {
+   "game": 5659792621,
+   "id": 139,
+   "reasoning": "Admitting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 141,
+   "reasoning": "Explanation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 143,
+   "reasoning": "Self-blame.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 171,
+   "reasoning": "Exasperation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 173,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 175,
+   "reasoning": "Sarcastic remark.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 176,
+   "reasoning": "Mild surrender talk.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "flame_teammate",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 200,
+   "reasoning": "Mocking blue kids.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 201,
+   "reasoning": "Continuing jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 202,
+   "reasoning": "Laugh.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 204,
+   "reasoning": "Hostile at blue.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 206,
+   "reasoning": "Crude sexual joke at P6.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "Crude remark."
+  },
+  {
+   "game": 5659792621,
+   "id": 214,
+   "reasoning": "Confusion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 216,
+   "reasoning": "Confusion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 219,
+   "reasoning": "Mocking rank.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 222,
+   "reasoning": "Snarky comeback at P6.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 226,
+   "reasoning": "Argument.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 227,
+   "reasoning": "Implied rank jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 228,
+   "reasoning": "Laugh.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 229,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 230,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 231,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 232,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 234,
+   "reasoning": "Reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 236,
+   "reasoning": "Confused reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 237,
+   "reasoning": "Calls P6 slow, mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 241,
+   "reasoning": "Question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 243,
+   "reasoning": "Explaining.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 244,
+   "reasoning": "Explaining.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 245,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 247,
+   "reasoning": "Reaction.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 249,
+   "reasoning": "Laugh.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 253,
+   "reasoning": "Argument.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 255,
+   "reasoning": "Complaint, not at person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 263,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 265,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 273,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 274,
+   "reasoning": "Mocking P6 for being solo'd.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame of teammate."
+  },
+  {
+   "game": 5659792621,
+   "id": 275,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 276,
+   "reasoning": "Laugh.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 280,
+   "reasoning": "Mocking blue.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 282,
+   "reasoning": "'real ez' taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5659792621,
+   "id": 291,
+   "reasoning": "Crude sexual insult at opponent.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P3",
+   "category": "insult",
+   "conclusion": "Crude insult."
+  },
+  {
+   "game": 5659792621,
+   "id": 312,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 313,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 314,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 317,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659792621,
+   "id": 320,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

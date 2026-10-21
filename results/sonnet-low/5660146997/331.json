@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660146997,
+ "seq": 331,
+ "actor": 3,
+ "text": "3",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame."
+ },
+ "reasoning": "Continued rant.",
+ "raw": "{\"game\": 5660146997, \"id\": 331, \"reasoning\": \"Continued rant.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

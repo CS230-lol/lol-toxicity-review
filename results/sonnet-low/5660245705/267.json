@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660245705,
+ "seq": 267,
+ "actor": 3,
+ "text": "go away",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P10",
+  "category": "taunt",
+  "conclusion": "Mild taunt."
+ },
+ "reasoning": "Telling the enemy to go away, in a taunting tone.",
+ "raw": "{\"game\": 5660245705, \"id\": 267, \"reasoning\": \"Telling the enemy to go away, in a taunting tone.\", \"toxic\": true, \"severity\": 1, \"target\": \"P10\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

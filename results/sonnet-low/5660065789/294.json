@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660065789,
+ "seq": 294,
+ "actor": 8,
+ "text": "look at ur champ lmao",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "insult",
+  "conclusion": "Mild mockery."
+ },
+ "reasoning": "Mocking the champion/player choice.",
+ "raw": "{\"game\": 5660065789, \"id\": 294, \"reasoning\": \"Mocking the champion/player choice.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"insult\", \"conclusion\": \"Mild mockery.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

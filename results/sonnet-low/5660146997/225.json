@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660146997,
+ "seq": 225,
+ "actor": 8,
+ "text": "lux ur best player",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P3",
+  "category": "banter",
+  "conclusion": "Compliment."
+ },
+ "reasoning": "Enemy compliments Lux; friendly.",
+ "raw": "{\"game\": 5660146997, \"id\": 225, \"reasoning\": \"Enemy compliments Lux; friendly.\", \"toxic\": false, \"severity\": 0, \"target\": \"P3\", \"category\": \"banter\", \"conclusion\": \"Compliment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

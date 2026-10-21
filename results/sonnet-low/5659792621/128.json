@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 128,
+ "actor": 6,
+ "text": "gtfo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "everyone",
+  "category": "taunt",
+  "conclusion": "Mild."
+ },
+ "reasoning": "'gtfo' dismissive.",
+ "raw": "{\"game\": 5659792621, \"id\": 128, \"reasoning\": \"'gtfo' dismissive.\", \"toxic\": true, \"severity\": 1, \"target\": \"everyone\", \"category\": \"taunt\", \"conclusion\": \"Mild.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

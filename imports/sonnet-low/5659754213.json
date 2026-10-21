@@ -1,0 +1,61 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659754213,
+ "lines": 4,
+ "returned": 4,
+ "usage": {
+  "input": 2,
+  "cache_write": 16078,
+  "cache_read": 2691,
+  "output": 422,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0688051,
+ "latency_s": 13.3,
+ "at": "2026-10-21T03:35:52+00:00",
+ "verdicts": [
+  {
+   "game": 5659754213,
+   "id": 310,
+   "reasoning": "Neutral filler 'uh' from P8, not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659754213,
+   "id": 658,
+   "reasoning": "P2 urges all-chat to report their top laner P1 for 'sabotage' at game end while losing. This blames a teammate and encourages reports, but it's fairly mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild toxicity: blames a teammate and encourages reporting."
+  },
+  {
+   "game": 5659754213,
+   "id": 670,
+   "reasoning": "Standard 'gg' from the winning team at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659754213,
+   "id": 671,
+   "reasoning": "Standard 'gg' at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659150773,
+ "seq": 74,
+ "actor": 7,
+ "text": "top its done nub",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "insult",
+  "conclusion": "Mild insult."
+ },
+ "reasoning": "P7 calls P1 'nub' and says it's over.",
+ "raw": "{\"game\": 5659150773, \"id\": 74, \"reasoning\": \"P7 calls P1 'nub' and says it's over.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"insult\", \"conclusion\": \"Mild insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

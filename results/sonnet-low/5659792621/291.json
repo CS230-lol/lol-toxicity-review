@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 291,
+ "actor": 6,
+ "text": "DPM this dick in ur mouth",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P3",
+  "category": "insult",
+  "conclusion": "Crude insult."
+ },
+ "reasoning": "Crude sexual insult at opponent.",
+ "raw": "{\"game\": 5659792621, \"id\": 291, \"reasoning\": \"Crude sexual insult at opponent.\", \"toxic\": true, \"severity\": 2, \"target\": \"P3\", \"category\": \"insult\", \"conclusion\": \"Crude insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

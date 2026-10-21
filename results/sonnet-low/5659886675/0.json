@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659886675,
+ "seq": 0,
+ "actor": 10,
+ "text": "I WILL **** YOUR FAMILIES",
+ "verdict": {
+  "toxic": true,
+  "severity": 3,
+  "target": "everyone",
+  "category": "threat",
+  "conclusion": "Threat against families."
+ },
+ "reasoning": "P10 threatens to harm everyone's families, a real-world threat even if hyperbolic.",
+ "raw": "{\"game\": 5659886675, \"id\": 0, \"reasoning\": \"P10 threatens to harm everyone's families, a real-world threat even if hyperbolic.\", \"toxic\": true, \"severity\": 3, \"target\": \"everyone\", \"category\": \"threat\", \"conclusion\": \"Threat against families.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

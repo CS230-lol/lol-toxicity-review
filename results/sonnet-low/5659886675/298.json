@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659886675,
+ "seq": 298,
+ "actor": 4,
+ "text": "im in your moms bot canyon",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "insult",
+  "conclusion": "Crude mom joke."
+ },
+ "reasoning": "Crude mom joke, banter escalation.",
+ "raw": "{\"game\": 5659886675, \"id\": 298, \"reasoning\": \"Crude mom joke, banter escalation.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"insult\", \"conclusion\": \"Crude mom joke.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

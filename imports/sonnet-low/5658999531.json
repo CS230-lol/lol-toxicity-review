@@ -1,0 +1,261 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5658999531,
+ "lines": 24,
+ "returned": 24,
+ "usage": {
+  "input": 2,
+  "cache_write": 9230,
+  "cache_read": 2691,
+  "output": 1687,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0540631,
+ "latency_s": 18.6,
+ "at": "2026-10-21T03:34:52+00:00",
+ "verdicts": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "Friendly greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "Greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "Neutral fragment.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 4,
+   "reasoning": "Self-deprecating/neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "Joking comment.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "Emoticon, friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "Joke clarification.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "Good-natured gg after dying.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "Friendly heart.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 50,
+   "reasoning": "Mild complaint that the jungler isn't ganking top; light blame at teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of jungler."
+  },
+  {
+   "game": 5658999531,
+   "id": 70,
+   "reasoning": "Likely neutral after a good fight.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 71,
+   "reasoning": "Positive after teamwork kills.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 318,
+   "reasoning": "Simple gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 320,
+   "reasoning": "Asks to ff with excuse; not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 321,
+   "reasoning": "Explanation.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 323,
+   "reasoning": "Excuse, joking.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 338,
+   "reasoning": "Wants game to end; complaint about game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 359,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 361,
+   "reasoning": "Complaint about enemy comp, not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 371,
+   "reasoning": "ggwp.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 372,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 373,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 374,
+   "reasoning": "Friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658999531,
+   "id": 375,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

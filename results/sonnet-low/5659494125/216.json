@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659494125,
+ "seq": 216,
+ "actor": 2,
+ "text": "NICE SMITE",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P5",
+  "category": "flame_teammate",
+  "conclusion": "Mild sarcasm after lost dragon."
+ },
+ "reasoning": "Sarcastic remark about smite, likely at teammate or enemy after stolen dragon; mild.",
+ "raw": "{\"game\": 5659494125, \"id\": 216, \"reasoning\": \"Sarcastic remark about smite, likely at teammate or enemy after stolen dragon; mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"P5\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild sarcasm after lost dragon.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

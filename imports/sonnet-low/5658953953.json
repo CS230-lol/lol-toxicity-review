@@ -1,0 +1,31 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5658953953,
+ "lines": 1,
+ "returned": 1,
+ "usage": {
+  "input": 2,
+  "cache_write": 15252,
+  "cache_read": 0,
+  "output": 194,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.062952,
+ "latency_s": 11.1,
+ "at": "2026-10-21T03:34:27+00:00",
+ "verdicts": [
+  {
+   "game": 5658953953,
+   "id": 509,
+   "reasoning": "P4 says \"ez\" at game end, as blue destroys the red nexus tower. It is gloating at the red team, but the game was a long, back-and-forth one. That makes it mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild end-of-game \"ez\" gloat aimed at the red team."
+  }
+ ]
+}

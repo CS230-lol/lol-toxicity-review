@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660260235,
+ "seq": 212,
+ "actor": 1,
+ "text": "dogshit",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "flame_teammate",
+  "conclusion": "Insults teammate's play."
+ },
+ "reasoning": "'dogshit' following the rep jg, likely aimed at own jungler P2.",
+ "raw": "{\"game\": 5660260235, \"id\": 212, \"reasoning\": \"'dogshit' following the rep jg, likely aimed at own jungler P2.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"flame_teammate\", \"conclusion\": \"Insults teammate's play.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

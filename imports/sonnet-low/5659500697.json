@@ -1,0 +1,161 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5659500697,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 2,
+  "cache_write": 10285,
+  "cache_read": 2691,
+  "output": 1294,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0543531,
+ "latency_s": 17.2,
+ "at": "2026-10-21T03:36:01+00:00",
+ "verdicts": [
+  {
+   "game": 5659500697,
+   "id": 154,
+   "reasoning": "P9 types '.i.' with no clear meaning; possibly a mocking emote-like text after kill, but ambiguous.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Unclear, not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 253,
+   "reasoning": "P5 says 'wp' after winning a fight; neutral/polite.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 256,
+   "reasoning": "P5 sarcastically says 'honor j4' to enemy Jarvan after a fight; mild mocking of P7's engage.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt."
+  },
+  {
+   "game": 5659500697,
+   "id": 257,
+   "reasoning": "Sarcastic 'game winning engage' mocking enemy Jarvan's play.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild mocking of enemy play."
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "P7 tells others to look at his top laner's score, blaming own teammate P6 implicitly.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of teammate."
+  },
+  {
+   "game": 5659500697,
+   "id": 264,
+   "reasoning": "P5 mocks the enemy Jarvan's 3/2 score in response; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5659500697,
+   "id": 265,
+   "reasoning": "P7 says 'he deserve sloss' about his own top laner, flaming teammate mildly.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame."
+  },
+  {
+   "game": 5659500697,
+   "id": 275,
+   "reasoning": "Repeated sarcastic 'honor j4' after enemy won a fight, mocking P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild repeated mocking."
+  },
+  {
+   "game": 5659500697,
+   "id": 276,
+   "reasoning": "Repeated sarcastic 'game winning engage', mocking enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5659500697,
+   "id": 278,
+   "reasoning": "'geeg' is a typo of gg; neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 396,
+   "reasoning": "'bro' is exasperated reaction to Locke's play; no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 397,
+   "reasoning": "Complaint about a champion's balance, not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Game complaint."
+  },
+  {
+   "game": 5659500697,
+   "id": 399,
+   "reasoning": "Surprised complaint about the champion, lighthearted.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5659500697,
+   "id": 407,
+   "reasoning": "'gege' is a gg variant at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

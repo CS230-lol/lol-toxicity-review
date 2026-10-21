@@ -1,0 +1,181 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660260235,
+ "lines": 16,
+ "returned": 16,
+ "usage": {
+  "input": 2,
+  "cache_write": 7930,
+  "cache_read": 2691,
+  "output": 1275,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0447431,
+ "latency_s": 12.6,
+ "at": "2026-10-21T03:36:26+00:00",
+ "verdicts": [
+  {
+   "game": 5660260235,
+   "id": 210,
+   "reasoning": "P1 asks to report own jungler (P2) after deaths; encourages reports.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of jungler."
+  },
+  {
+   "game": 5660260235,
+   "id": 211,
+   "reasoning": "'ty' neutral/sarcastic, no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 212,
+   "reasoning": "'dogshit' following the rep jg, likely aimed at own jungler P2.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Insults teammate's play."
+  },
+  {
+   "game": 5660260235,
+   "id": 213,
+   "reasoning": "P6 mocks with 'xd?' after killing P1.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660260235,
+   "id": 216,
+   "reasoning": "P6 gloats that P1 got killed twice.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild gloating."
+  },
+  {
+   "game": 5660260235,
+   "id": 260,
+   "reasoning": "P1 asks for report again, likely at jungler, after deaths.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame/report call."
+  },
+  {
+   "game": 5660260235,
+   "id": 263,
+   "reasoning": "P3 agrees, neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 265,
+   "reasoning": "P3 urges reporting 'him', likely P2 the jungler.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Encourages reporting teammate."
+  },
+  {
+   "game": 5660260235,
+   "id": 266,
+   "reasoning": "Continuation of report request.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "other",
+   "conclusion": "Encourages reporting."
+  },
+  {
+   "game": 5660260235,
+   "id": 279,
+   "reasoning": "'blind' likely insulting a teammate's awareness after deaths; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame."
+  },
+  {
+   "game": 5660260235,
+   "id": 305,
+   "reasoning": "Comment about Nasus speed, game talk.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 306,
+   "reasoning": "Gameplay observation about Nasus.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 321,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 322,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 323,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660260235,
+   "id": 328,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

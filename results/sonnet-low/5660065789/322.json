@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660065789,
+ "seq": 322,
+ "actor": 2,
+ "text": "read a book yas",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P8",
+  "category": "insult",
+  "conclusion": "Mild."
+ },
+ "reasoning": "Snark telling P8 to read a book.",
+ "raw": "{\"game\": 5660065789, \"id\": 322, \"reasoning\": \"Snark telling P8 to read a book.\", \"toxic\": true, \"severity\": 1, \"target\": \"P8\", \"category\": \"insult\", \"conclusion\": \"Mild.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

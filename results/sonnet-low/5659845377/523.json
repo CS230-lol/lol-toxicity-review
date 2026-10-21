@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659845377,
+ "seq": 523,
+ "actor": 5,
+ "text": "you didnt pay the masonry t owin this?",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild sarcastic taunt at the losing team."
+ },
+ "reasoning": "P5 (winning team) sarcastically mocks the enemy for losing, implying they didn't pay for a win. Mild taunt at red.",
+ "raw": "{\"game\": 5659845377, \"id\": 523, \"reasoning\": \"P5 (winning team) sarcastically mocks the enemy for losing, implying they didn't pay for a win. Mild taunt at red.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild sarcastic taunt at the losing team.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

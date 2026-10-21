@@ -1,0 +1,51 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5656966810,
+ "lines": 3,
+ "returned": 3,
+ "usage": {
+  "input": 2,
+  "cache_write": 8202,
+  "cache_read": 2691,
+  "output": 336,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0364411,
+ "latency_s": 12.3,
+ "at": "2026-10-21T03:36:06+00:00",
+ "verdicts": [
+  {
+   "game": 5656966810,
+   "id": 9,
+   "reasoning": "Playful early-game challenge to the enemy, no real insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "red",
+   "category": "banter",
+   "conclusion": "Lighthearted banter, not toxic."
+  },
+  {
+   "game": 5656966810,
+   "id": 146,
+   "reasoning": "P5 (blue support) blames the jungle gap, likely their own jungler P2 who is being outplayed, after repeated deaths. Mild blame of a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild teammate blame about jungle."
+  },
+  {
+   "game": 5656966810,
+   "id": 336,
+   "reasoning": "Plain gg at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

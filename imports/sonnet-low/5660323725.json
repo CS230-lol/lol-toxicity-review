@@ -1,0 +1,161 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660323725,
+ "lines": 14,
+ "returned": 14,
+ "usage": {
+  "input": 2,
+  "cache_write": 12522,
+  "cache_read": 2691,
+  "output": 1128,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.061641100000000004,
+ "latency_s": 12.7,
+ "at": "2026-10-21T03:36:25+00:00",
+ "verdicts": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "Neutral question to the enemy, likely about a play.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "Frustrated question marks after dying, not aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Venting, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 334,
+   "reasoning": "Complaint about wards, a question about the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 336,
+   "reasoning": "Profanity of frustration, not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "Short reply answering P7's question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 338,
+   "reasoning": "Mildly dismissive reply, but it's an explanation about wards.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "Explaining their complaint about timing; no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 343,
+   "reasoning": "Question continuing the argument, no insult.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 344,
+   "reasoning": "Complaint about game timing, not a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "Sarcastic complaint in caps about enemies farming his jungle; mild self-directed frustration.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Venting, not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 495,
+   "reasoning": "Sarcastic remark aimed at the enemy jungler who invaded; mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "Mocking reply implying P7 is used to being invaded; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "Plain gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "Plain ggs.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

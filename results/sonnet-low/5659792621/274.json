@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 274,
+ "actor": 8,
+ "text": "this is why you got solo'd by riven 5x as her hardest counter",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild flame of teammate."
+ },
+ "reasoning": "Mocking P6 for being solo'd.",
+ "raw": "{\"game\": 5659792621, \"id\": 274, \"reasoning\": \"Mocking P6 for being solo'd.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild flame of teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

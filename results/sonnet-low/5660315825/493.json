@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660315825,
+ "seq": 493,
+ "actor": 6,
+ "text": "gank the tank",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "taunt",
+  "conclusion": "Mild mocking."
+ },
+ "reasoning": "Echoes P1's earlier phrase 'gank the tank' as a mild mocking jab at the enemy top.",
+ "raw": "{\"game\": 5660315825, \"id\": 493, \"reasoning\": \"Echoes P1's earlier phrase 'gank the tank' as a mild mocking jab at the enemy top.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

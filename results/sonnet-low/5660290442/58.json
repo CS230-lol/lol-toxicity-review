@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660290442,
+ "seq": 58,
+ "actor": 7,
+ "text": "jhin is todd",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "banter",
+  "conclusion": "Playful joke."
+ },
+ "reasoning": "Show joke comparing Jhin to a character, playful in friendly chat.",
+ "raw": "{\"game\": 5660290442, \"id\": 58, \"reasoning\": \"Show joke comparing Jhin to a character, playful in friendly chat.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"banter\", \"conclusion\": \"Playful joke.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659494125,
+ "seq": 181,
+ "actor": 7,
+ "text": "stay in ur jng and ur fine",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P2",
+  "category": "taunt",
+  "conclusion": "Mild snark at P2."
+ },
+ "reasoning": "P7 snarkily tells P2 to stay in jungle; mild jab.",
+ "raw": "{\"game\": 5659494125, \"id\": 181, \"reasoning\": \"P7 snarkily tells P2 to stay in jungle; mild jab.\", \"toxic\": true, \"severity\": 1, \"target\": \"P2\", \"category\": \"taunt\", \"conclusion\": \"Mild snark at P2.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

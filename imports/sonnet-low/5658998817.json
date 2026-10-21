@@ -1,0 +1,151 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5658998817,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 2,
+  "cache_write": 12041,
+  "cache_read": 0,
+  "output": 1191,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.060078,
+ "latency_s": 16.0,
+ "at": "2026-10-21T03:34:32+00:00",
+ "verdicts": [
+  {
+   "game": 5658998817,
+   "id": 11,
+   "reasoning": "P6 says 'Nice try' after killing two enemies; mild mocking.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild gloating."
+  },
+  {
+   "game": 5658998817,
+   "id": 21,
+   "reasoning": "P8 died to Lux then says 'lux mid' after P6 kills P1; mostly a comment, ambiguous.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral remark."
+  },
+  {
+   "game": 5658998817,
+   "id": 22,
+   "reasoning": "'lol' on its own, no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 25,
+   "reasoning": "'too skillful' is sarcastic gloating at the enemy after a kill, though P8 is losing mid.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5658998817,
+   "id": 59,
+   "reasoning": "P8 tells all chat to report their own jungler Briar after dying; encourages reporting a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame of teammate."
+  },
+  {
+   "game": 5658998817,
+   "id": 168,
+   "reasoning": "P1 says 'xerath', a callout of the enemy, not abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral callout."
+  },
+  {
+   "game": 5658998817,
+   "id": 171,
+   "reasoning": "P1 asks Teemo what he's doing on top, mildly snarky but a question.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5658998817,
+   "id": 179,
+   "reasoning": "Teemo's 'i was taking that butt' is a silly joke, no real hostility.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Banter."
+  },
+  {
+   "game": 5658998817,
+   "id": 187,
+   "reasoning": "P4 replies 'ur butt better', playful joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Playful banter."
+  },
+  {
+   "game": 5658998817,
+   "id": 294,
+   "reasoning": "P4 asks '3 top?' as a coordination/callout.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5658998817,
+   "id": 317,
+   "reasoning": "P8 again says report their own jungler Briar.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame and report push."
+  },
+  {
+   "game": 5658998817,
+   "id": 318,
+   "reasoning": "'hes inting' accuses teammate P7 of intentionally feeding, continuing the blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame of teammate."
+  },
+  {
+   "game": 5658998817,
+   "id": 355,
+   "reasoning": "P4 yells at Teemo with a censored expletive insult after dying.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P6",
+   "category": "insult",
+   "conclusion": "Direct insult at Teemo."
+  }
+ ]
+}

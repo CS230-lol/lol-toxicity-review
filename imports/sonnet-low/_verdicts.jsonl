@@ -1,0 +1,633 @@
+{"game": 5656966810, "id": 9, "reasoning": "Playful early-game challenge to the enemy, no real insult.", "toxic": false, "severity": 0, "target": "red", "category": "banter", "conclusion": "Lighthearted banter, not toxic."}
+{"game": 5656966810, "id": 146, "reasoning": "P5 (blue support) blames the jungle gap, likely their own jungler P2 who is being outplayed, after repeated deaths. Mild blame of a teammate.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild teammate blame about jungle."}
+{"game": 5656966810, "id": 336, "reasoning": "Plain gg at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 0, "reasoning": "Greeting.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 43, "reasoning": "Gloating 'WE WON EZ' at 7:41 while the game is ongoing; mild taunt.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657358954, "id": 72, "reasoning": "Excited reaction, not aimed at a person.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 74, "reasoning": "Continuation of excitement.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 97, "reasoning": "Telling an enemy to go back; mild taunt/advice.", "toxic": false, "severity": 0, "target": "P6", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 99, "reasoning": "'?' at opponent, mild.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657358954, "id": 100, "reasoning": "Mocks P1's score; mild taunt.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5657358954, "id": 124, "reasoning": "Gloating after kill, harmless.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 125, "reasoning": "'?' at enemy, mild.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657358954, "id": 126, "reasoning": "Mocking the enemy for dying.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657358954, "id": 128, "reasoning": "Dismissive of yuumi, own teammate-ish; mild banter.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 129, "reasoning": "Dismissive, no real target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 130, "reasoning": "Celebration.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 131, "reasoning": "Self-referential joke.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 137, "reasoning": "Insulting P10 as hiding and bad; mild-moderate jab.", "toxic": true, "severity": 1, "target": "P10", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5657358954, "id": 139, "reasoning": "Banter reply.", "toxic": false, "severity": 0, "target": "P1", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 140, "reasoning": "'keep crying' taunt.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657358954, "id": 165, "reasoning": "Self-commentary.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 166, "reasoning": "Admitting being caught.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 173, "reasoning": "Self-deprecating/brag, light.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 235, "reasoning": "Friendly-ish gloat.", "toxic": false, "severity": 0, "target": "P6", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 236, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 251, "reasoning": "Blames bot lane (own teammates P9, and P10 itself supports).", "toxic": true, "severity": 1, "target": "P9", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5657358954, "id": 253, "reasoning": "Agrees with bot diff blame.", "toxic": true, "severity": 1, "target": "P9", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5657358954, "id": 263, "reasoning": "Laughing.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 265, "reasoning": "Neutral comment.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 269, "reasoning": "Hopeful joke.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 272, "reasoning": "Mild skepticism.", "toxic": false, "severity": 0, "target": "P10", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 274, "reasoning": "Playful banter.", "toxic": false, "severity": 0, "target": "P10", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 282, "reasoning": "Friendly.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 285, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 288, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 323, "reasoning": "'?' after kills, mild.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 328, "reasoning": "Admitting being hit.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 341, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 344, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 351, "reasoning": "Blames own Jinx and Yuumi as 'shit pigs'.", "toxic": true, "severity": 2, "target": "P9", "category": "flame_teammate", "conclusion": "Insults teammates."}
+{"game": 5657358954, "id": 355, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657358954, "id": 357, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657392040, "id": 2, "reasoning": "P8 comments that the team is going to be mean, early on. It is a vague remark, not clearly aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657392040, "id": 26, "reasoning": "P6 (red) says 'keys pussys' to the enemy team after dying. It is a crude insult calling them weak, aimed at blue.", "toxic": true, "severity": 2, "target": "blue", "category": "insult", "conclusion": "Insulting the enemy team with a crude term."}
+{"game": 5657392040, "id": 304, "reasoning": "Standard end-of-game gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657392040, "id": 306, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657392040, "id": 307, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657538135, "id": 10, "reasoning": "P5 (blue) tells enemy jungler P7 they're trash, after P7 killed P4.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Direct insult at enemy."}
+{"game": 5657538135, "id": 12, "reasoning": "Start of a spammed line directed at Noct (P7); name only.", "toxic": true, "severity": 1, "target": "P7", "category": "harassment", "conclusion": "Part of a targeted spam sequence."}
+{"game": 5657538135, "id": 13, "reasoning": "'yo' continues the spam aimed at P7.", "toxic": true, "severity": 1, "target": "P7", "category": "harassment", "conclusion": "Part of a targeted spam sequence."}
+{"game": 5657538135, "id": 14, "reasoning": "Repeated 'noct' to get P7's attention for an insult.", "toxic": true, "severity": 1, "target": "P7", "category": "harassment", "conclusion": "Part of a targeted spam sequence."}
+{"game": 5657538135, "id": 15, "reasoning": "'you' continues the insult build-up at P7.", "toxic": true, "severity": 1, "target": "P7", "category": "harassment", "conclusion": "Part of a targeted spam sequence."}
+{"game": 5657538135, "id": 16, "reasoning": "'are' continues the insult build-up at P7.", "toxic": true, "severity": 1, "target": "P7", "category": "harassment", "conclusion": "Part of a targeted spam sequence."}
+{"game": 5657538135, "id": 17, "reasoning": "Completes 'noct you are garbage' aimed at P7, after earlier trash insult; repeated.", "toxic": true, "severity": 2, "target": "P7", "category": "harassment", "conclusion": "Repeated insult at P7."}
+{"game": 5657538135, "id": 18, "reasoning": "P8 laughing, likely at P5's spam; mild mocking.", "toxic": true, "severity": 1, "target": "P5", "category": "taunt", "conclusion": "Mild mocking laughter."}
+{"game": 5657538135, "id": 97, "reasoning": "P4 asks why enemy ganked a losing lane; mild snark at the enemy.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Gameplay comment."}
+{"game": 5657538135, "id": 99, "reasoning": "'fr' agreement, not toxic.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657538135, "id": 100, "reasoning": "P5 insults an enemy ('you are ass still') after earlier abuse.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Insult at enemy jungler."}
+{"game": 5657538135, "id": 277, "reasoning": "P1 '?' after enemy kill/baron context; mild taunt at enemies.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657538135, "id": 286, "reasoning": "P1 says 'gg top gap', gloating about beating P6 in top.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5657538135, "id": 287, "reasoning": "Shouting, gloating, no clear target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Excited shouting."}
+{"game": 5657538135, "id": 288, "reasoning": "'MAD' taunts the enemy.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5657538135, "id": 289, "reasoning": "Calls P7 a loser.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Insult at P7."}
+{"game": 5657538135, "id": 290, "reasoning": "Laughter at enemies after repeated abuse.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mocking laughter."}
+{"game": 5657538135, "id": 291, "reasoning": "Calls enemy a loser again, repeated.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Repeated insult."}
+{"game": 5657538135, "id": 292, "reasoning": "Plain gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5657538135, "id": 293, "reasoning": "'FAT L' gloating at the losing enemy team.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5658612493, "id": 53, "reasoning": "P3 '?' after killing LeBlanc/Pantheon death; ambiguous, likely at a teammate or enemy, low impact.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Ambiguous '?', not clearly toxic."}
+{"game": 5658612493, "id": 57, "reasoning": "P6 sympathetic to Ashe, friendly.", "toxic": false, "severity": 0, "target": "P1", "category": "none", "conclusion": "Sympathetic, not toxic."}
+{"game": 5658612493, "id": 183, "reasoning": "P1 asks to report own jungler Olaf, blaming a teammate.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild teammate blame and report request."}
+{"game": 5658612493, "id": 184, "reasoning": "P7 states Olaf's score, neutral/mild jab at the blue team.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Factual remark."}
+{"game": 5658612493, "id": 210, "reasoning": "P1 blames jungler for no ganks, says he's crying.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild teammate flame."}
+{"game": 5658612493, "id": 212, "reasoning": "P1 encourages reporting teammate Olaf.", "toxic": true, "severity": 2, "target": "P2", "category": "other", "conclusion": "Encouraging reports against a teammate."}
+{"game": 5658612493, "id": 220, "reasoning": "P6 calls enemy Ashe top a troll.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5658612493, "id": 230, "reasoning": "P3 agrees Ashe is trolling, blaming own teammate.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild teammate blame."}
+{"game": 5658612493, "id": 242, "reasoning": "P3 criticizes Ashe for dying and not using ult.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild teammate blame."}
+{"game": 5658612493, "id": 245, "reasoning": "Continuation of criticism of Ashe.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild teammate blame."}
+{"game": 5658612493, "id": 249, "reasoning": "Confusion about something, no target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 255, "reasoning": "P6 defends Ashe while praising himself; friendly.", "toxic": false, "severity": 0, "target": "P1", "category": "banter", "conclusion": "Light banter."}
+{"game": 5658612493, "id": 259, "reasoning": "P4 retorts that Ashe is bad, mild jab.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild teammate dig."}
+{"game": 5658612493, "id": 265, "reasoning": "Brag about mastery.", "toxic": false, "severity": 0, "target": "self", "category": "banter", "conclusion": "Harmless brag."}
+{"game": 5658612493, "id": 266, "reasoning": "Correction.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 273, "reasoning": "Self-defense.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 274, "reasoning": "Joking plea.", "toxic": false, "severity": 0, "target": "none", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 276, "reasoning": "Self-deprecating joke.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 278, "reasoning": "P1 jabs jungler for no ganks.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5658612493, "id": 279, "reasoning": "Agreement, friendly.", "toxic": false, "severity": 0, "target": "P1", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 290, "reasoning": "Thanks, harmless.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 292, "reasoning": "Joke, self-corrected.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 293, "reasoning": "Correction of joke.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 303, "reasoning": "Mild exclamation.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 307, "reasoning": "Enemy suggests ff while winning; mild.", "toxic": false, "severity": 0, "target": "red", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 308, "reasoning": "Refusal to ff.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 310, "reasoning": "Playful reply.", "toxic": false, "severity": 0, "target": "red", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 311, "reasoning": "Mild snark at enemy, playful.", "toxic": false, "severity": 0, "target": "red", "category": "banter", "conclusion": "Banter."}
+{"game": 5658612493, "id": 312, "reasoning": "Joking.", "toxic": false, "severity": 0, "target": "red", "category": "banter", "conclusion": "Banter."}
+{"game": 5658612493, "id": 314, "reasoning": "Meme word.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 315, "reasoning": "P7 mocks Ashe top again.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5658612493, "id": 316, "reasoning": "Laughing, continuing mockery.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5658612493, "id": 317, "reasoning": "Snarky advice to Ashe.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5658612493, "id": 319, "reasoning": "Joking request.", "toxic": false, "severity": 0, "target": "none", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 320, "reasoning": "Sarcastic continuation about Ashe.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5658612493, "id": 331, "reasoning": "Friendly address.", "toxic": false, "severity": 0, "target": "P1", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658612493, "id": 335, "reasoning": "P3 blames jungler Kayn/Olaf; 'jungle canyon gg' mild complaint.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5658612493, "id": 337, "reasoning": "Joking request.", "toxic": false, "severity": 0, "target": "red", "category": "banter", "conclusion": "Banter."}
+{"game": 5658850101, "id": 39, "reasoning": "P1 asks a question about an opponent's Q cooldown (Jayce). Neutral game question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Neutral question, not toxic."}
+{"game": 5658850101, "id": 489, "reasoning": "Standard 'gg' at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Polite gg."}
+{"game": 5658850101, "id": 491, "reasoning": "Standard 'Gg' from opponent after the game.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Polite gg."}
+{"game": 5658850101, "id": 492, "reasoning": "P2 says 'ez' to the enemy team after winning a long, back-and-forth game. This is mild gloating.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild post-game 'ez' taunt."}
+{"game": 5658850101, "id": 493, "reasoning": "'hoily' is a typo or exclamation of surprise. It is not aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658876434, "id": 270, "reasoning": "P3 types 'WINIONS' after winning a fight, likely a joke about minions/winning. No clear target or insult.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic, a silly exclamation."}
+{"game": 5658876434, "id": 417, "reasoning": "Standard 'gg' at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658876434, "id": 419, "reasoning": "'ggwp' is a friendly end-of-game remark.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658953953, "id": 509, "reasoning": "P4 says \"ez\" at game end, as blue destroys the red nexus tower. It is gloating at the red team, but the game was a long, back-and-forth one. That makes it mild.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild end-of-game \"ez\" gloat aimed at the red team."}
+{"game": 5658998817, "id": 11, "reasoning": "P6 says 'Nice try' after killing two enemies; mild mocking.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5658998817, "id": 21, "reasoning": "P8 died to Lux then says 'lux mid' after P6 kills P1; mostly a comment, ambiguous.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Neutral remark."}
+{"game": 5658998817, "id": 22, "reasoning": "'lol' on its own, no clear target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658998817, "id": 25, "reasoning": "'too skillful' is sarcastic gloating at the enemy after a kill, though P8 is losing mid.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5658998817, "id": 59, "reasoning": "P8 tells all chat to report their own jungler Briar after dying; encourages reporting a teammate.", "toxic": true, "severity": 1, "target": "P7", "category": "flame_teammate", "conclusion": "Mild blame of teammate."}
+{"game": 5658998817, "id": 168, "reasoning": "P1 says 'xerath', a callout of the enemy, not abusive.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Neutral callout."}
+{"game": 5658998817, "id": 171, "reasoning": "P1 asks Teemo what he's doing on top, mildly snarky but a question.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5658998817, "id": 179, "reasoning": "Teemo's 'i was taking that butt' is a silly joke, no real hostility.", "toxic": false, "severity": 0, "target": "P1", "category": "banter", "conclusion": "Banter."}
+{"game": 5658998817, "id": 187, "reasoning": "P4 replies 'ur butt better', playful joke.", "toxic": false, "severity": 0, "target": "P6", "category": "banter", "conclusion": "Playful banter."}
+{"game": 5658998817, "id": 294, "reasoning": "P4 asks '3 top?' as a coordination/callout.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658998817, "id": 317, "reasoning": "P8 again says report their own jungler Briar.", "toxic": true, "severity": 1, "target": "P7", "category": "flame_teammate", "conclusion": "Mild blame and report push."}
+{"game": 5658998817, "id": 318, "reasoning": "'hes inting' accuses teammate P7 of intentionally feeding, continuing the blame.", "toxic": true, "severity": 1, "target": "P7", "category": "flame_teammate", "conclusion": "Mild flame of teammate."}
+{"game": 5658998817, "id": 355, "reasoning": "P4 yells at Teemo with a censored expletive insult after dying.", "toxic": true, "severity": 2, "target": "P6", "category": "insult", "conclusion": "Direct insult at Teemo."}
+{"game": 5658999531, "id": 0, "reasoning": "Friendly greeting.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 1, "reasoning": "Greeting.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 3, "reasoning": "Neutral fragment.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 4, "reasoning": "Self-deprecating/neutral.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 5, "reasoning": "Joking comment.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 6, "reasoning": "Emoticon, friendly.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 7, "reasoning": "Joke clarification.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 9, "reasoning": "Good-natured gg after dying.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 10, "reasoning": "Friendly heart.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 50, "reasoning": "Mild complaint that the jungler isn't ganking top; light blame at teammate.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild blame of jungler."}
+{"game": 5658999531, "id": 70, "reasoning": "Likely neutral after a good fight.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 71, "reasoning": "Positive after teamwork kills.", "toxic": false, "severity": 0, "target": "blue", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 318, "reasoning": "Simple gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 320, "reasoning": "Asks to ff with excuse; not aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 321, "reasoning": "Explanation.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 323, "reasoning": "Excuse, joking.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 338, "reasoning": "Wants game to end; complaint about game.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 359, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 361, "reasoning": "Complaint about enemy comp, not a person.", "toxic": false, "severity": 0, "target": "red", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 371, "reasoning": "ggwp.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 372, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 373, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 374, "reasoning": "Friendly.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5658999531, "id": 375, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659150773, "id": 43, "reasoning": "P9 calls P3 'dog' after killing them; demeaning taunt.", "toxic": true, "severity": 2, "target": "P3", "category": "insult", "conclusion": "Insulting taunt at enemy."}
+{"game": 5659150773, "id": 47, "reasoning": "Just 'lol' reply, nothing aimed.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659150773, "id": 57, "reasoning": "P1 insults enemy jungler P7 after dying.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5659150773, "id": 62, "reasoning": "P1 mocks P7's rank/ability.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Mocking rank."}
+{"game": 5659150773, "id": 65, "reasoning": "Mild mocking reply, 'someone's mad'.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659150773, "id": 67, "reasoning": "P1 taunts the enemy jungler to keep ganking top where P1 is winning.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659150773, "id": 74, "reasoning": "P7 calls P1 'nub' and says it's over.", "toxic": true, "severity": 1, "target": "P1", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5659150773, "id": 88, "reasoning": "P9 gloats about feeding Ahri, mocking blue team.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659150773, "id": 89, "reasoning": "Laughing continuation of gloat.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659150773, "id": 95, "reasoning": "'?' after Sejuani ult, mild mocking at enemy.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild '?'."}
+{"game": 5659150773, "id": 112, "reasoning": "P7 calls P1 'nub' after kill.", "toxic": true, "severity": 1, "target": "P1", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5659150773, "id": 118, "reasoning": "Taunt at Darius, saying he's doomed/ 'ur doom'.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659150773, "id": 303, "reasoning": "P1 gloats the game is easy; mild.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild gloat."}
+{"game": 5659150773, "id": 352, "reasoning": "P2 mocks enemies' rank and comp.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild mockery."}
+{"game": 5659150773, "id": 356, "reasoning": "P8 comments on Karma adc, mild banter/blaming.", "toxic": false, "severity": 0, "target": "none", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659150773, "id": 358, "reasoning": "P3 starts a spelled-out insult to Karma P9 ('karma st down dog').", "toxic": true, "severity": 1, "target": "P9", "category": "insult", "conclusion": "Part of mild insult."}
+{"game": 5659150773, "id": 359, "reasoning": "'st' part of 'sit down dog' retort at P9.", "toxic": true, "severity": 1, "target": "P9", "category": "insult", "conclusion": "Mild retort."}
+{"game": 5659150773, "id": 360, "reasoning": "'down' completes 'sit down dog' at P9.", "toxic": true, "severity": 1, "target": "P9", "category": "insult", "conclusion": "Mild retort."}
+{"game": 5659150773, "id": 363, "reasoning": "'dog' at P9, returning earlier insult.", "toxic": true, "severity": 1, "target": "P9", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5659150773, "id": 366, "reasoning": "Agreeing with banter, no insult.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659150773, "id": 367, "reasoning": "P2 mocks the enemy's play, implying they could be better.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5659150773, "id": 370, "reasoning": "Continuation of build snark.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic on its own."}
+{"game": 5659150773, "id": 372, "reasoning": "Continuation of build comment about Fizz.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659150773, "id": 384, "reasoning": "Plain gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 303, "reasoning": "Resigned comment after lost fight.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 304, "reasoning": "Filler word.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 305, "reasoning": "Leaving remark, no target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 444, "reasoning": "Sexually-charged gendered insult 'cunt' aimed at enemy top laner P1.", "toxic": true, "severity": 2, "target": "P1", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5659351623, "id": 449, "reasoning": "Neutral reply.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 450, "reasoning": "Gloating about LP gained from beating P1.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659351623, "id": 455, "reasoning": "Mild retort to taunt.", "toxic": true, "severity": 1, "target": "P6", "category": "banter", "conclusion": "Mild snark."}
+{"game": 5659351623, "id": 456, "reasoning": "Insult 'massive pussy' directed at P1, mocking.", "toxic": true, "severity": 2, "target": "P1", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5659351623, "id": 459, "reasoning": "Explains being filled; not toxic.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 462, "reasoning": "Explanation of role.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 464, "reasoning": "Sarcastic dismissal, mild.", "toxic": false, "severity": 0, "target": "P1", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 465, "reasoning": "Repeated insult at P1, continuing harassment.", "toxic": true, "severity": 2, "target": "P1", "category": "harassment", "conclusion": "Repeated insult."}
+{"game": 5659351623, "id": 466, "reasoning": "Laughing reaction.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 467, "reasoning": "Self-statement.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 470, "reasoning": "Telling P1 they should have dodged; mild jab.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild jab."}
+{"game": 5659351623, "id": 472, "reasoning": "Blames own mid mildly in explanation.", "toxic": true, "severity": 1, "target": "P3", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5659351623, "id": 482, "reasoning": "Mocking P1's loss.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659351623, "id": 483, "reasoning": "Blames teammate mid as '1/10'.", "toxic": true, "severity": 1, "target": "P3", "category": "flame_teammate", "conclusion": "Mild flame."}
+{"game": 5659351623, "id": 494, "reasoning": "Joking comment to opponent.", "toxic": false, "severity": 0, "target": "P7", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 547, "reasoning": "Complaint/question about a death, mild.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 549, "reasoning": "Mild gloat about steal/last hit.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659351623, "id": 587, "reasoning": "Game-end remark.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 602, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659351623, "id": 606, "reasoning": "Telling enemy to blame their Nocturne; mild blame-shifting.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659351623, "id": 609, "reasoning": "Insults enemy Nocturne as dog shit.", "toxic": true, "severity": 2, "target": "P2", "category": "insult", "conclusion": "Insult."}
+{"game": 5659351623, "id": 613, "reasoning": "GGEZ gloat.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659351623, "id": 615, "reasoning": "Plain gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659399526, "id": 412, "reasoning": "P3 complains about the enemy ults (Qiyana R just used). It's about game mechanics, not aimed at a person.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Complaint about ults, not toxic."}
+{"game": 5659399526, "id": 750, "reasoning": "Standard end-of-game 'gg' from P10.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Neutral gg."}
+{"game": 5659399526, "id": 752, "reasoning": "Standard 'gg' reply from P4.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Neutral gg."}
+{"game": 5659494125, "id": 151, "reasoning": "P2 tells enemies it's a free win and says own team is no team; blames teammates.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild flame of own team."}
+{"game": 5659494125, "id": 153, "reasoning": "P2 calls own team stupid.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insulting own team."}
+{"game": 5659494125, "id": 178, "reasoning": "P2 urges reporting, with context of flaming own team.", "toxic": true, "severity": 1, "target": "blue", "category": "other", "conclusion": "Encourages reports against teammates."}
+{"game": 5659494125, "id": 179, "reasoning": "Calls team stupid.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult at own team."}
+{"game": 5659494125, "id": 180, "reasoning": "Sarcastic gloating to enemies about LP gain, while undermining own team.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659494125, "id": 181, "reasoning": "P7 snarkily tells P2 to stay in jungle; mild jab.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild snark at P2."}
+{"game": 5659494125, "id": 182, "reasoning": "Repeats insult at own team.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insulting own team."}
+{"game": 5659494125, "id": 183, "reasoning": "P6 confused question about LP, not an attack.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659494125, "id": 184, "reasoning": "Calls team trash.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult at own team."}
+{"game": 5659494125, "id": 186, "reasoning": "Insults team as ego and trash.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult at own team."}
+{"game": 5659494125, "id": 204, "reasoning": "Team trash again, sustained.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Sustained flaming."}
+{"game": 5659494125, "id": 207, "reasoning": "Says team 0 IQ.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult at own team."}
+{"game": 5659494125, "id": 216, "reasoning": "Sarcastic remark about smite, likely at teammate or enemy after stolen dragon; mild.", "toxic": true, "severity": 1, "target": "P5", "category": "flame_teammate", "conclusion": "Mild sarcasm after lost dragon."}
+{"game": 5659494125, "id": 270, "reasoning": "Team trash.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult at own team."}
+{"game": 5659494125, "id": 296, "reasoning": "Calls for reporting team.", "toxic": true, "severity": 2, "target": "blue", "category": "other", "conclusion": "Encourages reporting teammates amid abuse."}
+{"game": 5659494125, "id": 297, "reasoning": "Calls team trash.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult."}
+{"game": 5659494125, "id": 308, "reasoning": "Stupid team.", "toxic": true, "severity": 2, "target": "blue", "category": "flame_teammate", "conclusion": "Insult."}
+{"game": 5659494125, "id": 439, "reasoning": "P9 calls someone (likely Ekko) a rat; mild insult.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5659494125, "id": 707, "reasoning": "P2 calls others noobs at end.", "toxic": true, "severity": 1, "target": "everyone", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5659494125, "id": 710, "reasoning": "Plain gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659494125, "id": 711, "reasoning": "Complaint about enemy team's organization; mild criticism of own team.", "toxic": true, "severity": 1, "target": "red", "category": "flame_teammate", "conclusion": "Mild blame of own team."}
+{"game": 5659500697, "id": 154, "reasoning": "P9 types '.i.' with no clear meaning; possibly a mocking emote-like text after kill, but ambiguous.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Unclear, not toxic."}
+{"game": 5659500697, "id": 253, "reasoning": "P5 says 'wp' after winning a fight; neutral/polite.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659500697, "id": 256, "reasoning": "P5 sarcastically says 'honor j4' to enemy Jarvan after a fight; mild mocking of P7's engage.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild sarcastic taunt."}
+{"game": 5659500697, "id": 257, "reasoning": "Sarcastic 'game winning engage' mocking enemy Jarvan's play.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild mocking of enemy play."}
+{"game": 5659500697, "id": 259, "reasoning": "P7 tells others to look at his top laner's score, blaming own teammate P6 implicitly.", "toxic": true, "severity": 1, "target": "P6", "category": "flame_teammate", "conclusion": "Mild blame of teammate."}
+{"game": 5659500697, "id": 264, "reasoning": "P5 mocks the enemy Jarvan's 3/2 score in response; mild taunt.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5659500697, "id": 265, "reasoning": "P7 says 'he deserve sloss' about his own top laner, flaming teammate mildly.", "toxic": true, "severity": 1, "target": "P6", "category": "flame_teammate", "conclusion": "Mild teammate blame."}
+{"game": 5659500697, "id": 275, "reasoning": "Repeated sarcastic 'honor j4' after enemy won a fight, mocking P7.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild repeated mocking."}
+{"game": 5659500697, "id": 276, "reasoning": "Repeated sarcastic 'game winning engage', mocking enemy.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5659500697, "id": 278, "reasoning": "'geeg' is a typo of gg; neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659500697, "id": 396, "reasoning": "'bro' is exasperated reaction to Locke's play; no insult.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659500697, "id": 397, "reasoning": "Complaint about a champion's balance, not a person.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Game complaint."}
+{"game": 5659500697, "id": 399, "reasoning": "Surprised complaint about the champion, lighthearted.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659500697, "id": 407, "reasoning": "'gege' is a gg variant at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659754213, "id": 310, "reasoning": "Neutral filler 'uh' from P8, not aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659754213, "id": 658, "reasoning": "P2 urges all-chat to report their top laner P1 for 'sabotage' at game end while losing. This blames a teammate and encourages reports, but it's fairly mild.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild toxicity: blames a teammate and encourages reporting."}
+{"game": 5659754213, "id": 670, "reasoning": "Standard 'gg' from the winning team at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659754213, "id": 671, "reasoning": "Standard 'gg' at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 0, "reasoning": "Question about rank.", "toxic": false, "severity": 0, "target": "P4", "category": "none", "conclusion": "Neutral."}
+{"game": 5659792621, "id": 1, "reasoning": "Answer/joke about rank.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Neutral."}
+{"game": 5659792621, "id": 2, "reasoning": "Laughing at rank answer, mild.", "toxic": false, "severity": 0, "target": "P5", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 3, "reasoning": "Self statement.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 4, "reasoning": "Self question.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 5, "reasoning": "Friendly banter.", "toxic": false, "severity": 0, "target": "P8", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 6, "reasoning": "Joking, odd but playful.", "toxic": false, "severity": 0, "target": "everyone", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 7, "reasoning": "Joke stat.", "toxic": false, "severity": 0, "target": "P4", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 8, "reasoning": "Joke.", "toxic": false, "severity": 0, "target": "self", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 9, "reasoning": "Joking jab.", "toxic": false, "severity": 0, "target": "P4", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 10, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 11, "reasoning": "Joking.", "toxic": false, "severity": 0, "target": "none", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 12, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 18, "reasoning": "Excuse after dying to tower; complaint.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 71, "reasoning": "Joking accusation about lag.", "toxic": false, "severity": 0, "target": "P6", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 72, "reasoning": "Teammate-ish comment about Renekton; mild jab at P6.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5659792621, "id": 73, "reasoning": "Calling P6 terrible, mild insult.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5659792621, "id": 74, "reasoning": "Self-deprecating.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 75, "reasoning": "Self-deprecating.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 78, "reasoning": "Rank talk.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 79, "reasoning": "Rank talk.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 80, "reasoning": "Joke.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 81, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 82, "reasoning": "Mild rank jab.", "toxic": true, "severity": 1, "target": "P5", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 84, "reasoning": "Answer.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 93, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 109, "reasoning": "Frustration after a play, not clearly aimed; profanity.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 111, "reasoning": "Complaint about CC.", "toxic": false, "severity": 0, "target": "P5", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 112, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 116, "reasoning": "Direct 'fuck you' at opponent.", "toxic": true, "severity": 2, "target": "P5", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5659792621, "id": 117, "reasoning": "Complaint about game.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 119, "reasoning": "Calls play stupid, aimed at a player.", "toxic": true, "severity": 1, "target": "P5", "category": "insult", "conclusion": "Mild flame."}
+{"game": 5659792621, "id": 128, "reasoning": "'gtfo' dismissive.", "toxic": true, "severity": 1, "target": "everyone", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 129, "reasoning": "Laughing.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 134, "reasoning": "Sarcastic at own teammate.", "toxic": true, "severity": 1, "target": "P3", "category": "flame_teammate", "conclusion": "Snark."}
+{"game": 5659792621, "id": 136, "reasoning": "Sarcastic jab at P6/teammate blame.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Snark."}
+{"game": 5659792621, "id": 139, "reasoning": "Admitting.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 141, "reasoning": "Explanation.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 143, "reasoning": "Self-blame.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 171, "reasoning": "Exasperation.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 173, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 175, "reasoning": "Sarcastic remark.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 176, "reasoning": "Mild surrender talk.", "toxic": true, "severity": 1, "target": "red", "category": "flame_teammate", "conclusion": "Mild."}
+{"game": 5659792621, "id": 200, "reasoning": "Mocking blue kids.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 201, "reasoning": "Continuing jab.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 202, "reasoning": "Laugh.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 204, "reasoning": "Hostile at blue.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 206, "reasoning": "Crude sexual joke at P6.", "toxic": true, "severity": 2, "target": "P6", "category": "insult", "conclusion": "Crude remark."}
+{"game": 5659792621, "id": 214, "reasoning": "Confusion.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 216, "reasoning": "Confusion.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 219, "reasoning": "Mocking rank.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 222, "reasoning": "Snarky comeback at P6.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 226, "reasoning": "Argument.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 227, "reasoning": "Implied rank jab.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 228, "reasoning": "Laugh.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 229, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 230, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 231, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 232, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 234, "reasoning": "Reaction.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 236, "reasoning": "Confused reaction.", "toxic": false, "severity": 0, "target": "P6", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 237, "reasoning": "Calls P6 slow, mild insult.", "toxic": true, "severity": 1, "target": "P6", "category": "insult", "conclusion": "Mild."}
+{"game": 5659792621, "id": 241, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 243, "reasoning": "Explaining.", "toxic": false, "severity": 0, "target": "P6", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 244, "reasoning": "Explaining.", "toxic": false, "severity": 0, "target": "P6", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 245, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 247, "reasoning": "Reaction.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 249, "reasoning": "Laugh.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 253, "reasoning": "Argument.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 255, "reasoning": "Complaint, not at person.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 263, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 265, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 273, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 274, "reasoning": "Mocking P6 for being solo'd.", "toxic": true, "severity": 1, "target": "P6", "category": "flame_teammate", "conclusion": "Mild flame of teammate."}
+{"game": 5659792621, "id": 275, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 276, "reasoning": "Laugh.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 280, "reasoning": "Mocking blue.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 282, "reasoning": "'real ez' taunt.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild."}
+{"game": 5659792621, "id": 291, "reasoning": "Crude sexual insult at opponent.", "toxic": true, "severity": 2, "target": "P3", "category": "insult", "conclusion": "Crude insult."}
+{"game": 5659792621, "id": 312, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 313, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 314, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 317, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659792621, "id": 320, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659845377, "id": 516, "reasoning": "P9 on losing red team says gg as nexus falls; neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Plain gg, not toxic."}
+{"game": 5659845377, "id": 519, "reasoning": "P9 says 'report mid', encouraging reports against a player (likely own mid P8 or enemy P3 Yasuo). Encouraging reports is flagged as other, mild.", "toxic": true, "severity": 1, "target": "P8", "category": "other", "conclusion": "Mild call to report a player."}
+{"game": 5659845377, "id": 520, "reasoning": "A lone '!' following the report call; emphasis, no clear extra toxicity.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic on its own."}
+{"game": 5659845377, "id": 523, "reasoning": "P5 (winning team) sarcastically mocks the enemy for losing, implying they didn't pay for a win. Mild taunt at red.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild sarcastic taunt at the losing team."}
+{"game": 5659845377, "id": 536, "reasoning": "P3 says GG at end; sportsmanlike.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 0, "reasoning": "P10 threatens to harm everyone's families, a real-world threat even if hyperbolic.", "toxic": true, "severity": 3, "target": "everyone", "category": "threat", "conclusion": "Threat against families."}
+{"game": 5659886675, "id": 1, "reasoning": "Profane insult at everyone.", "toxic": true, "severity": 2, "target": "everyone", "category": "insult", "conclusion": "Direct profane insult."}
+{"game": 5659886675, "id": 4, "reasoning": "P8 urges reporting own teammate Shaco, who was spewing abuse; mild.", "toxic": true, "severity": 1, "target": "P10", "category": "other", "conclusion": "Report call at teammate."}
+{"game": 5659886675, "id": 5, "reasoning": "P10 gloats about ADC after P9 died; mild taunt.", "toxic": true, "severity": 1, "target": "P4", "category": "taunt", "conclusion": "Mild taunt at ADC."}
+{"game": 5659886675, "id": 187, "reasoning": "Mild blame at own top and mid.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5659886675, "id": 216, "reasoning": "Exclamation of dismay.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 219, "reasoning": "Neutral comment.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 244, "reasoning": "P8 blames own jungler/bot for bot canyon; mild blame.", "toxic": true, "severity": 1, "target": "P9", "category": "flame_teammate", "conclusion": "Mild blame of teammate."}
+{"game": 5659886675, "id": 247, "reasoning": "Smiley.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 248, "reasoning": "Explanation of own pathing.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 259, "reasoning": "P10 tells people to report own teammate Aphelios.", "toxic": true, "severity": 1, "target": "P9", "category": "flame_teammate", "conclusion": "Report call at teammate."}
+{"game": 5659886675, "id": 262, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 263, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 264, "reasoning": "Explaining opponent's lack of support; sympathetic.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 265, "reasoning": "Thanks.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 266, "reasoning": "Sympathetic friendly chat.", "toxic": false, "severity": 0, "target": "P9", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 267, "reasoning": "Friendly continuation.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 268, "reasoning": "Sarcastic-leaning but kind toward P9.", "toxic": false, "severity": 0, "target": "P9", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 269, "reasoning": "Continuation of sympathetic talk.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 270, "reasoning": "Defensive stat remark.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 274, "reasoning": "Sympathy for enemy ADC.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 276, "reasoning": "Neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 277, "reasoning": "Sarcastic jab at teammates implying they lack brains.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5659886675, "id": 278, "reasoning": "Neutral/mocking Shaco slightly.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 285, "reasoning": "Self-explanation.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 286, "reasoning": "Joke question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 293, "reasoning": "Crude sexual 'your mothers' joke at opponents, banter.", "toxic": true, "severity": 2, "target": "red", "category": "insult", "conclusion": "Crude sexual remark."}
+{"game": 5659886675, "id": 295, "reasoning": "Complaint about teammates' calls, mild.", "toxic": true, "severity": 1, "target": "P6", "category": "flame_teammate", "conclusion": "Mild complaint."}
+{"game": 5659886675, "id": 298, "reasoning": "Crude mom joke, banter escalation.", "toxic": true, "severity": 2, "target": "P9", "category": "insult", "conclusion": "Crude mom joke."}
+{"game": 5659886675, "id": 299, "reasoning": "Blames teammates 'diff'.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5659886675, "id": 301, "reasoning": "Same snark.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5659886675, "id": 303, "reasoning": "Self-aggrandizing comment, blames team implicitly.", "toxic": true, "severity": 1, "target": "red", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5659886675, "id": 304, "reasoning": "Implies carrying team; mild.", "toxic": true, "severity": 1, "target": "red", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5659886675, "id": 305, "reasoning": "General complaint.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 309, "reasoning": "Agreement.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 310, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 313, "reasoning": "General remark.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 315, "reasoning": "Blames Shaco after game end.", "toxic": true, "severity": 1, "target": "P10", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5659886675, "id": 316, "reasoning": "Apology.", "toxic": false, "severity": 0, "target": "P9", "category": "none", "conclusion": "Not toxic."}
+{"game": 5659886675, "id": 317, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 149, "reasoning": "Complaint about exhaust summoner, game-related.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 250, "reasoning": "P2 defending teammate Yone, mild sarcasm to enemy.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5660065789, "id": 252, "reasoning": "Mild snark at enemy for killing a downed player.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 254, "reasoning": "Dismissive 'ew' at opponent.", "toxic": true, "severity": 1, "target": "P2", "category": "banter", "conclusion": "Mild."}
+{"game": 5660065789, "id": 255, "reasoning": "Returned 'ew', mild.", "toxic": true, "severity": 1, "target": "P8", "category": "banter", "conclusion": "Mild."}
+{"game": 5660065789, "id": 286, "reasoning": "Calls Thresh (P5) a pedophile, a demeaning accusation.", "toxic": true, "severity": 2, "target": "P5", "category": "insult", "conclusion": "Insulting accusation."}
+{"game": 5660065789, "id": 288, "reasoning": "Question responding to the insult.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 294, "reasoning": "Mocking the champion/player choice.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild mockery."}
+{"game": 5660065789, "id": 295, "reasoning": "Confused '?' reply.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 296, "reasoning": "Calls player disgusting.", "toxic": true, "severity": 2, "target": "P2", "category": "insult", "conclusion": "Insult."}
+{"game": 5660065789, "id": 297, "reasoning": "Insult 'single' at P8, mild retaliation.", "toxic": true, "severity": 1, "target": "P8", "category": "insult", "conclusion": "Mild insult."}
+{"game": 5660065789, "id": 314, "reasoning": "Confusion, mild.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 316, "reasoning": "Plain '?'.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 319, "reasoning": "Telling P8 they're bad.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 320, "reasoning": "Mocking P8's performance.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 322, "reasoning": "Snark telling P8 to read a book.", "toxic": true, "severity": 1, "target": "P8", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 333, "reasoning": "Insulting enemy team.", "toxic": true, "severity": 2, "target": "blue", "category": "insult", "conclusion": "Insult."}
+{"game": 5660065789, "id": 341, "reasoning": "Taunt about dying.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 352, "reasoning": "Mocks P2 as chronically online.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 354, "reasoning": "Confusion.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 355, "reasoning": "Mocking level.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 356, "reasoning": "Uses 'sped kid', ableist insult.", "toxic": true, "severity": 2, "target": "P8", "category": "insult", "conclusion": "Ableist insult."}
+{"game": 5660065789, "id": 359, "reasoning": "Start of 'buy a rope' suicide suggestion.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Setup."}
+{"game": 5660065789, "id": 360, "reasoning": "Telling P2 to buy a rope, suicide encouragement.", "toxic": true, "severity": 3, "target": "P2", "category": "harassment", "conclusion": "Suicide encouragement."}
+{"game": 5660065789, "id": 361, "reasoning": "Insult using Thresh as insult.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 364, "reasoning": "Teammate praise, taunting enemy.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660065789, "id": 365, "reasoning": "Retort.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 377, "reasoning": "Insulting P2 as bad.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 384, "reasoning": "Mocks P8 dying.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 388, "reasoning": "Gloating after kill.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 392, "reasoning": "Calls P2 'ape'.", "toxic": true, "severity": 2, "target": "P2", "category": "insult", "conclusion": "Insult."}
+{"game": 5660065789, "id": 393, "reasoning": "Mocking P8 as gray screen.", "toxic": true, "severity": 1, "target": "P8", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 394, "reasoning": "Retort.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 396, "reasoning": "Mild retort.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 397, "reasoning": "Mocking P2.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 398, "reasoning": "Joking comment.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 399, "reasoning": "Condescending jab.", "toxic": true, "severity": 1, "target": "P8", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 400, "reasoning": "Question.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 403, "reasoning": "Crude sexual remark mocking P8.", "toxic": true, "severity": 2, "target": "P8", "category": "insult", "conclusion": "Crude sexual insult."}
+{"game": 5660065789, "id": 439, "reasoning": "Claims they're AI/bots, insulting.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 440, "reasoning": "Laugh.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 444, "reasoning": "Question mark.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 450, "reasoning": "Snarky retort.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 453, "reasoning": "Snark.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 454, "reasoning": "Dismissive.", "toxic": true, "severity": 1, "target": "P8", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 455, "reasoning": "Just 'xd'.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 456, "reasoning": "Sarcastic.", "toxic": true, "severity": 1, "target": "P2", "category": "insult", "conclusion": "Mild."}
+{"game": 5660065789, "id": 459, "reasoning": "Praise of teammate.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 469, "reasoning": "Thanks for kill, neutral.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 472, "reasoning": "Sarcastic taunt.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 473, "reasoning": "Correction.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 476, "reasoning": "Sarcastic taunt.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 484, "reasoning": "Calls P8 loser.", "toxic": true, "severity": 2, "target": "P8", "category": "insult", "conclusion": "Insult."}
+{"game": 5660065789, "id": 485, "reasoning": "Typo of next line, telling to lay off.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 486, "reasoning": "Asking to lay off.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 502, "reasoning": "Mild snark.", "toxic": true, "severity": 1, "target": "P4", "category": "flame_teammate", "conclusion": "Mild."}
+{"game": 5660065789, "id": 503, "reasoning": "Questioning.", "toxic": true, "severity": 1, "target": "P3", "category": "flame_teammate", "conclusion": "Mild."}
+{"game": 5660065789, "id": 504, "reasoning": "Questioning absence.", "toxic": true, "severity": 1, "target": "P3", "category": "flame_teammate", "conclusion": "Mild."}
+{"game": 5660065789, "id": 506, "reasoning": "Complaint about being carried.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 508, "reasoning": "Blames Thresh diff.", "toxic": true, "severity": 1, "target": "P5", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 509, "reasoning": "Diff comment.", "toxic": true, "severity": 1, "target": "P5", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 513, "reasoning": "Supp diff.", "toxic": true, "severity": 1, "target": "P5", "category": "taunt", "conclusion": "Mild."}
+{"game": 5660065789, "id": 514, "reasoning": "Nonsense.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 516, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660065789, "id": 517, "reasoning": "gw luck.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660146997, "id": 110, "reasoning": "P3 mocks enemy/teammate P2 for slow dragon; mild snark at a teammate.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild snark."}
+{"game": 5660146997, "id": 115, "reasoning": "Calling a play an embarrassment, aimed at the same player; mild.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 146, "reasoning": "P2 accuses P7 (enemy jungler? actually typo) of trolling; mild blame/mock.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild accusation of trolling."}
+{"game": 5660146997, "id": 204, "reasoning": "P3 mocks teammate Illaoi for passivity.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild flame of teammate."}
+{"game": 5660146997, "id": 205, "reasoning": "'is she ai' mocks P1 as bot-like.", "toxic": true, "severity": 1, "target": "P1", "category": "flame_teammate", "conclusion": "Mild mockery."}
+{"game": 5660146997, "id": 221, "reasoning": "P2 suggests reporting Lux, a teammate; encouraging reports.", "toxic": true, "severity": 1, "target": "P3", "category": "other", "conclusion": "Mild, suggests reporting."}
+{"game": 5660146997, "id": 223, "reasoning": "Sarcastic reply, low impact.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660146997, "id": 225, "reasoning": "Enemy compliments Lux; friendly.", "toxic": false, "severity": 0, "target": "P3", "category": "banter", "conclusion": "Compliment."}
+{"game": 5660146997, "id": 228, "reasoning": "Praise of Lux, self-deprecating.", "toxic": false, "severity": 0, "target": "P3", "category": "banter", "conclusion": "Friendly."}
+{"game": 5660146997, "id": 230, "reasoning": "Self-deprecating/complimenting.", "toxic": false, "severity": 0, "target": "P3", "category": "banter", "conclusion": "Friendly."}
+{"game": 5660146997, "id": 304, "reasoning": "Mocks teammate Rengar for running from an enemy.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild mockery."}
+{"game": 5660146997, "id": 305, "reasoning": "Continues mocking P2 and P5's support.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild mockery."}
+{"game": 5660146997, "id": 306, "reasoning": "Agreement, enemy joking along.", "toxic": false, "severity": 0, "target": "none", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5660146997, "id": 309, "reasoning": "Praises Lux, mild dig at her team.", "toxic": false, "severity": 0, "target": "blue", "category": "banter", "conclusion": "Mostly neutral."}
+{"game": 5660146997, "id": 311, "reasoning": "'cuck' insult aimed at someone, likely P8 or P3; demeaning.", "toxic": true, "severity": 2, "target": "P8", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5660146997, "id": 326, "reasoning": "Complaint about team fighting, start of a rant at teammates.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 328, "reasoning": "Continued blame of teammates.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 330, "reasoning": "Continued rant at teammates.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 331, "reasoning": "Continued rant.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 332, "reasoning": "Continued rant, no direct insult.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 337, "reasoning": "'Bronze lobotomy server' demeans players' ability.", "toxic": true, "severity": 2, "target": "everyone", "category": "insult", "conclusion": "Demeaning insult."}
+{"game": 5660146997, "id": 444, "reasoning": "Mocks Camille's weak build.", "toxic": true, "severity": 1, "target": "P5", "category": "flame_teammate", "conclusion": "Mild mockery."}
+{"game": 5660146997, "id": 446, "reasoning": "Exasperation, mild blame.", "toxic": true, "severity": 1, "target": "P5", "category": "flame_teammate", "conclusion": "Mild."}
+{"game": 5660146997, "id": 519, "reasoning": "Exclamation of disbelief at losing.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660146997, "id": 520, "reasoning": "Blames own team as worst ever.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660146997, "id": 521, "reasoning": "Gloating 'GG EZ' at the losing team.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660167833, "id": 8, "reasoning": "Single stray character from P3, no meaning or target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660167833, "id": 115, "reasoning": "Stray character, no meaning or target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660167833, "id": 168, "reasoning": "P2 says 'oh thanks' after a kill; likely sarcastic or thanking teammates, unclear and low impact. Treated as neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Ambiguous, treated as not toxic."}
+{"game": 5660167833, "id": 283, "reasoning": "P2, winning, asks the enemy if they think they'll win; mild mocking of the red team.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild taunt at red."}
+{"game": 5660167833, "id": 291, "reasoning": "Neutral 'ok', no insult.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660167833, "id": 299, "reasoning": "Polite gg from the losing side.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660167833, "id": 304, "reasoning": "P2 (blue jungler) says 'jg gap' at the end, mocking enemy jungler P7 after winning.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild taunt at enemy jungle."}
+{"game": 5660170828, "id": 70, "reasoning": "P3 says 'wp' after killing/trading; neutral or friendly.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660170828, "id": 239, "reasoning": "P1 suggests ff while their team is winning heavily; odd but just a surrender suggestion, likely sarcastic or not meaningful.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild: ff suggestion that reads as sarcasm."}
+{"game": 5660170828, "id": 240, "reasoning": "P1 says '?' after 'ff' while winning; mild confusion/sarcasm, not clearly aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660170828, "id": 316, "reasoning": "Standard gg at game end.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660170828, "id": 317, "reasoning": "Standard wp, polite.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660170828, "id": 318, "reasoning": "Standard gg from opponent.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660170828, "id": 328, "reasoning": "P9 says 'reportable imo' after the game, likely about a player on their own team or opponent; vague but calls for reporting, mild negativity.", "toxic": true, "severity": 1, "target": "none", "category": "other", "conclusion": "Mild: suggests someone is reportable."}
+{"game": 5660234160, "id": 228, "reasoning": "P3 (blue mid) sends a lone '?' at 17:16, right after teammates P5 and P2 died in a fight. It's most likely aimed at the team's plays or at the enemies, and it's low impact. Mild at most.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild '?' after teammate deaths, a low-level flame."}
+{"game": 5660234160, "id": 460, "reasoning": "P10 says 'gg' at game end, which is a normal sign-off.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Standard gg, not toxic."}
+{"game": 5660245705, "id": 78, "reasoning": "Coordination to teammates to get back faster.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Neutral."}
+{"game": 5660245705, "id": 166, "reasoning": "P3 mocks enemy Syndra (P8) as an afk farmer; mild taunt.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild mocking of opponent."}
+{"game": 5660245705, "id": 232, "reasoning": "'?' at opponents in a taunting exchange; mild.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660245705, "id": 233, "reasoning": "Snarky question at the enemy about not respecting Locke's damage; gloating.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5660245705, "id": 235, "reasoning": "Continuation of the snark.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660245705, "id": 237, "reasoning": "Laughing emoticon continuing the taunt.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660245705, "id": 240, "reasoning": "'when' is a vague reply, not abusive.", "toxic": false, "severity": 0, "target": "P3", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660245705, "id": 243, "reasoning": "Mocking the enemy's flash; mild taunt.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660245705, "id": 265, "reasoning": "'dwag' is a mocking jab at an enemy.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5660245705, "id": 266, "reasoning": "Compares the enemy to a roach following them; mild insult.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5660245705, "id": 267, "reasoning": "Telling the enemy to go away, in a taunting tone.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660245705, "id": 268, "reasoning": "Laughing, continuing the mockery.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660245705, "id": 342, "reasoning": "Sarcastic thanks to enemy Caitlyn, who was killed; light snark.", "toxic": true, "severity": 1, "target": "P9", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5660245705, "id": 343, "reasoning": "Typo correction of the previous line.", "toxic": true, "severity": 1, "target": "P9", "category": "taunt", "conclusion": "Mild snark continuation."}
+{"game": 5660245705, "id": 352, "reasoning": "Playful wordplay reply about the name; no real harm.", "toxic": false, "severity": 0, "target": "none", "category": "banter", "conclusion": "Harmless banter."}
+{"game": 5660245705, "id": 386, "reasoning": "LOL during a fight; no clear target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660245705, "id": 500, "reasoning": "Standard ggs.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660245705, "id": 537, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660245705, "id": 550, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660245705, "id": 554, "reasoning": "Standard ggs.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660245705, "id": 556, "reasoning": "'ez' after winning is a mild taunt at the other team.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5660245705, "id": 558, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 210, "reasoning": "P1 asks to report own jungler (P2) after deaths; encourages reports.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild blame of jungler."}
+{"game": 5660260235, "id": 211, "reasoning": "'ty' neutral/sarcastic, no clear target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 212, "reasoning": "'dogshit' following the rep jg, likely aimed at own jungler P2.", "toxic": true, "severity": 2, "target": "P2", "category": "flame_teammate", "conclusion": "Insults teammate's play."}
+{"game": 5660260235, "id": 213, "reasoning": "P6 mocks with 'xd?' after killing P1.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660260235, "id": 216, "reasoning": "P6 gloats that P1 got killed twice.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild gloating."}
+{"game": 5660260235, "id": 260, "reasoning": "P1 asks for report again, likely at jungler, after deaths.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild blame/report call."}
+{"game": 5660260235, "id": 263, "reasoning": "P3 agrees, neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 265, "reasoning": "P3 urges reporting 'him', likely P2 the jungler.", "toxic": true, "severity": 1, "target": "P2", "category": "other", "conclusion": "Encourages reporting teammate."}
+{"game": 5660260235, "id": 266, "reasoning": "Continuation of report request.", "toxic": true, "severity": 1, "target": "P2", "category": "other", "conclusion": "Encourages reporting."}
+{"game": 5660260235, "id": 279, "reasoning": "'blind' likely insulting a teammate's awareness after deaths; mild.", "toxic": true, "severity": 1, "target": "P2", "category": "flame_teammate", "conclusion": "Mild flame."}
+{"game": 5660260235, "id": 305, "reasoning": "Comment about Nasus speed, game talk.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 306, "reasoning": "Gameplay observation about Nasus.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 321, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 322, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 323, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660260235, "id": 328, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660282098, "id": 0, "reasoning": "Neutral question about champion.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660282098, "id": 114, "reasoning": "Confused reaction to a death, not aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660282098, "id": 128, "reasoning": "P6 blames the enemy jungler (P2) with 'jg diff'; light snark/taunt.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660282098, "id": 186, "reasoning": "Sarcastic thanks for dragon soul, mild gloating at the enemy team.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660282098, "id": 206, "reasoning": "Sarcastic mocking of Varus' flash, mild snark.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5660282098, "id": 220, "reasoning": "Sarcastic thanks for Baron after enemy threw; mild gloating.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660282098, "id": 221, "reasoning": "Replying 'YW' playfully to sarcastic thanks.", "toxic": false, "severity": 0, "target": "P7", "category": "banter", "conclusion": "Friendly banter."}
+{"game": 5660282098, "id": 222, "reasoning": "Heart emoticon, friendly.", "toxic": false, "severity": 0, "target": "P2", "category": "banter", "conclusion": "Friendly."}
+{"game": 5660282098, "id": 252, "reasoning": "Likely a joking/coordination 'run' with no target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660282098, "id": 307, "reasoning": "Plain 'ggs'.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660282098, "id": 308, "reasoning": "Tells enemy Brand player to get better; condescending but mild.", "toxic": true, "severity": 1, "target": "P3", "category": "taunt", "conclusion": "Mild condescension."}
+{"game": 5660282098, "id": 314, "reasoning": "Plain 'gg'.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 54, "reasoning": "Friendly chat about a TV show with an opponent.", "toxic": false, "severity": 0, "target": "P9", "category": "none", "conclusion": "Friendly banter."}
+{"game": 5660290442, "id": 55, "reasoning": "Laughing reaction, harmless.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 56, "reasoning": "Show talk.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 58, "reasoning": "Show joke comparing Jhin to a character, playful in friendly chat.", "toxic": false, "severity": 0, "target": "P9", "category": "banter", "conclusion": "Playful joke."}
+{"game": 5660290442, "id": 62, "reasoning": "Excited reaction.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 102, "reasoning": "Show reference joke, continuing the running bit.", "toxic": false, "severity": 0, "target": "P9", "category": "banter", "conclusion": "Playful."}
+{"game": 5660290442, "id": 107, "reasoning": "Joking that Jhin has palsy, referencing the character; mildly ableist mocking of a teammate-of-opponent but within the show joke.", "toxic": true, "severity": 1, "target": "P9", "category": "banter", "conclusion": "Mild mocking joke."}
+{"game": 5660290442, "id": 120, "reasoning": "Profanity reaction to game events, no target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 151, "reasoning": "Typo of Ahri, likely calling out the enemy mid; no insult.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 156, "reasoning": "Repeats Ahri name, mild callout.", "toxic": false, "severity": 0, "target": "P8", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 158, "reasoning": "Sarcastic jab at enemy Ahri who keeps dying to Malzahar.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660290442, "id": 159, "reasoning": "Snarky advice mocking Ahri for lacking ignite.", "toxic": true, "severity": 1, "target": "P8", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660290442, "id": 193, "reasoning": "Just a name callout, friendly context.", "toxic": false, "severity": 0, "target": "P9", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 221, "reasoning": "Suggests reporting Ahri, jokingly; encourages reporting an opponent.", "toxic": true, "severity": 1, "target": "P8", "category": "other", "conclusion": "Mild report joke."}
+{"game": 5660290442, "id": 347, "reasoning": "Mild gloating about the dragon.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild gloat."}
+{"game": 5660290442, "id": 370, "reasoning": "Asks to report Jhin, though in a joking show context; encourages reporting.", "toxic": true, "severity": 1, "target": "P9", "category": "other", "conclusion": "Mild report call."}
+{"game": 5660290442, "id": 371, "reasoning": "Agreeing with the joke.", "toxic": true, "severity": 1, "target": "P9", "category": "other", "conclusion": "Mild, joking agreement."}
+{"game": 5660290442, "id": 372, "reasoning": "Joke comparing Jhin to a character, playful.", "toxic": true, "severity": 1, "target": "P9", "category": "banter", "conclusion": "Mild mocking joke."}
+{"game": 5660290442, "id": 375, "reasoning": "Playful reply.", "toxic": false, "severity": 0, "target": "P7", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 391, "reasoning": "Joking pun on penta kill, self-aware.", "toxic": false, "severity": 0, "target": "P7", "category": "banter", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 394, "reasoning": "Light joke about Yi player after penta.", "toxic": false, "severity": 0, "target": "P7", "category": "banter", "conclusion": "Friendly banter."}
+{"game": 5660290442, "id": 399, "reasoning": "Asks to have fun.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 421, "reasoning": "Gloating about penta after a loss at the end; mild.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "Mild gloat."}
+{"game": 5660290442, "id": 422, "reasoning": "Friendly gg.", "toxic": false, "severity": 0, "target": "P7", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 423, "reasoning": "Friendly gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660290442, "id": 428, "reasoning": "gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660315825, "id": 1, "reasoning": "Friendly greeting.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660315825, "id": 63, "reasoning": "P1 is Malphite, being killed repeatedly by enemy tank-ish Anivia/ jungle. Complaint about ganks, not insulting anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Neutral complaint."}
+{"game": 5660315825, "id": 89, "reasoning": "P1 sarcastically tells enemy to keep ganking him after dying; mild snark toward the enemy jungle.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild sarcastic taunt."}
+{"game": 5660315825, "id": 90, "reasoning": "Sarcastic mocking of enemy jungle for ganking a tank.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5660315825, "id": 91, "reasoning": "Calls someone a loser right after, directed at the enemy jungler.", "toxic": true, "severity": 2, "target": "P7", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5660315825, "id": 105, "reasoning": "Laughing after a fight where his team won; mild mocking at best.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Just laughter."}
+{"game": 5660315825, "id": 110, "reasoning": "Keyboard mash, likely censored or gibberish; no clear target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Gibberish."}
+{"game": 5660315825, "id": 309, "reasoning": "Excitement about Baron/game; not aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660315825, "id": 380, "reasoning": "P5 complains 'so slow', likely about a teammate or the game pace; light blame.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660315825, "id": 451, "reasoning": "Terse 'good.' after Baron; ambiguous, likely sarcastic or just neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not clearly toxic."}
+{"game": 5660315825, "id": 493, "reasoning": "Echoes P1's earlier phrase 'gank the tank' as a mild mocking jab at the enemy top.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mocking."}
+{"game": 5660315825, "id": 550, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660315825, "id": 579, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 153, "reasoning": "Neutral question to the enemy, likely about a play.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 333, "reasoning": "Frustrated question marks after dying, not aimed at a person.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Venting, not toxic."}
+{"game": 5660323725, "id": 334, "reasoning": "Complaint about wards, a question about the game.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 336, "reasoning": "Profanity of frustration, not aimed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 337, "reasoning": "Short reply answering P7's question.", "toxic": false, "severity": 0, "target": "P7", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 338, "reasoning": "Mildly dismissive reply, but it's an explanation about wards.", "toxic": false, "severity": 0, "target": "P7", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 341, "reasoning": "Explaining their complaint about timing; no insult.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 343, "reasoning": "Question continuing the argument, no insult.", "toxic": false, "severity": 0, "target": "P2", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 344, "reasoning": "Complaint about game timing, not a person.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 494, "reasoning": "Sarcastic complaint in caps about enemies farming his jungle; mild self-directed frustration.", "toxic": false, "severity": 0, "target": "self", "category": "none", "conclusion": "Venting, not toxic."}
+{"game": 5660323725, "id": 495, "reasoning": "Sarcastic remark aimed at the enemy jungler who invaded; mild snark.", "toxic": true, "severity": 1, "target": "P2", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5660323725, "id": 496, "reasoning": "Mocking reply implying P7 is used to being invaded; mild taunt.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660323725, "id": 531, "reasoning": "Plain gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660323725, "id": 534, "reasoning": "Plain ggs.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660342454, "id": 265, "reasoning": "P10 (red) says 'lmao' right after dying to Ashe. It's a laugh with no clear target and no insult.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660342454, "id": 533, "reasoning": "P8 (red) says 'penta?' while P7 has a quadra kill and the red team is winning. It reads as hype or excitement about the kill streak, not an insult to anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 1, "reasoning": "P8 comments on Yone/Yasuo getting nerfed; general game talk, mild jab at champions.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 2, "reasoning": "Typo correction.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 3, "reasoning": "Joke about nerfs, no person targeted.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 4, "reasoning": "Hype comment about their own side.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 129, "reasoning": "P8 sarcastically calls an opponent 'faker' asking what that was after a play; mild mocking.", "toxic": true, "severity": 1, "target": "P3", "category": "taunt", "conclusion": "Mild mocking of enemy."}
+{"game": 5660359514, "id": 175, "reasoning": "Calls enemy flash abuser after being outplayed; mild snark at Yasuo/Yone player.", "toxic": true, "severity": 1, "target": "P3", "category": "taunt", "conclusion": "Mild snark."}
+{"game": 5660359514, "id": 209, "reasoning": "Repeats 'flash abuser' jab at opponents.", "toxic": true, "severity": 1, "target": "P3", "category": "taunt", "conclusion": "Mild repeated snark."}
+{"game": 5660359514, "id": 222, "reasoning": "Mocks an enemy for lacking flash, after killing/dying; mild taunt.", "toxic": true, "severity": 1, "target": "P5", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660359514, "id": 241, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 242, "reasoning": "Standard gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660359514, "id": 244, "reasoning": "Playful emoticon at game end.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660408841, "id": 99, "reasoning": "P1 types 'tent' after dying; likely a typo or odd word, not directed at anyone.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660408841, "id": 169, "reasoning": "P3 says '?' after killing P8 while a fight is happening; no clear target or insult, likely confusion about the situation.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Ambiguous '?' with no clear target, so not toxic."}
+{"game": 5660408841, "id": 295, "reasoning": "Game coordination about the mid canyon.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660408841, "id": 302, "reasoning": "Polite end-of-game 'ggs guys'.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 4, "reasoning": "P1 typing a garbled word after dying; unclear, no clear insult.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not clearly toxic."}
+{"game": 5660438990, "id": 5, "reasoning": "P1 says 'ill get u' to P6 after dying; mild trash talk.", "toxic": true, "severity": 1, "target": "P6", "category": "banter", "conclusion": "Mild threat-like banter."}
+{"game": 5660438990, "id": 16, "reasoning": "P6 tells people to report Pyke, encouraging reports on an opponent.", "toxic": true, "severity": 1, "target": "P10", "category": "other", "conclusion": "Encourages reporting P10."}
+{"game": 5660438990, "id": 25, "reasoning": "P10 sends a heart to enemies; playful.", "toxic": false, "severity": 0, "target": "red", "category": "none", "conclusion": "Friendly/playful emote."}
+{"game": 5660438990, "id": 27, "reasoning": "P6 '?' after Pyke heart and kill; mild annoyed taunt at P10.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild '?' at opponent."}
+{"game": 5660438990, "id": 29, "reasoning": "P10 laughing; mild gloating in context but mostly playful.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 34, "reasoning": "P6 '?' again at the enemy/teammate, mild.", "toxic": true, "severity": 1, "target": "P10", "category": "taunt", "conclusion": "Mild '?'."}
+{"game": 5660438990, "id": 63, "reasoning": "P6 says OKAY after spamming retreat pings; mild frustration, not clearly aimed.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 83, "reasoning": "P2 laughing after a kill; no target.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 90, "reasoning": "P6 calls someone trash after killing P1 and then dying; insult at P1.", "toxic": true, "severity": 2, "target": "P1", "category": "insult", "conclusion": "Direct insult."}
+{"game": 5660438990, "id": 91, "reasoning": "P6 mocking P1 for giving Draven stacks.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mocking taunt."}
+{"game": 5660438990, "id": 117, "reasoning": "P10 heart emote, playful.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 119, "reasoning": "P6 '>?' at enemies after dying, mild.", "toxic": true, "severity": 1, "target": "red", "category": "taunt", "conclusion": "Mild '?'."}
+{"game": 5660438990, "id": 120, "reasoning": "P6 'nice int' sarcastic, likely at own team P10 or enemy; P6 died; target ambiguous, flame at teammate.", "toxic": true, "severity": 1, "target": "P10", "category": "flame_teammate", "conclusion": "Sarcastic blame."}
+{"game": 5660438990, "id": 127, "reasoning": "P4 complaining about P6's lucky crits; mild snark.", "toxic": true, "severity": 1, "target": "P6", "category": "banter", "conclusion": "Mild snark."}
+{"game": 5660438990, "id": 134, "reasoning": "P4 continuing complaint about crits; game complaint.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 135, "reasoning": "P6 mocks P4 'you lose buddy'.", "toxic": true, "severity": 1, "target": "P4", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660438990, "id": 136, "reasoning": "P6 mocking item diff.", "toxic": true, "severity": 1, "target": "P4", "category": "taunt", "conclusion": "Mild taunt."}
+{"game": 5660438990, "id": 156, "reasoning": "P6 mocking P1's kill, mild.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mockery."}
+{"game": 5660438990, "id": 157, "reasoning": "P6 'LOL' continuing mocking.", "toxic": true, "severity": 1, "target": "P1", "category": "taunt", "conclusion": "Mild mockery."}
+{"game": 5660438990, "id": 186, "reasoning": "P4 'gg 2v5' complaining about teammates, mild blame.", "toxic": true, "severity": 1, "target": "blue", "category": "flame_teammate", "conclusion": "Mild blame."}
+{"game": 5660438990, "id": 187, "reasoning": "P6 'ERZ' is 'EZ' typo at enemies.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "EZ taunt."}
+{"game": 5660438990, "id": 188, "reasoning": "'g' short for gg.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 189, "reasoning": "GG, neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 191, "reasoning": "P6 EZ at the enemy.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "EZ taunt."}
+{"game": 5660438990, "id": 192, "reasoning": "gg, neutral.", "toxic": false, "severity": 0, "target": "none", "category": "none", "conclusion": "Not toxic."}
+{"game": 5660438990, "id": 193, "reasoning": "P6 repeated EZ.", "toxic": true, "severity": 1, "target": "blue", "category": "taunt", "conclusion": "EZ taunt."}
+{"game": 5661563343, "id": 111, "reasoning": "P1 (blue top) taunts the enemy after killing P6 (Olaf) with 'mad bro?', mocking the opponent.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild taunt at the enemy top laner."}
+{"game": 5661563343, "id": 158, "reasoning": "P1 asks what a teammate even went back to buy. It is snarky blame, but the target is unclear. It could be a teammate or an enemy, and P1 has been fighting P6 and P7 on the other team.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild snark about someone's recall or purchase."}
+{"game": 5661563343, "id": 351, "reasoning": "P7, on the losing red team, tells teammates to report P9 (Lucian) and P8 (Veigar) for AFK. This encourages reporting and blames teammates.", "toxic": true, "severity": 2, "target": "P9", "category": "flame_teammate", "conclusion": "Blames teammates and urges reports against them."}
+{"game": 5661563343, "id": 352, "reasoning": "P2 says 'jung diff' to the enemy jungler, P7, who is losing. It is a mild jab at the opponent.", "toxic": true, "severity": 1, "target": "P7", "category": "taunt", "conclusion": "Mild taunt at the enemy jungler."}
+{"game": 5661563343, "id": 358, "reasoning": "A plain 'gg' at the end of the game.", "toxic": false, "severity": 0, "target": "everyone", "category": "none", "conclusion": "Not toxic."}
+{"game": 5661563343, "id": 359, "reasoning": "P1 says 'gg top gap' after the game, a gloat about beating the enemy top laner, P6. It is mild and reads as banter.", "toxic": true, "severity": 1, "target": "P6", "category": "taunt", "conclusion": "Mild gloat at the enemy top laner."}

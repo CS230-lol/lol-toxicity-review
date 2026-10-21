@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659500697,
+ "seq": 259,
+ "actor": 7,
+ "text": "look at my top",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P6",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of teammate."
+ },
+ "reasoning": "P7 tells others to look at his top laner's score, blaming own teammate P6 implicitly.",
+ "raw": "{\"game\": 5659500697, \"id\": 259, \"reasoning\": \"P7 tells others to look at his top laner's score, blaming own teammate P6 implicitly.\", \"toxic\": true, \"severity\": 1, \"target\": \"P6\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

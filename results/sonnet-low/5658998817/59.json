@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658998817,
+ "seq": 59,
+ "actor": 8,
+ "text": "report briar",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P7",
+  "category": "flame_teammate",
+  "conclusion": "Mild blame of teammate."
+ },
+ "reasoning": "P8 tells all chat to report their own jungler Briar after dying; encourages reporting a teammate.",
+ "raw": "{\"game\": 5658998817, \"id\": 59, \"reasoning\": \"P8 tells all chat to report their own jungler Briar after dying; encourages reporting a teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P7\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild blame of teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

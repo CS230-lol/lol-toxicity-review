@@ -1,0 +1,221 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5657538135,
+ "lines": 20,
+ "returned": 20,
+ "usage": {
+  "input": 2,
+  "cache_write": 7587,
+  "cache_read": 2691,
+  "output": 1702,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.047641100000000006,
+ "latency_s": 19.2,
+ "at": "2026-10-21T03:35:54+00:00",
+ "verdicts": [
+  {
+   "game": 5657538135,
+   "id": 10,
+   "reasoning": "P5 (blue) tells enemy jungler P7 they're trash, after P7 killed P4.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Direct insult at enemy."
+  },
+  {
+   "game": 5657538135,
+   "id": 12,
+   "reasoning": "Start of a spammed line directed at Noct (P7); name only.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "Part of a targeted spam sequence."
+  },
+  {
+   "game": 5657538135,
+   "id": 13,
+   "reasoning": "'yo' continues the spam aimed at P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "Part of a targeted spam sequence."
+  },
+  {
+   "game": 5657538135,
+   "id": 14,
+   "reasoning": "Repeated 'noct' to get P7's attention for an insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "Part of a targeted spam sequence."
+  },
+  {
+   "game": 5657538135,
+   "id": 15,
+   "reasoning": "'you' continues the insult build-up at P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "Part of a targeted spam sequence."
+  },
+  {
+   "game": 5657538135,
+   "id": 16,
+   "reasoning": "'are' continues the insult build-up at P7.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "Part of a targeted spam sequence."
+  },
+  {
+   "game": 5657538135,
+   "id": 17,
+   "reasoning": "Completes 'noct you are garbage' aimed at P7, after earlier trash insult; repeated.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "harassment",
+   "conclusion": "Repeated insult at P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 18,
+   "reasoning": "P8 laughing, likely at P5's spam; mild mocking.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "taunt",
+   "conclusion": "Mild mocking laughter."
+  },
+  {
+   "game": 5657538135,
+   "id": 97,
+   "reasoning": "P4 asks why enemy ganked a losing lane; mild snark at the enemy.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Gameplay comment."
+  },
+  {
+   "game": 5657538135,
+   "id": 99,
+   "reasoning": "'fr' agreement, not toxic.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 100,
+   "reasoning": "P5 insults an enemy ('you are ass still') after earlier abuse.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Insult at enemy jungler."
+  },
+  {
+   "game": 5657538135,
+   "id": 277,
+   "reasoning": "P1 '?' after enemy kill/baron context; mild taunt at enemies.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657538135,
+   "id": 286,
+   "reasoning": "P1 says 'gg top gap', gloating about beating P6 in top.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P6",
+   "category": "taunt",
+   "conclusion": "Mild gloating."
+  },
+  {
+   "game": 5657538135,
+   "id": 287,
+   "reasoning": "Shouting, gloating, no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Excited shouting."
+  },
+  {
+   "game": 5657538135,
+   "id": 288,
+   "reasoning": "'MAD' taunts the enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657538135,
+   "id": 289,
+   "reasoning": "Calls P7 a loser.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Insult at P7."
+  },
+  {
+   "game": 5657538135,
+   "id": 290,
+   "reasoning": "Laughter at enemies after repeated abuse.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mocking laughter."
+  },
+  {
+   "game": 5657538135,
+   "id": 291,
+   "reasoning": "Calls enemy a loser again, repeated.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Repeated insult."
+  },
+  {
+   "game": 5657538135,
+   "id": 292,
+   "reasoning": "Plain gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657538135,
+   "id": 293,
+   "reasoning": "'FAT L' gloating at the losing enemy team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild gloating."
+  }
+ ]
+}

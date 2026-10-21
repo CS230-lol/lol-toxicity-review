@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658612493,
+ "seq": 212,
+ "actor": 1,
+ "text": "report him because he is crying so much",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P2",
+  "category": "other",
+  "conclusion": "Encouraging reports against a teammate."
+ },
+ "reasoning": "P1 encourages reporting teammate Olaf.",
+ "raw": "{\"game\": 5658612493, \"id\": 212, \"reasoning\": \"P1 encourages reporting teammate Olaf.\", \"toxic\": true, \"severity\": 2, \"target\": \"P2\", \"category\": \"other\", \"conclusion\": \"Encouraging reports against a teammate.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

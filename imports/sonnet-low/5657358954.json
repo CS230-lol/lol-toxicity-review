@@ -1,0 +1,411 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5657358954,
+ "lines": 39,
+ "returned": 39,
+ "usage": {
+  "input": 2,
+  "cache_write": 11882,
+  "cache_read": 0,
+  "output": 2836,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.075892,
+ "latency_s": 23.4,
+ "at": "2026-10-21T03:34:40+00:00",
+ "verdicts": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "Greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 43,
+   "reasoning": "Gloating 'WE WON EZ' at 7:41 while the game is ongoing; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 72,
+   "reasoning": "Excited reaction, not aimed at a person.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 74,
+   "reasoning": "Continuation of excitement.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 97,
+   "reasoning": "Telling an enemy to go back; mild taunt/advice.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 99,
+   "reasoning": "'?' at opponent, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 100,
+   "reasoning": "Mocks P1's score; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5657358954,
+   "id": 124,
+   "reasoning": "Gloating after kill, harmless.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 125,
+   "reasoning": "'?' at enemy, mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 126,
+   "reasoning": "Mocking the enemy for dying.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 128,
+   "reasoning": "Dismissive of yuumi, own teammate-ish; mild banter.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "Dismissive, no real target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 130,
+   "reasoning": "Celebration.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 131,
+   "reasoning": "Self-referential joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 137,
+   "reasoning": "Insulting P10 as hiding and bad; mild-moderate jab.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "insult",
+   "conclusion": "Mild insult."
+  },
+  {
+   "game": 5657358954,
+   "id": 139,
+   "reasoning": "Banter reply.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P1",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 140,
+   "reasoning": "'keep crying' taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5657358954,
+   "id": 165,
+   "reasoning": "Self-commentary.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 166,
+   "reasoning": "Admitting being caught.",
+   "toxic": false,
+   "severity": 0,
+   "target": "self",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 173,
+   "reasoning": "Self-deprecating/brag, light.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 235,
+   "reasoning": "Friendly-ish gloat.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P6",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 236,
+   "reasoning": "Neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "Blames bot lane (own teammates P9, and P10 itself supports).",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5657358954,
+   "id": 253,
+   "reasoning": "Agrees with bot diff blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5657358954,
+   "id": 263,
+   "reasoning": "Laughing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 265,
+   "reasoning": "Neutral comment.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 269,
+   "reasoning": "Hopeful joke.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 272,
+   "reasoning": "Mild skepticism.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "Playful banter.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P10",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 282,
+   "reasoning": "Friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 285,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 288,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 323,
+   "reasoning": "'?' after kills, mild.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 328,
+   "reasoning": "Admitting being hit.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 341,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 344,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 351,
+   "reasoning": "Blames own Jinx and Yuumi as 'shit pigs'.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P9",
+   "category": "flame_teammate",
+   "conclusion": "Insults teammates."
+  },
+  {
+   "game": 5657358954,
+   "id": 355,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657358954,
+   "id": 357,
+   "reasoning": "gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

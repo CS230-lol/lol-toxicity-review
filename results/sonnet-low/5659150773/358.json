@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659150773,
+ "seq": 358,
+ "actor": 3,
+ "text": "karma",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P9",
+  "category": "insult",
+  "conclusion": "Part of mild insult."
+ },
+ "reasoning": "P3 starts a spelled-out insult to Karma P9 ('karma st down dog').",
+ "raw": "{\"game\": 5659150773, \"id\": 358, \"reasoning\": \"P3 starts a spelled-out insult to Karma P9 ('karma st down dog').\", \"toxic\": true, \"severity\": 1, \"target\": \"P9\", \"category\": \"insult\", \"conclusion\": \"Part of mild insult.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

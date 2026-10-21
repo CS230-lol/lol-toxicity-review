@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660170828,
+ "seq": 328,
+ "actor": 9,
+ "text": "reportable imo",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "none",
+  "category": "other",
+  "conclusion": "Mild: suggests someone is reportable."
+ },
+ "reasoning": "P9 says 'reportable imo' after the game, likely about a player on their own team or opponent; vague but calls for reporting, mild negativity.",
+ "raw": "{\"game\": 5660170828, \"id\": 328, \"reasoning\": \"P9 says 'reportable imo' after the game, likely about a player on their own team or opponent; vague but calls for reporting, mild negativity.\", \"toxic\": true, \"severity\": 1, \"target\": \"none\", \"category\": \"other\", \"conclusion\": \"Mild: suggests someone is reportable.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

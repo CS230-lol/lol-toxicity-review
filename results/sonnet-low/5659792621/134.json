@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 134,
+ "actor": 8,
+ "text": "nice flash",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "flame_teammate",
+  "conclusion": "Snark."
+ },
+ "reasoning": "Sarcastic at own teammate.",
+ "raw": "{\"game\": 5659792621, \"id\": 134, \"reasoning\": \"Sarcastic at own teammate.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"flame_teammate\", \"conclusion\": \"Snark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

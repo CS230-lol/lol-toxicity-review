@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 119,
+ "actor": 8,
+ "text": "that was beyond fucking stupid",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P5",
+  "category": "insult",
+  "conclusion": "Mild flame."
+ },
+ "reasoning": "Calls play stupid, aimed at a player.",
+ "raw": "{\"game\": 5659792621, \"id\": 119, \"reasoning\": \"Calls play stupid, aimed at a player.\", \"toxic\": true, \"severity\": 1, \"target\": \"P5\", \"category\": \"insult\", \"conclusion\": \"Mild flame.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

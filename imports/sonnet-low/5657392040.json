@@ -1,0 +1,71 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5657392040,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 2,
+  "cache_write": 10384,
+  "cache_read": 0,
+  "output": 468,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.04622,
+ "latency_s": 12.7,
+ "at": "2026-10-21T03:34:29+00:00",
+ "verdicts": [
+  {
+   "game": 5657392040,
+   "id": 2,
+   "reasoning": "P8 comments that the team is going to be mean, early on. It is a vague remark, not clearly aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657392040,
+   "id": 26,
+   "reasoning": "P6 (red) says 'keys pussys' to the enemy team after dying. It is a crude insult calling them weak, aimed at blue.",
+   "toxic": true,
+   "severity": 2,
+   "target": "blue",
+   "category": "insult",
+   "conclusion": "Insulting the enemy team with a crude term."
+  },
+  {
+   "game": 5657392040,
+   "id": 304,
+   "reasoning": "Standard end-of-game gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657392040,
+   "id": 306,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5657392040,
+   "id": 307,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

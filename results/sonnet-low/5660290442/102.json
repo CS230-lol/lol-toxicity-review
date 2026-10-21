@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660290442,
+ "seq": 102,
+ "actor": 4,
+ "text": "rip walter jr",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P9",
+  "category": "banter",
+  "conclusion": "Playful."
+ },
+ "reasoning": "Show reference joke, continuing the running bit.",
+ "raw": "{\"game\": 5660290442, \"id\": 102, \"reasoning\": \"Show reference joke, continuing the running bit.\", \"toxic\": false, \"severity\": 0, \"target\": \"P9\", \"category\": \"banter\", \"conclusion\": \"Playful.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

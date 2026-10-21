@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5661563343,
+ "seq": 351,
+ "actor": 7,
+ "text": "report our lucian and veigar afk",
+ "verdict": {
+  "toxic": true,
+  "severity": 2,
+  "target": "P9",
+  "category": "flame_teammate",
+  "conclusion": "Blames teammates and urges reports against them."
+ },
+ "reasoning": "P7, on the losing red team, tells teammates to report P9 (Lucian) and P8 (Veigar) for AFK. This encourages reporting and blames teammates.",
+ "raw": "{\"game\": 5661563343, \"id\": 351, \"reasoning\": \"P7, on the losing red team, tells teammates to report P9 (Lucian) and P8 (Veigar) for AFK. This encourages reporting and blames teammates.\", \"toxic\": true, \"severity\": 2, \"target\": \"P9\", \"category\": \"flame_teammate\", \"conclusion\": \"Blames teammates and urges reports against them.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

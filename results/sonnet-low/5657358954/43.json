@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5657358954,
+ "seq": 43,
+ "actor": 10,
+ "text": "WE WON EZ",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "blue",
+  "category": "taunt",
+  "conclusion": "Mild taunt."
+ },
+ "reasoning": "Gloating 'WE WON EZ' at 7:41 while the game is ongoing; mild taunt.",
+ "raw": "{\"game\": 5657358954, \"id\": 43, \"reasoning\": \"Gloating 'WE WON EZ' at 7:41 while the game is ongoing; mild taunt.\", \"toxic\": true, \"severity\": 1, \"target\": \"blue\", \"category\": \"taunt\", \"conclusion\": \"Mild taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

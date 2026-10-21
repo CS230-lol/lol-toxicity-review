@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658998817,
+ "seq": 21,
+ "actor": 8,
+ "text": "lux mid",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Neutral remark."
+ },
+ "reasoning": "P8 died to Lux then says 'lux mid' after P6 kills P1; mostly a comment, ambiguous.",
+ "raw": "{\"game\": 5658998817, \"id\": 21, \"reasoning\": \"P8 died to Lux then says 'lux mid' after P6 kills P1; mostly a comment, ambiguous.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Neutral remark.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

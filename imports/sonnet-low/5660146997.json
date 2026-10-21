@@ -1,0 +1,281 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660146997,
+ "lines": 26,
+ "returned": 26,
+ "usage": {
+  "input": 2,
+  "cache_write": 12601,
+  "cache_read": 2691,
+  "output": 2132,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.07199710000000001,
+ "latency_s": 19.6,
+ "at": "2026-10-21T03:35:11+00:00",
+ "verdicts": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "P3 mocks enemy/teammate P2 for slow dragon; mild snark at a teammate.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5660146997,
+   "id": 115,
+   "reasoning": "Calling a play an embarrassment, aimed at the same player; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "P2 accuses P7 (enemy jungler? actually typo) of trolling; mild blame/mock.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild accusation of trolling."
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "P3 mocks teammate Illaoi for passivity.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild flame of teammate."
+  },
+  {
+   "game": 5660146997,
+   "id": 205,
+   "reasoning": "'is she ai' mocks P1 as bot-like.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "flame_teammate",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "P2 suggests reporting Lux, a teammate; encouraging reports.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "other",
+   "conclusion": "Mild, suggests reporting."
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "Sarcastic reply, low impact.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "Enemy compliments Lux; friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "banter",
+   "conclusion": "Compliment."
+  },
+  {
+   "game": 5660146997,
+   "id": 228,
+   "reasoning": "Praise of Lux, self-deprecating.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "banter",
+   "conclusion": "Friendly."
+  },
+  {
+   "game": 5660146997,
+   "id": 230,
+   "reasoning": "Self-deprecating/complimenting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "banter",
+   "conclusion": "Friendly."
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "Mocks teammate Rengar for running from an enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660146997,
+   "id": 305,
+   "reasoning": "Continues mocking P2 and P5's support.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "flame_teammate",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "Agreement, enemy joking along.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 309,
+   "reasoning": "Praises Lux, mild dig at her team.",
+   "toxic": false,
+   "severity": 0,
+   "target": "blue",
+   "category": "banter",
+   "conclusion": "Mostly neutral."
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "'cuck' insult aimed at someone, likely P8 or P3; demeaning.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P8",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "Complaint about team fighting, start of a rant at teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 328,
+   "reasoning": "Continued blame of teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 330,
+   "reasoning": "Continued rant at teammates.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 331,
+   "reasoning": "Continued rant.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 332,
+   "reasoning": "Continued rant, no direct insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 337,
+   "reasoning": "'Bronze lobotomy server' demeans players' ability.",
+   "toxic": true,
+   "severity": 2,
+   "target": "everyone",
+   "category": "insult",
+   "conclusion": "Demeaning insult."
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "Mocks Camille's weak build.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Mild mockery."
+  },
+  {
+   "game": 5660146997,
+   "id": 446,
+   "reasoning": "Exasperation, mild blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P5",
+   "category": "flame_teammate",
+   "conclusion": "Mild."
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "Exclamation of disbelief at losing.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "Blames own team as worst ever.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "Gloating 'GG EZ' at the losing team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  }
+ ]
+}

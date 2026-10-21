@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5658850101,
+ "seq": 492,
+ "actor": 2,
+ "text": "ez",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "red",
+  "category": "taunt",
+  "conclusion": "Mild post-game 'ez' taunt."
+ },
+ "reasoning": "P2 says 'ez' to the enemy team after winning a long, back-and-forth game. This is mild gloating.",
+ "raw": "{\"game\": 5658850101, \"id\": 492, \"reasoning\": \"P2 says 'ez' to the enemy team after winning a long, back-and-forth game. This is mild gloating.\", \"toxic\": true, \"severity\": 1, \"target\": \"red\", \"category\": \"taunt\", \"conclusion\": \"Mild post-game 'ez' taunt.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

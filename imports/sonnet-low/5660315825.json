@@ -1,0 +1,151 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660315825,
+ "lines": 13,
+ "returned": 13,
+ "usage": {
+  "input": 2,
+  "cache_write": 13760,
+  "cache_read": 2691,
+  "output": 1163,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0669431,
+ "latency_s": 16.5,
+ "at": "2026-10-21T03:35:05+00:00",
+ "verdicts": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "Friendly greeting.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "P1 is Malphite, being killed repeatedly by enemy tank-ish Anivia/ jungle. Complaint about ganks, not insulting anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral complaint."
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "P1 sarcastically tells enemy to keep ganking him after dying; mild snark toward the enemy jungle.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild sarcastic taunt."
+  },
+  {
+   "game": 5660315825,
+   "id": 90,
+   "reasoning": "Sarcastic mocking of enemy jungle for ganking a tank.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P7",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5660315825,
+   "id": 91,
+   "reasoning": "Calls someone a loser right after, directed at the enemy jungler.",
+   "toxic": true,
+   "severity": 2,
+   "target": "P7",
+   "category": "insult",
+   "conclusion": "Direct insult."
+  },
+  {
+   "game": 5660315825,
+   "id": 105,
+   "reasoning": "Laughing after a fight where his team won; mild mocking at best.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Just laughter."
+  },
+  {
+   "game": 5660315825,
+   "id": 110,
+   "reasoning": "Keyboard mash, likely censored or gibberish; no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Gibberish."
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "Excitement about Baron/game; not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "P5 complains 'so slow', likely about a teammate or the game pace; light blame.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "flame_teammate",
+   "conclusion": "Mild blame."
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "Terse 'good.' after Baron; ambiguous, likely sarcastic or just neutral.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not clearly toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "Echoes P1's earlier phrase 'gank the tank' as a mild mocking jab at the enemy top.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

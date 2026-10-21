@@ -1,0 +1,71 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5658850101,
+ "lines": 5,
+ "returned": 5,
+ "usage": {
+  "input": 2,
+  "cache_write": 11878,
+  "cache_read": 2691,
+  "output": 493,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0527151,
+ "latency_s": 8.1,
+ "at": "2026-10-21T03:35:35+00:00",
+ "verdicts": [
+  {
+   "game": 5658850101,
+   "id": 39,
+   "reasoning": "P1 asks a question about an opponent's Q cooldown (Jayce). Neutral game question.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral question, not toxic."
+  },
+  {
+   "game": 5658850101,
+   "id": 489,
+   "reasoning": "Standard 'gg' at game end.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Polite gg."
+  },
+  {
+   "game": 5658850101,
+   "id": 491,
+   "reasoning": "Standard 'Gg' from opponent after the game.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Polite gg."
+  },
+  {
+   "game": 5658850101,
+   "id": 492,
+   "reasoning": "P2 says 'ez' to the enemy team after winning a long, back-and-forth game. This is mild gloating.",
+   "toxic": true,
+   "severity": 1,
+   "target": "red",
+   "category": "taunt",
+   "conclusion": "Mild post-game 'ez' taunt."
+  },
+  {
+   "game": 5658850101,
+   "id": 493,
+   "reasoning": "'hoily' is a typo or exclamation of surprise. It is not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

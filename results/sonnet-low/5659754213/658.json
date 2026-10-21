@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659754213,
+ "seq": 658,
+ "actor": 2,
+ "text": "report top sabotage (stealing camps and such)",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P1",
+  "category": "flame_teammate",
+  "conclusion": "Mild toxicity: blames a teammate and encourages reporting."
+ },
+ "reasoning": "P2 urges all-chat to report their top laner P1 for 'sabotage' at game end while losing. This blames a teammate and encourages reports, but it's fairly mild.",
+ "raw": "{\"game\": 5659754213, \"id\": 658, \"reasoning\": \"P2 urges all-chat to report their top laner P1 for 'sabotage' at game end while losing. This blames a teammate and encourages reports, but it's fairly mild.\", \"toxic\": true, \"severity\": 1, \"target\": \"P1\", \"category\": \"flame_teammate\", \"conclusion\": \"Mild toxicity: blames a teammate and encourages reporting.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

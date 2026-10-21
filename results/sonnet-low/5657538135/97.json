@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5657538135,
+ "seq": 97,
+ "actor": 4,
+ "text": "why gank a losing lane",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Gameplay comment."
+ },
+ "reasoning": "P4 asks why enemy ganked a losing lane; mild snark at the enemy.",
+ "raw": "{\"game\": 5657538135, \"id\": 97, \"reasoning\": \"P4 asks why enemy ganked a losing lane; mild snark at the enemy.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Gameplay comment.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

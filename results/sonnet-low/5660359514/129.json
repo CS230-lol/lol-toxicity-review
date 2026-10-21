@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660359514,
+ "seq": 129,
+ "actor": 8,
+ "text": "faker what was that",
+ "verdict": {
+  "toxic": true,
+  "severity": 1,
+  "target": "P3",
+  "category": "taunt",
+  "conclusion": "Mild mocking of enemy."
+ },
+ "reasoning": "P8 sarcastically calls an opponent 'faker' asking what that was after a play; mild mocking.",
+ "raw": "{\"game\": 5660359514, \"id\": 129, \"reasoning\": \"P8 sarcastically calls an opponent 'faker' asking what that was after a play; mild mocking.\", \"toxic\": true, \"severity\": 1, \"target\": \"P3\", \"category\": \"taunt\", \"conclusion\": \"Mild mocking of enemy.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

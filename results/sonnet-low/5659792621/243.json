@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5659792621,
+ "seq": 243,
+ "actor": 3,
+ "text": "damage per minute",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "P6",
+  "category": "none",
+  "conclusion": "Not toxic."
+ },
+ "reasoning": "Explaining.",
+ "raw": "{\"game\": 5659792621, \"id\": 243, \"reasoning\": \"Explaining.\", \"toxic\": false, \"severity\": 0, \"target\": \"P6\", \"category\": \"none\", \"conclusion\": \"Not toxic.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:37+00:00"
+}

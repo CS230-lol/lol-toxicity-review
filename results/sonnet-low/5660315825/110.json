@@ -1,0 +1,29 @@
+{
+ "run": "sonnet-low",
+ "model": "claude CLI, model=sonnet, effort=low",
+ "game_id": 5660315825,
+ "seq": 110,
+ "actor": 1,
+ "text": "getfkdfgyt",
+ "verdict": {
+  "toxic": false,
+  "severity": 0,
+  "target": "none",
+  "category": "none",
+  "conclusion": "Gibberish."
+ },
+ "reasoning": "Keyboard mash, likely censored or gibberish; no clear target.",
+ "raw": "{\"game\": 5660315825, \"id\": 110, \"reasoning\": \"Keyboard mash, likely censored or gibberish; no clear target.\", \"toxic\": false, \"severity\": 0, \"target\": \"none\", \"category\": \"none\", \"conclusion\": \"Gibberish.\"}",
+ "usage": {
+  "input": 0,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 0,
+  "reasoning": null
+ },
+ "cost_usd": 0.0,
+ "latency_s": null,
+ "batch": true,
+ "source_file": "_verdicts.jsonl",
+ "at": "2026-10-21T03:36:38+00:00"
+}

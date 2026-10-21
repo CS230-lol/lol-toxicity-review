@@ -47,7 +47,7 @@ export const key = (gid: number, seq: number) => `${gid}:${seq}`;
 
 /** Badge names. CLI runs and pasted ChatGPT output use whole-game batch prompts; Bedrock runs are one request per line. */
 export const RUN_SHORT: Record<string, string> = {
-  "haiku-low": "H", "sonnet-low": "S", "luna-low": "L", "luna-medium": "Lm", "terra-low": "T",   // claude / codex CLI
+  "haiku-low": "H", "sonnet-low": "S", "luna-low": "L", "luna-medium": "Lm",                    // claude / codex CLI
   "bedrock-haiku-low": "Hb", "bedrock-luna-low": "Lb", "bedrock-luna-medium": "Lbm",               // Bedrock API
   chatgpt: "G",
 };

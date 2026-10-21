@@ -1,0 +1,141 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660282098,
+ "lines": 12,
+ "returned": 12,
+ "usage": {
+  "input": 2,
+  "cache_write": 7933,
+  "cache_read": 2691,
+  "output": 1007,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.042075100000000004,
+ "latency_s": 8.0,
+ "at": "2026-10-21T03:35:22+00:00",
+ "verdicts": [
+  {
+   "game": 5660282098,
+   "id": 0,
+   "reasoning": "Neutral question about champion.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660282098,
+   "id": 114,
+   "reasoning": "Confused reaction to a death, not aimed at anyone.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660282098,
+   "id": 128,
+   "reasoning": "P6 blames the enemy jungler (P2) with 'jg diff'; light snark/taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P2",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660282098,
+   "id": 186,
+   "reasoning": "Sarcastic thanks for dragon soul, mild gloating at the enemy team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660282098,
+   "id": 206,
+   "reasoning": "Sarcastic mocking of Varus' flash, mild snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P1",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5660282098,
+   "id": 220,
+   "reasoning": "Sarcastic thanks for Baron after enemy threw; mild gloating.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660282098,
+   "id": 221,
+   "reasoning": "Replying 'YW' playfully to sarcastic thanks.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P7",
+   "category": "banter",
+   "conclusion": "Friendly banter."
+  },
+  {
+   "game": 5660282098,
+   "id": 222,
+   "reasoning": "Heart emoticon, friendly.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P2",
+   "category": "banter",
+   "conclusion": "Friendly."
+  },
+  {
+   "game": 5660282098,
+   "id": 252,
+   "reasoning": "Likely a joking/coordination 'run' with no target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660282098,
+   "id": 307,
+   "reasoning": "Plain 'ggs'.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660282098,
+   "id": 308,
+   "reasoning": "Tells enemy Brand player to get better; condescending but mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P3",
+   "category": "taunt",
+   "conclusion": "Mild condescension."
+  },
+  {
+   "game": 5660282098,
+   "id": 314,
+   "reasoning": "Plain 'gg'.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}

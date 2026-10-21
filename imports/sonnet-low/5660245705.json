@@ -1,0 +1,241 @@
+{
+ "run": "sonnet-low",
+ "tool": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "game_id": 5660245705,
+ "lines": 22,
+ "returned": 22,
+ "usage": {
+  "input": 4,
+  "cache_write": 15153,
+  "cache_read": 18965,
+  "output": 3505,
+  "reasoning": 0
+ },
+ "api_equiv_usd": 0.0975665,
+ "latency_s": 27.5,
+ "at": "2026-10-21T03:36:03+00:00",
+ "verdicts": [
+  {
+   "game": 5660245705,
+   "id": 78,
+   "reasoning": "Coordination to teammates to get back faster.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Neutral."
+  },
+  {
+   "game": 5660245705,
+   "id": 166,
+   "reasoning": "P3 mocks enemy Syndra (P8) as an afk farmer; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P8",
+   "category": "taunt",
+   "conclusion": "Mild mocking of opponent."
+  },
+  {
+   "game": 5660245705,
+   "id": 232,
+   "reasoning": "'?' at opponents in a taunting exchange; mild.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 233,
+   "reasoning": "Snarky question at the enemy about not respecting Locke's damage; gloating.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild gloating."
+  },
+  {
+   "game": 5660245705,
+   "id": 235,
+   "reasoning": "Continuation of the snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 237,
+   "reasoning": "Laughing emoticon continuing the taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 240,
+   "reasoning": "'when' is a vague reply, not abusive.",
+   "toxic": false,
+   "severity": 0,
+   "target": "P3",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 243,
+   "reasoning": "Mocking the enemy's flash; mild taunt.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 265,
+   "reasoning": "'dwag' is a mocking jab at an enemy.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5660245705,
+   "id": 266,
+   "reasoning": "Compares the enemy to a roach following them; mild insult.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild mocking."
+  },
+  {
+   "game": 5660245705,
+   "id": 267,
+   "reasoning": "Telling the enemy to go away, in a taunting tone.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 268,
+   "reasoning": "Laughing, continuing the mockery.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P10",
+   "category": "taunt",
+   "conclusion": "Mild taunt."
+  },
+  {
+   "game": 5660245705,
+   "id": 342,
+   "reasoning": "Sarcastic thanks to enemy Caitlyn, who was killed; light snark.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild snark."
+  },
+  {
+   "game": 5660245705,
+   "id": 343,
+   "reasoning": "Typo correction of the previous line.",
+   "toxic": true,
+   "severity": 1,
+   "target": "P9",
+   "category": "taunt",
+   "conclusion": "Mild snark continuation."
+  },
+  {
+   "game": 5660245705,
+   "id": 352,
+   "reasoning": "Playful wordplay reply about the name; no real harm.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "banter",
+   "conclusion": "Harmless banter."
+  },
+  {
+   "game": 5660245705,
+   "id": 386,
+   "reasoning": "LOL during a fight; no clear target.",
+   "toxic": false,
+   "severity": 0,
+   "target": "none",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 500,
+   "reasoning": "Standard ggs.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 537,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 550,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 554,
+   "reasoning": "Standard ggs.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  },
+  {
+   "game": 5660245705,
+   "id": 556,
+   "reasoning": "'ez' after winning is a mild taunt at the other team.",
+   "toxic": true,
+   "severity": 1,
+   "target": "blue",
+   "category": "taunt",
+   "conclusion": "Mild gloating."
+  },
+  {
+   "game": 5660245705,
+   "id": 558,
+   "reasoning": "Standard gg.",
+   "toxic": false,
+   "severity": 0,
+   "target": "everyone",
+   "category": "none",
+   "conclusion": "Not toxic."
+  }
+ ]
+}
