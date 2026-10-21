@@ -208,11 +208,14 @@ function Reasoning({ run, res }: { run: string; res?: Result }) {
   );
 }
 
+const CLEAR: Partial<Label> = { toxic: undefined, severity: undefined };
+
 function LabelControls({ lab, onSet, onNote }: { lab?: Label; onSet: (p: Partial<Label>) => void; onNote: () => void }) {
   return (
     <span className="flex items-center gap-0.5 shrink-0" onClick={(ev) => ev.stopPropagation()}>
-      <button onClick={() => onSet({ toxic: true })} className={`text-xs w-6 h-6 rounded border ${lab?.toxic ? "bg-red-600 text-white border-red-600" : "bg-white"}`} title="toxic (y)">Y</button>
-      <button onClick={() => onSet({ toxic: false })} className={`text-xs w-6 h-6 rounded border ${lab?.toxic === false ? "bg-emerald-600 text-white border-emerald-600" : "bg-white"}`} title="not toxic (n)">N</button>
+      {/* clicking the active Y/N again clears the label (a note stays) */}
+      <button onClick={() => onSet(lab?.toxic === true ? CLEAR : { toxic: true })} className={`text-xs w-6 h-6 rounded border ${lab?.toxic ? "bg-red-600 text-white border-red-600" : "bg-white"}`} title={lab?.toxic === true ? "click to clear" : "toxic (y)"}>Y</button>
+      <button onClick={() => onSet(lab?.toxic === false ? CLEAR : { toxic: false })} className={`text-xs w-6 h-6 rounded border ${lab?.toxic === false ? "bg-emerald-600 text-white border-emerald-600" : "bg-white"}`} title={lab?.toxic === false ? "click to clear" : "not toxic (n)"}>N</button>
       <span className="w-1" />
       {[0, 1, 2, 3].map((s) => (
         <button key={s} onClick={() => onSet({ severity: s })} title={`severity ${s} (${s})`}
