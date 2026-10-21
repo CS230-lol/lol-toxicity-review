@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+:root { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { background: #f6f7f9; color: #1f2328; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
