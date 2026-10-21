@@ -45,10 +45,9 @@ export type LedgerTotals = Record<string, {
 
 export const key = (gid: number, seq: number) => `${gid}:${seq}`;
 
-/** Badge names. -cc runs are Claude Code subagents and chatgpt is pasted ChatGPT output; both use whole-game batch prompts. */
+/** Badge names. CLI runs and pasted ChatGPT output use whole-game batch prompts; Bedrock runs are one request per line. */
 export const RUN_SHORT: Record<string, string> = {
   "claude-haiku": "H", "claude-sonnet": "S", "codex-luna-low": "L", "codex-luna-medium": "Lm",   // claude / codex CLI
-  "haiku-cc": "Hs", "sonnet-cc": "Ss",                                                            // Claude Code subagents
   "haiku-low": "Hb", "luna-low": "Lb", "luna-medium": "Lbm",                                      // Bedrock API
   chatgpt: "G",
 };

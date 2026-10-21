@@ -86,7 +86,7 @@ export default function Summary({ games, runs, results, labels, ledger, texts, j
             })}
           </tbody>
         </table>
-        <p className="text-xs text-slate-500 mt-1">* $/line × {RELEASE_LINES_PER_GAME.toFixed(1)} typed lines per game (release average) × 1000. Prefix length also grows with game length and pings, so treat it as a rough projection. Bedrock Haiku's output includes thinking tokens with no separate count; the claude CLI reports thinking tokens. CLI runs (claude -p, codex exec) make one call per game and bill to the subscription (billed $0). API-equiv uses each CLI's reported cost for Claude, and Luna's Bedrock rate for codex. Their input includes each CLI's fixed tool/system overhead (~8–15k tokens per call). Subagent and pasted runs have no usage and don't appear.</p>
+        <p className="text-xs text-slate-500 mt-1">* $/line × {RELEASE_LINES_PER_GAME.toFixed(1)} typed lines per game (release average) × 1000. Prefix length also grows with game length and pings, so treat it as a rough projection. Bedrock Haiku's output includes thinking tokens with no separate count; the claude CLI reports thinking tokens. CLI runs (claude -p, codex exec) make one call per game and bill to the subscription (billed $0). API-equiv uses each CLI's reported cost for Claude, and Luna's Bedrock rate for codex. Their input includes each CLI's fixed tool/system overhead (~8–15k tokens per call). Pasted runs have no usage and don't appear.</p>
       </section>
 
       <section>

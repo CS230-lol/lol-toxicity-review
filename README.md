@@ -75,7 +75,7 @@ cd ~/code/lol-toxicity-review && uv run python -m pipeline.cli codex-luna-low
 
 Also available: `claude-sonnet` and `codex-luna-medium`. Use `--only <game_id>` to run a single game.
 
-## 2c. Other batch runs (ChatGPT by paste, Claude Code subagents)
+## 2c. Pasting into ChatGPT (optional)
 
 Bedrock access to Haiku 5.5 / GPT-6 Luna is blocked on this account for now (see NOTES.md and
 [support-case.md](support-case.md)). Meanwhile the same rubric runs as whole-game batch prompts: each prompt holds the rubric,
@@ -101,11 +101,10 @@ Then import every reply in one go. It reports skipped lines and which chat lines
 cd ~/code/lol-toxicity-review && uv run python -m pipeline.batch import chatgpt imports/chatgpt --source "ChatGPT (model as shown in the UI)"
 ```
 
-**Claude Code subagents** (runs `haiku-cc` and `sonnet-cc`) used the same parts and wrote `imports/<run>/part-NN.jsonl`,
-imported the same way. They bill to the Claude Code plan, not AWS, so they have no ledger rows. To see what's missing:
+To see which lines a run still lacks:
 
 ```bash
-cd ~/code/lol-toxicity-review && uv run python -m pipeline.batch check haiku-cc
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.batch check chatgpt
 ```
 
 ## 3. Label and compare (offline)
@@ -127,7 +126,7 @@ from `histories.parquet` (`ends_session`, `gap_after_min`), and only the ~1.2k t
 
 - **Review**: pick a game on the left. Chat lines are the large rows; kills, objectives and buildings are the small grey
   lines between them (toggle event types with the chips; pings and shares are off by default). Each line shows a verdict
-  badge per run (H / S = claude CLI Haiku / Sonnet, L / Lm = codex CLI GPT-6 Luna low / medium, Hs / Ss = Claude Code subagents, Hb / Lb = Bedrock API, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
+  badge per run (H / S = claude CLI Haiku / Sonnet, L / Lm = codex CLI GPT-6 Luna low / medium, Hb / Lb = Bedrock API, G = pasted ChatGPT; toggle runs in the header): click one to see the conclusion and the model's thinking
   or reasoning summary. Untick **show model output** (or press `m`) to label blind.
 - Keys: `j`/`k` next/previous line · `0`–`3` severity (1+ means toxic) and advance · `y`/`n` toxic/not toxic and advance ·
   `x` clear · `e` note · `r` expand reasoning · `m` model output · `d` dark mode (also a checkbox, top right) · `[`/`]` previous/next game.

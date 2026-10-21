@@ -1,4 +1,4 @@
-"""Whole-game batch prompts for models without an API here (ChatGPT by paste, Claude Code subagents), and the importer for
+"""Whole-game batch prompts (used by pipeline.cli, and for pasting into ChatGPT), and the importer for
 their answers. One prompt per game: rubric, roster, every event, then "judge every chat line". The model sees the whole game,
 so the prompt tells it to judge each line only from what happened up to that line.
 
