@@ -45,7 +45,10 @@ export type LedgerTotals = Record<string, {
 
 export const key = (gid: number, seq: number) => `${gid}:${seq}`;
 
-export const RUN_SHORT: Record<string, string> = { "haiku-low": "H", "luna-low": "L", "luna-medium": "Lm" };
+/** Badge names. -cc runs are Claude Code subagents and chatgpt is pasted ChatGPT output; both use whole-game batch prompts. */
+export const RUN_SHORT: Record<string, string> = {
+  "haiku-low": "H", "luna-low": "L", "luna-medium": "Lm", "haiku-cc": "Hc", "sonnet-cc": "Sc", chatgpt: "G",
+};
 export const runShort = (r: string) => RUN_SHORT[r] ?? r;
 
 export const TIER_ORDER = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND", "MASTER+"];

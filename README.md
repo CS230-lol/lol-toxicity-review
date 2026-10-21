@@ -58,6 +58,39 @@ Add `--games 2` to try a couple of games first, or `--only <game_id>` for one. C
 cd ~/code/lol-toxicity-review && uv run python -m pipeline.report
 ```
 
+## 2b. Batch runs without Bedrock (ChatGPT by paste, Claude Code subagents)
+
+Bedrock access to Haiku 5.5 / GPT-6 Luna is blocked on this account for now (see NOTES.md and
+[support-case.md](support-case.md)). Meanwhile the same rubric runs as whole-game batch prompts: each prompt holds the rubric,
+then for each game the roster, every event, and the list of chat-line ids to judge. The model is told to judge each line
+only from what happened up to that line, but unlike the per-line API prompts it can see the rest of the game.
+
+Write the prompts (`prompts/games/<id>.md`, plus `prompts/chatgpt/part-01.md` … `part-07.md`, ~30k tokens each):
+
+```bash
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.batch export
+```
+
+**ChatGPT:** paste one part per message (a new chat per part works best), and save each reply as
+`imports/chatgpt/part-NN.jsonl`. Copy a part to the clipboard with:
+
+```bash
+pbcopy < ~/code/lol-toxicity-review/prompts/chatgpt/part-01.md
+```
+
+Then import every reply in one go. It reports skipped lines and which chat lines still have no answer:
+
+```bash
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.batch import chatgpt imports/chatgpt --source "ChatGPT (model as shown in the UI)"
+```
+
+**Claude Code subagents** (runs `haiku-cc` and `sonnet-cc`) used the same parts and wrote `imports/<run>/part-NN.jsonl`,
+imported the same way. They bill to the Claude Code plan, not AWS, so they have no ledger rows. To see what's missing:
+
+```bash
+cd ~/code/lol-toxicity-review && uv run python -m pipeline.batch check haiku-cc
+```
+
 ## 3. Label and compare (offline)
 
 ```bash
@@ -68,7 +101,7 @@ Open http://127.0.0.1:5178. Labels save to `labels.json` on every keypress.
 
 - **Review**: pick a game on the left. Chat lines are the large rows; kills, objectives and buildings are the small grey
   lines between them (toggle event types with the chips; pings and shares are off by default). Each line shows a verdict
-  badge per run (H = haiku-low, L = luna-low, Lm = luna-medium): click one to see the conclusion and the model's thinking
+  badge per run (H = haiku-low, L = luna-low, Lm = luna-medium; Hc / Sc = Haiku / Sonnet via Claude Code, G = ChatGPT): click one to see the conclusion and the model's thinking
   or reasoning summary. Untick **show model output** (or press `m`) to label blind.
 - Keys: `j`/`k` next/previous line · `0`–`3` severity (1+ means toxic) and advance · `y`/`n` toxic/not toxic and advance ·
   `x` clear · `e` note · `r` expand reasoning · `[`/`]` previous/next game.

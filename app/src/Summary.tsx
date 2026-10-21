@@ -86,7 +86,7 @@ export default function Summary({ games, runs, results, labels, ledger, texts, j
             })}
           </tbody>
         </table>
-        <p className="text-xs text-slate-500 mt-1">* $/line × {RELEASE_LINES_PER_GAME.toFixed(1)} typed lines per game (release average) × 1000. Prefix length also grows with game length and pings, so treat it as a rough projection. Haiku's output includes thinking tokens; it reports no separate reasoning count.</p>
+        <p className="text-xs text-slate-500 mt-1">* $/line × {RELEASE_LINES_PER_GAME.toFixed(1)} typed lines per game (release average) × 1000. Prefix length also grows with game length and pings, so treat it as a rough projection. Haiku's output includes thinking tokens; it reports no separate reasoning count. Batch runs (-cc subagents, pasted ChatGPT) aren't billed per call and don't appear here.</p>
       </section>
 
       <section>
