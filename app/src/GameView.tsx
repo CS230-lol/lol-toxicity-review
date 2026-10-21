@@ -143,18 +143,20 @@ export default function GameView(p: Props) {
           return (
             <div key={e.seq} ref={(el) => { rowRefs.current[e.seq] = el; }} onClick={() => setFocusSeq(e.seq)}
               className={`my-1 rounded-md border bg-white px-2 py-1.5 ${focused ? "ring-2 ring-indigo-500 border-indigo-300" : "border-slate-200"}`}>
-              <div className="flex items-start gap-2">
+              <div className="flex flex-wrap items-start gap-x-2 gap-y-1">
                 <span className="mono text-xs text-slate-500 w-11 pt-1 shrink-0">{mmss(e.t)}</span>
                 <span className={`text-sm font-semibold pt-0.5 shrink-0 w-28 truncate ${sp ? TEAM_TXT[sp.team] : ""}`}>
                   P{e.actor} <span className="font-normal">{sp?.champion}</span>
                 </span>
-                <span className="flex-1 text-[15px] font-medium text-slate-900 break-words pt-0.5">{e.text}</span>
+                <span className="flex-1 min-w-[14rem] text-[15px] font-medium text-slate-900 break-words pt-0.5">{e.text}</span>
+                <span className="flex flex-wrap items-center gap-1 ml-auto">
                 {showModels && runs.map((r) => <VerdictBadge key={r} run={r} res={results[r]?.[k]} openNow={open.has(`${r}|${e.seq}`)}
                   onClick={() => setOpen((s) => { const n = new Set(s); const id = `${r}|${e.seq}`; n.has(id) ? n.delete(id) : n.add(id); return n; })} />)}
                 <LabelControls lab={lab} onSet={(patch) => applyLabel(e.seq, patch)} onNote={() => setNoteFor(e.seq)} />
+                </span>
               </div>
               {(noteFor === e.seq || lab?.note) && (
-                <div className="pl-[10.5rem] pt-1">
+                <div className="pl-[3.25rem] pt-1">
                   <input autoFocus={noteFor === e.seq} defaultValue={lab?.note ?? ""} placeholder="note (Enter to save, Esc to cancel)"
                     className="w-full text-sm border rounded px-2 py-0.5"
                     onKeyDown={(ev) => {
@@ -190,8 +192,8 @@ function Reasoning({ run, res }: { run: string; res?: Result }) {
   if (!res) return null;
   const u = res.usage;
   return (
-    <div className="ml-[10.5rem] mt-1 rounded bg-slate-50 border border-slate-200 p-2 text-sm">
-      <div className="flex gap-2 items-baseline">
+    <div className="ml-[3.25rem] mt-1 rounded bg-slate-50 border border-slate-200 p-2 text-sm">
+      <div className="flex flex-wrap gap-x-2 items-baseline">
         <b>{run}</b>
         {res.verdict && <span>toxic={String(res.verdict.toxic)} · sev {res.verdict.severity} · {res.verdict.category} · target {res.verdict.target}</span>}
         <span className="text-xs text-slate-400 ml-auto mono">
