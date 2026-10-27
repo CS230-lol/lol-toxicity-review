@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 545,
+ "labels": [
+  {
+   "game": 545,
+   "id": 8808,
+   "reasoning": "P2 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8810,
+   "reasoning": "P4 reacts with 'aw'; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8811,
+   "reasoning": "P9 asks someone to talk; no clear toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8813,
+   "reasoning": "P4 sends bare question marks; context does not clarify a mocking target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8814,
+   "reasoning": "P5 says 'me too'; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8816,
+   "reasoning": "P5 asks if P9 is sure; bare question mark adds no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8817,
+   "reasoning": "P9 says 'Ez mid,' gloating about winning the lane.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8818,
+   "reasoning": "P5 replies 'ok'; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8819,
+   "reasoning": "P9 says 'kk'; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8820,
+   "reasoning": "P9 sarcastically tells Pudge that NP made them fat; taunts their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8821,
+   "reasoning": "P9 laughs without explicit target; surrounding exchange suggests gloating.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8822,
+   "reasoning": "P9 mocks the opposing team for winning a 2v5, gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8823,
+   "reasoning": "P4 calls it a nice game; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8825,
+   "reasoning": "P9 tells the team to end the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 545,
+   "id": 8826,
+   "reasoning": "P3 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8827,
+   "reasoning": "P9 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8828,
+   "reasoning": "P5 calls Windranger a noob, directly insulting the player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8830,
+   "reasoning": "P9 says ggwp and laughs; no clear taunt in this utterance.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8831,
+   "reasoning": "P4 calls it a nice game; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8833,
+   "reasoning": "P5 asks about buying back; game-related question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8834,
+   "reasoning": "P9 tells Pudge to push, followed by laughter; likely taunting their play.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8835,
+   "reasoning": "P5 asks about buyback and calls Windranger a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8836,
+   "reasoning": "P4 calls someone a noob while criticizing locked items.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8837,
+   "reasoning": "P9 uses a taunting insult in Filipino, followed by laughter.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8838,
+   "reasoning": "P10 says goodbye to everyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8839,
+   "reasoning": "P5 mocks the opponent's loss and calls them a loser.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8843,
+   "reasoning": "P9 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8844,
+   "reasoning": "P5 calls Windranger a dick, directly insulting the player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8845,
+   "reasoning": "P4 requests commendations and thanks others.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:24:02+00:00"
+}

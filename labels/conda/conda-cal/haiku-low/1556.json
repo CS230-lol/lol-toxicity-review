@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1556,
+ "labels": [
+  {
+   "game": 1556,
+   "id": 24226,
+   "reasoning": "Good game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24229,
+   "reasoning": "Mocks a teammate for going to runes late; 'lol' with blame, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24230,
+   "reasoning": "Questions teammate's decision, no insult word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24231,
+   "reasoning": "Good game with game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24232,
+   "reasoning": "Good game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24234,
+   "reasoning": "'noob mid' aimed at a player, explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1556,
+   "id": 24235,
+   "reasoning": "Game advice to teammate, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24236,
+   "reasoning": "Blame remark about a player, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24237,
+   "reasoning": "Friendly stream request, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24238,
+   "reasoning": "Joking remark about stream, no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24240,
+   "reasoning": "Unclear filler word, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24241,
+   "reasoning": "Good game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:06+00:00"
+}

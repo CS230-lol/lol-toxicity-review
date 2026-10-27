@@ -1,0 +1,75 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660315825,
+ "labels": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "Friendly greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "Says to keep ganking the tank; profanity is not targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "Mocks enemy ganks, then calls an opponent a loser.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "Emphatic reaction without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "Complains about slowness; no player target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "Neutral approval.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "Repeats the tank-ganking phrase; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

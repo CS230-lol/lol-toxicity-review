@@ -1,0 +1,26 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660234160,
+ "labels": [
+  {
+   "game": 5660234160,
+   "id": 208,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660234160,
+   "id": 424,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:33+00:00"
+}

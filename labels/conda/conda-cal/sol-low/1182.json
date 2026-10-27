@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1182,
+ "labels": [
+  {
+   "game": 1182,
+   "id": 19022,
+   "reasoning": "No clear target; expresses boredom or impatience.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19023,
+   "reasoning": "A standalone question mark with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19025,
+   "reasoning": "A standalone question mark with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19028,
+   "reasoning": "A surprised reaction to the grammar exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19029,
+   "reasoning": "Calls the player correcting grammar a derogatory name.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19030,
+   "reasoning": "Repeats the derogatory name for the grammar corrector.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19031,
+   "reasoning": "Explains to others that a fair game matters more than grammar.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19033,
+   "reasoning": "Asks other players to pause the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1182,
+   "id": 19035,
+   "reasoning": "Apologizes to other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19036,
+   "reasoning": "Gives an ally a warning and says well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19037,
+   "reasoning": "Jokes about using Reverse Polarity only on Windranger, without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19039,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19040,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19041,
+   "reasoning": "Offers a routine good-game, well-played message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19042,
+   "reasoning": "Directly insults the Spectre player as a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19043,
+   "reasoning": "Offers a routine good-game, well-played message.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:32:05+00:00"
+}

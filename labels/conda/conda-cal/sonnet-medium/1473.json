@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1473,
+ "labels": [
+  {
+   "game": 1473,
+   "id": 23211,
+   "reasoning": "Asking to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23212,
+   "reasoning": "Asking to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23213,
+   "reasoning": "Neutral remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23215,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23216,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23217,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23218,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23220,
+   "reasoning": "Neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23221,
+   "reasoning": "Neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23222,
+   "reasoning": "Apology.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23223,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23224,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23225,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23227,
+   "reasoning": "Apology.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23228,
+   "reasoning": "Asks to end, belittles 'This team'; mild provocation.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23230,
+   "reasoning": "Apology.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23231,
+   "reasoning": "'fuckers' aimed at enemy team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23232,
+   "reasoning": "Mocking 'intro boys' gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23233,
+   "reasoning": "Requests commend.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23234,
+   "reasoning": "Calls player noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23235,
+   "reasoning": "Commend request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23236,
+   "reasoning": "'hes noob' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23238,
+   "reasoning": "Comment on teammate's play.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23240,
+   "reasoning": "Requests commend.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23241,
+   "reasoning": "Sarcastic 'nice gameplay' mocking enemies.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23242,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23243,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23244,
+   "reasoning": "Comment on funny game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23246,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23247,
+   "reasoning": "Vague remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23248,
+   "reasoning": "Nice game, plain.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23249,
+   "reasoning": "Plain nice game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23251,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23252,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23253,
+   "reasoning": "Complaint about no bb.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23255,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23256,
+   "reasoning": "Apology.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23257,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23258,
+   "reasoning": "Mocking a Luna player's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23259,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23260,
+   "reasoning": "Laughing at slardar player; mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23261,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23262,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23263,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23264,
+   "reasoning": "Mocking sarcastic nice game with laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23265,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23266,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23267,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23268,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23272,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:36:11+00:00"
+}

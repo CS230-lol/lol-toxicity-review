@@ -1,0 +1,26 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660342454,
+ "labels": [
+  {
+   "game": 5660342454,
+   "id": 265,
+   "reasoning": "P10 laughs; no target or mockery evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660342454,
+   "id": 533,
+   "reasoning": "P8 asks if the previous triple kill was a penta; ordinary game talk.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:49+00:00"
+}

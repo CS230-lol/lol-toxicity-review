@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659845377,
+ "labels": [
+  {
+   "game": 5659845377,
+   "id": 491,
+   "reasoning": "P9 says gg and requests a report of mid; action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659845377,
+   "id": 498,
+   "reasoning": "P5 asks an unclear question, apparently about an in-game action; no toxic intent evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659845377,
+   "id": 511,
+   "reasoning": "P3 says a routine good game.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:07+00:00"
+}

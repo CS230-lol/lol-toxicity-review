@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2005,
+ "labels": [
+  {
+   "game": 2005,
+   "id": 30683,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "wait request; 'my gay' likely typo for 'my guy'"
+  },
+  {
+   "game": 2005,
+   "id": 30684,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "wait request"
+  },
+  {
+   "game": 2005,
+   "id": 30688,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "exclamation"
+  },
+  {
+   "game": 2005,
+   "id": 30689,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "mocks enemy skill level"
+  },
+  {
+   "game": 2005,
+   "id": 30691,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "asking for fair play about pause"
+  },
+  {
+   "game": 2005,
+   "id": 30692,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "refuses pause"
+  },
+  {
+   "game": 2005,
+   "id": 30693,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "exclamation"
+  },
+  {
+   "game": 2005,
+   "id": 30694,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "plain compliment"
+  },
+  {
+   "game": 2005,
+   "id": 30697,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "wait"
+  },
+  {
+   "game": 2005,
+   "id": 30698,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "about pausing"
+  },
+  {
+   "game": 2005,
+   "id": 30699,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "item advice"
+  },
+  {
+   "game": 2005,
+   "id": 30701,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "commend request"
+  },
+  {
+   "game": 2005,
+   "id": 30704,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2005,
+   "id": 30706,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "wait"
+  },
+  {
+   "game": 2005,
+   "id": 30707,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "question"
+  },
+  {
+   "game": 2005,
+   "id": 30708,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "banter"
+  },
+  {
+   "game": 2005,
+   "id": 30709,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2005,
+   "id": 30710,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2005,
+   "id": 30711,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2005,
+   "id": 30712,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "ggwp"
+  },
+  {
+   "game": 2005,
+   "id": 30713,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "commend request"
+  },
+  {
+   "game": 2005,
+   "id": 30715,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "exclamation"
+  },
+  {
+   "game": 2005,
+   "id": 30716,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "friendly"
+  },
+  {
+   "game": 2005,
+   "id": 30717,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2005,
+   "id": 30718,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "emote"
+  }
+ ],
+ "at": "2026-10-26T22:39:01+00:00"
+}

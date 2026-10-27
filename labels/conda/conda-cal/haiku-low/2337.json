@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2337,
+ "labels": [
+  {
+   "game": 2337,
+   "id": 35448,
+   "reasoning": "Greeting-style gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35449,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35450,
+   "reasoning": "Swearing as exclamation; cant w8 is impatience, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35451,
+   "reasoning": "Question about game reason.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35452,
+   "reasoning": "Game talk about Sven.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35453,
+   "reasoning": "Blames team for lack of carry; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2337,
+   "id": 35454,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35455,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35456,
+   "reasoning": "Post-game wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35457,
+   "reasoning": "Commend request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2337,
+   "id": 35458,
+   "reasoning": "Statement about own tankiness.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35459,
+   "reasoning": "Commend request.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:22:48+00:00"
+}

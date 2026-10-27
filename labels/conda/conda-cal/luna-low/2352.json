@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2352,
+ "labels": [
+  {
+   "game": 2352,
+   "id": 35733,
+   "reasoning": "GG; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35734,
+   "reasoning": "Sarcastically praises opponents for shutting the speaker down and aggroing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35735,
+   "reasoning": "Directs profanity and “cunts” at opponents while sarcastically discussing their attacks.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35736,
+   "reasoning": "Insults someone by telling them to shut up.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35737,
+   "reasoning": "Asks opponents not to use an aggressive dual lane; gameplay request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35738,
+   "reasoning": "Predicts the opponents will lose; gloating or belittling in context.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35739,
+   "reasoning": "Neutral acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35740,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35741,
+   "reasoning": "“EZ -25” taunts opponents about losing MMR.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35743,
+   "reasoning": "GG; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35744,
+   "reasoning": "Provocatively invites opponents to gank the speaker with more players.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35745,
+   "reasoning": "Sarcastically celebrates opponents sending four players top.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35746,
+   "reasoning": "Russian profanity likely insults someone; aimed target unclear.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35748,
+   "reasoning": "Neutral game term referring to a death after buyback.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35749,
+   "reasoning": "Profane insult, likely aimed at an opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35750,
+   "reasoning": "Complains about the team, with implied belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35751,
+   "reasoning": "Tells team to finish the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2352,
+   "id": 35753,
+   "reasoning": "Says Medusa is mad; likely teasing the opponent.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35754,
+   "reasoning": "Calls opponents noobs.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35755,
+   "reasoning": "GG; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35756,
+   "reasoning": "GG; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35757,
+   "reasoning": "Requests a report against Silencer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2352,
+   "id": 35758,
+   "reasoning": "Describes someone screaming into a microphone; not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35759,
+   "reasoning": "“bg” is ambiguous shorthand; no clear toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35760,
+   "reasoning": "Continuation of prior comment; no toxicity on its own.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35761,
+   "reasoning": "Insults opponents as low-skill shits and calls Silencer a cunt.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:26:35+00:00"
+}

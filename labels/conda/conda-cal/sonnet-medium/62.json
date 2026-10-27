@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 62,
+ "labels": [
+  {
+   "game": 62,
+   "id": 716,
+   "reasoning": "Sarcastic complaint about harassment, not insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 717,
+   "reasoning": "Sarcastic complaint about harassment.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 719,
+   "reasoning": "Smiley emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 720,
+   "reasoning": "Sarcastic 'so offensive' retort.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 721,
+   "reasoning": "Smiley emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 722,
+   "reasoning": "Smiley emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 723,
+   "reasoning": "Demeans Russian player, tells him not to talk.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 725,
+   "reasoning": "Tells player to speak English; hostile but no insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 726,
+   "reasoning": "Game talk, urging hooks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 727,
+   "reasoning": "Sad emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 728,
+   "reasoning": "Standard gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 730,
+   "reasoning": "Calls enemy/other team shitty, aimed at team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 731,
+   "reasoning": "Laughter and gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:24+00:00"
+}

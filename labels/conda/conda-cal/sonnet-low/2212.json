@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2212,
+ "labels": [
+  {
+   "game": 2212,
+   "id": 33469,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33471,
+   "reasoning": "Sarcastic wp, mocking teammate WR as account buyer.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33473,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33474,
+   "reasoning": "Asks to end; mentions afk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33475,
+   "reasoning": "Urging to end; ffs exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33476,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33477,
+   "reasoning": "Game advice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33479,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33480,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33481,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33482,
+   "reasoning": "Coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33483,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33484,
+   "reasoning": "Sarcastic commend of WR, mocking teammate.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33485,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33487,
+   "reasoning": "Coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33488,
+   "reasoning": "Song lyric joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33489,
+   "reasoning": "Song joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33490,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33491,
+   "reasoning": "Mocking ez and score with laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33492,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33493,
+   "reasoning": "Complaint about game, no insult at person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33494,
+   "reasoning": "Remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33495,
+   "reasoning": "Asks for commend of teammate.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2212,
+   "id": 33496,
+   "reasoning": "Gloating ez with score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33498,
+   "reasoning": "Mocking enemy team's intelligence.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33499,
+   "reasoning": "Sad emote and laughter.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:29:41+00:00"
+}

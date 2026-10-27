@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659494125,
+ "labels": [
+  {
+   "game": 5659494125,
+   "id": 110,
+   "reasoning": "P2 insults their team as stupid and requests reports; explicit insults take precedence.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 127,
+   "reasoning": "P7 tells P2 to stay in the jungle; game advice, not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 128,
+   "reasoning": "P2 calls their team stupid; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 129,
+   "reasoning": "P6 asks “28?” about LP; neutral question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 130,
+   "reasoning": "P2 repeatedly calls the team trash and stupid; explicit insults override mockery.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 197,
+   "reasoning": "P2 abbreviates “team trash”; direct insult toward teammates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 219,
+   "reasoning": "P2 asks for reports and calls the team trash and stupid; explicit insults dominate.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 344,
+   "reasoning": "P9 calls an opponent a rat with profanity; targeted insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 569,
+   "reasoning": "P2 calls the opponents noobs; explicit insult by convention.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 572,
+   "reasoning": "P1 says gg; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 573,
+   "reasoning": "P7 says the team is disorganized; criticism, not mockery or an insult.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:14+00:00"
+}

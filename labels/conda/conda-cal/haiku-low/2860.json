@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2860,
+ "labels": [
+  {
+   "game": 2860,
+   "id": 42458,
+   "reasoning": "Single question mark; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42459,
+   "reasoning": "Repeated 'fucking', 'idiots', 'retards' aimed at teammates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42460,
+   "reasoning": "'go fucking idiots' aimed at teammates; sarcastic nice.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42461,
+   "reasoning": "Emoticon of displeasure; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42462,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42463,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42464,
+   "reasoning": "Well played closing; neutral.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:23:10+00:00"
+}

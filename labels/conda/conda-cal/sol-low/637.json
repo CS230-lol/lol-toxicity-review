@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 637,
+ "labels": [
+  {
+   "game": 637,
+   "id": 10172,
+   "reasoning": "Says Lina sucks and accuses him of feeding.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 637,
+   "id": 10174,
+   "reasoning": "Agrees with the preceding message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10175,
+   "reasoning": "Single-letter message with no clear toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10176,
+   "reasoning": "Expresses confusion without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10177,
+   "reasoning": "Sarcastically praises someone's retreat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10178,
+   "reasoning": "Exclaims without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10179,
+   "reasoning": "Bare question mark has no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10180,
+   "reasoning": "Asks Razor to calm down.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10181,
+   "reasoning": "Mentions Lone Druid with a smile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10184,
+   "reasoning": "Thanks someone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10185,
+   "reasoning": "Asks opponents to end the game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10186,
+   "reasoning": "Mocks the mid player's failure.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10187,
+   "reasoning": "Laughs without adding a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10188,
+   "reasoning": "Belittles the carry as unpleasant to support.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10189,
+   "reasoning": "Mocks both mid and carry for failing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10190,
+   "reasoning": "Expresses disappointment without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10191,
+   "reasoning": "Gloats about an easy bottom lane.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10193,
+   "reasoning": "Boasts about Mirana without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10194,
+   "reasoning": "Credits Mirana for the win.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10195,
+   "reasoning": "Uses ez to gloat at Katushka.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10196,
+   "reasoning": "Agrees with the preceding comment.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:31:33+00:00"
+}

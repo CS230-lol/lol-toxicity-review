@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658876434,
+ "labels": [
+  {
+   "game": 5658876434,
+   "id": 253,
+   "reasoning": "P3’s WINIONS is a playful game-related reference, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 398,
+   "reasoning": "P3 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 400,
+   "reasoning": "P1 says ggwp; conventional sportsmanlike greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

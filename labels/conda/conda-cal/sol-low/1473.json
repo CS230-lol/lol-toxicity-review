@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1473,
+ "labels": [
+  {
+   "game": 1473,
+   "id": 23211,
+   "reasoning": "Asks the players to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23212,
+   "reasoning": "Asks the players to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23213,
+   "reasoning": "A neutral reaction to the wait requests.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23215,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23216,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23217,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23218,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23220,
+   "reasoning": "An ambiguous one-letter message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23221,
+   "reasoning": "A brief acknowledgment to P10.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23222,
+   "reasoning": "Apologizes without blaming anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23223,
+   "reasoning": "An exclamation and laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23224,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23225,
+   "reasoning": "A playful laugh without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23227,
+   "reasoning": "Apologizes without blaming anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23228,
+   "reasoning": "Reassures P1, then complains about the team and asks to end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23230,
+   "reasoning": "Apologizes again without blaming anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23231,
+   "reasoning": "Calls the team 'fuckers' while predicting defeat.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23232,
+   "reasoning": "A reaction addressed to the players, without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23233,
+   "reasoning": "Asks others to commend P6's team.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23234,
+   "reasoning": "Calls other players noobs repeatedly.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23235,
+   "reasoning": "Requests a commendation and laughs at Naga's play.",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23236,
+   "reasoning": "Calls Naga a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23238,
+   "reasoning": "Comments on another player's apparent desire to die in-game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23240,
+   "reasoning": "Asks others to commend P6's team.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23241,
+   "reasoning": "Repeated praise follows P10's insults and appears sarcastic about others' play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23242,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23243,
+   "reasoning": "Laughs during P10's apparent mockery of gameplay.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23244,
+   "reasoning": "Calls the game funny, without targeting a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23246,
+   "reasoning": "Laughs without a clear target in the utterance.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23247,
+   "reasoning": "Comments that the game is hard, without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23248,
+   "reasoning": "Says 'nice game' without an explicit insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23249,
+   "reasoning": "Praises the game and addresses all players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23251,
+   "reasoning": "Exclaims in surprise without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23252,
+   "reasoning": "Points something out and laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23253,
+   "reasoning": "Notes lacking buyback, apparently about P3's own situation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23255,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23256,
+   "reasoning": "Apologizes without blaming anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23257,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23258,
+   "reasoning": "Exclaims about Luna's play, apparently mocking the player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23259,
+   "reasoning": "Reacts and laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23260,
+   "reasoning": "Names Slardar amid repeated laughter, apparently mocking their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23261,
+   "reasoning": "Appears to describe P3's own movement toward a rune.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23262,
+   "reasoning": "Laughs without an identifiable target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23263,
+   "reasoning": "Describes P3's own movement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23264,
+   "reasoning": "Says to end and calls it a nice game, without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23265,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23266,
+   "reasoning": "An extended 'gg' without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23267,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23268,
+   "reasoning": "Calls it a good game without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23272,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:32:26+00:00"
+}

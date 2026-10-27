@@ -1,0 +1,138 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659351623,
+ "labels": [
+  {
+   "game": 5659351623,
+   "id": 278,
+   "reasoning": "Resigned remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 408,
+   "reasoning": "'cunt' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 411,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 412,
+   "reasoning": "Gloating about LP.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 418,
+   "reasoning": "Retort, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 419,
+   "reasoning": "'massive pussy' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 421,
+   "reasoning": "Explaining role.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 426,
+   "reasoning": "'gigantic pussy' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 428,
+   "reasoning": "Laughter and explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 432,
+   "reasoning": "Telling to dodge; mocking but plain.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 434,
+   "reasoning": "Explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 443,
+   "reasoning": "Gloating/taunt that they lose.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 445,
+   "reasoning": "Blames mid, mocks Jayce.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 501,
+   "reasoning": "Game question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 503,
+   "reasoning": "Explanation of kill.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 536,
+   "reasoning": "'dog shit' insult at Nocturne.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 562,
+   "reasoning": "GGEZ gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 564,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:24+00:00"
+}

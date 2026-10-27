@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659845377,
+ "labels": [
+  {
+   "game": 5659845377,
+   "id": 491,
+   "reasoning": "Report mid request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659845377,
+   "id": 498,
+   "reasoning": "Sarcastic jab at winning team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659845377,
+   "id": 511,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:52+00:00"
+}

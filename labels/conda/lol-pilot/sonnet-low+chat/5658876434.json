@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658876434,
+ "labels": [
+  {
+   "game": 5658876434,
+   "id": 253,
+   "reasoning": "Celebratory/odd exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 398,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 400,
+   "reasoning": "Standard ggwp.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:24+00:00"
+}

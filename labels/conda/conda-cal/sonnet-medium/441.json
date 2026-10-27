@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 441,
+ "labels": [
+  {
+   "game": 441,
+   "id": 6530,
+   "reasoning": "Greeting, good luck.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6531,
+   "reasoning": "Statement about picks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6532,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6533,
+   "reasoning": "Banter about random picks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6534,
+   "reasoning": "Mild comment on lineup, not insulting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6536,
+   "reasoning": "Agreement, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6537,
+   "reasoning": "Joking banter, no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6538,
+   "reasoning": "Coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6539,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6540,
+   "reasoning": "Coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6541,
+   "reasoning": "Notes enemy morph disconnect.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6542,
+   "reasoning": "Complaint about morph, mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6543,
+   "reasoning": "Question belittling hero pick, mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6544,
+   "reasoning": "GG variant.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6545,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6546,
+   "reasoning": "Game comment with laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6547,
+   "reasoning": "Sarcastic thanks to morph, mocking his feeding.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6548,
+   "reasoning": "Asks to end game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6552,
+   "reasoning": "Game comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6553,
+   "reasoning": "Concession, ends with gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6554,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:33+00:00"
+}

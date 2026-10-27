@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660323725,
+ "labels": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "P7 asks whether an opponent can do that; no clear taunt from text alone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "P7 complains about being tracked by wards; ‘holy fuck’ is an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "P2 says the ward situation is obvious; not clearly aimed to belittle.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "P7 questions the Baron timing; ordinary game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "P7 sarcastically says everyone is having a field day in their jungle and offers cookies.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "P2 asks ‘first time?’ to mock P7’s complaint about being tracked.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "P5 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "P7 says good games; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:49+00:00"
+}

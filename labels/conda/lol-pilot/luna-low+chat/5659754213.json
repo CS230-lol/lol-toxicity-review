@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659754213,
+ "labels": [
+  {
+   "game": 5659754213,
+   "id": 295,
+   "reasoning": "P8's hesitation is neutral and not directed as an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659754213,
+   "id": 612,
+   "reasoning": "P2 asks for a report of top for sabotage.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659754213,
+   "id": 622,
+   "reasoning": "P8 gives a routine good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659754213,
+   "id": 623,
+   "reasoning": "P10 gives a routine good game.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:07+00:00"
+}

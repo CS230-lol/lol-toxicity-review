@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 106,
+ "labels": [
+  {
+   "game": 106,
+   "id": 1194,
+   "reasoning": "Asks to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1195,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1196,
+   "reasoning": "Commend request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1199,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1200,
+   "reasoning": "Exclamation, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1201,
+   "reasoning": "izi gloating at storm.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1203,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1204,
+   "reasoning": "Noob aimed at storm.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 106,
+   "id": 1205,
+   "reasoning": "ez gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1206,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1207,
+   "reasoning": "gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1208,
+   "reasoning": "gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1209,
+   "reasoning": "Commend request for jug.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:27:36+00:00"
+}

@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660260235,
+ "labels": [
+  {
+   "game": 5660260235,
+   "id": 210,
+   "reasoning": "Requests jungle report, then directs dogshit at someone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660260235,
+   "id": 213,
+   "reasoning": "Mocks enemy by saying they got cooked twice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660260235,
+   "id": 260,
+   "reasoning": "Requests a report.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660260235,
+   "id": 263,
+   "reasoning": "Asks others to report someone; no insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660260235,
+   "id": 279,
+   "reasoning": "Game-related callout with no toxic meaning apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 305,
+   "reasoning": "Neutral comment about movement speed and boots.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 306,
+   "reasoning": "Neutral game-mechanics discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 321,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 322,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 323,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 328,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

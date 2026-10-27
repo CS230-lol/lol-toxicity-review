@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1641,
+ "labels": [
+  {
+   "game": 1641,
+   "id": 25574,
+   "reasoning": "Asking how long until ability/return; neutral game talk, not aimed at insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25575,
+   "reasoning": "Joking reply about timing; no insult or mockery aimed at anyone",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25577,
+   "reasoning": "Single letter W, game coordination or ward/wait callout, not mocking",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25580,
+   "reasoning": "'Wa G' is a wait/G? style check-in, not an insult",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25581,
+   "reasoning": "Interjection 'oh', no target, no mockery",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25582,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25583,
+   "reasoning": "'end' is a surrender-vote style game-end call, not aimed at a person",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25584,
+   "reasoning": "Number score callout, no mockery evident",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25585,
+   "reasoning": "Laughing 'haHA poOR aM' mocks a player's play; 'poor' belittles without insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25586,
+   "reasoning": "'lel' laughter, no insult aimed at anyone",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25587,
+   "reasoning": "'rs' is abbreviation for a game item/ability callout, not mockery",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25588,
+   "reasoning": "Single letter 'A', no target or insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25589,
+   "reasoning": "Complaint to whole team 'u all make me mad' with no insulting word; frustration rather than mockery",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25592,
+   "reasoning": "'fuck' is an exclamation about the situation, 'sad' and timer are game state; not aimed at a person",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25593,
+   "reasoning": "Complaint about game state, no target insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25594,
+   "reasoning": "Laughter at a radiant player's misfortune; no insult word",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25595,
+   "reasoning": "Request for necro-related play, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25596,
+   "reasoning": "'i tink he noob' calls a teammate a noob, insulting word aimed at a player",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25597,
+   "reasoning": "Laughing and crying emotes at a bad situation; no insult word aimed at someone",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25599,
+   "reasoning": "Laughing and crying emotes, mocking tone toward a teammate's death but no insult word",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25600,
+   "reasoning": "'GG AM' is a closing gg with a name, no mockery",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25601,
+   "reasoning": "Bare 'noob' aimed at a player",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25602,
+   "reasoning": "'ez' plus laughter aimed at a dying or losing enemy, gloating",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25603,
+   "reasoning": "Laughter plus 'ez' gloating at opponents",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25605,
+   "reasoning": "Blames teammate's item choices with boasting 'Im the men'; no insult word, belittling",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:14+00:00"
+}

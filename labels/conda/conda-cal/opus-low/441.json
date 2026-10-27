@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 441,
+ "labels": [
+  {
+   "game": 441,
+   "id": 6530,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6531,
+   "reasoning": "info about picks",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6532,
+   "reasoning": "agreement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6533,
+   "reasoning": "banter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6534,
+   "reasoning": "comment on lineup",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6536,
+   "reasoning": "agrees with stfu to enemy",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6537,
+   "reasoning": "banter, slur-like name but joking",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6538,
+   "reasoning": "coordination",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6539,
+   "reasoning": "item talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6540,
+   "reasoning": "coordination",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6541,
+   "reasoning": "disconnect info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6542,
+   "reasoning": "vague complaint about morph",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6543,
+   "reasoning": "complaint about hero",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6544,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6545,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6546,
+   "reasoning": "lighthearted",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6547,
+   "reasoning": "sarcastic thanks to disconnected morph",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6548,
+   "reasoning": "end request",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6552,
+   "reasoning": "comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6553,
+   "reasoning": "sportsmanship",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6554,
+   "reasoning": "good game",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:37:55+00:00"
+}

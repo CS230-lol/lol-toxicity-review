@@ -1,0 +1,61 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660359514,
+ "labels": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "P8 comments on champion balance and celebrates a perceived return; not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "P8 mocks a player's play with a sarcastic question.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "P8 taunts an opponent for relying on Flash.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "P8 mocks an opponent for lacking Flash.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "P7 says good game; routine sign-off.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "P1 says good game; routine sign-off.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "P10 sends a playful emoticon.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:04+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5661563343,
+ "labels": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "P1’s sarcastic question mocks an opponent for being mad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "P1 mocks an opponent’s recall purchase choice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "P7 requests reports for teammates described as AFK.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "P2 blames the opposing jungler’s advantage on a jungle diff.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "P4 says good game; routine sign-off.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "P1 says “top gap,” mocking the opposing top’s performance.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:51:04+00:00"
+}

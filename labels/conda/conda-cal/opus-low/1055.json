@@ -1,0 +1,173 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1055,
+ "labels": [
+  {
+   "game": 1055,
+   "id": 17158,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17159,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17160,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17163,
+   "reasoning": "end request",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17164,
+   "reasoning": "complaint",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17165,
+   "reasoning": "team dumb as fuck",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17166,
+   "reasoning": "banter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17167,
+   "reasoning": "complaint",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17168,
+   "reasoning": "statement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17169,
+   "reasoning": "team dumb as fuck",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17170,
+   "reasoning": "profane frustration",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17171,
+   "reasoning": "bare ?",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17174,
+   "reasoning": "team dumb",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17175,
+   "reasoning": "spanish mocking AA",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17177,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17178,
+   "reasoning": "sarcasm at team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17180,
+   "reasoning": "bunch of downs slur",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17181,
+   "reasoning": "sarcasm at team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17182,
+   "reasoning": "shut up",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17184,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17186,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17187,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17188,
+   "reasoning": "mocking AA",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:15+00:00"
+}

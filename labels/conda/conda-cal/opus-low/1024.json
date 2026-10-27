@@ -1,0 +1,166 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1024,
+ "labels": [
+  {
+   "game": 1024,
+   "id": 16611,
+   "reasoning": "game info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16613,
+   "reasoning": "exclamation question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16614,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16615,
+   "reasoning": "exclamation at nyx",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16616,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16617,
+   "reasoning": "profanity aimed at nyx",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16618,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16619,
+   "reasoning": "stupid nyx insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16620,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16622,
+   "reasoning": "calls nyx noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16623,
+   "reasoning": "mocking score",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16624,
+   "reasoning": "mocking teammate play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16625,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16626,
+   "reasoning": "sarcasm at nyx",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16628,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16629,
+   "reasoning": "gg lag",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16630,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16631,
+   "reasoning": "possibly sarcastic praise",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16632,
+   "reasoning": "FU aimed",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16633,
+   "reasoning": "friendly",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16634,
+   "reasoning": "belittling hypothetical",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16636,
+   "reasoning": "insult mid",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:38:15+00:00"
+}

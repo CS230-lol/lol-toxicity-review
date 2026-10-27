@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1651,
+ "labels": [
+  {
+   "game": 1651,
+   "id": 25864,
+   "reasoning": "Callout about enemy slark arriving; game information",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25866,
+   "reasoning": "Team coordination and sign-off, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25867,
+   "reasoning": "'brain damaged chimp could beat these guys' insults the opposing team, with ggwp closing",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25868,
+   "reasoning": "Asks team to report sf, with offer of rares; reporting request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25871,
+   "reasoning": "Question aimed at a player, mocking their play but no insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25872,
+   "reasoning": "Requests report of sf, reporting action",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25873,
+   "reasoning": "'ur even worse' belittles a player, comparative insult without profanity",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25874,
+   "reasoning": "Requests report of sf with community-cleaning remark; reporting action",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25875,
+   "reasoning": "'Ez' gloating and 'reprot lc' report request; ez makes it implicit toxicity",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25876,
+   "reasoning": "'gege' is a short emote-like word, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25877,
+   "reasoning": "Game talk about top lane with a hero name, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25878,
+   "reasoning": "'gr8 game' is a friendly closing remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25879,
+   "reasoning": "Game call about lanes then gg wp, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25880,
+   "reasoning": "Bare 'ez' gloating at the opposing team",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:14+00:00"
+}

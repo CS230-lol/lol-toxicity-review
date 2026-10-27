@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659500697,
+ "labels": [
+  {
+   "game": 5659500697,
+   "id": 147,
+   "reasoning": "P9's `.i.` is an unclear emote; no target or toxic intent apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 237,
+   "reasoning": "P5 praises J4's play and asks others to honor them.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659500697,
+   "id": 244,
+   "reasoning": "P7 asks others to look at their top lane; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 248,
+   "reasoning": "P5 asks a neutral score question without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 249,
+   "reasoning": "P7 says someone deserves a loss; negative but no clear insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "P5 praises J4 and asks others to honor them.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659500697,
+   "id": 369,
+   "reasoning": "P5 complains about Locke's champion strength; not aimed at a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 380,
+   "reasoning": "P3 says a casual good-game variant.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:07+00:00"
+}

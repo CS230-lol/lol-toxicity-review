@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1320,
+ "labels": [
+  {
+   "game": 1320,
+   "id": 20868,
+   "reasoning": "Asks to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1320,
+   "id": 20869,
+   "reasoning": "Surrender/F chat, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20870,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20871,
+   "reasoning": "Calls enemies idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20872,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20873,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20874,
+   "reasoning": "Calls enemies idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20875,
+   "reasoning": "Gloating with EZ.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20876,
+   "reasoning": "Mocking question about the game being a joke.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20878,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20879,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20880,
+   "reasoning": "EZ gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20881,
+   "reasoning": "Misspelled idiots, insult at enemies.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20884,
+   "reasoning": "Asks for commends of the comeback, gloating.",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20885,
+   "reasoning": "Wow and laughter, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20886,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:57+00:00"
+}

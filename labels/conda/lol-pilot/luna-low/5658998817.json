@@ -1,0 +1,75 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658998817,
+ "labels": [
+  {
+   "game": 5658998817,
+   "id": 11,
+   "reasoning": "P6 says “Nice try” after kills; sarcastic mockery of the blue team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 21,
+   "reasoning": "P8 mocks Lux’s skill after repeated kills; “too skillful” is sarcastic.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 57,
+   "reasoning": "P8 requests a report against Briar; action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658998817,
+   "id": 163,
+   "reasoning": "P1 addresses Xerath and criticizes their top-lane behavior; blame, not an insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 174,
+   "reasoning": "P6’s “butt” remark responds to teasing; playful banter, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658998817,
+   "id": 180,
+   "reasoning": "P4 responds with a teasing “ur butt better”; playful banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658998817,
+   "id": 278,
+   "reasoning": "P4 asks whether three enemies are top; game coordination question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658998817,
+   "id": 301,
+   "reasoning": "P8 requests a report and accuses Briar of intentional feeding; blame without insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 338,
+   "reasoning": "P4 directly insults Teemo with censored profanity.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:45:14+00:00"
+}

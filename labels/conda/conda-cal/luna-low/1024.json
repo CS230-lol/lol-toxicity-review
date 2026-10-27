@@ -1,0 +1,166 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1024,
+ "labels": [
+  {
+   "game": 1024,
+   "id": 16611,
+   "reasoning": "Announces teleporting out; game action.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16613,
+   "reasoning": "Frustrated exclamation and unclear question, not targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16614,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16615,
+   "reasoning": "Confused exclamation addressing Nyx, no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16616,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16617,
+   "reasoning": "Calls Nyx damn and shit, directed insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16618,
+   "reasoning": "Item/game commentary, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16619,
+   "reasoning": "Calls Nyx stupid while criticizing play.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16620,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16622,
+   "reasoning": "Reports Nyx and calls him a noob; explicit insult takes priority.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16623,
+   "reasoning": "Asks about a score; no evident mockery in text.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16624,
+   "reasoning": "Mocks Nyx's play with score comparison and 'lol'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16625,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16626,
+   "reasoning": "Sarcastically praises opponent as a fast learner.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16628,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16629,
+   "reasoning": "Says good game and lag; ordinary game commentary.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16630,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16631,
+   "reasoning": "Sarcastically calls Tinker pro.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16632,
+   "reasoning": "Profane abbreviation appears directed at someone; insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16633,
+   "reasoning": "Friendly good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16634,
+   "reasoning": "Says a different hero would be better; no insult or mockery clear.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16636,
+   "reasoning": "Calls mid stupid, directed insult.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:24:39+00:00"
+}

@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 3,
+ "labels": [
+  {
+   "game": 3,
+   "id": 63,
+   "reasoning": "Question about waiting time for absent player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 64,
+   "reasoning": "Answer, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 65,
+   "reasoning": "Complaint about waiting for absent player; wtf exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 66,
+   "reasoning": "Comment about absent Russian player; mild stereotype, not aimed insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 67,
+   "reasoning": "Suggests reporting a player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 68,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 69,
+   "reasoning": "Greeting and flirting compliment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 70,
+   "reasoning": "Banter reply, calling flirt bait.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 71,
+   "reasoning": "Mild gloating about skill, but ambiguous.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 72,
+   "reasoning": "Defensive retort, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 73,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 74,
+   "reasoning": "Standard gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 75,
+   "reasoning": "Mocking tone about someone's rich status/score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 76,
+   "reasoning": "Standard gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 77,
+   "reasoning": "Standard gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 78,
+   "reasoning": "Well played variant.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 79,
+   "reasoning": "Cryptic number remark, no clear toxicity.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:24+00:00"
+}

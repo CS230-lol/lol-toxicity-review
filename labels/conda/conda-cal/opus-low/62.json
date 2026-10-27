@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 62,
+ "labels": [
+  {
+   "game": 62,
+   "id": 716,
+   "reasoning": "sarcastic whining",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 717,
+   "reasoning": "sarcastic about harass",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 719,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 720,
+   "reasoning": "sarcasm mocking",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 721,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 722,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 723,
+   "reasoning": "profane hostility at Russian player",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 725,
+   "reasoning": "demanding english, mildly hostile",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 726,
+   "reasoning": "jab at teammate's hooks",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 727,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 728,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 730,
+   "reasoning": "shitty team aimed at players",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 731,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:37:51+00:00"
+}

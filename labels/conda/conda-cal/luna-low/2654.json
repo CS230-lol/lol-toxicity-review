@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2654,
+ "labels": [
+  {
+   "game": 2654,
+   "id": 40009,
+   "reasoning": "Laughing emotes, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40010,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40011,
+   "reasoning": "Expresses impatience without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40012,
+   "reasoning": "Urges others to proceed, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40013,
+   "reasoning": "Complains about absent player without insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40015,
+   "reasoning": "Complains about waiting for absent player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40016,
+   "reasoning": "Gives time remaining.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40017,
+   "reasoning": "Defends the returning teammate.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40018,
+   "reasoning": "Requests waiting; “tard” insults the impatient player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40019,
+   "reasoning": "Ellipsis, not targeted mockery in available chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40021,
+   "reasoning": "Says the absent player returned; no attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40022,
+   "reasoning": "Praising Marko, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40023,
+   "reasoning": "Unclear one-word message, no toxic meaning established.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40024,
+   "reasoning": "Laughing emotes, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40025,
+   "reasoning": "Laughing emote, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40026,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40027,
+   "reasoning": "Calls the teammate a moron for delaying them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40028,
+   "reasoning": "Comments on pausing, no personal attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40030,
+   "reasoning": "Reports teammate while calling him a moron.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40031,
+   "reasoning": "Complains about game situation, not personal attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40032,
+   "reasoning": "Compliments combo and laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40033,
+   "reasoning": "Good-game message with smile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40034,
+   "reasoning": "Sportsmanlike good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40035,
+   "reasoning": "Good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40036,
+   "reasoning": "Requests commendation.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40037,
+   "reasoning": "Says “wp” then declines; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40038,
+   "reasoning": "Laughs, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40039,
+   "reasoning": "Directly insults another player with a misogynistic slur.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40040,
+   "reasoning": "Asks Tide to commend them.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:26:51+00:00"
+}

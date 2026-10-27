@@ -1,0 +1,61 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660359514,
+ "labels": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "Banter about patch/nerfs, taunting-ish but no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "Question to Faker (P2?) after play; mild mockery.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "Calls enemy flash abuser; mild mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "Mocking enemy for lacking flash.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "Emote, possibly smug but ambiguous.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:48:23+00:00"
+}

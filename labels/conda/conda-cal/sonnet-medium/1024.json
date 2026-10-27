@@ -1,0 +1,166 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1024,
+ "labels": [
+  {
+   "game": 1024,
+   "id": 16611,
+   "reasoning": "Announcing teleport; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16613,
+   "reasoning": "Exclamation and question, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16614,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16615,
+   "reasoning": "Exclamation naming nyx; blame without insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16616,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16617,
+   "reasoning": "'shit nyx' aimed at teammate Nyx.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16618,
+   "reasoning": "Item/game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16619,
+   "reasoning": "'STUPID NYX' insult at teammate.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16620,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16622,
+   "reasoning": "Reported nyx and called him noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16623,
+   "reasoning": "Score question, mocking Nyx's score in context.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16624,
+   "reasoning": "Mocks Nyx's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16625,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16626,
+   "reasoning": "Sarcastic mockery of Nyx.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16628,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16629,
+   "reasoning": "gg and lag remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16630,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16631,
+   "reasoning": "Sarcastic 'so pro' at tinker.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16632,
+   "reasoning": "'FU!' means fuck you, aimed at someone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16633,
+   "reasoning": "Friendly gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16634,
+   "reasoning": "Garbled complaint; 'bhitter' possibly an insult but unclear.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16636,
+   "reasoning": "'stupid mid' insults a player.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:36:08+00:00"
+}

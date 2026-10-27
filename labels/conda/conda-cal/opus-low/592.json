@@ -1,0 +1,327 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 592,
+ "labels": [
+  {
+   "game": 592,
+   "id": 9429,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9430,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9431,
+   "reasoning": "exclamation about bash luck",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9432,
+   "reasoning": "greeting, laughing",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9433,
+   "reasoning": "game remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9434,
+   "reasoning": "comeback remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9435,
+   "reasoning": "game remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9436,
+   "reasoning": "resignation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9437,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9438,
+   "reasoning": "calls teammate stupid",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9439,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9441,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9442,
+   "reasoning": "rip",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9443,
+   "reasoning": "insults own team",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9444,
+   "reasoning": "empty",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9445,
+   "reasoning": "blames lina",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9446,
+   "reasoning": "defense",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9449,
+   "reasoning": "joke",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9450,
+   "reasoning": "joking blame",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9451,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9453,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9454,
+   "reasoning": "sarcastic",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9455,
+   "reasoning": "game remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9456,
+   "reasoning": "remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9457,
+   "reasoning": "remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9458,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9459,
+   "reasoning": "banter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9460,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9461,
+   "reasoning": "laughing at riki",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9462,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9463,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9465,
+   "reasoning": "mocks team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9466,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9467,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9468,
+   "reasoning": "gloating at enemy",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9469,
+   "reasoning": "story",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9470,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9471,
+   "reasoning": "reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9472,
+   "reasoning": "laughing at zeus",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9473,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9474,
+   "reasoning": "remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9475,
+   "reasoning": "wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9476,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9479,
+   "reasoning": "sarcasm at riki",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9480,
+   "reasoning": "sarcasm at riki",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:10+00:00"
+}

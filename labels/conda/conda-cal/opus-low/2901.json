@@ -1,0 +1,152 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2901,
+ "labels": [
+  {
+   "game": 2901,
+   "id": 43059,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "Calls the enemies 'buns' (trash), a slang insult."
+  },
+  {
+   "game": 2901,
+   "id": 43060,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Exclamation."
+  },
+  {
+   "game": 2901,
+   "id": 43061,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Comment about connection issues."
+  },
+  {
+   "game": 2901,
+   "id": 43062,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Unclear fragment."
+  },
+  {
+   "game": 2901,
+   "id": 43064,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Plain gg."
+  },
+  {
+   "game": 2901,
+   "id": 43065,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Exclamations."
+  },
+  {
+   "game": 2901,
+   "id": 43066,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Emote."
+  },
+  {
+   "game": 2901,
+   "id": 43067,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Talking about their own internet speed."
+  },
+  {
+   "game": 2901,
+   "id": 43068,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Plain reply."
+  },
+  {
+   "game": 2901,
+   "id": 43072,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Says goodbye, mega lag."
+  },
+  {
+   "game": 2901,
+   "id": 43073,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Spanish exclamation, not aimed at anyone."
+  },
+  {
+   "game": 2901,
+   "id": 43074,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Emote."
+  },
+  {
+   "game": 2901,
+   "id": 43075,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Exclamation."
+  },
+  {
+   "game": 2901,
+   "id": 43076,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Expressing own frustration."
+  },
+  {
+   "game": 2901,
+   "id": 43078,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Laughter."
+  },
+  {
+   "game": 2901,
+   "id": 43079,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Emote."
+  },
+  {
+   "game": 2901,
+   "id": 43080,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "Profanity aimed at the Slark player."
+  },
+  {
+   "game": 2901,
+   "id": 43081,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Bare wtf."
+  },
+  {
+   "game": 2901,
+   "id": 43082,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "Laughter typo (lol)."
+  },
+  {
+   "game": 2901,
+   "id": 43083,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "Asks others to report the BS and Omni players."
+  }
+ ],
+ "at": "2026-10-26T22:39:35+00:00"
+}

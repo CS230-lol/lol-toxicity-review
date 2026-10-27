@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2126,
+ "labels": [
+  {
+   "game": 2126,
+   "id": 32449,
+   "reasoning": "Gloats to opponents that the match is easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32450,
+   "reasoning": "Responds to an opponent's gloat with the same taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32451,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32452,
+   "reasoning": "Gloats to opponents that the match is easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32453,
+   "reasoning": "Laughs in the taunting exchange, without an explicit target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32454,
+   "reasoning": "Directly insults another player as a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32455,
+   "reasoning": "Single-letter reaction has no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32456,
+   "reasoning": "Offers conventional praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32457,
+   "reasoning": "Gloats to opponents that the match is easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32458,
+   "reasoning": "Laughs during the exchange without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32459,
+   "reasoning": "Says to end the game, not insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32461,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32462,
+   "reasoning": "Profanely insults his team as noobs; also asks Riki to end.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32463,
+   "reasoning": "Briefly addresses CK without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32464,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32465,
+   "reasoning": "Praises CK's strength and play; sarcasm is not established.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32466,
+   "reasoning": "Gloats to opponents that the match is easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32467,
+   "reasoning": "Laughs amid taunts but does not clearly target anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32470,
+   "reasoning": "Gloats to opponents that the match is easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32471,
+   "reasoning": "Offers a conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32472,
+   "reasoning": "Blames the mid player for failing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32474,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32475,
+   "reasoning": "Blames SF for not helping.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32478,
+   "reasoning": "Directly insults SF as a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32479,
+   "reasoning": "Mocks the carry's 3–14 score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32480,
+   "reasoning": "Questions another player's 8–7 score amid score-based mockery.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32481,
+   "reasoning": "Directly insults SF as a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32482,
+   "reasoning": "Directly insults SF as a noob; profanity reinforces it.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:33:34+00:00"
+}

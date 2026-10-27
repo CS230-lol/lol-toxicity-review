@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1182,
+ "labels": [
+  {
+   "game": 1182,
+   "id": 19022,
+   "reasoning": "Meaningless/laugh-like text, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19023,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19025,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19028,
+   "reasoning": "Exclamation of surprise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19029,
+   "reasoning": "Calls a player grammar nazi; mild jab, no real insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1182,
+   "id": 19030,
+   "reasoning": "Repeats grammar nazi jab at P8.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1182,
+   "id": 19031,
+   "reasoning": "Statement about wanting fair game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19033,
+   "reasoning": "Asks for a pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1182,
+   "id": 19035,
+   "reasoning": "Apology.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19036,
+   "reasoning": "Game coordination, wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19037,
+   "reasoning": "Self-talk and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19039,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19040,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19041,
+   "reasoning": "Standard ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19042,
+   "reasoning": "Insults Spectre player with noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19043,
+   "reasoning": "Standard ggwp.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:28:20+00:00"
+}

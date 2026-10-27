@@ -1,0 +1,82 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1681,
+ "labels": [
+  {
+   "game": 1681,
+   "id": 26224,
+   "reasoning": "Retard team insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1681,
+   "id": 26225,
+   "reasoning": "Report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26226,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26227,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26228,
+   "reasoning": "Report/commend statement",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26229,
+   "reasoning": "Smiley",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26230,
+   "reasoning": "Gloating ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1681,
+   "id": 26231,
+   "reasoning": "Report/commend statement",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26232,
+   "reasoning": "Gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26233,
+   "reasoning": "Sarcastic thanks blaming Doom",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:28:33+00:00"
+}

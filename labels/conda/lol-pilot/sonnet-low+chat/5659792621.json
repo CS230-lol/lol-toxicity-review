@@ -1,0 +1,397 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659792621,
+ "labels": [
+  {
+   "game": 5659792621,
+   "id": 0,
+   "reasoning": "Question about rank.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 1,
+   "reasoning": "Answer about rank.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 2,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 3,
+   "reasoning": "Self-statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 5,
+   "reasoning": "Banter question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 6,
+   "reasoning": "Joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 7,
+   "reasoning": "Stat brag, mocking Jinx rank.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 8,
+   "reasoning": "Rank statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 9,
+   "reasoning": "Mocking low game count.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 10,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 11,
+   "reasoning": "Laughing question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 12,
+   "reasoning": "Statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 18,
+   "reasoning": "Game comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 64,
+   "reasoning": "Question about lag, exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 65,
+   "reasoning": "Mild belittling of Renekton's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 66,
+   "reasoning": "Insult-ish: 'terrible' aimed at player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 67,
+   "reasoning": "Self-deprecation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 72,
+   "reasoning": "Rank talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 74,
+   "reasoning": "Rank question, mild jab.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 77,
+   "reasoning": "Answer.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 86,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 102,
+   "reasoning": "Profane exclamation about cc.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 105,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 109,
+   "reasoning": "Fuck you aimed at someone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 110,
+   "reasoning": "Complaint about game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 113,
+   "reasoning": "Calls play stupid, aimed at teammate.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 120,
+   "reasoning": "gtfo, dismissive, laughing.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 126,
+   "reasoning": "Sarcastic nice flash mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 128,
+   "reasoning": "Sarcastic blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 131,
+   "reasoning": "Admitting fault.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 163,
+   "reasoning": "Filler.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 166,
+   "reasoning": "Sarcastic 'insane' plus ggf.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 191,
+   "reasoning": "Belittles kids; profane question aimed at them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 197,
+   "reasoning": "Joke question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 202,
+   "reasoning": "Confusion, mild jab at rank.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 209,
+   "reasoning": "Mocks Renekton's claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 213,
+   "reasoning": "Condescending about rank, confusion.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 221,
+   "reasoning": "Mild mockery emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 223,
+   "reasoning": "Calls guy slow, insulting.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 228,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 230,
+   "reasoning": "Explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 232,
+   "reasoning": "Excuse.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 235,
+   "reasoning": "Reaction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 236,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 240,
+   "reasoning": "Confusion, swearing not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 250,
+   "reasoning": "Explaining game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 259,
+   "reasoning": "Filler.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 260,
+   "reasoning": "Mocks Renekton for being solo'd.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 261,
+   "reasoning": "Filler.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 262,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 265,
+   "reasoning": "Crude insult 'DPM this dick in ur mouth' and 'real ez'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 296,
+   "reasoning": "GG talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 298,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 301,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 303,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:42+00:00"
+}

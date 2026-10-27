@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2654,
+ "labels": [
+  {
+   "game": 2654,
+   "id": 40009,
+   "reasoning": "Emotes",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40010,
+   "reasoning": "Asks to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40011,
+   "reasoning": "Snoring, mild mockery of waiting",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2654,
+   "id": 40012,
+   "reasoning": "Plea, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40013,
+   "reasoning": "Complaint about absent player",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40015,
+   "reasoning": "Complaint about waiting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40016,
+   "reasoning": "Time info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40017,
+   "reasoning": "Info that player is back",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40018,
+   "reasoning": "Asks to wait plus insult 'tard'",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40019,
+   "reasoning": "Ellipsis",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40021,
+   "reasoning": "Statement, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40022,
+   "reasoning": "Praise",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40023,
+   "reasoning": "Hero name",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40024,
+   "reasoning": "Emotes",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40025,
+   "reasoning": "Emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40026,
+   "reasoning": "Asks to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40027,
+   "reasoning": "Calls player moron",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40028,
+   "reasoning": "Complaint about pausing",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40030,
+   "reasoning": "Info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40031,
+   "reasoning": "Sarcastic remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40032,
+   "reasoning": "Compliment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40033,
+   "reasoning": "GG",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40034,
+   "reasoning": "GG wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40035,
+   "reasoning": "GG",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40036,
+   "reasoning": "Requests commend",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40037,
+   "reasoning": "wp and refusal",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40038,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40039,
+   "reasoning": "Insults with 'stupid whore'",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40040,
+   "reasoning": "Commend request",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:29:28+00:00"
+}

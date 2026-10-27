@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2352,
+ "labels": [
+  {
+   "game": 2352,
+   "id": 35733,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35734,
+   "reasoning": "Sarcastic nice mocking enemy for shutting him down and aggression.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35735,
+   "reasoning": "Profanity aimed at enemy (fuck you, pub cunts).",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35736,
+   "reasoning": "Tells opponent to stfu, profanity aimed at a person.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35737,
+   "reasoning": "Mocking request to stop aggro dual, no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35738,
+   "reasoning": "Taunts enemy that they will lose; belittling, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35739,
+   "reasoning": "Single word reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35740,
+   "reasoning": "Laughter at enemy's aggro.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35741,
+   "reasoning": "EZ gloating over enemy -25 score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35743,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35744,
+   "reasoning": "Taunting enemy to gank him more; mocking, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35745,
+   "reasoning": "Sarcastic gloating at enemy for going top.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35746,
+   "reasoning": "Russian insults (loser, fucking) aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35748,
+   "reasoning": "Insult aimed at enemy ('die back'), abusive wording.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35749,
+   "reasoning": "Insult 'piece of shit' aimed at enemy.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35750,
+   "reasoning": "Sarcastic jab at team's performance; no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35751,
+   "reasoning": "Instruction to finish the game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35753,
+   "reasoning": "Mocks enemy Dusa as mad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35754,
+   "reasoning": "Calls teammate or enemy noobs, explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35755,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35756,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35757,
+   "reasoning": "Report request on Silencer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2352,
+   "id": 35758,
+   "reasoning": "Mocks enemy for screaming in mic; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35759,
+   "reasoning": "Short game-end remark, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35760,
+   "reasoning": "Trailing filler, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35761,
+   "reasoning": "Insults enemies as lowskill shits and cunt, explicit abuse.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:22:48+00:00"
+}

@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1387,
+ "labels": [
+  {
+   "game": 1387,
+   "id": 21803,
+   "reasoning": "Friendly greeting at match start.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21804,
+   "reasoning": "Dismissive sarcasm toward P5 ('we understand you'); no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1387,
+   "id": 21805,
+   "reasoning": "Calls teammate's Veno 'very stupid'; insulting word aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1387,
+   "id": 21806,
+   "reasoning": "Short question 'rq?' with no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21807,
+   "reasoning": "Gibberish with 'gg'; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21809,
+   "reasoning": "Requests a report of veno; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1387,
+   "id": 21810,
+   "reasoning": "Belittles P5 as 'the worst' without an explicit profanity or insult word.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:21:55+00:00"
+}

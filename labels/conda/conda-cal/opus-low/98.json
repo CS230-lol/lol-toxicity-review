@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 98,
+ "labels": [
+  {
+   "game": 98,
+   "id": 1072,
+   "reasoning": "asking wait a second",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 98,
+   "id": 1073,
+   "reasoning": "game question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1074,
+   "reasoning": "asks enemy to end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1075,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1076,
+   "reasoning": "asks to end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1079,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1080,
+   "reasoning": "belittles teammate shaker",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1081,
+   "reasoning": "mocking ES",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1082,
+   "reasoning": "continues blaming druid",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1083,
+   "reasoning": "filler",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1084,
+   "reasoning": "sarcasm at druid",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1085,
+   "reasoning": "sarcastic about druid",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1088,
+   "reasoning": "ez mid gloat",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1089,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1090,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1091,
+   "reasoning": "mocking shaker play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1092,
+   "reasoning": "gg ez",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:37:51+00:00"
+}

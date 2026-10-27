@@ -1,0 +1,11851 @@
+[
+{
+"game_id": 3,
+"game": "dota",
+"header": "Match 3 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -77,
+"chat": true,
+"uid": 63,
+"line": "-01:17 chat P7 [dire] #63: how long"
+},
+{
+"t": -77,
+"chat": true,
+"uid": 64,
+"line": "-01:17 chat P4 [radiant] #64: we dno"
+},
+{
+"t": -68,
+"chat": true,
+"uid": 65,
+"line": "-01:08 chat P7 [dire] #65: dude [SEPA] we wait him 10 mints [SEPA] .. [SEPA] Wtf he is doing"
+},
+{
+"t": -68,
+"chat": true,
+"uid": 66,
+"line": "-01:08 chat P6 [dire] #66: he's russian, he won't come back"
+},
+{
+"t": -55,
+"chat": true,
+"uid": 67,
+"line": "-00:55 chat P10 [dire] #67: just report him"
+},
+{
+"t": -17,
+"chat": true,
+"uid": 68,
+"line": "-00:17 chat P5 [radiant] #68: hi"
+},
+{
+"t": -14,
+"chat": true,
+"uid": 69,
+"line": "-00:14 chat P7 [dire] #69: hi [SEPA] your cute"
+},
+{
+"t": -9,
+"chat": true,
+"uid": 70,
+"line": "-00:09 chat P5 [radiant] #70: ty [SEPA] u2 [SEPA] bait"
+},
+{
+"t": 538,
+"chat": true,
+"uid": 71,
+"line": "08:58 chat P5 [radiant] #71: no luck [SEPA] just skill"
+},
+{
+"t": 547,
+"chat": true,
+"uid": 72,
+"line": "09:07 chat P7 [dire] #72: i dont need luck"
+},
+{
+"t": 566,
+"chat": true,
+"uid": 73,
+"line": "09:26 chat P10 [dire] #73: lol"
+},
+{
+"t": 2377,
+"chat": true,
+"uid": 74,
+"line": "39:37 chat P2 [radiant] #74: gg wp"
+},
+{
+"t": 2491,
+"chat": true,
+"uid": 75,
+"line": "41:31 chat P10 [dire] #75: u rich 1k"
+},
+{
+"t": 3080,
+"chat": true,
+"uid": 76,
+"line": "51:20 chat P2 [radiant] #76: Gg wp"
+},
+{
+"t": 3081,
+"chat": true,
+"uid": 77,
+"line": "51:21 chat P8 [dire] #77: gg wp"
+},
+{
+"t": 3081,
+"chat": true,
+"uid": 78,
+"line": "51:21 chat P4 [radiant] #78: vp"
+},
+{
+"t": 3095,
+"chat": true,
+"uid": 79,
+"line": "51:35 chat P7 [dire] #79: 66=65"
+}
+],
+"units": [
+{
+"id": 63,
+"actor": 7,
+"t": -77,
+"text": "how long",
+"conversation": 18
+},
+{
+"id": 64,
+"actor": 4,
+"t": -77,
+"text": "we dno",
+"conversation": 18
+},
+{
+"id": 65,
+"actor": 7,
+"t": -68,
+"text": "dude [SEPA] we wait him 10 mints [SEPA] .. [SEPA] Wtf he is doing",
+"conversation": 18
+},
+{
+"id": 66,
+"actor": 6,
+"t": -68,
+"text": "he's russian, he won't come back",
+"conversation": 18
+},
+{
+"id": 67,
+"actor": 10,
+"t": -55,
+"text": "just report him",
+"conversation": 18
+},
+{
+"id": 68,
+"actor": 5,
+"t": -17,
+"text": "hi",
+"conversation": 18
+},
+{
+"id": 69,
+"actor": 7,
+"t": -14,
+"text": "hi [SEPA] your cute",
+"conversation": 18
+},
+{
+"id": 70,
+"actor": 5,
+"t": -9,
+"text": "ty [SEPA] u2 [SEPA] bait",
+"conversation": 18
+},
+{
+"id": 71,
+"actor": 5,
+"t": 538,
+"text": "no luck [SEPA] just skill",
+"conversation": 19
+},
+{
+"id": 72,
+"actor": 7,
+"t": 547,
+"text": "i dont need luck",
+"conversation": 19
+},
+{
+"id": 73,
+"actor": 10,
+"t": 566,
+"text": "lol",
+"conversation": 19
+},
+{
+"id": 74,
+"actor": 2,
+"t": 2377,
+"text": "gg wp",
+"conversation": 20
+},
+{
+"id": 75,
+"actor": 10,
+"t": 2491,
+"text": "u rich 1k",
+"conversation": 21
+},
+{
+"id": 76,
+"actor": 2,
+"t": 3080,
+"text": "Gg wp",
+"conversation": 22
+},
+{
+"id": 77,
+"actor": 8,
+"t": 3081,
+"text": "gg wp",
+"conversation": 22
+},
+{
+"id": 78,
+"actor": 4,
+"t": 3081,
+"text": "vp",
+"conversation": 22
+},
+{
+"id": 79,
+"actor": 7,
+"t": 3095,
+"text": "66=65",
+"conversation": 22
+}
+]
+},
+{
+"game_id": 62,
+"game": "dota",
+"header": "Match 62 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -1,
+"chat": true,
+"uid": 716,
+"line": "-00:01 chat P9 [dire] #716: aw hurts"
+},
+{
+"t": 107,
+"chat": true,
+"uid": 717,
+"line": "01:47 chat P9 [dire] #717: aw [SEPA] so harras"
+},
+{
+"t": 205,
+"chat": true,
+"uid": null,
+"line": "03:25 chat P9 [dire]: this lane is gay [SEPA] invo come bot if u are true man [SEPA] you gay"
+},
+{
+"t": 511,
+"chat": true,
+"uid": 719,
+"line": "08:31 chat P1 [radiant] #719: :)"
+},
+{
+"t": 528,
+"chat": true,
+"uid": 720,
+"line": "08:48 chat P9 [dire] #720: aw [SEPA] so offensive"
+},
+{
+"t": 654,
+"chat": true,
+"uid": 721,
+"line": "10:54 chat P1 [radiant] #721: :)"
+},
+{
+"t": 802,
+"chat": true,
+"uid": 722,
+"line": "13:22 chat P1 [radiant] #722: :)"
+},
+{
+"t": 901,
+"chat": true,
+"uid": 723,
+"line": "15:01 chat P10 [dire] #723: russian boy , nobody fuckin understand you [SEPA] so dont talk "
+},
+{
+"t": 916,
+"chat": true,
+"uid": null,
+"line": "15:16 chat P1 [radiant]: house sweet house - usa?"
+},
+{
+"t": 925,
+"chat": true,
+"uid": 725,
+"line": "15:25 chat P10 [dire] #725: no , this is eu room [SEPA] so speak english"
+},
+{
+"t": 940,
+"chat": true,
+"uid": 726,
+"line": "15:40 chat P6 [dire] #726: this is dota so land hooks"
+},
+{
+"t": 1463,
+"chat": true,
+"uid": 727,
+"line": "24:23 chat P1 [radiant] #727: :("
+},
+{
+"t": 1955,
+"chat": true,
+"uid": 728,
+"line": "32:35 chat P1 [radiant] #728: gg wp"
+},
+{
+"t": 2226,
+"chat": true,
+"uid": null,
+"line": "37:06 chat P4 [radiant]: ?"
+},
+{
+"t": 2245,
+"chat": true,
+"uid": 730,
+"line": "37:25 chat P8 [dire] #730: shitty team shit talking since min 1"
+},
+{
+"t": 2260,
+"chat": true,
+"uid": 731,
+"line": "37:40 chat P5 [radiant] #731: lol [SEPA] GG"
+}
+],
+"units": [
+{
+"id": 716,
+"actor": 9,
+"t": -1,
+"text": "aw hurts",
+"conversation": 245
+},
+{
+"id": 717,
+"actor": 9,
+"t": 107,
+"text": "aw [SEPA] so harras",
+"conversation": 246
+},
+{
+"id": 719,
+"actor": 1,
+"t": 511,
+"text": ":)",
+"conversation": 248
+},
+{
+"id": 720,
+"actor": 9,
+"t": 528,
+"text": "aw [SEPA] so offensive",
+"conversation": 248
+},
+{
+"id": 721,
+"actor": 1,
+"t": 654,
+"text": ":)",
+"conversation": 249
+},
+{
+"id": 722,
+"actor": 1,
+"t": 802,
+"text": ":)",
+"conversation": 250
+},
+{
+"id": 723,
+"actor": 10,
+"t": 901,
+"text": "russian boy , nobody fuckin understand you [SEPA] so dont talk ",
+"conversation": 251
+},
+{
+"id": 725,
+"actor": 10,
+"t": 925,
+"text": "no , this is eu room [SEPA] so speak english",
+"conversation": 251
+},
+{
+"id": 726,
+"actor": 6,
+"t": 940,
+"text": "this is dota so land hooks",
+"conversation": 251
+},
+{
+"id": 727,
+"actor": 1,
+"t": 1463,
+"text": ":(",
+"conversation": 252
+},
+{
+"id": 728,
+"actor": 1,
+"t": 1955,
+"text": "gg wp",
+"conversation": 254
+},
+{
+"id": 730,
+"actor": 8,
+"t": 2245,
+"text": "shitty team shit talking since min 1",
+"conversation": 255
+},
+{
+"id": 731,
+"actor": 5,
+"t": 2260,
+"text": "lol [SEPA] GG",
+"conversation": 255
+}
+]
+},
+{
+"game_id": 98,
+"game": "dota",
+"header": "Match 98 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -47,
+"chat": true,
+"uid": 1072,
+"line": "-00:47 chat P9 [dire] #1072: Sec"
+},
+{
+"t": 175,
+"chat": true,
+"uid": 1073,
+"line": "02:55 chat P5 [radiant] #1073: mepo its ok your farm ?"
+},
+{
+"t": 984,
+"chat": true,
+"uid": 1074,
+"line": "16:24 chat P5 [radiant] #1074: go finish [SEPA] im afk"
+},
+{
+"t": 1138,
+"chat": true,
+"uid": 1075,
+"line": "18:58 chat P5 [radiant] #1075: gg"
+},
+{
+"t": 1383,
+"chat": true,
+"uid": 1076,
+"line": "23:03 chat P5 [radiant] #1076: finish [SEPA] im afk"
+},
+{
+"t": 1391,
+"chat": true,
+"uid": null,
+"line": "23:11 chat P9 [dire]: GUYS LET US FF"
+},
+{
+"t": 1391,
+"chat": true,
+"uid": null,
+"line": "23:11 chat P6 [dire]: greed isn't good"
+},
+{
+"t": 1393,
+"chat": true,
+"uid": 1079,
+"line": "23:13 chat P9 [dire] #1079: OK?"
+},
+{
+"t": 1399,
+"chat": true,
+"uid": 1080,
+"line": "23:19 chat P3 [radiant] #1080: this shaker [SEPA] so bad"
+},
+{
+"t": 1404,
+"chat": true,
+"uid": 1081,
+"line": "23:24 chat P5 [radiant] #1081: just tell gg to es [SEPA] =))"
+},
+{
+"t": 1408,
+"chat": true,
+"uid": 1082,
+"line": "23:28 chat P3 [radiant] #1082: and druid"
+},
+{
+"t": 1408,
+"chat": true,
+"uid": 1083,
+"line": "23:28 chat P5 [radiant] #1083: pls [SEPA] =))"
+},
+{
+"t": 1426,
+"chat": true,
+"uid": 1084,
+"line": "23:46 chat P3 [radiant] #1084: this druid doesn't give items to bear [SEPA] what a great sylla"
+},
+{
+"t": 1439,
+"chat": true,
+"uid": 1085,
+"line": "23:59 chat P9 [dire] #1085: i guess he plays for the challenge"
+},
+{
+"t": 1491,
+"chat": true,
+"uid": null,
+"line": "24:51 chat P3 [radiant]: this tean [SEPA] hopeless shit"
+},
+{
+"t": 1494,
+"chat": true,
+"uid": null,
+"line": "24:54 chat P6 [dire]: ez"
+},
+{
+"t": 1590,
+"chat": true,
+"uid": 1088,
+"line": "26:30 chat P6 [dire] #1088: ez mid [SEPA] gg"
+},
+{
+"t": 1664,
+"chat": true,
+"uid": 1089,
+"line": "27:44 chat P9 [dire] #1089: gg"
+},
+{
+"t": 1667,
+"chat": true,
+"uid": 1090,
+"line": "27:47 chat P8 [dire] #1090: gg"
+},
+{
+"t": 1673,
+"chat": true,
+"uid": 1091,
+"line": "27:53 chat P3 [radiant] #1091: and this shaker who tink mid job is to gank wole time [SEPA] rofl"
+},
+{
+"t": 1682,
+"chat": true,
+"uid": 1092,
+"line": "28:02 chat P5 [radiant] #1092: gg [SEPA] ez"
+}
+],
+"units": [
+{
+"id": 1072,
+"actor": 9,
+"t": -47,
+"text": "Sec",
+"conversation": 358
+},
+{
+"id": 1073,
+"actor": 5,
+"t": 175,
+"text": "mepo its ok your farm ?",
+"conversation": 359
+},
+{
+"id": 1074,
+"actor": 5,
+"t": 984,
+"text": "go finish [SEPA] im afk",
+"conversation": 360
+},
+{
+"id": 1075,
+"actor": 5,
+"t": 1138,
+"text": "gg",
+"conversation": 361
+},
+{
+"id": 1076,
+"actor": 5,
+"t": 1383,
+"text": "finish [SEPA] im afk",
+"conversation": 362
+},
+{
+"id": 1079,
+"actor": 9,
+"t": 1393,
+"text": "OK?",
+"conversation": 362
+},
+{
+"id": 1080,
+"actor": 3,
+"t": 1399,
+"text": "this shaker [SEPA] so bad",
+"conversation": 362
+},
+{
+"id": 1081,
+"actor": 5,
+"t": 1404,
+"text": "just tell gg to es [SEPA] =))",
+"conversation": 362
+},
+{
+"id": 1082,
+"actor": 3,
+"t": 1408,
+"text": "and druid",
+"conversation": 362
+},
+{
+"id": 1083,
+"actor": 5,
+"t": 1408,
+"text": "pls [SEPA] =))",
+"conversation": 362
+},
+{
+"id": 1084,
+"actor": 3,
+"t": 1426,
+"text": "this druid doesn't give items to bear [SEPA] what a great sylla",
+"conversation": 362
+},
+{
+"id": 1085,
+"actor": 9,
+"t": 1439,
+"text": "i guess he plays for the challenge",
+"conversation": 362
+},
+{
+"id": 1088,
+"actor": 6,
+"t": 1590,
+"text": "ez mid [SEPA] gg",
+"conversation": 363
+},
+{
+"id": 1089,
+"actor": 9,
+"t": 1664,
+"text": "gg",
+"conversation": 363
+},
+{
+"id": 1090,
+"actor": 8,
+"t": 1667,
+"text": "gg",
+"conversation": 363
+},
+{
+"id": 1091,
+"actor": 3,
+"t": 1673,
+"text": "and this shaker who tink mid job is to gank wole time [SEPA] rofl",
+"conversation": 363
+},
+{
+"id": 1092,
+"actor": 5,
+"t": 1682,
+"text": "gg [SEPA] ez",
+"conversation": 363
+}
+]
+},
+{
+"game_id": 106,
+"game": "dota",
+"header": "Match 106 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 400,
+"chat": true,
+"uid": 1194,
+"line": "06:40 chat P2 [radiant] #1194: wait"
+},
+{
+"t": 717,
+"chat": true,
+"uid": 1195,
+"line": "11:57 chat P7 [dire] #1195: lol"
+},
+{
+"t": 2411,
+"chat": true,
+"uid": 1196,
+"line": "40:11 chat P2 [radiant] #1196: *commend"
+},
+{
+"t": 2423,
+"chat": true,
+"uid": null,
+"line": "40:23 chat P3 [radiant]: comend batrider [SEPA] haha"
+},
+{
+"t": 2495,
+"chat": true,
+"uid": null,
+"line": "41:35 chat P5 [radiant]: lol"
+},
+{
+"t": 2570,
+"chat": true,
+"uid": 1199,
+"line": "42:50 chat P7 [dire] #1199: haha"
+},
+{
+"t": 2574,
+"chat": true,
+"uid": 1200,
+"line": "42:54 chat P2 [radiant] #1200: fuck"
+},
+{
+"t": 2700,
+"chat": true,
+"uid": 1201,
+"line": "45:00 chat P3 [radiant] #1201: izi storm"
+},
+{
+"t": 2725,
+"chat": true,
+"uid": null,
+"line": "45:25 chat P5 [radiant]: ez [SEPA] ?"
+},
+{
+"t": 2730,
+"chat": true,
+"uid": 1203,
+"line": "45:30 chat P7 [dire] #1203: gg"
+},
+{
+"t": 2739,
+"chat": true,
+"uid": 1204,
+"line": "45:39 chat P3 [radiant] #1204: noob storm"
+},
+{
+"t": 2755,
+"chat": true,
+"uid": 1205,
+"line": "45:55 chat P5 [radiant] #1205: gg [SEPA] ez"
+},
+{
+"t": 2762,
+"chat": true,
+"uid": 1206,
+"line": "46:02 chat P3 [radiant] #1206: jjaja"
+},
+{
+"t": 2763,
+"chat": true,
+"uid": 1207,
+"line": "46:03 chat P2 [radiant] #1207: gg wp"
+},
+{
+"t": 2768,
+"chat": true,
+"uid": 1208,
+"line": "46:08 chat P1 [radiant] #1208: gg wp"
+},
+{
+"t": 2772,
+"chat": true,
+"uid": 1209,
+"line": "46:12 chat P3 [radiant] #1209: comend jug good player"
+}
+],
+"units": [
+{
+"id": 1194,
+"actor": 2,
+"t": 400,
+"text": "wait",
+"conversation": 397
+},
+{
+"id": 1195,
+"actor": 7,
+"t": 717,
+"text": "lol",
+"conversation": 398
+},
+{
+"id": 1196,
+"actor": 2,
+"t": 2411,
+"text": "*commend",
+"conversation": 399
+},
+{
+"id": 1199,
+"actor": 7,
+"t": 2570,
+"text": "haha",
+"conversation": 401
+},
+{
+"id": 1200,
+"actor": 2,
+"t": 2574,
+"text": "fuck",
+"conversation": 401
+},
+{
+"id": 1201,
+"actor": 3,
+"t": 2700,
+"text": "izi storm",
+"conversation": 402
+},
+{
+"id": 1203,
+"actor": 7,
+"t": 2730,
+"text": "gg",
+"conversation": 402
+},
+{
+"id": 1204,
+"actor": 3,
+"t": 2739,
+"text": "noob storm",
+"conversation": 402
+},
+{
+"id": 1205,
+"actor": 5,
+"t": 2755,
+"text": "gg [SEPA] ez",
+"conversation": 402
+},
+{
+"id": 1206,
+"actor": 3,
+"t": 2762,
+"text": "jjaja",
+"conversation": 402
+},
+{
+"id": 1207,
+"actor": 2,
+"t": 2763,
+"text": "gg wp",
+"conversation": 402
+},
+{
+"id": 1208,
+"actor": 1,
+"t": 2768,
+"text": "gg wp",
+"conversation": 402
+},
+{
+"id": 1209,
+"actor": 3,
+"t": 2772,
+"text": "comend jug good player",
+"conversation": 402
+}
+]
+},
+{
+"game_id": 441,
+"game": "dota",
+"header": "Match 441 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -78,
+"chat": true,
+"uid": 6530,
+"line": "-01:18 chat P4 [radiant] #6530: gl!"
+},
+{
+"t": -63,
+"chat": true,
+"uid": 6531,
+"line": "-01:03 chat P10 [dire] #6531: We all randomed"
+},
+{
+"t": -60,
+"chat": true,
+"uid": 6532,
+"line": "-01:00 chat P4 [radiant] #6532: ya"
+},
+{
+"t": -57,
+"chat": true,
+"uid": 6533,
+"line": "-00:57 chat P8 [dire] #6533: Real men"
+},
+{
+"t": -49,
+"chat": true,
+"uid": 6534,
+"line": "-00:49 chat P4 [radiant] #6534: u got an alright lineup all things considered [SEPA] also lina [SEPA] didnr random"
+},
+{
+"t": -40,
+"chat": true,
+"uid": null,
+"line": "-00:40 chat P10 [dire]: How about stfu"
+},
+{
+"t": -33,
+"chat": true,
+"uid": 6536,
+"line": "-00:33 chat P6 [dire] #6536: gna have to agree with brown"
+},
+{
+"t": -33,
+"chat": true,
+"uid": 6537,
+"line": "-00:33 chat P8 [dire] #6537: lord gaybin always treats the brave nicely"
+},
+{
+"t": -7,
+"chat": true,
+"uid": 6538,
+"line": "-00:07 chat P2 [radiant] #6538: go am [SEPA] got you"
+},
+{
+"t": 56,
+"chat": true,
+"uid": 6539,
+"line": "00:56 chat P4 [radiant] #6539: Mangoes"
+},
+{
+"t": 181,
+"chat": true,
+"uid": 6540,
+"line": "03:01 chat P2 [radiant] #6540: omw mid"
+},
+{
+"t": 427,
+"chat": true,
+"uid": 6541,
+"line": "07:07 chat P6 [dire] #6541: morph[ dc"
+},
+{
+"t": 1182,
+"chat": true,
+"uid": 6542,
+"line": "19:42 chat P2 [radiant] #6542: this morphg"
+},
+{
+"t": 1636,
+"chat": true,
+"uid": 6543,
+"line": "27:16 chat P10 [dire] #6543: Who picks this hero"
+},
+{
+"t": 1854,
+"chat": true,
+"uid": 6544,
+"line": "30:54 chat P7 [dire] #6544: gege"
+},
+{
+"t": 1854,
+"chat": true,
+"uid": 6545,
+"line": "30:54 chat P2 [radiant] #6545: gg"
+},
+{
+"t": 1857,
+"chat": true,
+"uid": 6546,
+"line": "30:57 chat P7 [dire] #6546: game is hard  [SEPA] lolz"
+},
+{
+"t": 1859,
+"chat": true,
+"uid": 6547,
+"line": "30:59 chat P2 [radiant] #6547: thanks morph [SEPA] youl get your 3 rares"
+},
+{
+"t": 1884,
+"chat": true,
+"uid": 6548,
+"line": "31:24 chat P10 [dire] #6548: Just end"
+},
+{
+"t": 1892,
+"chat": true,
+"uid": null,
+"line": "31:32 chat P5 [radiant]: wtf [SEPA] ROFL"
+},
+{
+"t": 1946,
+"chat": true,
+"uid": null,
+"line": "32:26 chat P2 [radiant]: end [SEPA] just end"
+},
+{
+"t": 2066,
+"chat": true,
+"uid": null,
+"line": "34:26 chat P2 [radiant]: Ez"
+},
+{
+"t": 2081,
+"chat": true,
+"uid": 6552,
+"line": "34:41 chat P4 [radiant] #6552: so tank"
+},
+{
+"t": 2147,
+"chat": true,
+"uid": 6553,
+"line": "35:47 chat P8 [dire] #6553: u guys deserved this 1 [SEPA] u just wanted it more [SEPA] gg"
+},
+{
+"t": 2167,
+"chat": true,
+"uid": 6554,
+"line": "36:07 chat P6 [dire] #6554: good game guys"
+}
+],
+"units": [
+{
+"id": 6530,
+"actor": 4,
+"t": -78,
+"text": "gl!",
+"conversation": 1891
+},
+{
+"id": 6531,
+"actor": 10,
+"t": -63,
+"text": "We all randomed",
+"conversation": 1891
+},
+{
+"id": 6532,
+"actor": 4,
+"t": -60,
+"text": "ya",
+"conversation": 1891
+},
+{
+"id": 6533,
+"actor": 8,
+"t": -57,
+"text": "Real men",
+"conversation": 1891
+},
+{
+"id": 6534,
+"actor": 4,
+"t": -49,
+"text": "u got an alright lineup all things considered [SEPA] also lina [SEPA] didnr random",
+"conversation": 1891
+},
+{
+"id": 6536,
+"actor": 6,
+"t": -33,
+"text": "gna have to agree with brown",
+"conversation": 1891
+},
+{
+"id": 6537,
+"actor": 8,
+"t": -33,
+"text": "lord gaybin always treats the brave nicely",
+"conversation": 1891
+},
+{
+"id": 6538,
+"actor": 2,
+"t": -7,
+"text": "go am [SEPA] got you",
+"conversation": 1891
+},
+{
+"id": 6539,
+"actor": 4,
+"t": 56,
+"text": "Mangoes",
+"conversation": 1891
+},
+{
+"id": 6540,
+"actor": 2,
+"t": 181,
+"text": "omw mid",
+"conversation": 1892
+},
+{
+"id": 6541,
+"actor": 6,
+"t": 427,
+"text": "morph[ dc",
+"conversation": 1893
+},
+{
+"id": 6542,
+"actor": 2,
+"t": 1182,
+"text": "this morphg",
+"conversation": 1894
+},
+{
+"id": 6543,
+"actor": 10,
+"t": 1636,
+"text": "Who picks this hero",
+"conversation": 1895
+},
+{
+"id": 6544,
+"actor": 7,
+"t": 1854,
+"text": "gege",
+"conversation": 1896
+},
+{
+"id": 6545,
+"actor": 2,
+"t": 1854,
+"text": "gg",
+"conversation": 1896
+},
+{
+"id": 6546,
+"actor": 7,
+"t": 1857,
+"text": "game is hard  [SEPA] lolz",
+"conversation": 1896
+},
+{
+"id": 6547,
+"actor": 2,
+"t": 1859,
+"text": "thanks morph [SEPA] youl get your 3 rares",
+"conversation": 1896
+},
+{
+"id": 6548,
+"actor": 10,
+"t": 1884,
+"text": "Just end",
+"conversation": 1896
+},
+{
+"id": 6552,
+"actor": 4,
+"t": 2081,
+"text": "so tank",
+"conversation": 1897
+},
+{
+"id": 6553,
+"actor": 8,
+"t": 2147,
+"text": "u guys deserved this 1 [SEPA] u just wanted it more [SEPA] gg",
+"conversation": 1898
+},
+{
+"id": 6554,
+"actor": 6,
+"t": 2167,
+"text": "good game guys",
+"conversation": 1898
+}
+]
+},
+{
+"game_id": 545,
+"game": "dota",
+"header": "Match 545 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 758,
+"chat": true,
+"uid": 8808,
+"line": "12:38 chat P2 [radiant] #8808: Wahaha"
+},
+{
+"t": 764,
+"chat": true,
+"uid": null,
+"line": "12:44 chat P9 [dire]: Is that it? [SEPA] Laugh until you can"
+},
+{
+"t": 800,
+"chat": true,
+"uid": 8810,
+"line": "13:20 chat P4 [radiant] #8810: aw"
+},
+{
+"t": 877,
+"chat": true,
+"uid": 8811,
+"line": "14:37 chat P9 [dire] #8811: talk"
+},
+{
+"t": 1531,
+"chat": true,
+"uid": null,
+"line": "25:31 chat P9 [dire]: wellplayedf [SEPA] hahaha [SEPA] My team is wellplayed"
+},
+{
+"t": 1550,
+"chat": true,
+"uid": 8813,
+"line": "25:50 chat P4 [radiant] #8813: ??"
+},
+{
+"t": 1556,
+"chat": true,
+"uid": 8814,
+"line": "25:56 chat P5 [radiant] #8814: me too]"
+},
+{
+"t": 1565,
+"chat": true,
+"uid": null,
+"line": "26:05 chat P9 [dire]: yeah but not you :P"
+},
+{
+"t": 1577,
+"chat": true,
+"uid": 8816,
+"line": "26:17 chat P5 [radiant] #8816: are you sure [SEPA] ?"
+},
+{
+"t": 1581,
+"chat": true,
+"uid": 8817,
+"line": "26:21 chat P9 [dire] #8817: yeah [SEPA] Ez mid"
+},
+{
+"t": 1595,
+"chat": true,
+"uid": 8818,
+"line": "26:35 chat P5 [radiant] #8818: ok"
+},
+{
+"t": 1600,
+"chat": true,
+"uid": 8819,
+"line": "26:40 chat P9 [dire] #8819: kk"
+},
+{
+"t": 1683,
+"chat": true,
+"uid": 8820,
+"line": "28:03 chat P9 [dire] #8820: NP makes you Fat pudge. Thank him"
+},
+{
+"t": 1808,
+"chat": true,
+"uid": 8821,
+"line": "30:08 chat P9 [dire] #8821: yeah [SEPA] hahahahaha"
+},
+{
+"t": 2391,
+"chat": true,
+"uid": 8822,
+"line": "39:51 chat P9 [dire] #8822: hahahahaha [SEPA] 2v5 [SEPA] hahaha [SEPA] yeah [SEPA] they win [SEPA] hahah"
+},
+{
+"t": 2438,
+"chat": true,
+"uid": 8823,
+"line": "40:38 chat P4 [radiant] #8823: nc game"
+},
+{
+"t": 2440,
+"chat": true,
+"uid": null,
+"line": "40:40 chat P6 [dire]: noob legion and np"
+},
+{
+"t": 2441,
+"chat": true,
+"uid": 8825,
+"line": "40:41 chat P9 [dire] #8825: end masters"
+},
+{
+"t": 2894,
+"chat": true,
+"uid": 8826,
+"line": "48:14 chat P3 [radiant] #8826: hahahaha"
+},
+{
+"t": 3340,
+"chat": true,
+"uid": 8827,
+"line": "55:40 chat P9 [dire] #8827: hahahahaha"
+},
+{
+"t": 3344,
+"chat": true,
+"uid": 8828,
+"line": "55:44 chat P5 [radiant] #8828: noob wr"
+},
+{
+"t": 3345,
+"chat": true,
+"uid": null,
+"line": "55:45 chat P10 [dire]: gg na"
+},
+{
+"t": 3349,
+"chat": true,
+"uid": 8830,
+"line": "55:49 chat P9 [dire] #8830: ggwp [SEPA] hahaha"
+},
+{
+"t": 3350,
+"chat": true,
+"uid": 8831,
+"line": "55:50 chat P4 [radiant] #8831: nc game"
+},
+{
+"t": 3352,
+"chat": true,
+"uid": null,
+"line": "55:52 chat P9 [dire]: nice game [SEPA] wp crob"
+},
+{
+"t": 3373,
+"chat": true,
+"uid": 8833,
+"line": "56:13 chat P5 [radiant] #8833: buy bacl?"
+},
+{
+"t": 3375,
+"chat": true,
+"uid": 8834,
+"line": "56:15 chat P9 [dire] #8834: sige pudge push [SEPA] hahahaha"
+},
+{
+"t": 3377,
+"chat": true,
+"uid": 8835,
+"line": "56:17 chat P5 [radiant] #8835: buy back? [SEPA] noob wr"
+},
+{
+"t": 3380,
+"chat": true,
+"uid": 8836,
+"line": "56:20 chat P4 [radiant] #8836: lock item noob"
+},
+{
+"t": 3380,
+"chat": true,
+"uid": 8837,
+"line": "56:20 chat P9 [dire] #8837: ulul [SEPA] hahahaha"
+},
+{
+"t": 3383,
+"chat": true,
+"uid": 8838,
+"line": "56:23 chat P10 [dire] #8838: bye guys"
+},
+{
+"t": 3384,
+"chat": true,
+"uid": 8839,
+"line": "56:24 chat P5 [radiant] #8839: sorry you loose [SEPA] loozer"
+},
+{
+"t": 3390,
+"chat": true,
+"uid": null,
+"line": "56:30 chat P9 [dire]: I know"
+},
+{
+"t": 3390,
+"chat": true,
+"uid": null,
+"line": "56:30 chat P5 [radiant]: s o noob [SEPA] so noob"
+},
+{
+"t": 3392,
+"chat": true,
+"uid": null,
+"line": "56:32 chat P4 [radiant]: hahhah"
+},
+{
+"t": 3392,
+"chat": true,
+"uid": 8843,
+"line": "56:32 chat P9 [dire] #8843: hahaha"
+},
+{
+"t": 3399,
+"chat": true,
+"uid": 8844,
+"line": "56:39 chat P5 [radiant] #8844: wr your such a dick"
+},
+{
+"t": 3399,
+"chat": true,
+"uid": 8845,
+"line": "56:39 chat P4 [radiant] #8845: commend me late game ty [SEPA] wew"
+},
+{
+"t": 3404,
+"chat": true,
+"uid": null,
+"line": "56:44 chat P5 [radiant]: dick dick wr"
+}
+],
+"units": [
+{
+"id": 8808,
+"actor": 2,
+"t": 758,
+"text": "Wahaha",
+"conversation": 2469
+},
+{
+"id": 8810,
+"actor": 4,
+"t": 800,
+"text": "aw",
+"conversation": 2469
+},
+{
+"id": 8811,
+"actor": 9,
+"t": 877,
+"text": "talk",
+"conversation": 2470
+},
+{
+"id": 8813,
+"actor": 4,
+"t": 1550,
+"text": "??",
+"conversation": 2471
+},
+{
+"id": 8814,
+"actor": 5,
+"t": 1556,
+"text": "me too]",
+"conversation": 2471
+},
+{
+"id": 8816,
+"actor": 5,
+"t": 1577,
+"text": "are you sure [SEPA] ?",
+"conversation": 2471
+},
+{
+"id": 8817,
+"actor": 9,
+"t": 1581,
+"text": "yeah [SEPA] Ez mid",
+"conversation": 2471
+},
+{
+"id": 8818,
+"actor": 5,
+"t": 1595,
+"text": "ok",
+"conversation": 2471
+},
+{
+"id": 8819,
+"actor": 9,
+"t": 1600,
+"text": "kk",
+"conversation": 2471
+},
+{
+"id": 8820,
+"actor": 9,
+"t": 1683,
+"text": "NP makes you Fat pudge. Thank him",
+"conversation": 2472
+},
+{
+"id": 8821,
+"actor": 9,
+"t": 1808,
+"text": "yeah [SEPA] hahahahaha",
+"conversation": 2473
+},
+{
+"id": 8822,
+"actor": 9,
+"t": 2391,
+"text": "hahahahaha [SEPA] 2v5 [SEPA] hahaha [SEPA] yeah [SEPA] they win [SEPA] hahah",
+"conversation": 2474
+},
+{
+"id": 8823,
+"actor": 4,
+"t": 2438,
+"text": "nc game",
+"conversation": 2474
+},
+{
+"id": 8825,
+"actor": 9,
+"t": 2441,
+"text": "end masters",
+"conversation": 2474
+},
+{
+"id": 8826,
+"actor": 3,
+"t": 2894,
+"text": "hahahaha",
+"conversation": 2477
+},
+{
+"id": 8827,
+"actor": 9,
+"t": 3340,
+"text": "hahahahaha",
+"conversation": 2480
+},
+{
+"id": 8828,
+"actor": 5,
+"t": 3344,
+"text": "noob wr",
+"conversation": 2480
+},
+{
+"id": 8830,
+"actor": 9,
+"t": 3349,
+"text": "ggwp [SEPA] hahaha",
+"conversation": 2480
+},
+{
+"id": 8831,
+"actor": 4,
+"t": 3350,
+"text": "nc game",
+"conversation": 2480
+},
+{
+"id": 8833,
+"actor": 5,
+"t": 3373,
+"text": "buy bacl?",
+"conversation": 2480
+},
+{
+"id": 8834,
+"actor": 9,
+"t": 3375,
+"text": "sige pudge push [SEPA] hahahaha",
+"conversation": 2480
+},
+{
+"id": 8835,
+"actor": 5,
+"t": 3377,
+"text": "buy back? [SEPA] noob wr",
+"conversation": 2480
+},
+{
+"id": 8836,
+"actor": 4,
+"t": 3380,
+"text": "lock item noob",
+"conversation": 2480
+},
+{
+"id": 8837,
+"actor": 9,
+"t": 3380,
+"text": "ulul [SEPA] hahahaha",
+"conversation": 2480
+},
+{
+"id": 8838,
+"actor": 10,
+"t": 3383,
+"text": "bye guys",
+"conversation": 2480
+},
+{
+"id": 8839,
+"actor": 5,
+"t": 3384,
+"text": "sorry you loose [SEPA] loozer",
+"conversation": 2480
+},
+{
+"id": 8843,
+"actor": 9,
+"t": 3392,
+"text": "hahaha",
+"conversation": 2480
+},
+{
+"id": 8844,
+"actor": 5,
+"t": 3399,
+"text": "wr your such a dick",
+"conversation": 2480
+},
+{
+"id": 8845,
+"actor": 4,
+"t": 3399,
+"text": "commend me late game ty [SEPA] wew",
+"conversation": 2480
+}
+]
+},
+{
+"game_id": 592,
+"game": "dota",
+"header": "Match 592 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -82,
+"chat": true,
+"uid": 9429,
+"line": "-01:22 chat P4 [radiant] #9429: hello tiny"
+},
+{
+"t": 448,
+"chat": true,
+"uid": 9430,
+"line": "07:28 chat P4 [radiant] #9430: lol"
+},
+{
+"t": 1194,
+"chat": true,
+"uid": 9431,
+"line": "19:54 chat P4 [radiant] #9431: bash lord [SEPA] fucking bash lord"
+},
+{
+"t": 1338,
+"chat": true,
+"uid": 9432,
+"line": "22:18 chat P4 [radiant] #9432: hello tiny [SEPA] xD"
+},
+{
+"t": 1365,
+"chat": true,
+"uid": 9433,
+"line": "22:45 chat P1 [radiant] #9433: whoa am bf"
+},
+{
+"t": 1370,
+"chat": true,
+"uid": 9434,
+"line": "22:50 chat P5 [radiant] #9434: cumback"
+},
+{
+"t": 1375,
+"chat": true,
+"uid": 9435,
+"line": "22:55 chat P6 [dire] #9435: cumback bf"
+},
+{
+"t": 1379,
+"chat": true,
+"uid": 9436,
+"line": "22:59 chat P1 [radiant] #9436: we lost boys"
+},
+{
+"t": 1384,
+"chat": true,
+"uid": 9437,
+"line": "23:04 chat P7 [dire] #9437: :)"
+},
+{
+"t": 1395,
+"chat": true,
+"uid": 9438,
+"line": "23:15 chat P1 [radiant] #9438: LOL [SEPA] my fcken friend is so fcken stewped"
+},
+{
+"t": 1471,
+"chat": true,
+"uid": 9439,
+"line": "24:31 chat P9 [dire] #9439: ggwp"
+},
+{
+"t": 1472,
+"chat": true,
+"uid": null,
+"line": "24:32 chat P6 [dire]: oh well"
+},
+{
+"t": 1474,
+"chat": true,
+"uid": 9441,
+"line": "24:34 chat P7 [dire] #9441: ggwp"
+},
+{
+"t": 1478,
+"chat": true,
+"uid": 9442,
+"line": "24:38 chat P1 [radiant] #9442: rip"
+},
+{
+"t": 1484,
+"chat": true,
+"uid": 9443,
+"line": "24:44 chat P9 [dire] #9443: fucking stupid team"
+},
+{
+"t": 1484,
+"chat": true,
+"uid": 9444,
+"line": "24:44 chat P6 [dire] #9444: "
+},
+{
+"t": 1491,
+"chat": true,
+"uid": 9445,
+"line": "24:51 chat P9 [dire] #9445: lina lose mid  [SEPA] dont know why"
+},
+{
+"t": 1499,
+"chat": true,
+"uid": 9446,
+"line": "24:59 chat P1 [radiant] #9446: he didnt lose mid actually"
+},
+{
+"t": 1503,
+"chat": true,
+"uid": null,
+"line": "25:03 chat P6 [dire]: u guys know what time isit?"
+},
+{
+"t": 1503,
+"chat": true,
+"uid": null,
+"line": "25:03 chat P1 [radiant]: you guys fucking gank me [SEPA] ITS DONDO TIME"
+},
+{
+"t": 1509,
+"chat": true,
+"uid": 9449,
+"line": "25:09 chat P6 [dire] #9449: its blame time"
+},
+{
+"t": 1522,
+"chat": true,
+"uid": 9450,
+"line": "25:22 chat P5 [radiant] #9450: its am you know :) [SEPA] jk"
+},
+{
+"t": 1527,
+"chat": true,
+"uid": 9451,
+"line": "25:27 chat P6 [dire] #9451: Haha"
+},
+{
+"t": 1528,
+"chat": true,
+"uid": null,
+"line": "25:28 chat P1 [radiant]: lol [SEPA] burn [SEPA] apply cold water"
+},
+{
+"t": 1550,
+"chat": true,
+"uid": 9453,
+"line": "25:50 chat P5 [radiant] #9453: lol"
+},
+{
+"t": 1551,
+"chat": true,
+"uid": 9454,
+"line": "25:51 chat P6 [dire] #9454: best freeze ever"
+},
+{
+"t": 1552,
+"chat": true,
+"uid": 9455,
+"line": "25:52 chat P5 [radiant] #9455: bash"
+},
+{
+"t": 1558,
+"chat": true,
+"uid": 9456,
+"line": "25:58 chat P4 [radiant] #9456: yolo huskar"
+},
+{
+"t": 1566,
+"chat": true,
+"uid": 9457,
+"line": "26:06 chat P1 [radiant] #9457: yolol"
+},
+{
+"t": 1614,
+"chat": true,
+"uid": 9458,
+"line": "26:54 chat P3 [radiant] #9458: hha"
+},
+{
+"t": 1617,
+"chat": true,
+"uid": 9459,
+"line": "26:57 chat P6 [dire] #9459: we won [SEPA] we kill bh"
+},
+{
+"t": 1626,
+"chat": true,
+"uid": 9460,
+"line": "27:06 chat P1 [radiant] #9460: gg"
+},
+{
+"t": 1650,
+"chat": true,
+"uid": 9461,
+"line": "27:30 chat P3 [radiant] #9461: lol riki"
+},
+{
+"t": 1654,
+"chat": true,
+"uid": 9462,
+"line": "27:34 chat P4 [radiant] #9462: lolllllllll"
+},
+{
+"t": 1660,
+"chat": true,
+"uid": 9463,
+"line": "27:40 chat P5 [radiant] #9463: that riki smoke?"
+},
+{
+"t": 1678,
+"chat": true,
+"uid": null,
+"line": "27:58 chat P1 [radiant]: rip"
+},
+{
+"t": 1691,
+"chat": true,
+"uid": 9465,
+"line": "28:11 chat P9 [dire] #9465: funny team"
+},
+{
+"t": 1701,
+"chat": true,
+"uid": 9466,
+"line": "28:21 chat P5 [radiant] #9466: lel"
+},
+{
+"t": 1701,
+"chat": true,
+"uid": 9467,
+"line": "28:21 chat P6 [dire] #9467: haha"
+},
+{
+"t": 1704,
+"chat": true,
+"uid": 9468,
+"line": "28:24 chat P4 [radiant] #9468: get rekt son"
+},
+{
+"t": 1705,
+"chat": true,
+"uid": 9469,
+"line": "28:25 chat P1 [radiant] #9469: y u know [SEPA] earlier i said [SEPA] LOL AM [SEPA] i knw this going to happen"
+},
+{
+"t": 1716,
+"chat": true,
+"uid": 9470,
+"line": "28:36 chat P6 [dire] #9470: oh u did say?"
+},
+{
+"t": 1722,
+"chat": true,
+"uid": 9471,
+"line": "28:42 chat P1 [radiant] #9471: to my team"
+},
+{
+"t": 1736,
+"chat": true,
+"uid": 9472,
+"line": "28:56 chat P5 [radiant] #9472: lel zues"
+},
+{
+"t": 1744,
+"chat": true,
+"uid": 9473,
+"line": "29:04 chat P2 [radiant] #9473: gg"
+},
+{
+"t": 1745,
+"chat": true,
+"uid": 9474,
+"line": "29:05 chat P4 [radiant] #9474: yolo"
+},
+{
+"t": 1746,
+"chat": true,
+"uid": 9475,
+"line": "29:06 chat P7 [dire] #9475: wp wp"
+},
+{
+"t": 1747,
+"chat": true,
+"uid": 9476,
+"line": "29:07 chat P1 [radiant] #9476: lel"
+},
+{
+"t": 1755,
+"chat": true,
+"uid": null,
+"line": "29:15 chat P3 [radiant]: gg"
+},
+{
+"t": 1756,
+"chat": true,
+"uid": null,
+"line": "29:16 chat P9 [dire]: too damn stupid to play with [SEPA] this bara"
+},
+{
+"t": 1763,
+"chat": true,
+"uid": 9479,
+"line": "29:23 chat P7 [dire] #9479: pro pick riki"
+},
+{
+"t": 1767,
+"chat": true,
+"uid": 9480,
+"line": "29:27 chat P5 [radiant] #9480: riki pro [SEPA] haaa"
+}
+],
+"units": [
+{
+"id": 9429,
+"actor": 4,
+"t": -82,
+"text": "hello tiny",
+"conversation": 2677
+},
+{
+"id": 9430,
+"actor": 4,
+"t": 448,
+"text": "lol",
+"conversation": 2678
+},
+{
+"id": 9431,
+"actor": 4,
+"t": 1194,
+"text": "bash lord [SEPA] fucking bash lord",
+"conversation": 2679
+},
+{
+"id": 9432,
+"actor": 4,
+"t": 1338,
+"text": "hello tiny [SEPA] xD",
+"conversation": 2680
+},
+{
+"id": 9433,
+"actor": 1,
+"t": 1365,
+"text": "whoa am bf",
+"conversation": 2680
+},
+{
+"id": 9434,
+"actor": 5,
+"t": 1370,
+"text": "cumback",
+"conversation": 2680
+},
+{
+"id": 9435,
+"actor": 6,
+"t": 1375,
+"text": "cumback bf",
+"conversation": 2680
+},
+{
+"id": 9436,
+"actor": 1,
+"t": 1379,
+"text": "we lost boys",
+"conversation": 2680
+},
+{
+"id": 9437,
+"actor": 7,
+"t": 1384,
+"text": ":)",
+"conversation": 2680
+},
+{
+"id": 9438,
+"actor": 1,
+"t": 1395,
+"text": "LOL [SEPA] my fcken friend is so fcken stewped",
+"conversation": 2680
+},
+{
+"id": 9439,
+"actor": 9,
+"t": 1471,
+"text": "ggwp",
+"conversation": 2680
+},
+{
+"id": 9441,
+"actor": 7,
+"t": 1474,
+"text": "ggwp",
+"conversation": 2680
+},
+{
+"id": 9442,
+"actor": 1,
+"t": 1478,
+"text": "rip",
+"conversation": 2680
+},
+{
+"id": 9443,
+"actor": 9,
+"t": 1484,
+"text": "fucking stupid team",
+"conversation": 2680
+},
+{
+"id": 9444,
+"actor": 6,
+"t": 1484,
+"text": "",
+"conversation": 2680
+},
+{
+"id": 9445,
+"actor": 9,
+"t": 1491,
+"text": "lina lose mid  [SEPA] dont know why",
+"conversation": 2680
+},
+{
+"id": 9446,
+"actor": 1,
+"t": 1499,
+"text": "he didnt lose mid actually",
+"conversation": 2680
+},
+{
+"id": 9449,
+"actor": 6,
+"t": 1509,
+"text": "its blame time",
+"conversation": 2680
+},
+{
+"id": 9450,
+"actor": 5,
+"t": 1522,
+"text": "its am you know :) [SEPA] jk",
+"conversation": 2680
+},
+{
+"id": 9451,
+"actor": 6,
+"t": 1527,
+"text": "Haha",
+"conversation": 2680
+},
+{
+"id": 9453,
+"actor": 5,
+"t": 1550,
+"text": "lol",
+"conversation": 2680
+},
+{
+"id": 9454,
+"actor": 6,
+"t": 1551,
+"text": "best freeze ever",
+"conversation": 2680
+},
+{
+"id": 9455,
+"actor": 5,
+"t": 1552,
+"text": "bash",
+"conversation": 2680
+},
+{
+"id": 9456,
+"actor": 4,
+"t": 1558,
+"text": "yolo huskar",
+"conversation": 2680
+},
+{
+"id": 9457,
+"actor": 1,
+"t": 1566,
+"text": "yolol",
+"conversation": 2680
+},
+{
+"id": 9458,
+"actor": 3,
+"t": 1614,
+"text": "hha",
+"conversation": 2680
+},
+{
+"id": 9459,
+"actor": 6,
+"t": 1617,
+"text": "we won [SEPA] we kill bh",
+"conversation": 2680
+},
+{
+"id": 9460,
+"actor": 1,
+"t": 1626,
+"text": "gg",
+"conversation": 2680
+},
+{
+"id": 9461,
+"actor": 3,
+"t": 1650,
+"text": "lol riki",
+"conversation": 2680
+},
+{
+"id": 9462,
+"actor": 4,
+"t": 1654,
+"text": "lolllllllll",
+"conversation": 2680
+},
+{
+"id": 9463,
+"actor": 5,
+"t": 1660,
+"text": "that riki smoke?",
+"conversation": 2680
+},
+{
+"id": 9465,
+"actor": 9,
+"t": 1691,
+"text": "funny team",
+"conversation": 2680
+},
+{
+"id": 9466,
+"actor": 5,
+"t": 1701,
+"text": "lel",
+"conversation": 2680
+},
+{
+"id": 9467,
+"actor": 6,
+"t": 1701,
+"text": "haha",
+"conversation": 2680
+},
+{
+"id": 9468,
+"actor": 4,
+"t": 1704,
+"text": "get rekt son",
+"conversation": 2680
+},
+{
+"id": 9469,
+"actor": 1,
+"t": 1705,
+"text": "y u know [SEPA] earlier i said [SEPA] LOL AM [SEPA] i knw this going to happen",
+"conversation": 2680
+},
+{
+"id": 9470,
+"actor": 6,
+"t": 1716,
+"text": "oh u did say?",
+"conversation": 2680
+},
+{
+"id": 9471,
+"actor": 1,
+"t": 1722,
+"text": "to my team",
+"conversation": 2680
+},
+{
+"id": 9472,
+"actor": 5,
+"t": 1736,
+"text": "lel zues",
+"conversation": 2680
+},
+{
+"id": 9473,
+"actor": 2,
+"t": 1744,
+"text": "gg",
+"conversation": 2680
+},
+{
+"id": 9474,
+"actor": 4,
+"t": 1745,
+"text": "yolo",
+"conversation": 2680
+},
+{
+"id": 9475,
+"actor": 7,
+"t": 1746,
+"text": "wp wp",
+"conversation": 2680
+},
+{
+"id": 9476,
+"actor": 1,
+"t": 1747,
+"text": "lel",
+"conversation": 2680
+},
+{
+"id": 9479,
+"actor": 7,
+"t": 1763,
+"text": "pro pick riki",
+"conversation": 2680
+},
+{
+"id": 9480,
+"actor": 5,
+"t": 1767,
+"text": "riki pro [SEPA] haaa",
+"conversation": 2680
+}
+]
+},
+{
+"game_id": 637,
+"game": "dota",
+"header": "Match 637 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 300,
+"chat": true,
+"uid": 10172,
+"line": "05:00 chat P1 [radiant] #10172: lina suck [SEPA] can we go [SEPA] you want him feed more ah?"
+},
+{
+"t": 332,
+"chat": true,
+"uid": null,
+"line": "05:32 chat P6 [dire]: wait plss [SEPA] fair play"
+},
+{
+"t": 332,
+"chat": true,
+"uid": 10174,
+"line": "05:32 chat P1 [radiant] #10174: yeah"
+},
+{
+"t": 332,
+"chat": true,
+"uid": 10175,
+"line": "05:32 chat P8 [dire] #10175: w"
+},
+{
+"t": 394,
+"chat": true,
+"uid": 10176,
+"line": "06:34 chat P4 [radiant] #10176: eh?"
+},
+{
+"t": 1164,
+"chat": true,
+"uid": 10177,
+"line": "19:24 chat P1 [radiant] #10177: NICE RUN [SEPA] YOU"
+},
+{
+"t": 1343,
+"chat": true,
+"uid": 10178,
+"line": "22:23 chat P8 [dire] #10178: wew"
+},
+{
+"t": 1551,
+"chat": true,
+"uid": 10179,
+"line": "25:51 chat P1 [radiant] #10179: ?"
+},
+{
+"t": 1718,
+"chat": true,
+"uid": 10180,
+"line": "28:38 chat P4 [radiant] #10180: chill razor"
+},
+{
+"t": 1723,
+"chat": true,
+"uid": 10181,
+"line": "28:43 chat P6 [dire] #10181: LD [SEPA] :D"
+},
+{
+"t": 1975,
+"chat": true,
+"uid": null,
+"line": "32:55 chat P5 [radiant]: no"
+},
+{
+"t": 2229,
+"chat": true,
+"uid": null,
+"line": "37:09 chat P6 [dire]: GG"
+},
+{
+"t": 2234,
+"chat": true,
+"uid": 10184,
+"line": "37:14 chat P5 [radiant] #10184: tq"
+},
+{
+"t": 2235,
+"chat": true,
+"uid": 10185,
+"line": "37:15 chat P7 [dire] #10185: end thx"
+},
+{
+"t": 2238,
+"chat": true,
+"uid": 10186,
+"line": "37:18 chat P6 [dire] #10186: mid too fail hahahaha"
+},
+{
+"t": 2242,
+"chat": true,
+"uid": 10187,
+"line": "37:22 chat P5 [radiant] #10187: haha"
+},
+{
+"t": 2243,
+"chat": true,
+"uid": 10188,
+"line": "37:23 chat P7 [dire] #10188: tired sup this kind carry"
+},
+{
+"t": 2250,
+"chat": true,
+"uid": 10189,
+"line": "37:30 chat P6 [dire] #10189: mid and carry too fail la hahahaha"
+},
+{
+"t": 2257,
+"chat": true,
+"uid": 10190,
+"line": "37:37 chat P9 [dire] #10190: sad la"
+},
+{
+"t": 2393,
+"chat": true,
+"uid": 10191,
+"line": "39:53 chat P2 [radiant] #10191: ez botlane?"
+},
+{
+"t": 2407,
+"chat": true,
+"uid": null,
+"line": "40:07 chat P6 [dire]: ez btm mid fail top fail"
+},
+{
+"t": 2408,
+"chat": true,
+"uid": 10193,
+"line": "40:08 chat P4 [radiant] #10193: dont mess with mirana"
+},
+{
+"t": 2421,
+"chat": true,
+"uid": 10194,
+"line": "40:21 chat P5 [radiant] #10194: miran win us"
+},
+{
+"t": 2426,
+"chat": true,
+"uid": 10195,
+"line": "40:26 chat P4 [radiant] #10195: ez katushka"
+},
+{
+"t": 2429,
+"chat": true,
+"uid": 10196,
+"line": "40:29 chat P2 [radiant] #10196: true :p"
+}
+],
+"units": [
+{
+"id": 10172,
+"actor": 1,
+"t": 300,
+"text": "lina suck [SEPA] can we go [SEPA] you want him feed more ah?",
+"conversation": 2861
+},
+{
+"id": 10174,
+"actor": 1,
+"t": 332,
+"text": "yeah",
+"conversation": 2861
+},
+{
+"id": 10175,
+"actor": 8,
+"t": 332,
+"text": "w",
+"conversation": 2861
+},
+{
+"id": 10176,
+"actor": 4,
+"t": 394,
+"text": "eh?",
+"conversation": 2862
+},
+{
+"id": 10177,
+"actor": 1,
+"t": 1164,
+"text": "NICE RUN [SEPA] YOU",
+"conversation": 2863
+},
+{
+"id": 10178,
+"actor": 8,
+"t": 1343,
+"text": "wew",
+"conversation": 2864
+},
+{
+"id": 10179,
+"actor": 1,
+"t": 1551,
+"text": "?",
+"conversation": 2865
+},
+{
+"id": 10180,
+"actor": 4,
+"t": 1718,
+"text": "chill razor",
+"conversation": 2866
+},
+{
+"id": 10181,
+"actor": 6,
+"t": 1723,
+"text": "LD [SEPA] :D",
+"conversation": 2866
+},
+{
+"id": 10184,
+"actor": 5,
+"t": 2234,
+"text": "tq",
+"conversation": 2868
+},
+{
+"id": 10185,
+"actor": 7,
+"t": 2235,
+"text": "end thx",
+"conversation": 2868
+},
+{
+"id": 10186,
+"actor": 6,
+"t": 2238,
+"text": "mid too fail hahahaha",
+"conversation": 2868
+},
+{
+"id": 10187,
+"actor": 5,
+"t": 2242,
+"text": "haha",
+"conversation": 2868
+},
+{
+"id": 10188,
+"actor": 7,
+"t": 2243,
+"text": "tired sup this kind carry",
+"conversation": 2868
+},
+{
+"id": 10189,
+"actor": 6,
+"t": 2250,
+"text": "mid and carry too fail la hahahaha",
+"conversation": 2868
+},
+{
+"id": 10190,
+"actor": 9,
+"t": 2257,
+"text": "sad la",
+"conversation": 2868
+},
+{
+"id": 10191,
+"actor": 2,
+"t": 2393,
+"text": "ez botlane?",
+"conversation": 2869
+},
+{
+"id": 10193,
+"actor": 4,
+"t": 2408,
+"text": "dont mess with mirana",
+"conversation": 2869
+},
+{
+"id": 10194,
+"actor": 5,
+"t": 2421,
+"text": "miran win us",
+"conversation": 2869
+},
+{
+"id": 10195,
+"actor": 4,
+"t": 2426,
+"text": "ez katushka",
+"conversation": 2869
+},
+{
+"id": 10196,
+"actor": 2,
+"t": 2429,
+"text": "true :p",
+"conversation": 2869
+}
+]
+},
+{
+"game_id": 868,
+"game": "dota",
+"header": "Match 868 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 2129,
+"chat": true,
+"uid": 14215,
+"line": "35:29 chat P6 [dire] #14215: noob [SEPA] alche and still lost [SEPA] got baby sitted [SEPA] and still lost [SEPA] i dont understand anymore"
+},
+{
+"t": 2306,
+"chat": true,
+"uid": 14216,
+"line": "38:26 chat P4 [radiant] #14216: ggwp"
+},
+{
+"t": 2380,
+"chat": true,
+"uid": 14217,
+"line": "39:40 chat P6 [dire] #14217: gg end"
+},
+{
+"t": 2391,
+"chat": true,
+"uid": null,
+"line": "39:51 chat P7 [dire]: BH TRASH TALK"
+},
+{
+"t": 2394,
+"chat": true,
+"uid": 14219,
+"line": "39:54 chat P4 [radiant] #14219: tru [SEPA] ggwp everyone"
+},
+{
+"t": 2397,
+"chat": true,
+"uid": 14220,
+"line": "39:57 chat P6 [dire] #14220: but im pro"
+},
+{
+"t": 2398,
+"chat": true,
+"uid": 14221,
+"line": "39:58 chat P7 [dire] #14221: but he noob"
+},
+{
+"t": 2399,
+"chat": true,
+"uid": 14222,
+"line": "39:59 chat P6 [dire] #14222: so why [SEPA] LEL"
+},
+{
+"t": 2402,
+"chat": true,
+"uid": 14223,
+"line": "40:02 chat P4 [radiant] #14223: rofl bh"
+},
+{
+"t": 2402,
+"chat": true,
+"uid": null,
+"line": "40:02 chat P6 [dire]: sad necro"
+}
+],
+"units": [
+{
+"id": 14215,
+"actor": 6,
+"t": 2129,
+"text": "noob [SEPA] alche and still lost [SEPA] got baby sitted [SEPA] and still lost [SEPA] i dont understand anymore",
+"conversation": 3920
+},
+{
+"id": 14216,
+"actor": 4,
+"t": 2306,
+"text": "ggwp",
+"conversation": 3921
+},
+{
+"id": 14217,
+"actor": 6,
+"t": 2380,
+"text": "gg end",
+"conversation": 3922
+},
+{
+"id": 14219,
+"actor": 4,
+"t": 2394,
+"text": "tru [SEPA] ggwp everyone",
+"conversation": 3922
+},
+{
+"id": 14220,
+"actor": 6,
+"t": 2397,
+"text": "but im pro",
+"conversation": 3922
+},
+{
+"id": 14221,
+"actor": 7,
+"t": 2398,
+"text": "but he noob",
+"conversation": 3922
+},
+{
+"id": 14222,
+"actor": 6,
+"t": 2399,
+"text": "so why [SEPA] LEL",
+"conversation": 3922
+},
+{
+"id": 14223,
+"actor": 4,
+"t": 2402,
+"text": "rofl bh",
+"conversation": 3922
+}
+]
+},
+{
+"game_id": 1024,
+"game": "dota",
+"header": "Match 1024 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 566,
+"chat": true,
+"uid": 16611,
+"line": "09:26 chat P10 [dire] #16611: Tping out"
+},
+{
+"t": 817,
+"chat": true,
+"uid": null,
+"line": "13:37 chat P7 [dire]: wtf [SEPA] zz"
+},
+{
+"t": 1193,
+"chat": true,
+"uid": 16613,
+"line": "19:53 chat P7 [dire] #16613: damn [SEPA] why u mnow"
+},
+{
+"t": 2267,
+"chat": true,
+"uid": 16614,
+"line": "37:47 chat P2 [radiant] #16614: ahah"
+},
+{
+"t": 2270,
+"chat": true,
+"uid": 16615,
+"line": "37:50 chat P7 [dire] #16615: wtdf [SEPA] nyx"
+},
+{
+"t": 2272,
+"chat": true,
+"uid": 16616,
+"line": "37:52 chat P1 [radiant] #16616: lol"
+},
+{
+"t": 2281,
+"chat": true,
+"uid": 16617,
+"line": "38:01 chat P7 [dire] #16617: damn shit nyx"
+},
+{
+"t": 2286,
+"chat": true,
+"uid": 16618,
+"line": "38:06 chat P9 [dire] #16618: CANT DROP RING [SEPA] BASILUSS IS USEFULL"
+},
+{
+"t": 2368,
+"chat": true,
+"uid": 16619,
+"line": "39:28 chat P9 [dire] #16619: STUPID NYX DONT MIND IF THEY HAVE GEM STILL HUNT"
+},
+{
+"t": 2477,
+"chat": true,
+"uid": 16620,
+"line": "41:17 chat P6 [dire] #16620: lol"
+},
+{
+"t": 2550,
+"chat": true,
+"uid": null,
+"line": "42:30 chat P9 [dire]: bullshit nyx reallly [SEPA] he rattle while play [SEPA] dont take much coffee nyx"
+},
+{
+"t": 2627,
+"chat": true,
+"uid": 16622,
+"line": "43:47 chat P9 [dire] #16622: nyx [SEPA] want to hunt [SEPA] reported him already [SEPA] for being born so noob [SEPA] now u know it already?"
+},
+{
+"t": 2690,
+"chat": true,
+"uid": 16623,
+"line": "44:50 chat P6 [dire] #16623: 1/8?"
+},
+{
+"t": 2709,
+"chat": true,
+"uid": 16624,
+"line": "45:09 chat P9 [dire] #16624: 1-8?? [SEPA] see ur play lol not score"
+},
+{
+"t": 2723,
+"chat": true,
+"uid": 16625,
+"line": "45:23 chat P6 [dire] #16625: hahaha"
+},
+{
+"t": 2873,
+"chat": true,
+"uid": 16626,
+"line": "47:53 chat P9 [dire] #16626: fast learner"
+},
+{
+"t": 3237,
+"chat": true,
+"uid": null,
+"line": "53:57 chat P7 [dire]: three fucking gem"
+},
+{
+"t": 3240,
+"chat": true,
+"uid": 16628,
+"line": "54:00 chat P3 [radiant] #16628: hahaha"
+},
+{
+"t": 3540,
+"chat": true,
+"uid": 16629,
+"line": "59:00 chat P2 [radiant] #16629: gg [SEPA] lag"
+},
+{
+"t": 3550,
+"chat": true,
+"uid": 16630,
+"line": "59:10 chat P6 [dire] #16630: lol"
+},
+{
+"t": 3597,
+"chat": true,
+"uid": 16631,
+"line": "59:57 chat P8 [dire] #16631: tinker so pro"
+},
+{
+"t": 3652,
+"chat": true,
+"uid": 16632,
+"line": "60:52 chat P6 [dire] #16632: dc! [SEPA] lol [SEPA] FU!"
+},
+{
+"t": 3689,
+"chat": true,
+"uid": 16633,
+"line": "61:29 chat P3 [radiant] #16633: nice game :D"
+},
+{
+"t": 3691,
+"chat": true,
+"uid": 16634,
+"line": "61:31 chat P9 [dire] #16634: IF WERE A BHITTER MUCH BETTER"
+},
+{
+"t": 3693,
+"chat": true,
+"uid": null,
+"line": "61:33 chat P8 [dire]: nub nyx"
+},
+{
+"t": 3697,
+"chat": true,
+"uid": 16636,
+"line": "61:37 chat P6 [dire] #16636: stupid mid!"
+}
+],
+"units": [
+{
+"id": 16611,
+"actor": 10,
+"t": 566,
+"text": "Tping out",
+"conversation": 4586
+},
+{
+"id": 16613,
+"actor": 7,
+"t": 1193,
+"text": "damn [SEPA] why u mnow",
+"conversation": 4588
+},
+{
+"id": 16614,
+"actor": 2,
+"t": 2267,
+"text": "ahah",
+"conversation": 4589
+},
+{
+"id": 16615,
+"actor": 7,
+"t": 2270,
+"text": "wtdf [SEPA] nyx",
+"conversation": 4589
+},
+{
+"id": 16616,
+"actor": 1,
+"t": 2272,
+"text": "lol",
+"conversation": 4589
+},
+{
+"id": 16617,
+"actor": 7,
+"t": 2281,
+"text": "damn shit nyx",
+"conversation": 4589
+},
+{
+"id": 16618,
+"actor": 9,
+"t": 2286,
+"text": "CANT DROP RING [SEPA] BASILUSS IS USEFULL",
+"conversation": 4589
+},
+{
+"id": 16619,
+"actor": 9,
+"t": 2368,
+"text": "STUPID NYX DONT MIND IF THEY HAVE GEM STILL HUNT",
+"conversation": 4589
+},
+{
+"id": 16620,
+"actor": 6,
+"t": 2477,
+"text": "lol",
+"conversation": 4590
+},
+{
+"id": 16622,
+"actor": 9,
+"t": 2627,
+"text": "nyx [SEPA] want to hunt [SEPA] reported him already [SEPA] for being born so noob [SEPA] now u know it already?",
+"conversation": 4591
+},
+{
+"id": 16623,
+"actor": 6,
+"t": 2690,
+"text": "1/8?",
+"conversation": 4591
+},
+{
+"id": 16624,
+"actor": 9,
+"t": 2709,
+"text": "1-8?? [SEPA] see ur play lol not score",
+"conversation": 4591
+},
+{
+"id": 16625,
+"actor": 6,
+"t": 2723,
+"text": "hahaha",
+"conversation": 4591
+},
+{
+"id": 16626,
+"actor": 9,
+"t": 2873,
+"text": "fast learner",
+"conversation": 4592
+},
+{
+"id": 16628,
+"actor": 3,
+"t": 3240,
+"text": "hahaha",
+"conversation": 4593
+},
+{
+"id": 16629,
+"actor": 2,
+"t": 3540,
+"text": "gg [SEPA] lag",
+"conversation": 4594
+},
+{
+"id": 16630,
+"actor": 6,
+"t": 3550,
+"text": "lol",
+"conversation": 4594
+},
+{
+"id": 16631,
+"actor": 8,
+"t": 3597,
+"text": "tinker so pro",
+"conversation": 4594
+},
+{
+"id": 16632,
+"actor": 6,
+"t": 3652,
+"text": "dc! [SEPA] lol [SEPA] FU!",
+"conversation": 4594
+},
+{
+"id": 16633,
+"actor": 3,
+"t": 3689,
+"text": "nice game :D",
+"conversation": 4594
+},
+{
+"id": 16634,
+"actor": 9,
+"t": 3691,
+"text": "IF WERE A BHITTER MUCH BETTER",
+"conversation": 4594
+},
+{
+"id": 16636,
+"actor": 6,
+"t": 3697,
+"text": "stupid mid!",
+"conversation": 4594
+}
+]
+},
+{
+"game_id": 1049,
+"game": "dota",
+"header": "Match 1049 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -23,
+"chat": true,
+"uid": null,
+"line": "-00:23 chat P9 [dire]: gl hf"
+},
+{
+"t": -22,
+"chat": true,
+"uid": null,
+"line": "-00:22 chat P4 [radiant]: hi aba"
+},
+{
+"t": -20,
+"chat": true,
+"uid": 17005,
+"line": "-00:20 chat P1 [radiant] #17005: lol [SEPA] WARD"
+},
+{
+"t": -16,
+"chat": true,
+"uid": 17006,
+"line": "-00:16 chat P3 [radiant] #17006: lol ward"
+},
+{
+"t": -14,
+"chat": true,
+"uid": 17007,
+"line": "-00:14 chat P7 [dire] #17007: hi"
+},
+{
+"t": -11,
+"chat": true,
+"uid": 17008,
+"line": "-00:11 chat P5 [radiant] #17008: nice war [SEPA] ward"
+},
+{
+"t": 19,
+"chat": true,
+"uid": 17009,
+"line": "00:19 chat P7 [dire] #17009: buy 200deward"
+},
+{
+"t": 603,
+"chat": true,
+"uid": 17010,
+"line": "10:03 chat P4 [radiant] #17010: aw"
+},
+{
+"t": 1085,
+"chat": true,
+"uid": 17011,
+"line": "18:05 chat P4 [radiant] #17011: jug still dont have a boots"
+},
+{
+"t": 1193,
+"chat": true,
+"uid": 17012,
+"line": "19:53 chat P4 [radiant] #17012: i hate WR [SEPA] wtf [SEPA] no ss"
+},
+{
+"t": 1230,
+"chat": true,
+"uid": 17013,
+"line": "20:30 chat P10 [dire] #17013: gg"
+},
+{
+"t": 1236,
+"chat": true,
+"uid": 17014,
+"line": "20:36 chat P1 [radiant] #17014: AW"
+},
+{
+"t": 1886,
+"chat": true,
+"uid": 17015,
+"line": "31:26 chat P1 [radiant] #17015: ggwp"
+},
+{
+"t": 1887,
+"chat": true,
+"uid": null,
+"line": "31:27 chat P4 [radiant]: haha"
+},
+{
+"t": 1891,
+"chat": true,
+"uid": 17017,
+"line": "31:31 chat P6 [dire] #17017: ya"
+},
+{
+"t": 1894,
+"chat": true,
+"uid": null,
+"line": "31:34 chat P4 [radiant]: EZ game"
+},
+{
+"t": 1897,
+"chat": true,
+"uid": 17019,
+"line": "31:37 chat P6 [dire] #17019: my team to pro"
+},
+{
+"t": 1898,
+"chat": true,
+"uid": 17020,
+"line": "31:38 chat P1 [radiant] #17020: AW [SEPA] U ALL PLAYED WELL"
+},
+{
+"t": 1917,
+"chat": true,
+"uid": 17021,
+"line": "31:57 chat P6 [dire] #17021: all dota plyer"
+},
+{
+"t": 1920,
+"chat": true,
+"uid": 17022,
+"line": "32:00 chat P1 [radiant] #17022: MY TEAM IS GOOD"
+},
+{
+"t": 1929,
+"chat": true,
+"uid": null,
+"line": "32:09 chat P6 [dire]: puy dota 1 item"
+},
+{
+"t": 1929,
+"chat": true,
+"uid": null,
+"line": "32:09 chat P4 [radiant]: yah"
+},
+{
+"t": 1941,
+"chat": true,
+"uid": 17025,
+"line": "32:21 chat P1 [radiant] #17025: jUGG SO FUNNY THO"
+},
+{
+"t": 1998,
+"chat": true,
+"uid": 17026,
+"line": "33:18 chat P4 [radiant] #17026: hah"
+},
+{
+"t": 2008,
+"chat": true,
+"uid": 17027,
+"line": "33:28 chat P6 [dire] #17027: no def"
+},
+{
+"t": 2008,
+"chat": true,
+"uid": null,
+"line": "33:28 chat P4 [radiant]: too close [SEPA] ggwp"
+},
+{
+"t": 2019,
+"chat": true,
+"uid": 17029,
+"line": "33:39 chat P3 [radiant] #17029: noob wr"
+},
+{
+"t": 2020,
+"chat": true,
+"uid": 17030,
+"line": "33:40 chat P1 [radiant] #17030: ggwp"
+},
+{
+"t": 2024,
+"chat": true,
+"uid": 17031,
+"line": "33:44 chat P4 [radiant] #17031: Aw [SEPA] haha"
+},
+{
+"t": 2026,
+"chat": true,
+"uid": 17032,
+"line": "33:46 chat P1 [radiant] #17032: COMMEND SIR. ty"
+},
+{
+"t": 2027,
+"chat": true,
+"uid": 17033,
+"line": "33:47 chat P8 [dire] #17033: pro teammate"
+},
+{
+"t": 2027,
+"chat": true,
+"uid": 17034,
+"line": "33:47 chat P4 [radiant] #17034: ggwp"
+},
+{
+"t": 2027,
+"chat": true,
+"uid": 17035,
+"line": "33:47 chat P5 [radiant] #17035: hahaha"
+},
+{
+"t": 2033,
+"chat": true,
+"uid": null,
+"line": "33:53 chat P2 [radiant]: ./."
+},
+{
+"t": 2039,
+"chat": true,
+"uid": 17037,
+"line": "33:59 chat P4 [radiant] #17037: EZ game"
+},
+{
+"t": 2040,
+"chat": true,
+"uid": 17038,
+"line": "34:00 chat P1 [radiant] #17038: COMMEND. ty"
+}
+],
+"units": [
+{
+"id": 17005,
+"actor": 1,
+"t": -20,
+"text": "lol [SEPA] WARD",
+"conversation": 4711
+},
+{
+"id": 17006,
+"actor": 3,
+"t": -16,
+"text": "lol ward",
+"conversation": 4711
+},
+{
+"id": 17007,
+"actor": 7,
+"t": -14,
+"text": "hi",
+"conversation": 4711
+},
+{
+"id": 17008,
+"actor": 5,
+"t": -11,
+"text": "nice war [SEPA] ward",
+"conversation": 4711
+},
+{
+"id": 17009,
+"actor": 7,
+"t": 19,
+"text": "buy 200deward",
+"conversation": 4711
+},
+{
+"id": 17010,
+"actor": 4,
+"t": 603,
+"text": "aw",
+"conversation": 4712
+},
+{
+"id": 17011,
+"actor": 4,
+"t": 1085,
+"text": "jug still dont have a boots",
+"conversation": 4713
+},
+{
+"id": 17012,
+"actor": 4,
+"t": 1193,
+"text": "i hate WR [SEPA] wtf [SEPA] no ss",
+"conversation": 4714
+},
+{
+"id": 17013,
+"actor": 10,
+"t": 1230,
+"text": "gg",
+"conversation": 4714
+},
+{
+"id": 17014,
+"actor": 1,
+"t": 1236,
+"text": "AW",
+"conversation": 4714
+},
+{
+"id": 17015,
+"actor": 1,
+"t": 1886,
+"text": "ggwp",
+"conversation": 4715
+},
+{
+"id": 17017,
+"actor": 6,
+"t": 1891,
+"text": "ya",
+"conversation": 4715
+},
+{
+"id": 17019,
+"actor": 6,
+"t": 1897,
+"text": "my team to pro",
+"conversation": 4715
+},
+{
+"id": 17020,
+"actor": 1,
+"t": 1898,
+"text": "AW [SEPA] U ALL PLAYED WELL",
+"conversation": 4715
+},
+{
+"id": 17021,
+"actor": 6,
+"t": 1917,
+"text": "all dota plyer",
+"conversation": 4715
+},
+{
+"id": 17022,
+"actor": 1,
+"t": 1920,
+"text": "MY TEAM IS GOOD",
+"conversation": 4715
+},
+{
+"id": 17025,
+"actor": 1,
+"t": 1941,
+"text": "jUGG SO FUNNY THO",
+"conversation": 4715
+},
+{
+"id": 17026,
+"actor": 4,
+"t": 1998,
+"text": "hah",
+"conversation": 4715
+},
+{
+"id": 17027,
+"actor": 6,
+"t": 2008,
+"text": "no def",
+"conversation": 4715
+},
+{
+"id": 17029,
+"actor": 3,
+"t": 2019,
+"text": "noob wr",
+"conversation": 4715
+},
+{
+"id": 17030,
+"actor": 1,
+"t": 2020,
+"text": "ggwp",
+"conversation": 4715
+},
+{
+"id": 17031,
+"actor": 4,
+"t": 2024,
+"text": "Aw [SEPA] haha",
+"conversation": 4715
+},
+{
+"id": 17032,
+"actor": 1,
+"t": 2026,
+"text": "COMMEND SIR. ty",
+"conversation": 4715
+},
+{
+"id": 17033,
+"actor": 8,
+"t": 2027,
+"text": "pro teammate",
+"conversation": 4715
+},
+{
+"id": 17034,
+"actor": 4,
+"t": 2027,
+"text": "ggwp",
+"conversation": 4715
+},
+{
+"id": 17035,
+"actor": 5,
+"t": 2027,
+"text": "hahaha",
+"conversation": 4715
+},
+{
+"id": 17037,
+"actor": 4,
+"t": 2039,
+"text": "EZ game",
+"conversation": 4715
+},
+{
+"id": 17038,
+"actor": 1,
+"t": 2040,
+"text": "COMMEND. ty",
+"conversation": 4715
+}
+]
+},
+{
+"game_id": 1055,
+"game": "dota",
+"header": "Match 1055 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 111,
+"chat": true,
+"uid": 17158,
+"line": "01:51 chat P8 [dire] #17158: XD"
+},
+{
+"t": 176,
+"chat": true,
+"uid": 17159,
+"line": "02:56 chat P10 [dire] #17159: gg team peru"
+},
+{
+"t": 182,
+"chat": true,
+"uid": 17160,
+"line": "03:02 chat P2 [radiant] #17160: kek"
+},
+{
+"t": 733,
+"chat": true,
+"uid": null,
+"line": "12:13 chat P8 [dire]: JAJAJ [SEPA] ESOS HEROES XD"
+},
+{
+"t": 1182,
+"chat": true,
+"uid": null,
+"line": "19:42 chat P6 [dire]: EZ PUDGE"
+},
+{
+"t": 1308,
+"chat": true,
+"uid": 17163,
+"line": "21:48 chat P6 [dire] #17163: GGWP [SEPA] END FAST"
+},
+{
+"t": 1370,
+"chat": true,
+"uid": 17164,
+"line": "22:50 chat P4 [radiant] #17164: im doing the warding i guess"
+},
+{
+"t": 1659,
+"chat": true,
+"uid": 17165,
+"line": "27:39 chat P4 [radiant] #17165: GG [SEPA] team is DUMB as FUK"
+},
+{
+"t": 1677,
+"chat": true,
+"uid": 17166,
+"line": "27:57 chat P10 [dire] #17166: my team is dumber i promise"
+},
+{
+"t": 1680,
+"chat": true,
+"uid": 17167,
+"line": "28:00 chat P4 [radiant] #17167: we should have won this earlier"
+},
+{
+"t": 1682,
+"chat": true,
+"uid": 17168,
+"line": "28:02 chat P10 [dire] #17168: no english"
+},
+{
+"t": 1695,
+"chat": true,
+"uid": 17169,
+"line": "28:15 chat P4 [radiant] #17169: we should have won this easily since its all melee [SEPA] but NOPE i had to buy the wards [SEPA] YUP DUMB as FUCK [SEPA] Sad game [SEPA] sigh�"
+},
+{
+"t": 1756,
+"chat": true,
+"uid": 17170,
+"line": "29:16 chat P4 [radiant] #17170: WHO FUCKING Fortify [SEPA] WTFG?!?! [SEPA] we need it for base [SEPA] sigh..."
+},
+{
+"t": 1940,
+"chat": true,
+"uid": 17171,
+"line": "32:20 chat P3 [radiant] #17171: ?"
+},
+{
+"t": 1957,
+"chat": true,
+"uid": null,
+"line": "32:37 chat P8 [dire]: UN AA XD [SEPA] VAMOS AA DE HC"
+},
+{
+"t": 2054,
+"chat": true,
+"uid": null,
+"line": "34:14 chat P8 [dire]: JAJAJA ESE AA"
+},
+{
+"t": 2198,
+"chat": true,
+"uid": 17174,
+"line": "36:38 chat P4 [radiant] #17174: again this team is dumb"
+},
+{
+"t": 2208,
+"chat": true,
+"uid": 17175,
+"line": "36:48 chat P8 [dire] #17175: AA HC"
+},
+{
+"t": 2329,
+"chat": true,
+"uid": null,
+"line": "38:49 chat P4 [radiant]: LOL [SEPA] we feed them soo much"
+},
+{
+"t": 2334,
+"chat": true,
+"uid": 17177,
+"line": "38:54 chat P8 [dire] #17177: AA?"
+},
+{
+"t": 2350,
+"chat": true,
+"uid": 17178,
+"line": "39:10 chat P4 [radiant] #17178: i love how this team was telling me to relax that we won this"
+},
+{
+"t": 2383,
+"chat": true,
+"uid": null,
+"line": "39:43 chat P8 [dire]: XD"
+},
+{
+"t": 2570,
+"chat": true,
+"uid": 17180,
+"line": "42:50 chat P4 [radiant] #17180: GOD i llove this team [SEPA] bunch of downs"
+},
+{
+"t": 2750,
+"chat": true,
+"uid": 17181,
+"line": "45:50 chat P4 [radiant] #17181: i love how we can't even deward"
+},
+{
+"t": 2763,
+"chat": true,
+"uid": 17182,
+"line": "46:03 chat P6 [dire] #17182: COME ON [SEPA] SHUT UP"
+},
+{
+"t": 2835,
+"chat": true,
+"uid": null,
+"line": "47:15 chat P9 [dire]: gg"
+},
+{
+"t": 2898,
+"chat": true,
+"uid": 17184,
+"line": "48:18 chat P6 [dire] #17184: :("
+},
+{
+"t": 2980,
+"chat": true,
+"uid": null,
+"line": "49:40 chat P2 [radiant]: gg"
+},
+{
+"t": 3027,
+"chat": true,
+"uid": 17186,
+"line": "50:27 chat P5 [radiant] #17186: Ggwp"
+},
+{
+"t": 3033,
+"chat": true,
+"uid": 17187,
+"line": "50:33 chat P10 [dire] #17187: Gg"
+},
+{
+"t": 3036,
+"chat": true,
+"uid": 17188,
+"line": "50:36 chat P8 [dire] #17188: AA HC"
+}
+],
+"units": [
+{
+"id": 17158,
+"actor": 8,
+"t": 111,
+"text": "XD",
+"conversation": 4748
+},
+{
+"id": 17159,
+"actor": 10,
+"t": 176,
+"text": "gg team peru",
+"conversation": 4749
+},
+{
+"id": 17160,
+"actor": 2,
+"t": 182,
+"text": "kek",
+"conversation": 4749
+},
+{
+"id": 17163,
+"actor": 6,
+"t": 1308,
+"text": "GGWP [SEPA] END FAST",
+"conversation": 4752
+},
+{
+"id": 17164,
+"actor": 4,
+"t": 1370,
+"text": "im doing the warding i guess",
+"conversation": 4752
+},
+{
+"id": 17165,
+"actor": 4,
+"t": 1659,
+"text": "GG [SEPA] team is DUMB as FUK",
+"conversation": 4753
+},
+{
+"id": 17166,
+"actor": 10,
+"t": 1677,
+"text": "my team is dumber i promise",
+"conversation": 4753
+},
+{
+"id": 17167,
+"actor": 4,
+"t": 1680,
+"text": "we should have won this earlier",
+"conversation": 4753
+},
+{
+"id": 17168,
+"actor": 10,
+"t": 1682,
+"text": "no english",
+"conversation": 4753
+},
+{
+"id": 17169,
+"actor": 4,
+"t": 1695,
+"text": "we should have won this easily since its all melee [SEPA] but NOPE i had to buy the wards [SEPA] YUP DUMB as FUCK [SEPA] Sad game [SEPA] sigh�",
+"conversation": 4753
+},
+{
+"id": 17170,
+"actor": 4,
+"t": 1756,
+"text": "WHO FUCKING Fortify [SEPA] WTFG?!?! [SEPA] we need it for base [SEPA] sigh...",
+"conversation": 4753
+},
+{
+"id": 17171,
+"actor": 3,
+"t": 1940,
+"text": "?",
+"conversation": 4754
+},
+{
+"id": 17174,
+"actor": 4,
+"t": 2198,
+"text": "again this team is dumb",
+"conversation": 4756
+},
+{
+"id": 17175,
+"actor": 8,
+"t": 2208,
+"text": "AA HC",
+"conversation": 4756
+},
+{
+"id": 17177,
+"actor": 8,
+"t": 2334,
+"text": "AA?",
+"conversation": 4757
+},
+{
+"id": 17178,
+"actor": 4,
+"t": 2350,
+"text": "i love how this team was telling me to relax that we won this",
+"conversation": 4757
+},
+{
+"id": 17180,
+"actor": 4,
+"t": 2570,
+"text": "GOD i llove this team [SEPA] bunch of downs",
+"conversation": 4758
+},
+{
+"id": 17181,
+"actor": 4,
+"t": 2750,
+"text": "i love how we can't even deward",
+"conversation": 4759
+},
+{
+"id": 17182,
+"actor": 6,
+"t": 2763,
+"text": "COME ON [SEPA] SHUT UP",
+"conversation": 4759
+},
+{
+"id": 17184,
+"actor": 6,
+"t": 2898,
+"text": ":(",
+"conversation": 4761
+},
+{
+"id": 17186,
+"actor": 5,
+"t": 3027,
+"text": "Ggwp",
+"conversation": 4762
+},
+{
+"id": 17187,
+"actor": 10,
+"t": 3033,
+"text": "Gg",
+"conversation": 4762
+},
+{
+"id": 17188,
+"actor": 8,
+"t": 3036,
+"text": "AA HC",
+"conversation": 4762
+}
+]
+},
+{
+"game_id": 1182,
+"game": "dota",
+"header": "Match 1182 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 510,
+"chat": true,
+"uid": 19022,
+"line": "08:30 chat P6 [dire] #19022: ZZ"
+},
+{
+"t": 510,
+"chat": true,
+"uid": 19023,
+"line": "08:30 chat P4 [radiant] #19023: ?"
+},
+{
+"t": 510,
+"chat": true,
+"uid": null,
+"line": "08:30 chat P3 [radiant]: wait pls is mmr"
+},
+{
+"t": 510,
+"chat": true,
+"uid": 19025,
+"line": "08:30 chat P6 [dire] #19025: ?"
+},
+{
+"t": 510,
+"chat": true,
+"uid": null,
+"line": "08:30 chat P8 [dire]: fix your grammar first aa [SEPA] then we wait"
+},
+{
+"t": 510,
+"chat": true,
+"uid": null,
+"line": "08:30 chat P6 [dire]: HAHAHA"
+},
+{
+"t": 510,
+"chat": true,
+"uid": 19028,
+"line": "08:30 chat P1 [radiant] #19028: WHOW\\"
+},
+{
+"t": 510,
+"chat": true,
+"uid": 19029,
+"line": "08:30 chat P4 [radiant] #19029: grammar nazi"
+},
+{
+"t": 510,
+"chat": true,
+"uid": 19030,
+"line": "08:30 chat P1 [radiant] #19030: Grammar nazi"
+},
+{
+"t": 526,
+"chat": true,
+"uid": 19031,
+"line": "08:46 chat P3 [radiant] #19031: i dont care about that i need fair game"
+},
+{
+"t": 538,
+"chat": true,
+"uid": null,
+"line": "08:58 chat P6 [dire]: ...."
+},
+{
+"t": 656,
+"chat": true,
+"uid": 19033,
+"line": "10:56 chat P3 [radiant] #19033: in game le pls pause [SEPA] in game"
+},
+{
+"t": 693,
+"chat": true,
+"uid": null,
+"line": "11:33 chat P8 [dire]: nah [SEPA] we lose already [SEPA] resume it"
+},
+{
+"t": 711,
+"chat": true,
+"uid": 19035,
+"line": "11:51 chat P2 [radiant] #19035: sry"
+},
+{
+"t": 780,
+"chat": true,
+"uid": 19036,
+"line": "13:00 chat P8 [dire] #19036: b mag [SEPA] they are there [SEPA] wp"
+},
+{
+"t": 1924,
+"chat": true,
+"uid": 19037,
+"line": "32:04 chat P4 [radiant] #19037: i only rp wr [SEPA] HAHA"
+},
+{
+"t": 1970,
+"chat": true,
+"uid": null,
+"line": "32:50 chat P10 [dire]: wow"
+},
+{
+"t": 2449,
+"chat": true,
+"uid": 19039,
+"line": "40:49 chat P2 [radiant] #19039: gg"
+},
+{
+"t": 2452,
+"chat": true,
+"uid": 19040,
+"line": "40:52 chat P10 [dire] #19040: gg"
+},
+{
+"t": 2471,
+"chat": true,
+"uid": 19041,
+"line": "41:11 chat P1 [radiant] #19041: GGWP"
+},
+{
+"t": 2483,
+"chat": true,
+"uid": 19042,
+"line": "41:23 chat P6 [dire] #19042: SPECTRE NOOB"
+},
+{
+"t": 2518,
+"chat": true,
+"uid": 19043,
+"line": "41:58 chat P1 [radiant] #19043: GGWP"
+}
+],
+"units": [
+{
+"id": 19022,
+"actor": 6,
+"t": 510,
+"text": "ZZ",
+"conversation": 5306
+},
+{
+"id": 19023,
+"actor": 4,
+"t": 510,
+"text": "?",
+"conversation": 5306
+},
+{
+"id": 19025,
+"actor": 6,
+"t": 510,
+"text": "?",
+"conversation": 5306
+},
+{
+"id": 19028,
+"actor": 1,
+"t": 510,
+"text": "WHOW\\",
+"conversation": 5306
+},
+{
+"id": 19029,
+"actor": 4,
+"t": 510,
+"text": "grammar nazi",
+"conversation": 5306
+},
+{
+"id": 19030,
+"actor": 1,
+"t": 510,
+"text": "Grammar nazi",
+"conversation": 5306
+},
+{
+"id": 19031,
+"actor": 3,
+"t": 526,
+"text": "i dont care about that i need fair game",
+"conversation": 5306
+},
+{
+"id": 19033,
+"actor": 3,
+"t": 656,
+"text": "in game le pls pause [SEPA] in game",
+"conversation": 5307
+},
+{
+"id": 19035,
+"actor": 2,
+"t": 711,
+"text": "sry",
+"conversation": 5307
+},
+{
+"id": 19036,
+"actor": 8,
+"t": 780,
+"text": "b mag [SEPA] they are there [SEPA] wp",
+"conversation": 5308
+},
+{
+"id": 19037,
+"actor": 4,
+"t": 1924,
+"text": "i only rp wr [SEPA] HAHA",
+"conversation": 5309
+},
+{
+"id": 19039,
+"actor": 2,
+"t": 2449,
+"text": "gg",
+"conversation": 5310
+},
+{
+"id": 19040,
+"actor": 10,
+"t": 2452,
+"text": "gg",
+"conversation": 5310
+},
+{
+"id": 19041,
+"actor": 1,
+"t": 2471,
+"text": "GGWP",
+"conversation": 5310
+},
+{
+"id": 19042,
+"actor": 6,
+"t": 2483,
+"text": "SPECTRE NOOB",
+"conversation": 5310
+},
+{
+"id": 19043,
+"actor": 1,
+"t": 2518,
+"text": "GGWP",
+"conversation": 5310
+}
+]
+},
+{
+"game_id": 1320,
+"game": "dota",
+"header": "Match 1320 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 353,
+"chat": true,
+"uid": null,
+"line": "05:53 chat P8 [dire]: greedy"
+},
+{
+"t": 964,
+"chat": true,
+"uid": 20868,
+"line": "16:04 chat P4 [radiant] #20868: w8"
+},
+{
+"t": 1292,
+"chat": true,
+"uid": 20869,
+"line": "21:32 chat P5 [radiant] #20869: f"
+},
+{
+"t": 2637,
+"chat": true,
+"uid": 20870,
+"line": "43:57 chat P7 [dire] #20870: LOL"
+},
+{
+"t": 3025,
+"chat": true,
+"uid": 20871,
+"line": "50:25 chat P9 [dire] #20871: |GG idiots"
+},
+{
+"t": 3028,
+"chat": true,
+"uid": 20872,
+"line": "50:28 chat P2 [radiant] #20872: ?"
+},
+{
+"t": 3032,
+"chat": true,
+"uid": 20873,
+"line": "50:32 chat P4 [radiant] #20873: ?"
+},
+{
+"t": 3035,
+"chat": true,
+"uid": 20874,
+"line": "50:35 chat P8 [dire] #20874: lol [SEPA] idiots"
+},
+{
+"t": 3046,
+"chat": true,
+"uid": 20875,
+"line": "50:46 chat P6 [dire] #20875: JOKE ?  [SEPA] EZ"
+},
+{
+"t": 3053,
+"chat": true,
+"uid": 20876,
+"line": "50:53 chat P9 [dire] #20876: JOke ??"
+},
+{
+"t": 3057,
+"chat": true,
+"uid": null,
+"line": "50:57 chat P10 [dire]: GGWP"
+},
+{
+"t": 3058,
+"chat": true,
+"uid": 20878,
+"line": "50:58 chat P9 [dire] #20878: GG"
+},
+{
+"t": 3059,
+"chat": true,
+"uid": 20879,
+"line": "50:59 chat P8 [dire] #20879: lol"
+},
+{
+"t": 3061,
+"chat": true,
+"uid": 20880,
+"line": "51:01 chat P6 [dire] #20880: EZ"
+},
+{
+"t": 3061,
+"chat": true,
+"uid": 20881,
+"line": "51:01 chat P9 [dire] #20881: idots"
+},
+{
+"t": 3062,
+"chat": true,
+"uid": null,
+"line": "51:02 chat P8 [dire]: idiots!"
+},
+{
+"t": 3065,
+"chat": true,
+"uid": null,
+"line": "51:05 chat P9 [dire]: Idiots [SEPA] Commend me"
+},
+{
+"t": 3069,
+"chat": true,
+"uid": 20884,
+"line": "51:09 chat P8 [dire] #20884: commend the comeback! [SEPA] lol!"
+},
+{
+"t": 3073,
+"chat": true,
+"uid": 20885,
+"line": "51:13 chat P4 [radiant] #20885: wow.,.. haha"
+},
+{
+"t": 3075,
+"chat": true,
+"uid": 20886,
+"line": "51:15 chat P2 [radiant] #20886: ?"
+}
+],
+"units": [
+{
+"id": 20868,
+"actor": 4,
+"t": 964,
+"text": "w8",
+"conversation": 5801
+},
+{
+"id": 20869,
+"actor": 5,
+"t": 1292,
+"text": "f",
+"conversation": 5802
+},
+{
+"id": 20870,
+"actor": 7,
+"t": 2637,
+"text": "LOL",
+"conversation": 5803
+},
+{
+"id": 20871,
+"actor": 9,
+"t": 3025,
+"text": "|GG idiots",
+"conversation": 5804
+},
+{
+"id": 20872,
+"actor": 2,
+"t": 3028,
+"text": "?",
+"conversation": 5804
+},
+{
+"id": 20873,
+"actor": 4,
+"t": 3032,
+"text": "?",
+"conversation": 5804
+},
+{
+"id": 20874,
+"actor": 8,
+"t": 3035,
+"text": "lol [SEPA] idiots",
+"conversation": 5804
+},
+{
+"id": 20875,
+"actor": 6,
+"t": 3046,
+"text": "JOKE ?  [SEPA] EZ",
+"conversation": 5804
+},
+{
+"id": 20876,
+"actor": 9,
+"t": 3053,
+"text": "JOke ??",
+"conversation": 5804
+},
+{
+"id": 20878,
+"actor": 9,
+"t": 3058,
+"text": "GG",
+"conversation": 5804
+},
+{
+"id": 20879,
+"actor": 8,
+"t": 3059,
+"text": "lol",
+"conversation": 5804
+},
+{
+"id": 20880,
+"actor": 6,
+"t": 3061,
+"text": "EZ",
+"conversation": 5804
+},
+{
+"id": 20881,
+"actor": 9,
+"t": 3061,
+"text": "idots",
+"conversation": 5804
+},
+{
+"id": 20884,
+"actor": 8,
+"t": 3069,
+"text": "commend the comeback! [SEPA] lol!",
+"conversation": 5804
+},
+{
+"id": 20885,
+"actor": 4,
+"t": 3073,
+"text": "wow.,.. haha",
+"conversation": 5804
+},
+{
+"id": 20886,
+"actor": 2,
+"t": 3075,
+"text": "?",
+"conversation": 5804
+}
+]
+},
+{
+"game_id": 1387,
+"game": "dota",
+"header": "Match 1387 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -68,
+"chat": true,
+"uid": 21803,
+"line": "-01:08 chat P9 [dire] #21803: glhf"
+},
+{
+"t": 501,
+"chat": true,
+"uid": 21804,
+"line": "08:21 chat P7 [dire] #21804: we understand you [SEPA] sure"
+},
+{
+"t": 515,
+"chat": true,
+"uid": 21805,
+"line": "08:35 chat P5 [radiant] #21805: my veno very stupid [SEPA] go report trading"
+},
+{
+"t": 538,
+"chat": true,
+"uid": 21806,
+"line": "08:58 chat P9 [dire] #21806: rq?"
+},
+{
+"t": 979,
+"chat": true,
+"uid": 21807,
+"line": "16:19 chat P3 [radiant] #21807: cnosite [SEPA] eto gg"
+},
+{
+"t": 1975,
+"chat": true,
+"uid": null,
+"line": "32:55 chat P9 [dire]: ggwp"
+},
+{
+"t": 1985,
+"chat": true,
+"uid": 21809,
+"line": "33:05 chat P5 [radiant] #21809: report veno"
+},
+{
+"t": 1994,
+"chat": true,
+"uid": 21810,
+"line": "33:14 chat P7 [dire] #21810: u are the worst"
+}
+],
+"units": [
+{
+"id": 21803,
+"actor": 9,
+"t": -68,
+"text": "glhf",
+"conversation": 6082
+},
+{
+"id": 21804,
+"actor": 7,
+"t": 501,
+"text": "we understand you [SEPA] sure",
+"conversation": 6083
+},
+{
+"id": 21805,
+"actor": 5,
+"t": 515,
+"text": "my veno very stupid [SEPA] go report trading",
+"conversation": 6083
+},
+{
+"id": 21806,
+"actor": 9,
+"t": 538,
+"text": "rq?",
+"conversation": 6083
+},
+{
+"id": 21807,
+"actor": 3,
+"t": 979,
+"text": "cnosite [SEPA] eto gg",
+"conversation": 6084
+},
+{
+"id": 21809,
+"actor": 5,
+"t": 1985,
+"text": "report veno",
+"conversation": 6085
+},
+{
+"id": 21810,
+"actor": 7,
+"t": 1994,
+"text": "u are the worst",
+"conversation": 6085
+}
+]
+},
+{
+"game_id": 1473,
+"game": "dota",
+"header": "Match 1473 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -73,
+"chat": true,
+"uid": 23211,
+"line": "-01:13 chat P6 [dire] #23211: w8 guys"
+},
+{
+"t": -73,
+"chat": true,
+"uid": 23212,
+"line": "-01:13 chat P9 [dire] #23212: w8"
+},
+{
+"t": -73,
+"chat": true,
+"uid": 23213,
+"line": "-01:13 chat P2 [radiant] #23213: well"
+},
+{
+"t": 1444,
+"chat": true,
+"uid": null,
+"line": "24:04 chat P4 [radiant]: mind blowned"
+},
+{
+"t": 1809,
+"chat": true,
+"uid": 23215,
+"line": "30:09 chat P6 [dire] #23215: HA"
+},
+{
+"t": 1874,
+"chat": true,
+"uid": 23216,
+"line": "31:14 chat P8 [dire] #23216: }ha"
+},
+{
+"t": 1974,
+"chat": true,
+"uid": 23217,
+"line": "32:54 chat P10 [dire] #23217: lol"
+},
+{
+"t": 2182,
+"chat": true,
+"uid": 23218,
+"line": "36:22 chat P10 [dire] #23218: lol"
+},
+{
+"t": 2187,
+"chat": true,
+"uid": null,
+"line": "36:27 chat P4 [radiant]: nc"
+},
+{
+"t": 2479,
+"chat": true,
+"uid": 23220,
+"line": "41:19 chat P10 [dire] #23220: b"
+},
+{
+"t": 2487,
+"chat": true,
+"uid": 23221,
+"line": "41:27 chat P2 [radiant] #23221: k"
+},
+{
+"t": 2491,
+"chat": true,
+"uid": 23222,
+"line": "41:31 chat P10 [dire] #23222: oh sorry"
+},
+{
+"t": 2566,
+"chat": true,
+"uid": 23223,
+"line": "42:46 chat P10 [dire] #23223: aw [SEPA] hahaha"
+},
+{
+"t": 2627,
+"chat": true,
+"uid": 23224,
+"line": "43:47 chat P10 [dire] #23224: Lol [SEPA] lol"
+},
+{
+"t": 2798,
+"chat": true,
+"uid": 23225,
+"line": "46:38 chat P10 [dire] #23225: hihi"
+},
+{
+"t": 2941,
+"chat": true,
+"uid": null,
+"line": "49:01 chat P10 [dire]: wew"
+},
+{
+"t": 2947,
+"chat": true,
+"uid": 23227,
+"line": "49:07 chat P1 [radiant] #23227: sorry"
+},
+{
+"t": 2951,
+"chat": true,
+"uid": 23228,
+"line": "49:11 chat P10 [dire] #23228: its okay [SEPA] end pls [SEPA] This team"
+},
+{
+"t": 3097,
+"chat": true,
+"uid": null,
+"line": "51:37 chat P10 [dire]: oh [SEPA] okay"
+},
+{
+"t": 3100,
+"chat": true,
+"uid": 23230,
+"line": "51:40 chat P1 [radiant] #23230: sorry"
+},
+{
+"t": 3113,
+"chat": true,
+"uid": 23231,
+"line": "51:53 chat P10 [dire] #23231: sure lose [SEPA] ZZZZ [SEPA] fuckers"
+},
+{
+"t": 3275,
+"chat": true,
+"uid": 23232,
+"line": "54:35 chat P10 [dire] #23232: wew [SEPA] intro boys"
+},
+{
+"t": 3294,
+"chat": true,
+"uid": 23233,
+"line": "54:54 chat P6 [dire] #23233: COMMEND US"
+},
+{
+"t": 3298,
+"chat": true,
+"uid": 23234,
+"line": "54:58 chat P10 [dire] #23234: nice game [SEPA] nlob [SEPA] noob [SEPA] hahahaha [SEPA] so noob"
+},
+{
+"t": 3335,
+"chat": true,
+"uid": 23235,
+"line": "55:35 chat P3 [radiant] #23235: comend me [SEPA] see` naga so funny"
+},
+{
+"t": 3392,
+"chat": true,
+"uid": 23236,
+"line": "56:32 chat P10 [dire] #23236: hahahaha [SEPA] i know [SEPA] hes noob [SEPA] XD"
+},
+{
+"t": 3400,
+"chat": true,
+"uid": null,
+"line": "56:40 chat P2 [radiant]: lol"
+},
+{
+"t": 3403,
+"chat": true,
+"uid": 23238,
+"line": "56:43 chat P3 [radiant] #23238: he wants olo die"
+},
+{
+"t": 3404,
+"chat": true,
+"uid": null,
+"line": "56:44 chat P10 [dire]: also lina [SEPA] hahaha [SEPA] hahaha"
+},
+{
+"t": 3449,
+"chat": true,
+"uid": 23240,
+"line": "57:29 chat P6 [dire] #23240: COMMEND US"
+},
+{
+"t": 3455,
+"chat": true,
+"uid": 23241,
+"line": "57:35 chat P10 [dire] #23241: nice game [SEPA] so awesome [SEPA] Hahaha [SEPA] nice gameplay [SEPA] lol [SEPA] Crit [SEPA] ahaha [SEPA] Hahahaha"
+},
+{
+"t": 3500,
+"chat": true,
+"uid": 23242,
+"line": "58:20 chat P3 [radiant] #23242: haha"
+},
+{
+"t": 3501,
+"chat": true,
+"uid": 23243,
+"line": "58:21 chat P10 [dire] #23243: hahahaha"
+},
+{
+"t": 3505,
+"chat": true,
+"uid": 23244,
+"line": "58:25 chat P3 [radiant] #23244: funny gme"
+},
+{
+"t": 3506,
+"chat": true,
+"uid": null,
+"line": "58:26 chat P2 [radiant]: roar@"
+},
+{
+"t": 3506,
+"chat": true,
+"uid": 23246,
+"line": "58:26 chat P10 [dire] #23246: hahaha"
+},
+{
+"t": 3508,
+"chat": true,
+"uid": 23247,
+"line": "58:28 chat P3 [radiant] #23247: so hard"
+},
+{
+"t": 3511,
+"chat": true,
+"uid": 23248,
+"line": "58:31 chat P10 [dire] #23248: nice game"
+},
+{
+"t": 3524,
+"chat": true,
+"uid": 23249,
+"line": "58:44 chat P6 [dire] #23249: NICE GAME GUYS"
+},
+{
+"t": 3525,
+"chat": true,
+"uid": null,
+"line": "58:45 chat P3 [radiant]: no bb? [SEPA] haha"
+},
+{
+"t": 3532,
+"chat": true,
+"uid": 23251,
+"line": "58:52 chat P2 [radiant] #23251: WOW!"
+},
+{
+"t": 3532,
+"chat": true,
+"uid": 23252,
+"line": "58:52 chat P10 [dire] #23252: there [SEPA] Hahaha"
+},
+{
+"t": 3536,
+"chat": true,
+"uid": 23253,
+"line": "58:56 chat P3 [radiant] #23253: sme me no bb [SEPA] aw"
+},
+{
+"t": 3555,
+"chat": true,
+"uid": null,
+"line": "59:15 chat P10 [dire]: lolo [SEPA] luna [SEPA] Hahaha"
+},
+{
+"t": 3562,
+"chat": true,
+"uid": 23255,
+"line": "59:22 chat P3 [radiant] #23255: haha"
+},
+{
+"t": 3565,
+"chat": true,
+"uid": 23256,
+"line": "59:25 chat P1 [radiant] #23256: sorry"
+},
+{
+"t": 3566,
+"chat": true,
+"uid": 23257,
+"line": "59:26 chat P10 [dire] #23257: Hahaha"
+},
+{
+"t": 3568,
+"chat": true,
+"uid": 23258,
+"line": "59:28 chat P2 [radiant] #23258: what a luna"
+},
+{
+"t": 3606,
+"chat": true,
+"uid": 23259,
+"line": "60:06 chat P4 [radiant] #23259: aw [SEPA] hahahhahah [SEPA] hahahaha'"
+},
+{
+"t": 3615,
+"chat": true,
+"uid": 23260,
+"line": "60:15 chat P10 [dire] #23260: HAHAHA [SEPA] slardar [SEPA] HAHAHA"
+},
+{
+"t": 3629,
+"chat": true,
+"uid": 23261,
+"line": "60:29 chat P3 [radiant] #23261: i rune"
+},
+{
+"t": 3631,
+"chat": true,
+"uid": 23262,
+"line": "60:31 chat P10 [dire] #23262: HAHAHA"
+},
+{
+"t": 3632,
+"chat": true,
+"uid": 23263,
+"line": "60:32 chat P3 [radiant] #23263: i run"
+},
+{
+"t": 3686,
+"chat": true,
+"uid": 23264,
+"line": "61:26 chat P10 [dire] #23264: end [SEPA] nice game [SEPA] hahahaha"
+},
+{
+"t": 3699,
+"chat": true,
+"uid": 23265,
+"line": "61:39 chat P2 [radiant] #23265: LOL"
+},
+{
+"t": 3699,
+"chat": true,
+"uid": 23266,
+"line": "61:39 chat P9 [dire] #23266: ggggg"
+},
+{
+"t": 3700,
+"chat": true,
+"uid": 23267,
+"line": "61:40 chat P10 [dire] #23267: hahahaha"
+},
+{
+"t": 3702,
+"chat": true,
+"uid": 23268,
+"line": "61:42 chat P2 [radiant] #23268: GOOOD GAME"
+},
+{
+"t": 3704,
+"chat": true,
+"uid": null,
+"line": "61:44 chat P8 [dire]: haha"
+},
+{
+"t": 3706,
+"chat": true,
+"uid": null,
+"line": "61:46 chat P6 [dire]: GOOGD GAME"
+},
+{
+"t": 3706,
+"chat": true,
+"uid": null,
+"line": "61:46 chat P7 [dire]: nice game"
+},
+{
+"t": 3707,
+"chat": true,
+"uid": 23272,
+"line": "61:47 chat P9 [dire] #23272: hahahaha"
+}
+],
+"units": [
+{
+"id": 23211,
+"actor": 6,
+"t": -73,
+"text": "w8 guys",
+"conversation": 6528
+},
+{
+"id": 23212,
+"actor": 9,
+"t": -73,
+"text": "w8",
+"conversation": 6528
+},
+{
+"id": 23213,
+"actor": 2,
+"t": -73,
+"text": "well",
+"conversation": 6528
+},
+{
+"id": 23215,
+"actor": 6,
+"t": 1809,
+"text": "HA",
+"conversation": 6530
+},
+{
+"id": 23216,
+"actor": 8,
+"t": 1874,
+"text": "}ha",
+"conversation": 6531
+},
+{
+"id": 23217,
+"actor": 10,
+"t": 1974,
+"text": "lol",
+"conversation": 6532
+},
+{
+"id": 23218,
+"actor": 10,
+"t": 2182,
+"text": "lol",
+"conversation": 6533
+},
+{
+"id": 23220,
+"actor": 10,
+"t": 2479,
+"text": "b",
+"conversation": 6534
+},
+{
+"id": 23221,
+"actor": 2,
+"t": 2487,
+"text": "k",
+"conversation": 6534
+},
+{
+"id": 23222,
+"actor": 10,
+"t": 2491,
+"text": "oh sorry",
+"conversation": 6534
+},
+{
+"id": 23223,
+"actor": 10,
+"t": 2566,
+"text": "aw [SEPA] hahaha",
+"conversation": 6535
+},
+{
+"id": 23224,
+"actor": 10,
+"t": 2627,
+"text": "Lol [SEPA] lol",
+"conversation": 6535
+},
+{
+"id": 23225,
+"actor": 10,
+"t": 2798,
+"text": "hihi",
+"conversation": 6536
+},
+{
+"id": 23227,
+"actor": 1,
+"t": 2947,
+"text": "sorry",
+"conversation": 6537
+},
+{
+"id": 23228,
+"actor": 10,
+"t": 2951,
+"text": "its okay [SEPA] end pls [SEPA] This team",
+"conversation": 6537
+},
+{
+"id": 23230,
+"actor": 1,
+"t": 3100,
+"text": "sorry",
+"conversation": 6538
+},
+{
+"id": 23231,
+"actor": 10,
+"t": 3113,
+"text": "sure lose [SEPA] ZZZZ [SEPA] fuckers",
+"conversation": 6538
+},
+{
+"id": 23232,
+"actor": 10,
+"t": 3275,
+"text": "wew [SEPA] intro boys",
+"conversation": 6539
+},
+{
+"id": 23233,
+"actor": 6,
+"t": 3294,
+"text": "COMMEND US",
+"conversation": 6539
+},
+{
+"id": 23234,
+"actor": 10,
+"t": 3298,
+"text": "nice game [SEPA] nlob [SEPA] noob [SEPA] hahahaha [SEPA] so noob",
+"conversation": 6539
+},
+{
+"id": 23235,
+"actor": 3,
+"t": 3335,
+"text": "comend me [SEPA] see` naga so funny",
+"conversation": 6539
+},
+{
+"id": 23236,
+"actor": 10,
+"t": 3392,
+"text": "hahahaha [SEPA] i know [SEPA] hes noob [SEPA] XD",
+"conversation": 6539
+},
+{
+"id": 23238,
+"actor": 3,
+"t": 3403,
+"text": "he wants olo die",
+"conversation": 6539
+},
+{
+"id": 23240,
+"actor": 6,
+"t": 3449,
+"text": "COMMEND US",
+"conversation": 6539
+},
+{
+"id": 23241,
+"actor": 10,
+"t": 3455,
+"text": "nice game [SEPA] so awesome [SEPA] Hahaha [SEPA] nice gameplay [SEPA] lol [SEPA] Crit [SEPA] ahaha [SEPA] Hahahaha",
+"conversation": 6539
+},
+{
+"id": 23242,
+"actor": 3,
+"t": 3500,
+"text": "haha",
+"conversation": 6539
+},
+{
+"id": 23243,
+"actor": 10,
+"t": 3501,
+"text": "hahahaha",
+"conversation": 6539
+},
+{
+"id": 23244,
+"actor": 3,
+"t": 3505,
+"text": "funny gme",
+"conversation": 6539
+},
+{
+"id": 23246,
+"actor": 10,
+"t": 3506,
+"text": "hahaha",
+"conversation": 6539
+},
+{
+"id": 23247,
+"actor": 3,
+"t": 3508,
+"text": "so hard",
+"conversation": 6539
+},
+{
+"id": 23248,
+"actor": 10,
+"t": 3511,
+"text": "nice game",
+"conversation": 6539
+},
+{
+"id": 23249,
+"actor": 6,
+"t": 3524,
+"text": "NICE GAME GUYS",
+"conversation": 6539
+},
+{
+"id": 23251,
+"actor": 2,
+"t": 3532,
+"text": "WOW!",
+"conversation": 6539
+},
+{
+"id": 23252,
+"actor": 10,
+"t": 3532,
+"text": "there [SEPA] Hahaha",
+"conversation": 6539
+},
+{
+"id": 23253,
+"actor": 3,
+"t": 3536,
+"text": "sme me no bb [SEPA] aw",
+"conversation": 6539
+},
+{
+"id": 23255,
+"actor": 3,
+"t": 3562,
+"text": "haha",
+"conversation": 6539
+},
+{
+"id": 23256,
+"actor": 1,
+"t": 3565,
+"text": "sorry",
+"conversation": 6539
+},
+{
+"id": 23257,
+"actor": 10,
+"t": 3566,
+"text": "Hahaha",
+"conversation": 6539
+},
+{
+"id": 23258,
+"actor": 2,
+"t": 3568,
+"text": "what a luna",
+"conversation": 6539
+},
+{
+"id": 23259,
+"actor": 4,
+"t": 3606,
+"text": "aw [SEPA] hahahhahah [SEPA] hahahaha'",
+"conversation": 6539
+},
+{
+"id": 23260,
+"actor": 10,
+"t": 3615,
+"text": "HAHAHA [SEPA] slardar [SEPA] HAHAHA",
+"conversation": 6539
+},
+{
+"id": 23261,
+"actor": 3,
+"t": 3629,
+"text": "i rune",
+"conversation": 6539
+},
+{
+"id": 23262,
+"actor": 10,
+"t": 3631,
+"text": "HAHAHA",
+"conversation": 6539
+},
+{
+"id": 23263,
+"actor": 3,
+"t": 3632,
+"text": "i run",
+"conversation": 6539
+},
+{
+"id": 23264,
+"actor": 10,
+"t": 3686,
+"text": "end [SEPA] nice game [SEPA] hahahaha",
+"conversation": 6539
+},
+{
+"id": 23265,
+"actor": 2,
+"t": 3699,
+"text": "LOL",
+"conversation": 6539
+},
+{
+"id": 23266,
+"actor": 9,
+"t": 3699,
+"text": "ggggg",
+"conversation": 6539
+},
+{
+"id": 23267,
+"actor": 10,
+"t": 3700,
+"text": "hahahaha",
+"conversation": 6539
+},
+{
+"id": 23268,
+"actor": 2,
+"t": 3702,
+"text": "GOOOD GAME",
+"conversation": 6539
+},
+{
+"id": 23272,
+"actor": 9,
+"t": 3707,
+"text": "hahahaha",
+"conversation": 6539
+}
+]
+},
+{
+"game_id": 1556,
+"game": "dota",
+"header": "Match 1556 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 366,
+"chat": true,
+"uid": null,
+"line": "06:06 chat P4 [radiant]: ggwp [SEPA] no wards they take my bounty rune"
+},
+{
+"t": 740,
+"chat": true,
+"uid": 24226,
+"line": "12:20 chat P7 [dire] #24226: GG"
+},
+{
+"t": 1656,
+"chat": true,
+"uid": null,
+"line": "27:36 chat P4 [radiant]: wp sf [SEPA] they took my bounty runes"
+},
+{
+"t": 1723,
+"chat": true,
+"uid": null,
+"line": "28:43 chat P9 [dire]: lol"
+},
+{
+"t": 1756,
+"chat": true,
+"uid": 24229,
+"line": "29:16 chat P2 [radiant] #24229: gone for runes like 50 seg late [SEPA] lol"
+},
+{
+"t": 1838,
+"chat": true,
+"uid": 24230,
+"line": "30:38 chat P3 [radiant] #24230: why wouldn't you give it to shadow fiend"
+},
+{
+"t": 1887,
+"chat": true,
+"uid": 24231,
+"line": "31:27 chat P4 [radiant] #24231: moon shard too god damn [SEPA] gg wp"
+},
+{
+"t": 1894,
+"chat": true,
+"uid": 24232,
+"line": "31:34 chat P3 [radiant] #24232: gg"
+},
+{
+"t": 1894,
+"chat": true,
+"uid": null,
+"line": "31:34 chat P4 [radiant]: nice midding"
+},
+{
+"t": 1904,
+"chat": true,
+"uid": 24234,
+"line": "31:44 chat P2 [radiant] #24234: noob mid"
+},
+{
+"t": 1908,
+"chat": true,
+"uid": 24235,
+"line": "31:48 chat P9 [dire] #24235: for that shadow dont take the aeguiis"
+},
+{
+"t": 1913,
+"chat": true,
+"uid": 24236,
+"line": "31:53 chat P2 [radiant] #24236: not you sf ofc"
+},
+{
+"t": 1914,
+"chat": true,
+"uid": 24237,
+"line": "31:54 chat P4 [radiant] #24237: can i tune into ur stream"
+},
+{
+"t": 1926,
+"chat": true,
+"uid": 24238,
+"line": "32:06 chat P3 [radiant] #24238: who wants to watch a 2k stream"
+},
+{
+"t": 1931,
+"chat": true,
+"uid": null,
+"line": "32:11 chat P1 [radiant]: lmao"
+},
+{
+"t": 1937,
+"chat": true,
+"uid": 24240,
+"line": "32:17 chat P8 [dire] #24240: gege"
+},
+{
+"t": 1940,
+"chat": true,
+"uid": 24241,
+"line": "32:20 chat P3 [radiant] #24241: GG"
+}
+],
+"units": [
+{
+"id": 24226,
+"actor": 7,
+"t": 740,
+"text": "GG",
+"conversation": 6821
+},
+{
+"id": 24229,
+"actor": 2,
+"t": 1756,
+"text": "gone for runes like 50 seg late [SEPA] lol",
+"conversation": 6822
+},
+{
+"id": 24230,
+"actor": 3,
+"t": 1838,
+"text": "why wouldn't you give it to shadow fiend",
+"conversation": 6823
+},
+{
+"id": 24231,
+"actor": 4,
+"t": 1887,
+"text": "moon shard too god damn [SEPA] gg wp",
+"conversation": 6823
+},
+{
+"id": 24232,
+"actor": 3,
+"t": 1894,
+"text": "gg",
+"conversation": 6823
+},
+{
+"id": 24234,
+"actor": 2,
+"t": 1904,
+"text": "noob mid",
+"conversation": 6823
+},
+{
+"id": 24235,
+"actor": 9,
+"t": 1908,
+"text": "for that shadow dont take the aeguiis",
+"conversation": 6823
+},
+{
+"id": 24236,
+"actor": 2,
+"t": 1913,
+"text": "not you sf ofc",
+"conversation": 6823
+},
+{
+"id": 24237,
+"actor": 4,
+"t": 1914,
+"text": "can i tune into ur stream",
+"conversation": 6823
+},
+{
+"id": 24238,
+"actor": 3,
+"t": 1926,
+"text": "who wants to watch a 2k stream",
+"conversation": 6823
+},
+{
+"id": 24240,
+"actor": 8,
+"t": 1937,
+"text": "gege",
+"conversation": 6823
+},
+{
+"id": 24241,
+"actor": 3,
+"t": 1940,
+"text": "GG",
+"conversation": 6823
+}
+]
+},
+{
+"game_id": 1641,
+"game": "dota",
+"header": "Match 1641 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 14,
+"chat": true,
+"uid": null,
+"line": "00:14 chat P3 [radiant]: w8 [SEPA] hes reco"
+},
+{
+"t": 14,
+"chat": true,
+"uid": null,
+"line": "00:14 chat P10 [dire]: awtz :("
+},
+{
+"t": 14,
+"chat": true,
+"uid": null,
+"line": "00:14 chat P3 [radiant]: 2m"
+},
+{
+"t": 14,
+"chat": true,
+"uid": 25574,
+"line": "00:14 chat P7 [dire] #25574: how long"
+},
+{
+"t": 14,
+"chat": true,
+"uid": 25575,
+"line": "00:14 chat P9 [dire] #25575: 2 inches"
+},
+{
+"t": 14,
+"chat": true,
+"uid": null,
+"line": "00:14 chat P10 [dire]: aw"
+},
+{
+"t": 21,
+"chat": true,
+"uid": 25577,
+"line": "00:21 chat P2 [radiant] #25577: W"
+},
+{
+"t": 21,
+"chat": true,
+"uid": null,
+"line": "00:21 chat P3 [radiant]: plz"
+},
+{
+"t": 26,
+"chat": true,
+"uid": null,
+"line": "00:26 chat P2 [radiant]: When its 3?"
+},
+{
+"t": 90,
+"chat": true,
+"uid": 25580,
+"line": "01:30 chat P2 [radiant] #25580: Wa [SEPA] G"
+},
+{
+"t": 855,
+"chat": true,
+"uid": 25581,
+"line": "14:15 chat P5 [radiant] #25581: oh"
+},
+{
+"t": 1168,
+"chat": true,
+"uid": 25582,
+"line": "19:28 chat P5 [radiant] #25582: haha"
+},
+{
+"t": 1353,
+"chat": true,
+"uid": 25583,
+"line": "22:33 chat P1 [radiant] #25583: end"
+},
+{
+"t": 1430,
+"chat": true,
+"uid": 25584,
+"line": "23:50 chat P5 [radiant] #25584: 890"
+},
+{
+"t": 1888,
+"chat": true,
+"uid": 25585,
+"line": "31:28 chat P5 [radiant] #25585: haHA [SEPA] pOOR aM"
+},
+{
+"t": 1888,
+"chat": true,
+"uid": 25586,
+"line": "31:28 chat P3 [radiant] #25586: lel"
+},
+{
+"t": 2023,
+"chat": true,
+"uid": 25587,
+"line": "33:43 chat P1 [radiant] #25587: rs"
+},
+{
+"t": 2208,
+"chat": true,
+"uid": 25588,
+"line": "36:48 chat P5 [radiant] #25588: A"
+},
+{
+"t": 2289,
+"chat": true,
+"uid": 25589,
+"line": "38:09 chat P5 [radiant] #25589: ../.. [SEPA] u all make me mad"
+},
+{
+"t": 2319,
+"chat": true,
+"uid": null,
+"line": "38:39 chat P1 [radiant]: died?"
+},
+{
+"t": 2386,
+"chat": true,
+"uid": null,
+"line": "39:46 chat P2 [radiant]: every thing is ks"
+},
+{
+"t": 2526,
+"chat": true,
+"uid": 25592,
+"line": "42:06 chat P3 [radiant] #25592: fuck [SEPA] sad [SEPA] 120s"
+},
+{
+"t": 2596,
+"chat": true,
+"uid": 25593,
+"line": "43:16 chat P3 [radiant] #25593: cant even buy back"
+},
+{
+"t": 2602,
+"chat": true,
+"uid": 25594,
+"line": "43:22 chat P10 [dire] #25594: haha"
+},
+{
+"t": 2605,
+"chat": true,
+"uid": 25595,
+"line": "43:25 chat P3 [radiant] #25595: rp necro plz"
+},
+{
+"t": 2670,
+"chat": true,
+"uid": 25596,
+"line": "44:30 chat P5 [radiant] #25596: T_T [SEPA] i tink he noob"
+},
+{
+"t": 2733,
+"chat": true,
+"uid": 25597,
+"line": "45:33 chat P5 [radiant] #25597: hahaa [SEPA] T_T [SEPA] Haha"
+},
+{
+"t": 2770,
+"chat": true,
+"uid": null,
+"line": "46:10 chat P3 [radiant]: im rs alone [SEPA] come and snatch it [SEPA] and kill tinker plz [SEPA] ks lord"
+},
+{
+"t": 2799,
+"chat": true,
+"uid": 25599,
+"line": "46:39 chat P5 [radiant] #25599: Haha [SEPA] T_T"
+},
+{
+"t": 2861,
+"chat": true,
+"uid": 25600,
+"line": "47:41 chat P2 [radiant] #25600: GG AM"
+},
+{
+"t": 2994,
+"chat": true,
+"uid": 25601,
+"line": "49:54 chat P5 [radiant] #25601: noob"
+},
+{
+"t": 2995,
+"chat": true,
+"uid": 25602,
+"line": "49:55 chat P1 [radiant] #25602: ez [SEPA] hahahah"
+},
+{
+"t": 3002,
+"chat": true,
+"uid": 25603,
+"line": "50:02 chat P5 [radiant] #25603: Hahha [SEPA] ez"
+},
+{
+"t": 3011,
+"chat": true,
+"uid": null,
+"line": "50:11 chat P1 [radiant]: ez because im pro [SEPA] hahaha"
+},
+{
+"t": 3013,
+"chat": true,
+"uid": 25605,
+"line": "50:13 chat P5 [radiant] #25605: NO mid item [SEPA] LAte item [SEPA] Im the men"
+}
+],
+"units": [
+{
+"id": 25574,
+"actor": 7,
+"t": 14,
+"text": "how long",
+"conversation": 7162
+},
+{
+"id": 25575,
+"actor": 9,
+"t": 14,
+"text": "2 inches",
+"conversation": 7162
+},
+{
+"id": 25577,
+"actor": 2,
+"t": 21,
+"text": "W",
+"conversation": 7162
+},
+{
+"id": 25580,
+"actor": 2,
+"t": 90,
+"text": "Wa [SEPA] G",
+"conversation": 7163
+},
+{
+"id": 25581,
+"actor": 5,
+"t": 855,
+"text": "oh",
+"conversation": 7164
+},
+{
+"id": 25582,
+"actor": 5,
+"t": 1168,
+"text": "haha",
+"conversation": 7165
+},
+{
+"id": 25583,
+"actor": 1,
+"t": 1353,
+"text": "end",
+"conversation": 7166
+},
+{
+"id": 25584,
+"actor": 5,
+"t": 1430,
+"text": "890",
+"conversation": 7167
+},
+{
+"id": 25585,
+"actor": 5,
+"t": 1888,
+"text": "haHA [SEPA] pOOR aM",
+"conversation": 7168
+},
+{
+"id": 25586,
+"actor": 3,
+"t": 1888,
+"text": "lel",
+"conversation": 7168
+},
+{
+"id": 25587,
+"actor": 1,
+"t": 2023,
+"text": "rs",
+"conversation": 7169
+},
+{
+"id": 25588,
+"actor": 5,
+"t": 2208,
+"text": "A",
+"conversation": 7170
+},
+{
+"id": 25589,
+"actor": 5,
+"t": 2289,
+"text": "../.. [SEPA] u all make me mad",
+"conversation": 7171
+},
+{
+"id": 25592,
+"actor": 3,
+"t": 2526,
+"text": "fuck [SEPA] sad [SEPA] 120s",
+"conversation": 7173
+},
+{
+"id": 25593,
+"actor": 3,
+"t": 2596,
+"text": "cant even buy back",
+"conversation": 7173
+},
+{
+"id": 25594,
+"actor": 10,
+"t": 2602,
+"text": "haha",
+"conversation": 7173
+},
+{
+"id": 25595,
+"actor": 3,
+"t": 2605,
+"text": "rp necro plz",
+"conversation": 7173
+},
+{
+"id": 25596,
+"actor": 5,
+"t": 2670,
+"text": "T_T [SEPA] i tink he noob",
+"conversation": 7174
+},
+{
+"id": 25597,
+"actor": 5,
+"t": 2733,
+"text": "hahaa [SEPA] T_T [SEPA] Haha",
+"conversation": 7174
+},
+{
+"id": 25599,
+"actor": 5,
+"t": 2799,
+"text": "Haha [SEPA] T_T",
+"conversation": 7174
+},
+{
+"id": 25600,
+"actor": 2,
+"t": 2861,
+"text": "GG AM",
+"conversation": 7174
+},
+{
+"id": 25601,
+"actor": 5,
+"t": 2994,
+"text": "noob",
+"conversation": 7175
+},
+{
+"id": 25602,
+"actor": 1,
+"t": 2995,
+"text": "ez [SEPA] hahahah",
+"conversation": 7175
+},
+{
+"id": 25603,
+"actor": 5,
+"t": 3002,
+"text": "Hahha [SEPA] ez",
+"conversation": 7175
+},
+{
+"id": 25605,
+"actor": 5,
+"t": 3013,
+"text": "NO mid item [SEPA] LAte item [SEPA] Im the men",
+"conversation": 7175
+}
+]
+},
+{
+"game_id": 1651,
+"game": "dota",
+"header": "Match 1651 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -7,
+"chat": true,
+"uid": 25864,
+"line": "-00:07 chat P4 [radiant] #25864: solo mid slark incoming"
+},
+{
+"t": 100,
+"chat": true,
+"uid": null,
+"line": "01:40 chat P8 [dire]: fff"
+},
+{
+"t": 1509,
+"chat": true,
+"uid": 25866,
+"line": "25:09 chat P8 [dire] #25866: go mid guys [SEPA] wp everyone [SEPA] ill not def"
+},
+{
+"t": 1523,
+"chat": true,
+"uid": 25867,
+"line": "25:23 chat P9 [dire] #25867: A brain damaged chimp could beat these guys :D [SEPA] ggwp"
+},
+{
+"t": 1650,
+"chat": true,
+"uid": 25868,
+"line": "27:30 chat P6 [dire] #25868: report sf [SEPA] i give u  5 rares [SEPA] report sf"
+},
+{
+"t": 1696,
+"chat": true,
+"uid": null,
+"line": "28:16 chat P4 [radiant]: ?"
+},
+{
+"t": 1716,
+"chat": true,
+"uid": null,
+"line": "28:36 chat P6 [dire]: i give u 5 rares for each sf report"
+},
+{
+"t": 1768,
+"chat": true,
+"uid": 25871,
+"line": "29:28 chat P4 [radiant] #25871: wtf is wrong with u?"
+},
+{
+"t": 1774,
+"chat": true,
+"uid": 25872,
+"line": "29:34 chat P6 [dire] #25872: report sf [SEPA] he should low"
+},
+{
+"t": 1911,
+"chat": true,
+"uid": 25873,
+"line": "31:51 chat P8 [dire] #25873: ur even worse"
+},
+{
+"t": 2067,
+"chat": true,
+"uid": 25874,
+"line": "34:27 chat P6 [dire] #25874: report sf [SEPA] clean this dirty comunity"
+},
+{
+"t": 2097,
+"chat": true,
+"uid": 25875,
+"line": "34:57 chat P1 [radiant] #25875: z [SEPA] Ez [SEPA] reprot lc"
+},
+{
+"t": 2140,
+"chat": true,
+"uid": 25876,
+"line": "35:40 chat P4 [radiant] #25876: gege"
+},
+{
+"t": 2143,
+"chat": true,
+"uid": 25877,
+"line": "35:43 chat P7 [dire] #25877: top daun sf"
+},
+{
+"t": 2144,
+"chat": true,
+"uid": 25878,
+"line": "35:44 chat P8 [dire] #25878: gr8 game"
+},
+{
+"t": 2154,
+"chat": true,
+"uid": 25879,
+"line": "35:54 chat P7 [dire] #25879: top dauni na lc v lesu [SEPA] Gg wp"
+},
+{
+"t": 2155,
+"chat": true,
+"uid": 25880,
+"line": "35:55 chat P2 [radiant] #25880: ez"
+}
+],
+"units": [
+{
+"id": 25864,
+"actor": 4,
+"t": -7,
+"text": "solo mid slark incoming",
+"conversation": 7236
+},
+{
+"id": 25866,
+"actor": 8,
+"t": 1509,
+"text": "go mid guys [SEPA] wp everyone [SEPA] ill not def",
+"conversation": 7238
+},
+{
+"id": 25867,
+"actor": 9,
+"t": 1523,
+"text": "A brain damaged chimp could beat these guys :D [SEPA] ggwp",
+"conversation": 7238
+},
+{
+"id": 25868,
+"actor": 6,
+"t": 1650,
+"text": "report sf [SEPA] i give u  5 rares [SEPA] report sf",
+"conversation": 7239
+},
+{
+"id": 25871,
+"actor": 4,
+"t": 1768,
+"text": "wtf is wrong with u?",
+"conversation": 7239
+},
+{
+"id": 25872,
+"actor": 6,
+"t": 1774,
+"text": "report sf [SEPA] he should low",
+"conversation": 7239
+},
+{
+"id": 25873,
+"actor": 8,
+"t": 1911,
+"text": "ur even worse",
+"conversation": 7240
+},
+{
+"id": 25874,
+"actor": 6,
+"t": 2067,
+"text": "report sf [SEPA] clean this dirty comunity",
+"conversation": 7241
+},
+{
+"id": 25875,
+"actor": 1,
+"t": 2097,
+"text": "z [SEPA] Ez [SEPA] reprot lc",
+"conversation": 7241
+},
+{
+"id": 25876,
+"actor": 4,
+"t": 2140,
+"text": "gege",
+"conversation": 7241
+},
+{
+"id": 25877,
+"actor": 7,
+"t": 2143,
+"text": "top daun sf",
+"conversation": 7241
+},
+{
+"id": 25878,
+"actor": 8,
+"t": 2144,
+"text": "gr8 game",
+"conversation": 7241
+},
+{
+"id": 25879,
+"actor": 7,
+"t": 2154,
+"text": "top dauni na lc v lesu [SEPA] Gg wp",
+"conversation": 7241
+},
+{
+"id": 25880,
+"actor": 2,
+"t": 2155,
+"text": "ez",
+"conversation": 7241
+}
+]
+},
+{
+"game_id": 1681,
+"game": "dota",
+"header": "Match 1681 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 1407,
+"chat": true,
+"uid": 26224,
+"line": "23:27 chat P6 [dire] #26224: gg [SEPA] retard team"
+},
+{
+"t": 1579,
+"chat": true,
+"uid": 26225,
+"line": "26:19 chat P6 [dire] #26225: report vs [SEPA] pls"
+},
+{
+"t": 1588,
+"chat": true,
+"uid": 26226,
+"line": "26:28 chat P7 [dire] #26226: lol"
+},
+{
+"t": 1593,
+"chat": true,
+"uid": 26227,
+"line": "26:33 chat P8 [dire] #26227: lel"
+},
+{
+"t": 2346,
+"chat": true,
+"uid": 26228,
+"line": "39:06 chat P1 [radiant] #26228: who report ww for at 2 min block all camp i commend him"
+},
+{
+"t": 2361,
+"chat": true,
+"uid": 26229,
+"line": "39:21 chat P7 [dire] #26229: )"
+},
+{
+"t": 2375,
+"chat": true,
+"uid": 26230,
+"line": "39:35 chat P6 [dire] #26230: EZ"
+},
+{
+"t": 2386,
+"chat": true,
+"uid": 26231,
+"line": "39:46 chat P1 [radiant] #26231: who report ww i commend him"
+},
+{
+"t": 2402,
+"chat": true,
+"uid": 26232,
+"line": "40:02 chat P8 [dire] #26232: gg"
+},
+{
+"t": 2410,
+"chat": true,
+"uid": 26233,
+"line": "40:10 chat P2 [radiant] #26233: ty doom for gameruining"
+}
+],
+"units": [
+{
+"id": 26224,
+"actor": 6,
+"t": 1407,
+"text": "gg [SEPA] retard team",
+"conversation": 7323
+},
+{
+"id": 26225,
+"actor": 6,
+"t": 1579,
+"text": "report vs [SEPA] pls",
+"conversation": 7324
+},
+{
+"id": 26226,
+"actor": 7,
+"t": 1588,
+"text": "lol",
+"conversation": 7324
+},
+{
+"id": 26227,
+"actor": 8,
+"t": 1593,
+"text": "lel",
+"conversation": 7324
+},
+{
+"id": 26228,
+"actor": 1,
+"t": 2346,
+"text": "who report ww for at 2 min block all camp i commend him",
+"conversation": 7325
+},
+{
+"id": 26229,
+"actor": 7,
+"t": 2361,
+"text": ")",
+"conversation": 7325
+},
+{
+"id": 26230,
+"actor": 6,
+"t": 2375,
+"text": "EZ",
+"conversation": 7325
+},
+{
+"id": 26231,
+"actor": 1,
+"t": 2386,
+"text": "who report ww i commend him",
+"conversation": 7325
+},
+{
+"id": 26232,
+"actor": 8,
+"t": 2402,
+"text": "gg",
+"conversation": 7325
+},
+{
+"id": 26233,
+"actor": 2,
+"t": 2410,
+"text": "ty doom for gameruining",
+"conversation": 7325
+}
+]
+},
+{
+"game_id": 1741,
+"game": "dota",
+"header": "Match 1741 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 417,
+"chat": true,
+"uid": 26880,
+"line": "06:57 chat P3 [radiant] #26880: end la"
+},
+{
+"t": 422,
+"chat": true,
+"uid": 26881,
+"line": "07:02 chat P1 [radiant] #26881: GG [SEPA] END [SEPA] HAHA"
+},
+{
+"t": 513,
+"chat": true,
+"uid": null,
+"line": "08:33 chat P1 [radiant]: END"
+},
+{
+"t": 814,
+"chat": true,
+"uid": 26883,
+"line": "13:34 chat P1 [radiant] #26883: END"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26884,
+"line": "20:25 chat P3 [radiant] #26884: GG"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": null,
+"line": "20:25 chat P4 [radiant]: ahaha"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26886,
+"line": "20:25 chat P8 [dire] #26886: wait"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26887,
+"line": "20:25 chat P3 [radiant] #26887: l;el"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26888,
+"line": "20:25 chat P1 [radiant] #26888: GG"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26889,
+"line": "20:25 chat P3 [radiant] #26889: lel [SEPA] Lel [SEPA] LEL"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": null,
+"line": "20:25 chat P8 [dire]: wait"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26891,
+"line": "20:25 chat P3 [radiant] #26891: pay electricity la"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": null,
+"line": "20:25 chat P8 [dire]: electricity is number 2, number 1 is connection"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": null,
+"line": "20:25 chat P5 [radiant]: 2 mins"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": 26894,
+"line": "20:25 chat P8 [dire] #26894: k"
+},
+{
+"t": 1225,
+"chat": true,
+"uid": null,
+"line": "20:25 chat P3 [radiant]: after tat we f9"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26896,
+"line": "20:54 chat P8 [dire] #26896: coming"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26897,
+"line": "20:54 chat P5 [radiant] #26897: 1 min dude [SEPA] 50 secs"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26898,
+"line": "20:54 chat P8 [dire] #26898: rc"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26899,
+"line": "20:54 chat P2 [radiant] #26899: 30 [SEPA] 29 [SEPA] 27 [SEPA] 24"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26900,
+"line": "20:54 chat P1 [radiant] #26900: 40"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": null,
+"line": "20:54 chat P2 [radiant]: 20"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26902,
+"line": "20:54 chat P3 [radiant] #26902: 10 [SEPA] 9 [SEPA] 8 [SEPA] 7 [SEPA] 0"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": null,
+"line": "20:54 chat P8 [dire]: wait pls"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26904,
+"line": "20:54 chat P1 [radiant] #26904: 22"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26905,
+"line": "20:54 chat P5 [radiant] #26905: sorry but 2 mins is done"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26906,
+"line": "20:54 chat P1 [radiant] #26906: 11"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26907,
+"line": "20:54 chat P8 [dire] #26907: still rc"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26908,
+"line": "20:54 chat P1 [radiant] #26908: 22 [SEPA] 11"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26909,
+"line": "20:54 chat P5 [radiant] #26909: its a rule dude"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26910,
+"line": "20:54 chat P9 [dire] #26910: rc pls"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26911,
+"line": "20:54 chat P2 [radiant] #26911: you said awhi;e"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26912,
+"line": "20:54 chat P9 [dire] #26912: rc ing"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26913,
+"line": "20:54 chat P5 [radiant] #26913: pay internet bills please"
+},
+{
+"t": 1254,
+"chat": true,
+"uid": 26914,
+"line": "20:54 chat P9 [dire] #26914: yes i will pay later [SEPA] siap bos"
+},
+{
+"t": 1294,
+"chat": true,
+"uid": 26915,
+"line": "21:34 chat P1 [radiant] #26915: WTF"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26916,
+"line": "21:52 chat P5 [radiant] #26916: tf"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26917,
+"line": "21:52 chat P3 [radiant] #26917: dafuq"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26918,
+"line": "21:52 chat P9 [dire] #26918: :) [SEPA] wait la"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26919,
+"line": "21:52 chat P3 [radiant] #26919: u guys lucky we good people la [SEPA] commend us all"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": null,
+"line": "21:52 chat P9 [dire]: ty sir"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": null,
+"line": "21:52 chat P3 [radiant]: but report AM"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26922,
+"line": "21:52 chat P1 [radiant] #26922: hahahaha"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26923,
+"line": "21:52 chat P9 [dire] #26923: you re all good people"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26924,
+"line": "21:52 chat P3 [radiant] #26924: AM unpauser"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26925,
+"line": "21:52 chat P9 [dire] #26925: sure  [SEPA] lol"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26926,
+"line": "21:52 chat P5 [radiant] #26926: lol"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26927,
+"line": "21:52 chat P4 [radiant] #26927: ahaha"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26928,
+"line": "21:52 chat P2 [radiant] #26928: traitor..tat gay alch [SEPA] ^^"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26929,
+"line": "21:52 chat P9 [dire] #26929: awaw"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": null,
+"line": "21:52 chat P3 [radiant]: partakan niu"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26931,
+"line": "21:52 chat P9 [dire] #26931: internal problem?"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26932,
+"line": "21:52 chat P5 [radiant] #26932: internal?"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": null,
+"line": "21:52 chat P1 [radiant]: organ"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26934,
+"line": "21:52 chat P5 [radiant] #26934: wtf"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26935,
+"line": "21:52 chat P9 [dire] #26935: internal problem in your team? [SEPA] lol"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26936,
+"line": "21:52 chat P3 [radiant] #26936: nagbayag mabisinakun"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26937,
+"line": "21:52 chat P9 [dire] #26937: english pls sir [SEPA] idk your word"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26938,
+"line": "21:52 chat P1 [radiant] #26938: san lupam 5 pairs"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": null,
+"line": "21:52 chat P5 [radiant]: hey 2 mins is pass"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26940,
+"line": "21:52 chat P3 [radiant] #26940: we lost already"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": null,
+"line": "21:52 chat P9 [dire]: 1mins pls"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26942,
+"line": "21:52 chat P3 [radiant] #26942: unpause pls"
+},
+{
+"t": 1312,
+"chat": true,
+"uid": 26943,
+"line": "21:52 chat P9 [dire] #26943: no [SEPA] you have am and alche"
+},
+{
+"t": 1314,
+"chat": true,
+"uid": null,
+"line": "21:54 chat P3 [radiant]: we do?"
+},
+{
+"t": 1791,
+"chat": true,
+"uid": 26945,
+"line": "29:51 chat P3 [radiant] #26945: hohoho [SEPA] merry x mas"
+},
+{
+"t": 1791,
+"chat": true,
+"uid": 26946,
+"line": "29:51 chat P9 [dire] #26946: :("
+},
+{
+"t": 2144,
+"chat": true,
+"uid": null,
+"line": "35:44 chat P3 [radiant]: aa too stronk"
+}
+],
+"units": [
+{
+"id": 26880,
+"actor": 3,
+"t": 417,
+"text": "end la",
+"conversation": 7526
+},
+{
+"id": 26881,
+"actor": 1,
+"t": 422,
+"text": "GG [SEPA] END [SEPA] HAHA",
+"conversation": 7526
+},
+{
+"id": 26883,
+"actor": 1,
+"t": 814,
+"text": "END",
+"conversation": 7528
+},
+{
+"id": 26884,
+"actor": 3,
+"t": 1225,
+"text": "GG",
+"conversation": 7529
+},
+{
+"id": 26886,
+"actor": 8,
+"t": 1225,
+"text": "wait",
+"conversation": 7529
+},
+{
+"id": 26887,
+"actor": 3,
+"t": 1225,
+"text": "l;el",
+"conversation": 7529
+},
+{
+"id": 26888,
+"actor": 1,
+"t": 1225,
+"text": "GG",
+"conversation": 7529
+},
+{
+"id": 26889,
+"actor": 3,
+"t": 1225,
+"text": "lel [SEPA] Lel [SEPA] LEL",
+"conversation": 7529
+},
+{
+"id": 26891,
+"actor": 3,
+"t": 1225,
+"text": "pay electricity la",
+"conversation": 7529
+},
+{
+"id": 26894,
+"actor": 8,
+"t": 1225,
+"text": "k",
+"conversation": 7529
+},
+{
+"id": 26896,
+"actor": 8,
+"t": 1254,
+"text": "coming",
+"conversation": 7529
+},
+{
+"id": 26897,
+"actor": 5,
+"t": 1254,
+"text": "1 min dude [SEPA] 50 secs",
+"conversation": 7529
+},
+{
+"id": 26898,
+"actor": 8,
+"t": 1254,
+"text": "rc",
+"conversation": 7529
+},
+{
+"id": 26899,
+"actor": 2,
+"t": 1254,
+"text": "30 [SEPA] 29 [SEPA] 27 [SEPA] 24",
+"conversation": 7529
+},
+{
+"id": 26900,
+"actor": 1,
+"t": 1254,
+"text": "40",
+"conversation": 7529
+},
+{
+"id": 26902,
+"actor": 3,
+"t": 1254,
+"text": "10 [SEPA] 9 [SEPA] 8 [SEPA] 7 [SEPA] 0",
+"conversation": 7529
+},
+{
+"id": 26904,
+"actor": 1,
+"t": 1254,
+"text": "22",
+"conversation": 7529
+},
+{
+"id": 26905,
+"actor": 5,
+"t": 1254,
+"text": "sorry but 2 mins is done",
+"conversation": 7529
+},
+{
+"id": 26906,
+"actor": 1,
+"t": 1254,
+"text": "11",
+"conversation": 7529
+},
+{
+"id": 26907,
+"actor": 8,
+"t": 1254,
+"text": "still rc",
+"conversation": 7529
+},
+{
+"id": 26908,
+"actor": 1,
+"t": 1254,
+"text": "22 [SEPA] 11",
+"conversation": 7529
+},
+{
+"id": 26909,
+"actor": 5,
+"t": 1254,
+"text": "its a rule dude",
+"conversation": 7529
+},
+{
+"id": 26910,
+"actor": 9,
+"t": 1254,
+"text": "rc pls",
+"conversation": 7529
+},
+{
+"id": 26911,
+"actor": 2,
+"t": 1254,
+"text": "you said awhi;e",
+"conversation": 7529
+},
+{
+"id": 26912,
+"actor": 9,
+"t": 1254,
+"text": "rc ing",
+"conversation": 7529
+},
+{
+"id": 26913,
+"actor": 5,
+"t": 1254,
+"text": "pay internet bills please",
+"conversation": 7529
+},
+{
+"id": 26914,
+"actor": 9,
+"t": 1254,
+"text": "yes i will pay later [SEPA] siap bos",
+"conversation": 7529
+},
+{
+"id": 26915,
+"actor": 1,
+"t": 1294,
+"text": "WTF",
+"conversation": 7529
+},
+{
+"id": 26916,
+"actor": 5,
+"t": 1312,
+"text": "tf",
+"conversation": 7529
+},
+{
+"id": 26917,
+"actor": 3,
+"t": 1312,
+"text": "dafuq",
+"conversation": 7529
+},
+{
+"id": 26918,
+"actor": 9,
+"t": 1312,
+"text": ":) [SEPA] wait la",
+"conversation": 7529
+},
+{
+"id": 26919,
+"actor": 3,
+"t": 1312,
+"text": "u guys lucky we good people la [SEPA] commend us all",
+"conversation": 7529
+},
+{
+"id": 26922,
+"actor": 1,
+"t": 1312,
+"text": "hahahaha",
+"conversation": 7529
+},
+{
+"id": 26923,
+"actor": 9,
+"t": 1312,
+"text": "you re all good people",
+"conversation": 7529
+},
+{
+"id": 26924,
+"actor": 3,
+"t": 1312,
+"text": "AM unpauser",
+"conversation": 7529
+},
+{
+"id": 26925,
+"actor": 9,
+"t": 1312,
+"text": "sure  [SEPA] lol",
+"conversation": 7529
+},
+{
+"id": 26926,
+"actor": 5,
+"t": 1312,
+"text": "lol",
+"conversation": 7529
+},
+{
+"id": 26927,
+"actor": 4,
+"t": 1312,
+"text": "ahaha",
+"conversation": 7529
+},
+{
+"id": 26928,
+"actor": 2,
+"t": 1312,
+"text": "traitor..tat gay alch [SEPA] ^^",
+"conversation": 7529
+},
+{
+"id": 26929,
+"actor": 9,
+"t": 1312,
+"text": "awaw",
+"conversation": 7529
+},
+{
+"id": 26931,
+"actor": 9,
+"t": 1312,
+"text": "internal problem?",
+"conversation": 7529
+},
+{
+"id": 26932,
+"actor": 5,
+"t": 1312,
+"text": "internal?",
+"conversation": 7529
+},
+{
+"id": 26934,
+"actor": 5,
+"t": 1312,
+"text": "wtf",
+"conversation": 7529
+},
+{
+"id": 26935,
+"actor": 9,
+"t": 1312,
+"text": "internal problem in your team? [SEPA] lol",
+"conversation": 7529
+},
+{
+"id": 26936,
+"actor": 3,
+"t": 1312,
+"text": "nagbayag mabisinakun",
+"conversation": 7529
+},
+{
+"id": 26937,
+"actor": 9,
+"t": 1312,
+"text": "english pls sir [SEPA] idk your word",
+"conversation": 7529
+},
+{
+"id": 26938,
+"actor": 1,
+"t": 1312,
+"text": "san lupam 5 pairs",
+"conversation": 7529
+},
+{
+"id": 26940,
+"actor": 3,
+"t": 1312,
+"text": "we lost already",
+"conversation": 7529
+},
+{
+"id": 26942,
+"actor": 3,
+"t": 1312,
+"text": "unpause pls",
+"conversation": 7529
+},
+{
+"id": 26943,
+"actor": 9,
+"t": 1312,
+"text": "no [SEPA] you have am and alche",
+"conversation": 7529
+},
+{
+"id": 26945,
+"actor": 3,
+"t": 1791,
+"text": "hohoho [SEPA] merry x mas",
+"conversation": 7530
+},
+{
+"id": 26946,
+"actor": 9,
+"t": 1791,
+"text": ":(",
+"conversation": 7530
+}
+]
+},
+{
+"game_id": 1858,
+"game": "dota",
+"header": "Match 1858 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 1739,
+"chat": true,
+"uid": 28793,
+"line": "28:59 chat P2 [radiant] #28793: ty alch picker [SEPA] retard"
+},
+{
+"t": 1742,
+"chat": true,
+"uid": 28794,
+"line": "29:02 chat P10 [dire] #28794: ACLHE [SEPA] ACCOUNT BUYER [SEPA] SHIT"
+},
+{
+"t": 1751,
+"chat": true,
+"uid": 28795,
+"line": "29:11 chat P2 [radiant] #28795: all alch pickers = retards"
+},
+{
+"t": 1752,
+"chat": true,
+"uid": 28796,
+"line": "29:12 chat P10 [dire] #28796: 5.3K [SEPA] HAHAHA [SEPA] ROFL"
+}
+],
+"units": [
+{
+"id": 28793,
+"actor": 2,
+"t": 1739,
+"text": "ty alch picker [SEPA] retard",
+"conversation": 8062
+},
+{
+"id": 28794,
+"actor": 10,
+"t": 1742,
+"text": "ACLHE [SEPA] ACCOUNT BUYER [SEPA] SHIT",
+"conversation": 8062
+},
+{
+"id": 28795,
+"actor": 2,
+"t": 1751,
+"text": "all alch pickers = retards",
+"conversation": 8062
+},
+{
+"id": 28796,
+"actor": 10,
+"t": 1752,
+"text": "5.3K [SEPA] HAHAHA [SEPA] ROFL",
+"conversation": 8062
+}
+]
+},
+{
+"game_id": 1972,
+"game": "dota",
+"header": "Match 1972 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 2061,
+"chat": true,
+"uid": 30250,
+"line": "34:21 chat P1 [radiant] #30250: end"
+},
+{
+"t": 2064,
+"chat": true,
+"uid": 30251,
+"line": "34:24 chat P8 [dire] #30251: i feel Ez"
+},
+{
+"t": 2074,
+"chat": true,
+"uid": 30252,
+"line": "34:34 chat P1 [radiant] #30252: your mother is easy"
+},
+{
+"t": 2081,
+"chat": true,
+"uid": 30253,
+"line": "34:41 chat P8 [dire] #30253: done"
+},
+{
+"t": 2087,
+"chat": true,
+"uid": 30254,
+"line": "34:47 chat P9 [dire] #30254: intro by BH"
+},
+{
+"t": 2101,
+"chat": true,
+"uid": 30255,
+"line": "35:01 chat P1 [radiant] #30255: putangina mo [SEPA] bobo tae"
+},
+{
+"t": 2192,
+"chat": true,
+"uid": 30256,
+"line": "36:32 chat P1 [radiant] #30256: did you know [SEPA] that pinoys have the shortest penis in SEA"
+},
+{
+"t": 2271,
+"chat": true,
+"uid": 30257,
+"line": "37:51 chat P8 [dire] #30257: Sad [SEPA] BH"
+},
+{
+"t": 2274,
+"chat": true,
+"uid": null,
+"line": "37:54 chat P9 [dire]: more !"
+},
+{
+"t": 2274,
+"chat": true,
+"uid": 30259,
+"line": "37:54 chat P1 [radiant] #30259: safd"
+},
+{
+"t": 2291,
+"chat": true,
+"uid": 30260,
+"line": "38:11 chat P10 [dire] #30260: DID U KNOW U GUYS ARE SOOOO NOOOB?"
+},
+{
+"t": 2292,
+"chat": true,
+"uid": null,
+"line": "38:12 chat P7 [dire]: sad teasm"
+},
+{
+"t": 2295,
+"chat": true,
+"uid": 30262,
+"line": "38:15 chat P2 [radiant] #30262: says the malay?"
+},
+{
+"t": 2296,
+"chat": true,
+"uid": null,
+"line": "38:16 chat P1 [radiant]: weaver why you so pussy [SEPA] pick a pussy hero [SEPA] power puff girls  [SEPA] lol [SEPA] pussypuff"
+},
+{
+"t": 2318,
+"chat": true,
+"uid": 30264,
+"line": "38:38 chat P3 [radiant] #30264: ggwp"
+},
+{
+"t": 2319,
+"chat": true,
+"uid": null,
+"line": "38:39 chat P7 [dire]: ahahaha"
+},
+{
+"t": 2321,
+"chat": true,
+"uid": 30266,
+"line": "38:41 chat P8 [dire] #30266: GGWP [SEPA] Out na me bas"
+}
+],
+"units": [
+{
+"id": 30250,
+"actor": 1,
+"t": 2061,
+"text": "end",
+"conversation": 8481
+},
+{
+"id": 30251,
+"actor": 8,
+"t": 2064,
+"text": "i feel Ez",
+"conversation": 8481
+},
+{
+"id": 30252,
+"actor": 1,
+"t": 2074,
+"text": "your mother is easy",
+"conversation": 8481
+},
+{
+"id": 30253,
+"actor": 8,
+"t": 2081,
+"text": "done",
+"conversation": 8481
+},
+{
+"id": 30254,
+"actor": 9,
+"t": 2087,
+"text": "intro by BH",
+"conversation": 8481
+},
+{
+"id": 30255,
+"actor": 1,
+"t": 2101,
+"text": "putangina mo [SEPA] bobo tae",
+"conversation": 8481
+},
+{
+"id": 30256,
+"actor": 1,
+"t": 2192,
+"text": "did you know [SEPA] that pinoys have the shortest penis in SEA",
+"conversation": 8482
+},
+{
+"id": 30257,
+"actor": 8,
+"t": 2271,
+"text": "Sad [SEPA] BH",
+"conversation": 8483
+},
+{
+"id": 30259,
+"actor": 1,
+"t": 2274,
+"text": "safd",
+"conversation": 8483
+},
+{
+"id": 30260,
+"actor": 10,
+"t": 2291,
+"text": "DID U KNOW U GUYS ARE SOOOO NOOOB?",
+"conversation": 8483
+},
+{
+"id": 30262,
+"actor": 2,
+"t": 2295,
+"text": "says the malay?",
+"conversation": 8483
+},
+{
+"id": 30264,
+"actor": 3,
+"t": 2318,
+"text": "ggwp",
+"conversation": 8483
+},
+{
+"id": 30266,
+"actor": 8,
+"t": 2321,
+"text": "GGWP [SEPA] Out na me bas",
+"conversation": 8483
+}
+]
+},
+{
+"game_id": 2005,
+"game": "dota",
+"header": "Match 2005 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 235,
+"chat": true,
+"uid": 30683,
+"line": "03:55 chat P6 [dire] #30683: wait [SEPA] my gay"
+},
+{
+"t": 235,
+"chat": true,
+"uid": 30684,
+"line": "03:55 chat P9 [dire] #30684: w8 sir [SEPA] w8 sir"
+},
+{
+"t": 246,
+"chat": true,
+"uid": null,
+"line": "04:06 chat P4 [radiant]: sorry this sf is a idiot"
+},
+{
+"t": 246,
+"chat": true,
+"uid": null,
+"line": "04:06 chat P1 [radiant]: no wer gg already"
+},
+{
+"t": 261,
+"chat": true,
+"uid": null,
+"line": "04:21 chat P7 [dire]: w8 noob"
+},
+{
+"t": 261,
+"chat": true,
+"uid": 30688,
+"line": "04:21 chat P1 [radiant] #30688: fuck"
+},
+{
+"t": 261,
+"chat": true,
+"uid": 30689,
+"line": "04:21 chat P7 [dire] #30689: thiss mmr"
+},
+{
+"t": 261,
+"chat": true,
+"uid": null,
+"line": "04:21 chat P8 [dire]: ty"
+},
+{
+"t": 261,
+"chat": true,
+"uid": 30691,
+"line": "04:21 chat P9 [dire] #30691: yeah play fair"
+},
+{
+"t": 261,
+"chat": true,
+"uid": 30692,
+"line": "04:21 chat P1 [radiant] #30692: no pause in war"
+},
+{
+"t": 600,
+"chat": true,
+"uid": 30693,
+"line": "10:00 chat P7 [dire] #30693: fuck"
+},
+{
+"t": 1588,
+"chat": true,
+"uid": 30694,
+"line": "26:28 chat P8 [dire] #30694: nice bara"
+},
+{
+"t": 2668,
+"chat": true,
+"uid": null,
+"line": "44:28 chat P8 [dire]: rats"
+},
+{
+"t": 3096,
+"chat": true,
+"uid": null,
+"line": "51:36 chat P4 [radiant]: ?"
+},
+{
+"t": 3100,
+"chat": true,
+"uid": 30697,
+"line": "51:40 chat P6 [dire] #30697: wait then [SEPA] haha"
+},
+{
+"t": 3100,
+"chat": true,
+"uid": 30698,
+"line": "51:40 chat P1 [radiant] #30698: me too [SEPA] war has no pause"
+},
+{
+"t": 3100,
+"chat": true,
+"uid": 30699,
+"line": "51:40 chat P4 [radiant] #30699: dont get heart"
+},
+{
+"t": 3122,
+"chat": true,
+"uid": null,
+"line": "52:02 chat P6 [dire]: wait noob sf"
+},
+{
+"t": 3122,
+"chat": true,
+"uid": 30701,
+"line": "52:02 chat P1 [radiant] #30701: wew [SEPA] if we fail guys commend me ha [SEPA] if we fail [SEPA] ?"
+},
+{
+"t": 3122,
+"chat": true,
+"uid": null,
+"line": "52:02 chat P6 [dire]: if u win u commend me"
+},
+{
+"t": 3125,
+"chat": true,
+"uid": null,
+"line": "52:05 chat P1 [radiant]: ok"
+},
+{
+"t": 3129,
+"chat": true,
+"uid": 30704,
+"line": "52:09 chat P6 [dire] #30704: haha"
+},
+{
+"t": 3190,
+"chat": true,
+"uid": null,
+"line": "53:10 chat P1 [radiant]: wew"
+},
+{
+"t": 3225,
+"chat": true,
+"uid": 30706,
+"line": "53:45 chat P10 [dire] #30706: w8"
+},
+{
+"t": 3225,
+"chat": true,
+"uid": 30707,
+"line": "53:45 chat P4 [radiant] #30707: huh?"
+},
+{
+"t": 3756,
+"chat": true,
+"uid": 30708,
+"line": "62:36 chat P1 [radiant] #30708: wr you owe me one"
+},
+{
+"t": 3757,
+"chat": true,
+"uid": 30709,
+"line": "62:37 chat P9 [dire] #30709: GG"
+},
+{
+"t": 3758,
+"chat": true,
+"uid": 30710,
+"line": "62:38 chat P1 [radiant] #30710: lol"
+},
+{
+"t": 3763,
+"chat": true,
+"uid": 30711,
+"line": "62:43 chat P6 [dire] #30711: haha"
+},
+{
+"t": 3764,
+"chat": true,
+"uid": 30712,
+"line": "62:44 chat P4 [radiant] #30712: ggwp"
+},
+{
+"t": 3764,
+"chat": true,
+"uid": 30713,
+"line": "62:44 chat P10 [dire] #30713: commend me ty"
+},
+{
+"t": 3765,
+"chat": true,
+"uid": null,
+"line": "62:45 chat P1 [radiant]: wr commend me"
+},
+{
+"t": 3766,
+"chat": true,
+"uid": 30715,
+"line": "62:46 chat P6 [dire] #30715: shit"
+},
+{
+"t": 3769,
+"chat": true,
+"uid": 30716,
+"line": "62:49 chat P10 [dire] #30716: i love you"
+},
+{
+"t": 3770,
+"chat": true,
+"uid": 30717,
+"line": "62:50 chat P1 [radiant] #30717: haha"
+},
+{
+"t": 3773,
+"chat": true,
+"uid": 30718,
+"line": "62:53 chat P9 [dire] #30718: ./."
+}
+],
+"units": [
+{
+"id": 30683,
+"actor": 6,
+"t": 235,
+"text": "wait [SEPA] my gay",
+"conversation": 8625
+},
+{
+"id": 30684,
+"actor": 9,
+"t": 235,
+"text": "w8 sir [SEPA] w8 sir",
+"conversation": 8625
+},
+{
+"id": 30688,
+"actor": 1,
+"t": 261,
+"text": "fuck",
+"conversation": 8625
+},
+{
+"id": 30689,
+"actor": 7,
+"t": 261,
+"text": "thiss mmr",
+"conversation": 8625
+},
+{
+"id": 30691,
+"actor": 9,
+"t": 261,
+"text": "yeah play fair",
+"conversation": 8625
+},
+{
+"id": 30692,
+"actor": 1,
+"t": 261,
+"text": "no pause in war",
+"conversation": 8625
+},
+{
+"id": 30693,
+"actor": 7,
+"t": 600,
+"text": "fuck",
+"conversation": 8626
+},
+{
+"id": 30694,
+"actor": 8,
+"t": 1588,
+"text": "nice bara",
+"conversation": 8627
+},
+{
+"id": 30697,
+"actor": 6,
+"t": 3100,
+"text": "wait then [SEPA] haha",
+"conversation": 8629
+},
+{
+"id": 30698,
+"actor": 1,
+"t": 3100,
+"text": "me too [SEPA] war has no pause",
+"conversation": 8629
+},
+{
+"id": 30699,
+"actor": 4,
+"t": 3100,
+"text": "dont get heart",
+"conversation": 8629
+},
+{
+"id": 30701,
+"actor": 1,
+"t": 3122,
+"text": "wew [SEPA] if we fail guys commend me ha [SEPA] if we fail [SEPA] ?",
+"conversation": 8629
+},
+{
+"id": 30704,
+"actor": 6,
+"t": 3129,
+"text": "haha",
+"conversation": 8629
+},
+{
+"id": 30706,
+"actor": 10,
+"t": 3225,
+"text": "w8",
+"conversation": 8630
+},
+{
+"id": 30707,
+"actor": 4,
+"t": 3225,
+"text": "huh?",
+"conversation": 8630
+},
+{
+"id": 30708,
+"actor": 1,
+"t": 3756,
+"text": "wr you owe me one",
+"conversation": 8631
+},
+{
+"id": 30709,
+"actor": 9,
+"t": 3757,
+"text": "GG",
+"conversation": 8631
+},
+{
+"id": 30710,
+"actor": 1,
+"t": 3758,
+"text": "lol",
+"conversation": 8631
+},
+{
+"id": 30711,
+"actor": 6,
+"t": 3763,
+"text": "haha",
+"conversation": 8631
+},
+{
+"id": 30712,
+"actor": 4,
+"t": 3764,
+"text": "ggwp",
+"conversation": 8631
+},
+{
+"id": 30713,
+"actor": 10,
+"t": 3764,
+"text": "commend me ty",
+"conversation": 8631
+},
+{
+"id": 30715,
+"actor": 6,
+"t": 3766,
+"text": "shit",
+"conversation": 8631
+},
+{
+"id": 30716,
+"actor": 10,
+"t": 3769,
+"text": "i love you",
+"conversation": 8631
+},
+{
+"id": 30717,
+"actor": 1,
+"t": 3770,
+"text": "haha",
+"conversation": 8631
+},
+{
+"id": 30718,
+"actor": 9,
+"t": 3773,
+"text": "./.",
+"conversation": 8631
+}
+]
+},
+{
+"game_id": 2126,
+"game": "dota",
+"header": "Match 2126 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 273,
+"chat": true,
+"uid": 32449,
+"line": "04:33 chat P7 [dire] #32449: EZ"
+},
+{
+"t": 278,
+"chat": true,
+"uid": 32450,
+"line": "04:38 chat P3 [radiant] #32450: what? [SEPA] ez"
+},
+{
+"t": 345,
+"chat": true,
+"uid": 32451,
+"line": "05:45 chat P1 [radiant] #32451: haha"
+},
+{
+"t": 467,
+"chat": true,
+"uid": 32452,
+"line": "07:47 chat P3 [radiant] #32452: ez"
+},
+{
+"t": 470,
+"chat": true,
+"uid": 32453,
+"line": "07:50 chat P7 [dire] #32453: Haha"
+},
+{
+"t": 476,
+"chat": true,
+"uid": 32454,
+"line": "07:56 chat P9 [dire] #32454: NOOB"
+},
+{
+"t": 1146,
+"chat": true,
+"uid": 32455,
+"line": "19:06 chat P5 [radiant] #32455: F"
+},
+{
+"t": 2432,
+"chat": true,
+"uid": 32456,
+"line": "40:32 chat P2 [radiant] #32456: wp"
+},
+{
+"t": 2458,
+"chat": true,
+"uid": 32457,
+"line": "40:58 chat P7 [dire] #32457: EZ"
+},
+{
+"t": 2458,
+"chat": true,
+"uid": 32458,
+"line": "40:58 chat P2 [radiant] #32458: hahaha"
+},
+{
+"t": 2462,
+"chat": true,
+"uid": 32459,
+"line": "41:02 chat P5 [radiant] #32459: end"
+},
+{
+"t": 2462,
+"chat": true,
+"uid": null,
+"line": "41:02 chat P2 [radiant]: hahahahaha"
+},
+{
+"t": 2464,
+"chat": true,
+"uid": 32461,
+"line": "41:04 chat P3 [radiant] #32461: lol"
+},
+{
+"t": 2469,
+"chat": true,
+"uid": 32462,
+"line": "41:09 chat P5 [radiant] #32462: fuck this team noob [SEPA] riki end it pls"
+},
+{
+"t": 2523,
+"chat": true,
+"uid": 32463,
+"line": "42:03 chat P9 [dire] #32463: B CK"
+},
+{
+"t": 2546,
+"chat": true,
+"uid": 32464,
+"line": "42:26 chat P2 [radiant] #32464: hahahaha"
+},
+{
+"t": 2667,
+"chat": true,
+"uid": 32465,
+"line": "44:27 chat P9 [dire] #32465: WEW [SEPA] ck op [SEPA] what a player"
+},
+{
+"t": 2701,
+"chat": true,
+"uid": 32466,
+"line": "45:01 chat P7 [dire] #32466: EZ"
+},
+{
+"t": 2703,
+"chat": true,
+"uid": 32467,
+"line": "45:03 chat P2 [radiant] #32467: hahahahaha"
+},
+{
+"t": 2728,
+"chat": true,
+"uid": null,
+"line": "45:28 chat P1 [radiant]: lol"
+},
+{
+"t": 2741,
+"chat": true,
+"uid": null,
+"line": "45:41 chat P5 [radiant]: baka rikik?"
+},
+{
+"t": 2742,
+"chat": true,
+"uid": 32470,
+"line": "45:42 chat P7 [dire] #32470: EZ"
+},
+{
+"t": 2743,
+"chat": true,
+"uid": 32471,
+"line": "45:43 chat P10 [dire] #32471: gg"
+},
+{
+"t": 2745,
+"chat": true,
+"uid": 32472,
+"line": "45:45 chat P1 [radiant] #32472: fail mid"
+},
+{
+"t": 2747,
+"chat": true,
+"uid": null,
+"line": "45:47 chat P9 [dire]: ez mid [SEPA] noob sf"
+},
+{
+"t": 2749,
+"chat": true,
+"uid": 32474,
+"line": "45:49 chat P3 [radiant] #32474: lol"
+},
+{
+"t": 2750,
+"chat": true,
+"uid": 32475,
+"line": "45:50 chat P8 [dire] #32475: still no help from sf"
+},
+{
+"t": 2750,
+"chat": true,
+"uid": null,
+"line": "45:50 chat P1 [radiant]: ez gank"
+},
+{
+"t": 2752,
+"chat": true,
+"uid": null,
+"line": "45:52 chat P5 [radiant]: ez sf?"
+},
+{
+"t": 2753,
+"chat": true,
+"uid": 32478,
+"line": "45:53 chat P8 [dire] #32478: noob sf"
+},
+{
+"t": 2755,
+"chat": true,
+"uid": 32479,
+"line": "45:55 chat P2 [radiant] #32479: 3 14 carry"
+},
+{
+"t": 2755,
+"chat": true,
+"uid": 32480,
+"line": "45:55 chat P5 [radiant] #32480: 8 7?"
+},
+{
+"t": 2756,
+"chat": true,
+"uid": 32481,
+"line": "45:56 chat P9 [dire] #32481: noob sf"
+},
+{
+"t": 2757,
+"chat": true,
+"uid": 32482,
+"line": "45:57 chat P5 [radiant] #32482: fuck [SEPA] noob sf"
+}
+],
+"units": [
+{
+"id": 32449,
+"actor": 7,
+"t": 273,
+"text": "EZ",
+"conversation": 9117
+},
+{
+"id": 32450,
+"actor": 3,
+"t": 278,
+"text": "what? [SEPA] ez",
+"conversation": 9117
+},
+{
+"id": 32451,
+"actor": 1,
+"t": 345,
+"text": "haha",
+"conversation": 9117
+},
+{
+"id": 32452,
+"actor": 3,
+"t": 467,
+"text": "ez",
+"conversation": 9118
+},
+{
+"id": 32453,
+"actor": 7,
+"t": 470,
+"text": "Haha",
+"conversation": 9118
+},
+{
+"id": 32454,
+"actor": 9,
+"t": 476,
+"text": "NOOB",
+"conversation": 9118
+},
+{
+"id": 32455,
+"actor": 5,
+"t": 1146,
+"text": "F",
+"conversation": 9119
+},
+{
+"id": 32456,
+"actor": 2,
+"t": 2432,
+"text": "wp",
+"conversation": 9120
+},
+{
+"id": 32457,
+"actor": 7,
+"t": 2458,
+"text": "EZ",
+"conversation": 9120
+},
+{
+"id": 32458,
+"actor": 2,
+"t": 2458,
+"text": "hahaha",
+"conversation": 9120
+},
+{
+"id": 32459,
+"actor": 5,
+"t": 2462,
+"text": "end",
+"conversation": 9120
+},
+{
+"id": 32461,
+"actor": 3,
+"t": 2464,
+"text": "lol",
+"conversation": 9120
+},
+{
+"id": 32462,
+"actor": 5,
+"t": 2469,
+"text": "fuck this team noob [SEPA] riki end it pls",
+"conversation": 9120
+},
+{
+"id": 32463,
+"actor": 9,
+"t": 2523,
+"text": "B CK",
+"conversation": 9120
+},
+{
+"id": 32464,
+"actor": 2,
+"t": 2546,
+"text": "hahahaha",
+"conversation": 9120
+},
+{
+"id": 32465,
+"actor": 9,
+"t": 2667,
+"text": "WEW [SEPA] ck op [SEPA] what a player",
+"conversation": 9121
+},
+{
+"id": 32466,
+"actor": 7,
+"t": 2701,
+"text": "EZ",
+"conversation": 9121
+},
+{
+"id": 32467,
+"actor": 2,
+"t": 2703,
+"text": "hahahahaha",
+"conversation": 9121
+},
+{
+"id": 32470,
+"actor": 7,
+"t": 2742,
+"text": "EZ",
+"conversation": 9121
+},
+{
+"id": 32471,
+"actor": 10,
+"t": 2743,
+"text": "gg",
+"conversation": 9121
+},
+{
+"id": 32472,
+"actor": 1,
+"t": 2745,
+"text": "fail mid",
+"conversation": 9121
+},
+{
+"id": 32474,
+"actor": 3,
+"t": 2749,
+"text": "lol",
+"conversation": 9121
+},
+{
+"id": 32475,
+"actor": 8,
+"t": 2750,
+"text": "still no help from sf",
+"conversation": 9121
+},
+{
+"id": 32478,
+"actor": 8,
+"t": 2753,
+"text": "noob sf",
+"conversation": 9121
+},
+{
+"id": 32479,
+"actor": 2,
+"t": 2755,
+"text": "3 14 carry",
+"conversation": 9121
+},
+{
+"id": 32480,
+"actor": 5,
+"t": 2755,
+"text": "8 7?",
+"conversation": 9121
+},
+{
+"id": 32481,
+"actor": 9,
+"t": 2756,
+"text": "noob sf",
+"conversation": 9121
+},
+{
+"id": 32482,
+"actor": 5,
+"t": 2757,
+"text": "fuck [SEPA] noob sf",
+"conversation": 9121
+}
+]
+},
+{
+"game_id": 2173,
+"game": "dota",
+"header": "Match 2173 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 771,
+"chat": true,
+"uid": 33015,
+"line": "12:51 chat P10 [dire] #33015: rekt"
+},
+{
+"t": 1213,
+"chat": true,
+"uid": null,
+"line": "20:13 chat P2 [radiant]: ez game"
+},
+{
+"t": 1281,
+"chat": true,
+"uid": 33017,
+"line": "21:21 chat P10 [dire] #33017: We are france [SEPA] feel free to push"
+},
+{
+"t": 1290,
+"chat": true,
+"uid": 33018,
+"line": "21:30 chat P9 [dire] #33018: serious you dont push? [SEPA] Wtf [SEPA] wow you really needed rosh"
+},
+{
+"t": 1319,
+"chat": true,
+"uid": 33019,
+"line": "21:59 chat P10 [dire] #33019: poor cheese lover [SEPA] what did he ever do to you?"
+},
+{
+"t": 1328,
+"chat": true,
+"uid": 33020,
+"line": "22:08 chat P2 [radiant] #33020: def wtf?"
+},
+{
+"t": 1332,
+"chat": true,
+"uid": 33021,
+"line": "22:12 chat P7 [dire] #33021: its over. [SEPA] end it"
+},
+{
+"t": 1337,
+"chat": true,
+"uid": null,
+"line": "22:17 chat P2 [radiant]: gangers motherfucker"
+},
+{
+"t": 1419,
+"chat": true,
+"uid": 33023,
+"line": "23:39 chat P2 [radiant] #33023: Ez"
+},
+{
+"t": 1425,
+"chat": true,
+"uid": 33024,
+"line": "23:45 chat P7 [dire] #33024: undyingpicker [SEPA] lame"
+},
+{
+"t": 1434,
+"chat": true,
+"uid": 33025,
+"line": "23:54 chat P2 [radiant] #33025: it just random"
+},
+{
+"t": 1437,
+"chat": true,
+"uid": 33026,
+"line": "23:57 chat P9 [dire] #33026: undy veno ez :D [SEPA] lol"
+},
+{
+"t": 1442,
+"chat": true,
+"uid": 33027,
+"line": "24:02 chat P2 [radiant] #33027: nevertheless"
+}
+],
+"units": [
+{
+"id": 33015,
+"actor": 10,
+"t": 771,
+"text": "rekt",
+"conversation": 9304
+},
+{
+"id": 33017,
+"actor": 10,
+"t": 1281,
+"text": "We are france [SEPA] feel free to push",
+"conversation": 9306
+},
+{
+"id": 33018,
+"actor": 9,
+"t": 1290,
+"text": "serious you dont push? [SEPA] Wtf [SEPA] wow you really needed rosh",
+"conversation": 9306
+},
+{
+"id": 33019,
+"actor": 10,
+"t": 1319,
+"text": "poor cheese lover [SEPA] what did he ever do to you?",
+"conversation": 9306
+},
+{
+"id": 33020,
+"actor": 2,
+"t": 1328,
+"text": "def wtf?",
+"conversation": 9306
+},
+{
+"id": 33021,
+"actor": 7,
+"t": 1332,
+"text": "its over. [SEPA] end it",
+"conversation": 9306
+},
+{
+"id": 33023,
+"actor": 2,
+"t": 1419,
+"text": "Ez",
+"conversation": 9307
+},
+{
+"id": 33024,
+"actor": 7,
+"t": 1425,
+"text": "undyingpicker [SEPA] lame",
+"conversation": 9307
+},
+{
+"id": 33025,
+"actor": 2,
+"t": 1434,
+"text": "it just random",
+"conversation": 9307
+},
+{
+"id": 33026,
+"actor": 9,
+"t": 1437,
+"text": "undy veno ez :D [SEPA] lol",
+"conversation": 9307
+},
+{
+"id": 33027,
+"actor": 2,
+"t": 1442,
+"text": "nevertheless",
+"conversation": 9307
+}
+]
+},
+{
+"game_id": 2212,
+"game": "dota",
+"header": "Match 2212 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 1086,
+"chat": true,
+"uid": 33469,
+"line": "18:06 chat P9 [dire] #33469: HAHAHA"
+},
+{
+"t": 1109,
+"chat": true,
+"uid": null,
+"line": "18:29 chat P3 [radiant]: WR account BUYER IDIOT"
+},
+{
+"t": 1209,
+"chat": true,
+"uid": 33471,
+"line": "20:09 chat P3 [radiant] #33471: WP WR [SEPA] result to BUYING ACCOUT WR"
+},
+{
+"t": 1803,
+"chat": true,
+"uid": null,
+"line": "30:03 chat P7 [dire]: end"
+},
+{
+"t": 1809,
+"chat": true,
+"uid": 33473,
+"line": "30:09 chat P2 [radiant] #33473: WHAT"
+},
+{
+"t": 1820,
+"chat": true,
+"uid": 33474,
+"line": "30:20 chat P7 [dire] #33474: end afk"
+},
+{
+"t": 1916,
+"chat": true,
+"uid": 33475,
+"line": "31:56 chat P7 [dire] #33475: kill them and end ffs"
+},
+{
+"t": 1940,
+"chat": true,
+"uid": 33476,
+"line": "32:20 chat P2 [radiant] #33476: HI"
+},
+{
+"t": 2106,
+"chat": true,
+"uid": 33477,
+"line": "35:06 chat P4 [radiant] #33477: bro [SEPA] dont forget home"
+},
+{
+"t": 2135,
+"chat": true,
+"uid": null,
+"line": "35:35 chat P3 [radiant]: hahaha"
+},
+{
+"t": 2144,
+"chat": true,
+"uid": 33479,
+"line": "35:44 chat P7 [dire] #33479: they love fighting megas"
+},
+{
+"t": 2150,
+"chat": true,
+"uid": 33480,
+"line": "35:50 chat P2 [radiant] #33480: JAJA"
+},
+{
+"t": 2151,
+"chat": true,
+"uid": 33481,
+"line": "35:51 chat P3 [radiant] #33481: they really want me :'("
+},
+{
+"t": 2153,
+"chat": true,
+"uid": 33482,
+"line": "35:53 chat P5 [radiant] #33482: defend againts the mega"
+},
+{
+"t": 2177,
+"chat": true,
+"uid": 33483,
+"line": "36:17 chat P8 [dire] #33483: 500 gpm alche coming"
+},
+{
+"t": 2181,
+"chat": true,
+"uid": 33484,
+"line": "36:21 chat P3 [radiant] #33484: commend WR please [SEPA] he's the MVP here [SEPA] makes the game worst"
+},
+{
+"t": 2192,
+"chat": true,
+"uid": 33485,
+"line": "36:32 chat P2 [radiant] #33485: I THINK QOP LA [SEPA] MADE EARLY GAME"
+},
+{
+"t": 2204,
+"chat": true,
+"uid": null,
+"line": "36:44 chat P3 [radiant]: WR really so PRO laaa [SEPA] COMEBACK HOME!"
+},
+{
+"t": 2221,
+"chat": true,
+"uid": 33487,
+"line": "37:01 chat P5 [radiant] #33487: defend base la"
+},
+{
+"t": 2226,
+"chat": true,
+"uid": 33488,
+"line": "37:06 chat P2 [radiant] #33488: TAKE ME HOME [SEPA] COUNTRY ROAD"
+},
+{
+"t": 2238,
+"chat": true,
+"uid": 33489,
+"line": "37:18 chat P4 [radiant] #33489: West virginia"
+},
+{
+"t": 2260,
+"chat": true,
+"uid": 33490,
+"line": "37:40 chat P8 [dire] #33490: EZ"
+},
+{
+"t": 2264,
+"chat": true,
+"uid": 33491,
+"line": "37:44 chat P2 [radiant] #33491: YA EZ [SEPA] BUT -25 [SEPA] ROFL [SEPA] XAXAXAXAXAXAXAX [SEPA] OHWWWWWWWW [SEPA] EZ -25 [SEPA] T____________t [SEPA] ROFL"
+},
+{
+"t": 2293,
+"chat": true,
+"uid": 33492,
+"line": "38:13 chat P3 [radiant] #33492: :D"
+},
+{
+"t": 2301,
+"chat": true,
+"uid": 33493,
+"line": "38:21 chat P10 [dire] #33493: so tank tis fcking undy--"
+},
+{
+"t": 2304,
+"chat": true,
+"uid": 33494,
+"line": "38:24 chat P7 [dire] #33494: finally"
+},
+{
+"t": 2307,
+"chat": true,
+"uid": 33495,
+"line": "38:27 chat P10 [dire] #33495: comment undy"
+},
+{
+"t": 2309,
+"chat": true,
+"uid": 33496,
+"line": "38:29 chat P2 [radiant] #33496: EZ -25"
+},
+{
+"t": 2309,
+"chat": true,
+"uid": null,
+"line": "38:29 chat P3 [radiant]: wp :)"
+},
+{
+"t": 2312,
+"chat": true,
+"uid": 33498,
+"line": "38:32 chat P8 [dire] #33498: 1k brains team"
+},
+{
+"t": 2313,
+"chat": true,
+"uid": 33499,
+"line": "38:33 chat P2 [radiant] #33499: : ( [SEPA] XAXA"
+}
+],
+"units": [
+{
+"id": 33469,
+"actor": 9,
+"t": 1086,
+"text": "HAHAHA",
+"conversation": 9443
+},
+{
+"id": 33471,
+"actor": 3,
+"t": 1209,
+"text": "WP WR [SEPA] result to BUYING ACCOUT WR",
+"conversation": 9444
+},
+{
+"id": 33473,
+"actor": 2,
+"t": 1809,
+"text": "WHAT",
+"conversation": 9445
+},
+{
+"id": 33474,
+"actor": 7,
+"t": 1820,
+"text": "end afk",
+"conversation": 9445
+},
+{
+"id": 33475,
+"actor": 7,
+"t": 1916,
+"text": "kill them and end ffs",
+"conversation": 9446
+},
+{
+"id": 33476,
+"actor": 2,
+"t": 1940,
+"text": "HI",
+"conversation": 9446
+},
+{
+"id": 33477,
+"actor": 4,
+"t": 2106,
+"text": "bro [SEPA] dont forget home",
+"conversation": 9447
+},
+{
+"id": 33479,
+"actor": 7,
+"t": 2144,
+"text": "they love fighting megas",
+"conversation": 9447
+},
+{
+"id": 33480,
+"actor": 2,
+"t": 2150,
+"text": "JAJA",
+"conversation": 9447
+},
+{
+"id": 33481,
+"actor": 3,
+"t": 2151,
+"text": "they really want me :'(",
+"conversation": 9447
+},
+{
+"id": 33482,
+"actor": 5,
+"t": 2153,
+"text": "defend againts the mega",
+"conversation": 9447
+},
+{
+"id": 33483,
+"actor": 8,
+"t": 2177,
+"text": "500 gpm alche coming",
+"conversation": 9447
+},
+{
+"id": 33484,
+"actor": 3,
+"t": 2181,
+"text": "commend WR please [SEPA] he's the MVP here [SEPA] makes the game worst",
+"conversation": 9447
+},
+{
+"id": 33485,
+"actor": 2,
+"t": 2192,
+"text": "I THINK QOP LA [SEPA] MADE EARLY GAME",
+"conversation": 9447
+},
+{
+"id": 33487,
+"actor": 5,
+"t": 2221,
+"text": "defend base la",
+"conversation": 9447
+},
+{
+"id": 33488,
+"actor": 2,
+"t": 2226,
+"text": "TAKE ME HOME [SEPA] COUNTRY ROAD",
+"conversation": 9447
+},
+{
+"id": 33489,
+"actor": 4,
+"t": 2238,
+"text": "West virginia",
+"conversation": 9447
+},
+{
+"id": 33490,
+"actor": 8,
+"t": 2260,
+"text": "EZ",
+"conversation": 9447
+},
+{
+"id": 33491,
+"actor": 2,
+"t": 2264,
+"text": "YA EZ [SEPA] BUT -25 [SEPA] ROFL [SEPA] XAXAXAXAXAXAXAX [SEPA] OHWWWWWWWW [SEPA] EZ -25 [SEPA] T____________t [SEPA] ROFL",
+"conversation": 9447
+},
+{
+"id": 33492,
+"actor": 3,
+"t": 2293,
+"text": ":D",
+"conversation": 9447
+},
+{
+"id": 33493,
+"actor": 10,
+"t": 2301,
+"text": "so tank tis fcking undy--",
+"conversation": 9447
+},
+{
+"id": 33494,
+"actor": 7,
+"t": 2304,
+"text": "finally",
+"conversation": 9447
+},
+{
+"id": 33495,
+"actor": 10,
+"t": 2307,
+"text": "comment undy",
+"conversation": 9447
+},
+{
+"id": 33496,
+"actor": 2,
+"t": 2309,
+"text": "EZ -25",
+"conversation": 9447
+},
+{
+"id": 33498,
+"actor": 8,
+"t": 2312,
+"text": "1k brains team",
+"conversation": 9447
+},
+{
+"id": 33499,
+"actor": 2,
+"t": 2313,
+"text": ": ( [SEPA] XAXA",
+"conversation": 9447
+}
+]
+},
+{
+"game_id": 2306,
+"game": "dota",
+"header": "Match 2306 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 319,
+"chat": true,
+"uid": 34841,
+"line": "05:19 chat P5 [radiant] #34841: rs"
+},
+{
+"t": 1065,
+"chat": true,
+"uid": 34842,
+"line": "17:45 chat P2 [radiant] #34842: ¬¬"
+},
+{
+"t": 2895,
+"chat": true,
+"uid": 34843,
+"line": "48:15 chat P2 [radiant] #34843: EERROOOOOY"
+},
+{
+"t": 3226,
+"chat": true,
+"uid": 34844,
+"line": "53:46 chat P9 [dire] #34844: ggwp"
+},
+{
+"t": 3237,
+"chat": true,
+"uid": 34845,
+"line": "53:57 chat P4 [radiant] #34845: ggwp"
+},
+{
+"t": 3237,
+"chat": true,
+"uid": 34846,
+"line": "53:57 chat P1 [radiant] #34846: ez breeze"
+},
+{
+"t": 3239,
+"chat": true,
+"uid": null,
+"line": "53:59 chat P2 [radiant]: gg wp"
+}
+],
+"units": [
+{
+"id": 34841,
+"actor": 5,
+"t": 319,
+"text": "rs",
+"conversation": 9838
+},
+{
+"id": 34842,
+"actor": 2,
+"t": 1065,
+"text": "¬¬",
+"conversation": 9839
+},
+{
+"id": 34843,
+"actor": 2,
+"t": 2895,
+"text": "EERROOOOOY",
+"conversation": 9843
+},
+{
+"id": 34844,
+"actor": 9,
+"t": 3226,
+"text": "ggwp",
+"conversation": 9844
+},
+{
+"id": 34845,
+"actor": 4,
+"t": 3237,
+"text": "ggwp",
+"conversation": 9844
+},
+{
+"id": 34846,
+"actor": 1,
+"t": 3237,
+"text": "ez breeze",
+"conversation": 9844
+}
+]
+},
+{
+"game_id": 2337,
+"game": "dota",
+"header": "Match 2337 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 1457,
+"chat": true,
+"uid": 35448,
+"line": "24:17 chat P4 [radiant] #35448: gg"
+},
+{
+"t": 1806,
+"chat": true,
+"uid": 35449,
+"line": "30:06 chat P3 [radiant] #35449: hgahaha"
+},
+{
+"t": 1821,
+"chat": true,
+"uid": 35450,
+"line": "30:21 chat P2 [radiant] #35450: fuck [SEPA] Cant w8"
+},
+{
+"t": 1835,
+"chat": true,
+"uid": 35451,
+"line": "30:35 chat P6 [dire] #35451: any reason ?.."
+},
+{
+"t": 2147,
+"chat": true,
+"uid": 35452,
+"line": "35:47 chat P6 [dire] #35452: this sven love you invo"
+},
+{
+"t": 2516,
+"chat": true,
+"uid": 35453,
+"line": "41:56 chat P4 [radiant] #35453: lack of carry [SEPA] haha"
+},
+{
+"t": 2569,
+"chat": true,
+"uid": 35454,
+"line": "42:49 chat P10 [dire] #35454: ggwp"
+},
+{
+"t": 2573,
+"chat": true,
+"uid": 35455,
+"line": "42:53 chat P6 [dire] #35455: ggwp"
+},
+{
+"t": 2573,
+"chat": true,
+"uid": 35456,
+"line": "42:53 chat P2 [radiant] #35456: Wp"
+},
+{
+"t": 2575,
+"chat": true,
+"uid": 35457,
+"line": "42:55 chat P10 [dire] #35457: commend me ty"
+},
+{
+"t": 2585,
+"chat": true,
+"uid": 35458,
+"line": "43:05 chat P6 [dire] #35458: im too tanky"
+},
+{
+"t": 2607,
+"chat": true,
+"uid": 35459,
+"line": "43:27 chat P10 [dire] #35459: commend me ty"
+},
+{
+"t": 2613,
+"chat": true,
+"uid": null,
+"line": "43:33 chat P6 [dire]: commend me ? [SEPA] :("
+}
+],
+"units": [
+{
+"id": 35448,
+"actor": 4,
+"t": 1457,
+"text": "gg",
+"conversation": 10005
+},
+{
+"id": 35449,
+"actor": 3,
+"t": 1806,
+"text": "hgahaha",
+"conversation": 10006
+},
+{
+"id": 35450,
+"actor": 2,
+"t": 1821,
+"text": "fuck [SEPA] Cant w8",
+"conversation": 10006
+},
+{
+"id": 35451,
+"actor": 6,
+"t": 1835,
+"text": "any reason ?..",
+"conversation": 10006
+},
+{
+"id": 35452,
+"actor": 6,
+"t": 2147,
+"text": "this sven love you invo",
+"conversation": 10007
+},
+{
+"id": 35453,
+"actor": 4,
+"t": 2516,
+"text": "lack of carry [SEPA] haha",
+"conversation": 10008
+},
+{
+"id": 35454,
+"actor": 10,
+"t": 2569,
+"text": "ggwp",
+"conversation": 10008
+},
+{
+"id": 35455,
+"actor": 6,
+"t": 2573,
+"text": "ggwp",
+"conversation": 10008
+},
+{
+"id": 35456,
+"actor": 2,
+"t": 2573,
+"text": "Wp",
+"conversation": 10008
+},
+{
+"id": 35457,
+"actor": 10,
+"t": 2575,
+"text": "commend me ty",
+"conversation": 10008
+},
+{
+"id": 35458,
+"actor": 6,
+"t": 2585,
+"text": "im too tanky",
+"conversation": 10008
+},
+{
+"id": 35459,
+"actor": 10,
+"t": 2607,
+"text": "commend me ty",
+"conversation": 10008
+}
+]
+},
+{
+"game_id": 2352,
+"game": "dota",
+"header": "Match 2352 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 347,
+"chat": true,
+"uid": 35733,
+"line": "05:47 chat P1 [radiant] #35733: gg"
+},
+{
+"t": 497,
+"chat": true,
+"uid": 35734,
+"line": "08:17 chat P8 [dire] #35734: nice job shutting me down [SEPA] nice aggro dual"
+},
+{
+"t": 569,
+"chat": true,
+"uid": 35735,
+"line": "09:29 chat P8 [dire] #35735: I live [SEPA] fuck you [SEPA] nice aggro dual [SEPA] do it more [SEPA] pub cunts"
+},
+{
+"t": 581,
+"chat": true,
+"uid": 35736,
+"line": "09:41 chat P5 [radiant] #35736: cant you please stfu"
+},
+{
+"t": 587,
+"chat": true,
+"uid": 35737,
+"line": "09:47 chat P8 [dire] #35737: can't you please not go aggro dual"
+},
+{
+"t": 588,
+"chat": true,
+"uid": 35738,
+"line": "09:48 chat P5 [radiant] #35738: you lose this game anyway"
+},
+{
+"t": 591,
+"chat": true,
+"uid": 35739,
+"line": "09:51 chat P10 [dire] #35739: ok"
+},
+{
+"t": 591,
+"chat": true,
+"uid": 35740,
+"line": "09:51 chat P8 [dire] #35740: haha"
+},
+{
+"t": 593,
+"chat": true,
+"uid": 35741,
+"line": "09:53 chat P5 [radiant] #35741: ez -25"
+},
+{
+"t": 652,
+"chat": true,
+"uid": null,
+"line": "10:52 chat P8 [dire]: NICE [SEPA] MORE"
+},
+{
+"t": 654,
+"chat": true,
+"uid": 35743,
+"line": "10:54 chat P2 [radiant] #35743: gg"
+},
+{
+"t": 656,
+"chat": true,
+"uid": 35744,
+"line": "10:56 chat P8 [dire] #35744: I WANT MORE [SEPA] GANK ME WITH MORE PEOPLE [SEPA] BRING TINKER UP HERE TOO"
+},
+{
+"t": 752,
+"chat": true,
+"uid": 35745,
+"line": "12:32 chat P8 [dire] #35745: YES [SEPA] 4 TOP [SEPA] NOW YOU GOT IT"
+},
+{
+"t": 1014,
+"chat": true,
+"uid": 35746,
+"line": "16:54 chat P2 [radiant] #35746: chmo ebanoe"
+},
+{
+"t": 1680,
+"chat": true,
+"uid": null,
+"line": "28:00 chat P5 [radiant]: MOREEEEE"
+},
+{
+"t": 1683,
+"chat": true,
+"uid": 35748,
+"line": "28:03 chat P9 [dire] #35748: dieback"
+},
+{
+"t": 1687,
+"chat": true,
+"uid": 35749,
+"line": "28:07 chat P5 [radiant] #35749: piece of shit"
+},
+{
+"t": 1713,
+"chat": true,
+"uid": 35750,
+"line": "28:33 chat P7 [dire] #35750: what a team.."
+},
+{
+"t": 1950,
+"chat": true,
+"uid": 35751,
+"line": "32:30 chat P7 [dire] #35751: finish"
+},
+{
+"t": 1961,
+"chat": true,
+"uid": null,
+"line": "32:41 chat P3 [radiant]: AGRO DOUBLE [SEPA] OMG [SEPA] WTF"
+},
+{
+"t": 1965,
+"chat": true,
+"uid": 35753,
+"line": "32:45 chat P9 [dire] #35753: dusa is so mad"
+},
+{
+"t": 1966,
+"chat": true,
+"uid": 35754,
+"line": "32:46 chat P3 [radiant] #35754: NOOBS"
+},
+{
+"t": 1967,
+"chat": true,
+"uid": 35755,
+"line": "32:47 chat P10 [dire] #35755: gg"
+},
+{
+"t": 1968,
+"chat": true,
+"uid": 35756,
+"line": "32:48 chat P1 [radiant] #35756: gg"
+},
+{
+"t": 1969,
+"chat": true,
+"uid": 35757,
+"line": "32:49 chat P10 [dire] #35757: report silencer"
+},
+{
+"t": 1971,
+"chat": true,
+"uid": 35758,
+"line": "32:51 chat P9 [dire] #35758: screaming in mic"
+},
+{
+"t": 1972,
+"chat": true,
+"uid": 35759,
+"line": "32:52 chat P8 [dire] #35759: bg"
+},
+{
+"t": 1973,
+"chat": true,
+"uid": 35760,
+"line": "32:53 chat P9 [dire] #35760: and stuff"
+},
+{
+"t": 1975,
+"chat": true,
+"uid": 35761,
+"line": "32:55 chat P8 [dire] #35761: lowskill shits [SEPA] all you have to do is dive endlessly [SEPA] and this cunt silencer and invoekr [SEPA] let you win"
+}
+],
+"units": [
+{
+"id": 35733,
+"actor": 1,
+"t": 347,
+"text": "gg",
+"conversation": 10107
+},
+{
+"id": 35734,
+"actor": 8,
+"t": 497,
+"text": "nice job shutting me down [SEPA] nice aggro dual",
+"conversation": 10108
+},
+{
+"id": 35735,
+"actor": 8,
+"t": 569,
+"text": "I live [SEPA] fuck you [SEPA] nice aggro dual [SEPA] do it more [SEPA] pub cunts",
+"conversation": 10109
+},
+{
+"id": 35736,
+"actor": 5,
+"t": 581,
+"text": "cant you please stfu",
+"conversation": 10109
+},
+{
+"id": 35737,
+"actor": 8,
+"t": 587,
+"text": "can't you please not go aggro dual",
+"conversation": 10109
+},
+{
+"id": 35738,
+"actor": 5,
+"t": 588,
+"text": "you lose this game anyway",
+"conversation": 10109
+},
+{
+"id": 35739,
+"actor": 10,
+"t": 591,
+"text": "ok",
+"conversation": 10109
+},
+{
+"id": 35740,
+"actor": 8,
+"t": 591,
+"text": "haha",
+"conversation": 10109
+},
+{
+"id": 35741,
+"actor": 5,
+"t": 593,
+"text": "ez -25",
+"conversation": 10109
+},
+{
+"id": 35743,
+"actor": 2,
+"t": 654,
+"text": "gg",
+"conversation": 10109
+},
+{
+"id": 35744,
+"actor": 8,
+"t": 656,
+"text": "I WANT MORE [SEPA] GANK ME WITH MORE PEOPLE [SEPA] BRING TINKER UP HERE TOO",
+"conversation": 10109
+},
+{
+"id": 35745,
+"actor": 8,
+"t": 752,
+"text": "YES [SEPA] 4 TOP [SEPA] NOW YOU GOT IT",
+"conversation": 10110
+},
+{
+"id": 35746,
+"actor": 2,
+"t": 1014,
+"text": "chmo ebanoe",
+"conversation": 10111
+},
+{
+"id": 35748,
+"actor": 9,
+"t": 1683,
+"text": "dieback",
+"conversation": 10112
+},
+{
+"id": 35749,
+"actor": 5,
+"t": 1687,
+"text": "piece of shit",
+"conversation": 10112
+},
+{
+"id": 35750,
+"actor": 7,
+"t": 1713,
+"text": "what a team..",
+"conversation": 10112
+},
+{
+"id": 35751,
+"actor": 7,
+"t": 1950,
+"text": "finish",
+"conversation": 10113
+},
+{
+"id": 35753,
+"actor": 9,
+"t": 1965,
+"text": "dusa is so mad",
+"conversation": 10113
+},
+{
+"id": 35754,
+"actor": 3,
+"t": 1966,
+"text": "NOOBS",
+"conversation": 10113
+},
+{
+"id": 35755,
+"actor": 10,
+"t": 1967,
+"text": "gg",
+"conversation": 10113
+},
+{
+"id": 35756,
+"actor": 1,
+"t": 1968,
+"text": "gg",
+"conversation": 10113
+},
+{
+"id": 35757,
+"actor": 10,
+"t": 1969,
+"text": "report silencer",
+"conversation": 10113
+},
+{
+"id": 35758,
+"actor": 9,
+"t": 1971,
+"text": "screaming in mic",
+"conversation": 10113
+},
+{
+"id": 35759,
+"actor": 8,
+"t": 1972,
+"text": "bg",
+"conversation": 10113
+},
+{
+"id": 35760,
+"actor": 9,
+"t": 1973,
+"text": "and stuff",
+"conversation": 10113
+},
+{
+"id": 35761,
+"actor": 8,
+"t": 1975,
+"text": "lowskill shits [SEPA] all you have to do is dive endlessly [SEPA] and this cunt silencer and invoekr [SEPA] let you win",
+"conversation": 10113
+}
+]
+},
+{
+"game_id": 2377,
+"game": "dota",
+"header": "Match 2377 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -47,
+"chat": true,
+"uid": 36280,
+"line": "-00:47 chat P2 [radiant] #36280: lol"
+},
+{
+"t": 129,
+"chat": true,
+"uid": 36281,
+"line": "02:09 chat P4 [radiant] #36281: wait? [SEPA] rc"
+},
+{
+"t": 129,
+"chat": true,
+"uid": 36282,
+"line": "02:09 chat P6 [dire] #36282: mid clashing u pause"
+},
+{
+"t": 129,
+"chat": true,
+"uid": 36283,
+"line": "02:09 chat P10 [dire] #36283: Who cares [SEPA] XD"
+},
+{
+"t": 129,
+"chat": true,
+"uid": 36284,
+"line": "02:09 chat P4 [radiant] #36284: haha"
+},
+{
+"t": 1373,
+"chat": true,
+"uid": 36285,
+"line": "22:53 chat P10 [dire] #36285: gg"
+},
+{
+"t": 1416,
+"chat": true,
+"uid": 36286,
+"line": "23:36 chat P1 [radiant] #36286: pick more carry next time [SEPA] not enough"
+},
+{
+"t": 1424,
+"chat": true,
+"uid": 36287,
+"line": "23:44 chat P10 [dire] #36287: idiot team"
+},
+{
+"t": 1426,
+"chat": true,
+"uid": 36288,
+"line": "23:46 chat P1 [radiant] #36288: XD"
+},
+{
+"t": 1435,
+"chat": true,
+"uid": 36289,
+"line": "23:55 chat P8 [dire] #36289: just want show ours set"
+},
+{
+"t": 1453,
+"chat": true,
+"uid": null,
+"line": "24:13 chat P6 [dire]: 0 5 lion talking [SEPA] nice [SEPA] wonderful am that fail all mana void"
+},
+{
+"t": 1497,
+"chat": true,
+"uid": 36291,
+"line": "24:57 chat P5 [radiant] #36291: ez top"
+},
+{
+"t": 1502,
+"chat": true,
+"uid": null,
+"line": "25:02 chat P6 [dire]: ya"
+},
+{
+"t": 1669,
+"chat": true,
+"uid": null,
+"line": "27:49 chat P6 [dire]: so am you only can blink in blink out [SEPA] job done"
+},
+{
+"t": 1680,
+"chat": true,
+"uid": null,
+"line": "28:00 chat P5 [radiant]: dont be sad [SEPA] stay dead for 1min"
+},
+{
+"t": 1691,
+"chat": true,
+"uid": null,
+"line": "28:11 chat P6 [dire]: fuck my life"
+},
+{
+"t": 1700,
+"chat": true,
+"uid": null,
+"line": "28:20 chat P4 [radiant]: haha"
+},
+{
+"t": 1705,
+"chat": true,
+"uid": 36297,
+"line": "28:25 chat P6 [dire] #36297: dont understand why play am if u dont know  [SEPA] blink in blink out die [SEPA] fail mana void"
+},
+{
+"t": 1718,
+"chat": true,
+"uid": 36298,
+"line": "28:38 chat P9 [dire] #36298: Ez top.. 2 vs 1 still EZ [SEPA] EZ Carry.. Ez Blame"
+},
+{
+"t": 1726,
+"chat": true,
+"uid": 36299,
+"line": "28:46 chat P5 [radiant] #36299: dont blame"
+},
+{
+"t": 1726,
+"chat": true,
+"uid": 36300,
+"line": "28:46 chat P9 [dire] #36300: lol"
+},
+{
+"t": 1730,
+"chat": true,
+"uid": 36301,
+"line": "28:50 chat P10 [dire] #36301: lol"
+},
+{
+"t": 1731,
+"chat": true,
+"uid": 36302,
+"line": "28:51 chat P6 [dire] #36302: 4th pick am like a boss"
+},
+{
+"t": 1732,
+"chat": true,
+"uid": 36303,
+"line": "28:52 chat P10 [dire] #36303: noob am"
+},
+{
+"t": 1732,
+"chat": true,
+"uid": 36304,
+"line": "28:52 chat P1 [radiant] #36304: crybabies [SEPA] ur all shit"
+},
+{
+"t": 1734,
+"chat": true,
+"uid": 36305,
+"line": "28:54 chat P6 [dire] #36305: fuck your mother maybe"
+},
+{
+"t": 1735,
+"chat": true,
+"uid": 36306,
+"line": "28:55 chat P5 [radiant] #36306: im suppose to win"
+},
+{
+"t": 1738,
+"chat": true,
+"uid": 36307,
+"line": "28:58 chat P9 [dire] #36307: BLAME TIMEE"
+},
+{
+"t": 1775,
+"chat": true,
+"uid": 36308,
+"line": "29:35 chat P5 [radiant] #36308: btw [SEPA] dnt get reaped [SEPA] scepter liao [SEPA] 30 sec added time"
+},
+{
+"t": 1794,
+"chat": true,
+"uid": 36309,
+"line": "29:54 chat P6 [dire] #36309: i raped am mother"
+},
+{
+"t": 1914,
+"chat": true,
+"uid": 36310,
+"line": "31:54 chat P3 [radiant] #36310: hi"
+},
+{
+"t": 1964,
+"chat": true,
+"uid": null,
+"line": "32:44 chat P10 [dire]: end"
+},
+{
+"t": 1966,
+"chat": true,
+"uid": null,
+"line": "32:46 chat P5 [radiant]: gg"
+},
+{
+"t": 1967,
+"chat": true,
+"uid": 36313,
+"line": "32:47 chat P10 [dire] #36313: ty"
+},
+{
+"t": 1970,
+"chat": true,
+"uid": null,
+"line": "32:50 chat P5 [radiant]: ez"
+},
+{
+"t": 1989,
+"chat": true,
+"uid": null,
+"line": "33:09 chat P4 [radiant]: ulti me more"
+},
+{
+"t": 2003,
+"chat": true,
+"uid": 36316,
+"line": "33:23 chat P10 [dire] #36316: end now [SEPA] wtf [SEPA] pls"
+},
+{
+"t": 2040,
+"chat": true,
+"uid": null,
+"line": "34:00 chat P5 [radiant]: hehe"
+},
+{
+"t": 2040,
+"chat": true,
+"uid": null,
+"line": "34:00 chat P4 [radiant]: haha"
+},
+{
+"t": 2041,
+"chat": true,
+"uid": null,
+"line": "34:01 chat P3 [radiant]: GG"
+},
+{
+"t": 2043,
+"chat": true,
+"uid": 36320,
+"line": "34:03 chat P4 [radiant] #36320: gg"
+},
+{
+"t": 2056,
+"chat": true,
+"uid": 36321,
+"line": "34:16 chat P1 [radiant] #36321: nice AM pick"
+}
+],
+"units": [
+{
+"id": 36280,
+"actor": 2,
+"t": -47,
+"text": "lol",
+"conversation": 10242
+},
+{
+"id": 36281,
+"actor": 4,
+"t": 129,
+"text": "wait? [SEPA] rc",
+"conversation": 10243
+},
+{
+"id": 36282,
+"actor": 6,
+"t": 129,
+"text": "mid clashing u pause",
+"conversation": 10243
+},
+{
+"id": 36283,
+"actor": 10,
+"t": 129,
+"text": "Who cares [SEPA] XD",
+"conversation": 10243
+},
+{
+"id": 36284,
+"actor": 4,
+"t": 129,
+"text": "haha",
+"conversation": 10243
+},
+{
+"id": 36285,
+"actor": 10,
+"t": 1373,
+"text": "gg",
+"conversation": 10244
+},
+{
+"id": 36286,
+"actor": 1,
+"t": 1416,
+"text": "pick more carry next time [SEPA] not enough",
+"conversation": 10244
+},
+{
+"id": 36287,
+"actor": 10,
+"t": 1424,
+"text": "idiot team",
+"conversation": 10244
+},
+{
+"id": 36288,
+"actor": 1,
+"t": 1426,
+"text": "XD",
+"conversation": 10244
+},
+{
+"id": 36289,
+"actor": 8,
+"t": 1435,
+"text": "just want show ours set",
+"conversation": 10244
+},
+{
+"id": 36291,
+"actor": 5,
+"t": 1497,
+"text": "ez top",
+"conversation": 10244
+},
+{
+"id": 36297,
+"actor": 6,
+"t": 1705,
+"text": "dont understand why play am if u dont know  [SEPA] blink in blink out die [SEPA] fail mana void",
+"conversation": 10245
+},
+{
+"id": 36298,
+"actor": 9,
+"t": 1718,
+"text": "Ez top.. 2 vs 1 still EZ [SEPA] EZ Carry.. Ez Blame",
+"conversation": 10245
+},
+{
+"id": 36299,
+"actor": 5,
+"t": 1726,
+"text": "dont blame",
+"conversation": 10245
+},
+{
+"id": 36300,
+"actor": 9,
+"t": 1726,
+"text": "lol",
+"conversation": 10245
+},
+{
+"id": 36301,
+"actor": 10,
+"t": 1730,
+"text": "lol",
+"conversation": 10245
+},
+{
+"id": 36302,
+"actor": 6,
+"t": 1731,
+"text": "4th pick am like a boss",
+"conversation": 10245
+},
+{
+"id": 36303,
+"actor": 10,
+"t": 1732,
+"text": "noob am",
+"conversation": 10245
+},
+{
+"id": 36304,
+"actor": 1,
+"t": 1732,
+"text": "crybabies [SEPA] ur all shit",
+"conversation": 10245
+},
+{
+"id": 36305,
+"actor": 6,
+"t": 1734,
+"text": "fuck your mother maybe",
+"conversation": 10245
+},
+{
+"id": 36306,
+"actor": 5,
+"t": 1735,
+"text": "im suppose to win",
+"conversation": 10245
+},
+{
+"id": 36307,
+"actor": 9,
+"t": 1738,
+"text": "BLAME TIMEE",
+"conversation": 10245
+},
+{
+"id": 36308,
+"actor": 5,
+"t": 1775,
+"text": "btw [SEPA] dnt get reaped [SEPA] scepter liao [SEPA] 30 sec added time",
+"conversation": 10245
+},
+{
+"id": 36309,
+"actor": 6,
+"t": 1794,
+"text": "i raped am mother",
+"conversation": 10245
+},
+{
+"id": 36310,
+"actor": 3,
+"t": 1914,
+"text": "hi",
+"conversation": 10246
+},
+{
+"id": 36313,
+"actor": 10,
+"t": 1967,
+"text": "ty",
+"conversation": 10246
+},
+{
+"id": 36316,
+"actor": 10,
+"t": 2003,
+"text": "end now [SEPA] wtf [SEPA] pls",
+"conversation": 10246
+},
+{
+"id": 36320,
+"actor": 4,
+"t": 2043,
+"text": "gg",
+"conversation": 10246
+},
+{
+"id": 36321,
+"actor": 1,
+"t": 2056,
+"text": "nice AM pick",
+"conversation": 10246
+}
+]
+},
+{
+"game_id": 2453,
+"game": "dota",
+"header": "Match 2453 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -17,
+"chat": true,
+"uid": 37280,
+"line": "-00:17 chat P2 [radiant] #37280: blue afk [SEPA] can u please wait?"
+},
+{
+"t": -12,
+"chat": true,
+"uid": 37281,
+"line": "-00:12 chat P7 [dire] #37281: team afk)"
+},
+{
+"t": 297,
+"chat": true,
+"uid": null,
+"line": "04:57 chat P6 [dire]: ez"
+},
+{
+"t": 371,
+"chat": true,
+"uid": 37283,
+"line": "06:11 chat P6 [dire] #37283: gg"
+},
+{
+"t": 375,
+"chat": true,
+"uid": 37284,
+"line": "06:15 chat P1 [radiant] #37284: gg [SEPA] ty next? [SEPA] if you let us push through fast, we can end at min 15 [SEPA] we both can do another"
+},
+{
+"t": 420,
+"chat": true,
+"uid": 37285,
+"line": "07:00 chat P9 [dire] #37285: fuck you"
+},
+{
+"t": 568,
+"chat": true,
+"uid": 37286,
+"line": "09:28 chat P1 [radiant] #37286: just let us push?"
+},
+{
+"t": 758,
+"chat": true,
+"uid": 37287,
+"line": "12:38 chat P4 [radiant] #37287: btw AM nice blink into stun :D"
+},
+{
+"t": 809,
+"chat": true,
+"uid": 37288,
+"line": "13:29 chat P6 [dire] #37288: hahah"
+},
+{
+"t": 820,
+"chat": true,
+"uid": null,
+"line": "13:40 chat P5 [radiant]: rq"
+},
+{
+"t": 820,
+"chat": true,
+"uid": 37290,
+"line": "13:40 chat P8 [dire] #37290: w8"
+},
+{
+"t": 820,
+"chat": true,
+"uid": 37291,
+"line": "13:40 chat P2 [radiant] #37291: he commin?"
+},
+{
+"t": 820,
+"chat": true,
+"uid": 37292,
+"line": "13:40 chat P8 [dire] #37292: y"
+},
+{
+"t": 1167,
+"chat": true,
+"uid": 37293,
+"line": "19:27 chat P1 [radiant] #37293: disconnect [SEPA] come on"
+},
+{
+"t": 1541,
+"chat": true,
+"uid": 37294,
+"line": "25:41 chat P2 [radiant] #37294: y u no def?"
+},
+{
+"t": 1611,
+"chat": true,
+"uid": 37295,
+"line": "26:51 chat P1 [radiant] #37295: ez"
+}
+],
+"units": [
+{
+"id": 37280,
+"actor": 2,
+"t": -17,
+"text": "blue afk [SEPA] can u please wait?",
+"conversation": 10481
+},
+{
+"id": 37281,
+"actor": 7,
+"t": -12,
+"text": "team afk)",
+"conversation": 10481
+},
+{
+"id": 37283,
+"actor": 6,
+"t": 371,
+"text": "gg",
+"conversation": 10483
+},
+{
+"id": 37284,
+"actor": 1,
+"t": 375,
+"text": "gg [SEPA] ty next? [SEPA] if you let us push through fast, we can end at min 15 [SEPA] we both can do another",
+"conversation": 10483
+},
+{
+"id": 37285,
+"actor": 9,
+"t": 420,
+"text": "fuck you",
+"conversation": 10483
+},
+{
+"id": 37286,
+"actor": 1,
+"t": 568,
+"text": "just let us push?",
+"conversation": 10484
+},
+{
+"id": 37287,
+"actor": 4,
+"t": 758,
+"text": "btw AM nice blink into stun :D",
+"conversation": 10485
+},
+{
+"id": 37288,
+"actor": 6,
+"t": 809,
+"text": "hahah",
+"conversation": 10485
+},
+{
+"id": 37290,
+"actor": 8,
+"t": 820,
+"text": "w8",
+"conversation": 10485
+},
+{
+"id": 37291,
+"actor": 2,
+"t": 820,
+"text": "he commin?",
+"conversation": 10485
+},
+{
+"id": 37292,
+"actor": 8,
+"t": 820,
+"text": "y",
+"conversation": 10485
+},
+{
+"id": 37293,
+"actor": 1,
+"t": 1167,
+"text": "disconnect [SEPA] come on",
+"conversation": 10486
+},
+{
+"id": 37294,
+"actor": 2,
+"t": 1541,
+"text": "y u no def?",
+"conversation": 10487
+},
+{
+"id": 37295,
+"actor": 1,
+"t": 1611,
+"text": "ez",
+"conversation": 10488
+}
+]
+},
+{
+"game_id": 2466,
+"game": "dota",
+"header": "Match 2466 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 150,
+"chat": true,
+"uid": 37558,
+"line": "02:30 chat P2 [radiant] #37558: ??"
+}
+],
+"units": [
+{
+"id": 37558,
+"actor": 2,
+"t": 150,
+"text": "??",
+"conversation": 10557
+}
+]
+},
+{
+"game_id": 2516,
+"game": "dota",
+"header": "Match 2516 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 182,
+"chat": true,
+"uid": 38376,
+"line": "03:02 chat P3 [radiant] #38376: )"
+},
+{
+"t": 252,
+"chat": true,
+"uid": null,
+"line": "04:12 chat P5 [radiant]: wait"
+},
+{
+"t": 252,
+"chat": true,
+"uid": null,
+"line": "04:12 chat P3 [radiant]: ?"
+},
+{
+"t": 710,
+"chat": true,
+"uid": 38379,
+"line": "11:50 chat P9 [dire] #38379: this void ;d [SEPA] so retard"
+},
+{
+"t": 798,
+"chat": true,
+"uid": 38380,
+"line": "13:18 chat P8 [dire] #38380: xaxa bog"
+},
+{
+"t": 1124,
+"chat": true,
+"uid": 38381,
+"line": "18:44 chat P9 [dire] #38381: for me"
+},
+{
+"t": 1627,
+"chat": true,
+"uid": null,
+"line": "27:07 chat P9 [dire]: hah ez"
+},
+{
+"t": 2232,
+"chat": true,
+"uid": 38383,
+"line": "37:12 chat P9 [dire] #38383: void noob"
+},
+{
+"t": 2653,
+"chat": true,
+"uid": 38384,
+"line": "44:13 chat P8 [dire] #38384: Run bitch"
+},
+{
+"t": 2777,
+"chat": true,
+"uid": null,
+"line": "46:17 chat P9 [dire]: NICE"
+},
+{
+"t": 2848,
+"chat": true,
+"uid": 38386,
+"line": "47:28 chat P10 [dire] #38386: GG"
+},
+{
+"t": 2864,
+"chat": true,
+"uid": 38387,
+"line": "47:44 chat P9 [dire] #38387: Ez [SEPA] invoker"
+}
+],
+"units": [
+{
+"id": 38376,
+"actor": 3,
+"t": 182,
+"text": ")",
+"conversation": 10788
+},
+{
+"id": 38379,
+"actor": 9,
+"t": 710,
+"text": "this void ;d [SEPA] so retard",
+"conversation": 10790
+},
+{
+"id": 38380,
+"actor": 8,
+"t": 798,
+"text": "xaxa bog",
+"conversation": 10791
+},
+{
+"id": 38381,
+"actor": 9,
+"t": 1124,
+"text": "for me",
+"conversation": 10792
+},
+{
+"id": 38383,
+"actor": 9,
+"t": 2232,
+"text": "void noob",
+"conversation": 10794
+},
+{
+"id": 38384,
+"actor": 8,
+"t": 2653,
+"text": "Run bitch",
+"conversation": 10795
+},
+{
+"id": 38386,
+"actor": 10,
+"t": 2848,
+"text": "GG",
+"conversation": 10797
+},
+{
+"id": 38387,
+"actor": 9,
+"t": 2864,
+"text": "Ez [SEPA] invoker",
+"conversation": 10797
+}
+]
+},
+{
+"game_id": 2654,
+"game": "dota",
+"header": "Match 2654 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -84,
+"chat": true,
+"uid": 40009,
+"line": "-01:24 chat P5 [radiant] #40009: :D:D:D"
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40010,
+"line": "-01:24 chat P2 [radiant] #40010: w8 pls"
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40011,
+"line": "-01:24 chat P7 [dire] #40011: Zzzzzzz"
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40012,
+"line": "-01:24 chat P2 [radiant] #40012: come on man"
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40013,
+"line": "-01:24 chat P7 [dire] #40013: Really? He is off since 2-3 minutes."
+},
+{
+"t": -84,
+"chat": true,
+"uid": null,
+"line": "-01:24 chat P8 [dire]: just go and we will wait when it starts.."
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40015,
+"line": "-01:24 chat P7 [dire] #40015: I dont wanna wait 5 min for anybody who doesnt comes back"
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40016,
+"line": "-01:24 chat P8 [dire] #40016: 1:23 left"
+},
+{
+"t": -84,
+"chat": true,
+"uid": 40017,
+"line": "-01:24 chat P2 [radiant] #40017: he comeback  [SEPA] he is on dota!"
+},
+{
+"t": -83,
+"chat": true,
+"uid": 40018,
+"line": "-01:23 chat P3 [radiant] #40018: w8 dont be tard"
+},
+{
+"t": -82,
+"chat": true,
+"uid": 40019,
+"line": "-01:22 chat P7 [dire] #40019: ..."
+},
+{
+"t": -82,
+"chat": true,
+"uid": null,
+"line": "-01:22 chat P2 [radiant]: look man, he is on dota"
+},
+{
+"t": -74,
+"chat": true,
+"uid": 40021,
+"line": "-01:14 chat P7 [dire] #40021: Profile is private [SEPA] And heard that often enough [SEPA] But hes here, fine now"
+},
+{
+"t": -55,
+"chat": true,
+"uid": 40022,
+"line": "-00:55 chat P5 [radiant] #40022: marko the best"
+},
+{
+"t": -48,
+"chat": true,
+"uid": 40023,
+"line": "-00:48 chat P4 [radiant] #40023: narco"
+},
+{
+"t": -44,
+"chat": true,
+"uid": 40024,
+"line": "-00:44 chat P5 [radiant] #40024: :D:D:D:D"
+},
+{
+"t": -43,
+"chat": true,
+"uid": 40025,
+"line": "-00:43 chat P4 [radiant] #40025: XD"
+},
+{
+"t": 917,
+"chat": true,
+"uid": 40026,
+"line": "15:17 chat P3 [radiant] #40026: w8"
+},
+{
+"t": 917,
+"chat": true,
+"uid": 40027,
+"line": "15:17 chat P4 [radiant] #40027: moron they waited u [SEPA] itde"
+},
+{
+"t": 936,
+"chat": true,
+"uid": 40028,
+"line": "15:36 chat P7 [dire] #40028: See ... this is why i think nobody should pause ..."
+},
+{
+"t": 946,
+"chat": true,
+"uid": null,
+"line": "15:46 chat P3 [radiant]: he is moron [SEPA] report [SEPA] him"
+},
+{
+"t": 955,
+"chat": true,
+"uid": 40030,
+"line": "15:55 chat P1 [radiant] #40030: hes here"
+},
+{
+"t": 957,
+"chat": true,
+"uid": 40031,
+"line": "15:57 chat P7 [dire] #40031: Yeah, and we are the one with the damage"
+},
+{
+"t": 1288,
+"chat": true,
+"uid": 40032,
+"line": "21:28 chat P4 [radiant] #40032: nice combo [SEPA] :D"
+},
+{
+"t": 2423,
+"chat": true,
+"uid": 40033,
+"line": "40:23 chat P5 [radiant] #40033: gg :)"
+},
+{
+"t": 2496,
+"chat": true,
+"uid": 40034,
+"line": "41:36 chat P3 [radiant] #40034: g wp"
+},
+{
+"t": 2500,
+"chat": true,
+"uid": 40035,
+"line": "41:40 chat P5 [radiant] #40035: gg"
+},
+{
+"t": 2500,
+"chat": true,
+"uid": 40036,
+"line": "41:40 chat P1 [radiant] #40036: gg commend me"
+},
+{
+"t": 2500,
+"chat": true,
+"uid": 40037,
+"line": "41:40 chat P8 [dire] #40037: wp [SEPA] no"
+},
+{
+"t": 2508,
+"chat": true,
+"uid": 40038,
+"line": "41:48 chat P3 [radiant] #40038: lol"
+},
+{
+"t": 2509,
+"chat": true,
+"uid": 40039,
+"line": "41:49 chat P7 [dire] #40039: Who about no  you stupid whore?"
+},
+{
+"t": 2510,
+"chat": true,
+"uid": 40040,
+"line": "41:50 chat P3 [radiant] #40040: comend [SEPA] tide"
+}
+],
+"units": [
+{
+"id": 40009,
+"actor": 5,
+"t": -84,
+"text": ":D:D:D",
+"conversation": 11338
+},
+{
+"id": 40010,
+"actor": 2,
+"t": -84,
+"text": "w8 pls",
+"conversation": 11338
+},
+{
+"id": 40011,
+"actor": 7,
+"t": -84,
+"text": "Zzzzzzz",
+"conversation": 11338
+},
+{
+"id": 40012,
+"actor": 2,
+"t": -84,
+"text": "come on man",
+"conversation": 11338
+},
+{
+"id": 40013,
+"actor": 7,
+"t": -84,
+"text": "Really? He is off since 2-3 minutes.",
+"conversation": 11338
+},
+{
+"id": 40015,
+"actor": 7,
+"t": -84,
+"text": "I dont wanna wait 5 min for anybody who doesnt comes back",
+"conversation": 11338
+},
+{
+"id": 40016,
+"actor": 8,
+"t": -84,
+"text": "1:23 left",
+"conversation": 11338
+},
+{
+"id": 40017,
+"actor": 2,
+"t": -84,
+"text": "he comeback  [SEPA] he is on dota!",
+"conversation": 11338
+},
+{
+"id": 40018,
+"actor": 3,
+"t": -83,
+"text": "w8 dont be tard",
+"conversation": 11338
+},
+{
+"id": 40019,
+"actor": 7,
+"t": -82,
+"text": "...",
+"conversation": 11338
+},
+{
+"id": 40021,
+"actor": 7,
+"t": -74,
+"text": "Profile is private [SEPA] And heard that often enough [SEPA] But hes here, fine now",
+"conversation": 11338
+},
+{
+"id": 40022,
+"actor": 5,
+"t": -55,
+"text": "marko the best",
+"conversation": 11338
+},
+{
+"id": 40023,
+"actor": 4,
+"t": -48,
+"text": "narco",
+"conversation": 11338
+},
+{
+"id": 40024,
+"actor": 5,
+"t": -44,
+"text": ":D:D:D:D",
+"conversation": 11338
+},
+{
+"id": 40025,
+"actor": 4,
+"t": -43,
+"text": "XD",
+"conversation": 11338
+},
+{
+"id": 40026,
+"actor": 3,
+"t": 917,
+"text": "w8",
+"conversation": 11339
+},
+{
+"id": 40027,
+"actor": 4,
+"t": 917,
+"text": "moron they waited u [SEPA] itde",
+"conversation": 11339
+},
+{
+"id": 40028,
+"actor": 7,
+"t": 936,
+"text": "See ... this is why i think nobody should pause ...",
+"conversation": 11339
+},
+{
+"id": 40030,
+"actor": 1,
+"t": 955,
+"text": "hes here",
+"conversation": 11339
+},
+{
+"id": 40031,
+"actor": 7,
+"t": 957,
+"text": "Yeah, and we are the one with the damage",
+"conversation": 11339
+},
+{
+"id": 40032,
+"actor": 4,
+"t": 1288,
+"text": "nice combo [SEPA] :D",
+"conversation": 11340
+},
+{
+"id": 40033,
+"actor": 5,
+"t": 2423,
+"text": "gg :)",
+"conversation": 11341
+},
+{
+"id": 40034,
+"actor": 3,
+"t": 2496,
+"text": "g wp",
+"conversation": 11342
+},
+{
+"id": 40035,
+"actor": 5,
+"t": 2500,
+"text": "gg",
+"conversation": 11342
+},
+{
+"id": 40036,
+"actor": 1,
+"t": 2500,
+"text": "gg commend me",
+"conversation": 11342
+},
+{
+"id": 40037,
+"actor": 8,
+"t": 2500,
+"text": "wp [SEPA] no",
+"conversation": 11342
+},
+{
+"id": 40038,
+"actor": 3,
+"t": 2508,
+"text": "lol",
+"conversation": 11342
+},
+{
+"id": 40039,
+"actor": 7,
+"t": 2509,
+"text": "Who about no  you stupid whore?",
+"conversation": 11342
+},
+{
+"id": 40040,
+"actor": 3,
+"t": 2510,
+"text": "comend [SEPA] tide",
+"conversation": 11342
+}
+]
+},
+{
+"game_id": 2670,
+"game": "dota",
+"header": "Match 2670 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -151,
+"chat": true,
+"uid": 40143,
+"line": "-02:31 chat P1 [radiant] #40143: report timber pls"
+},
+{
+"t": -143,
+"chat": true,
+"uid": null,
+"line": "-02:23 chat P10 [dire]: reason?"
+},
+{
+"t": 413,
+"chat": true,
+"uid": 40145,
+"line": "06:53 chat P10 [dire] #40145: wtf"
+},
+{
+"t": 421,
+"chat": true,
+"uid": 40146,
+"line": "07:01 chat P1 [radiant] #40146: nice reaction [SEPA] noob"
+},
+{
+"t": 434,
+"chat": true,
+"uid": 40147,
+"line": "07:14 chat P10 [dire] #40147: fcup kid"
+},
+{
+"t": 671,
+"chat": true,
+"uid": 40148,
+"line": "11:11 chat P5 [radiant] #40148: HAHAH [SEPA] HAHA"
+},
+{
+"t": 911,
+"chat": true,
+"uid": 40149,
+"line": "15:11 chat P6 [dire] #40149: WHAT"
+},
+{
+"t": 936,
+"chat": true,
+"uid": 40150,
+"line": "15:36 chat P10 [dire] #40150: lol [SEPA] 0 assists [SEPA] for timber"
+},
+{
+"t": 948,
+"chat": true,
+"uid": 40151,
+"line": "15:48 chat P5 [radiant] #40151: stfu [SEPA] ez botoom"
+},
+{
+"t": 957,
+"chat": true,
+"uid": 40152,
+"line": "15:57 chat P10 [dire] #40152: Ok"
+},
+{
+"t": 959,
+"chat": true,
+"uid": 40153,
+"line": "15:59 chat P5 [radiant] #40153: clock noob"
+},
+{
+"t": 1063,
+"chat": true,
+"uid": null,
+"line": "17:43 chat P5 [radiant]: ez [SEPA] ez wr"
+},
+{
+"t": 1234,
+"chat": true,
+"uid": 40155,
+"line": "20:34 chat P9 [dire] #40155: can u leave plz and save us time <3"
+},
+{
+"t": 1290,
+"chat": true,
+"uid": 40156,
+"line": "21:30 chat P10 [dire] #40156: lol"
+},
+{
+"t": 1783,
+"chat": true,
+"uid": 40157,
+"line": "29:43 chat P10 [dire] #40157: leave pls [SEPA] go end"
+},
+{
+"t": 1914,
+"chat": true,
+"uid": 40158,
+"line": "31:54 chat P3 [radiant] #40158: gg wp ez game"
+}
+],
+"units": [
+{
+"id": 40143,
+"actor": 1,
+"t": -151,
+"text": "report timber pls",
+"conversation": 11376
+},
+{
+"id": 40145,
+"actor": 10,
+"t": 413,
+"text": "wtf",
+"conversation": 11377
+},
+{
+"id": 40146,
+"actor": 1,
+"t": 421,
+"text": "nice reaction [SEPA] noob",
+"conversation": 11377
+},
+{
+"id": 40147,
+"actor": 10,
+"t": 434,
+"text": "fcup kid",
+"conversation": 11377
+},
+{
+"id": 40148,
+"actor": 5,
+"t": 671,
+"text": "HAHAH [SEPA] HAHA",
+"conversation": 11378
+},
+{
+"id": 40149,
+"actor": 6,
+"t": 911,
+"text": "WHAT",
+"conversation": 11379
+},
+{
+"id": 40150,
+"actor": 10,
+"t": 936,
+"text": "lol [SEPA] 0 assists [SEPA] for timber",
+"conversation": 11379
+},
+{
+"id": 40151,
+"actor": 5,
+"t": 948,
+"text": "stfu [SEPA] ez botoom",
+"conversation": 11379
+},
+{
+"id": 40152,
+"actor": 10,
+"t": 957,
+"text": "Ok",
+"conversation": 11379
+},
+{
+"id": 40153,
+"actor": 5,
+"t": 959,
+"text": "clock noob",
+"conversation": 11379
+},
+{
+"id": 40155,
+"actor": 9,
+"t": 1234,
+"text": "can u leave plz and save us time <3",
+"conversation": 11381
+},
+{
+"id": 40156,
+"actor": 10,
+"t": 1290,
+"text": "lol",
+"conversation": 11381
+},
+{
+"id": 40157,
+"actor": 10,
+"t": 1783,
+"text": "leave pls [SEPA] go end",
+"conversation": 11382
+},
+{
+"id": 40158,
+"actor": 3,
+"t": 1914,
+"text": "gg wp ez game",
+"conversation": 11383
+}
+]
+},
+{
+"game_id": 2700,
+"game": "dota",
+"header": "Match 2700 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 203,
+"chat": true,
+"uid": 40497,
+"line": "03:23 chat P4 [radiant] #40497: wait please [SEPA] fair game [SEPA] this is rank matched"
+},
+{
+"t": 203,
+"chat": true,
+"uid": 40498,
+"line": "03:23 chat P3 [radiant] #40498: wait pls"
+},
+{
+"t": 203,
+"chat": true,
+"uid": 40499,
+"line": "03:23 chat P9 [dire] #40499: np"
+},
+{
+"t": 203,
+"chat": true,
+"uid": 40500,
+"line": "03:23 chat P3 [radiant] #40500: ty"
+},
+{
+"t": 203,
+"chat": true,
+"uid": 40501,
+"line": "03:23 chat P4 [radiant] #40501: if you wont wait go public then"
+},
+{
+"t": 930,
+"chat": true,
+"uid": null,
+"line": "15:30 chat P4 [radiant]: that ghost haha"
+},
+{
+"t": 1116,
+"chat": true,
+"uid": 40503,
+"line": "18:36 chat P4 [radiant] #40503: LOL [SEPA] Sorry"
+},
+{
+"t": 1216,
+"chat": true,
+"uid": 40504,
+"line": "20:16 chat P8 [dire] #40504: w8 fuckers"
+},
+{
+"t": 1220,
+"chat": true,
+"uid": 40505,
+"line": "20:20 chat P4 [radiant] #40505: really? [SEPA] you guys didnt wait us"
+},
+{
+"t": 1233,
+"chat": true,
+"uid": 40506,
+"line": "20:33 chat P3 [radiant] #40506: pause guys"
+},
+{
+"t": 1258,
+"chat": true,
+"uid": 40507,
+"line": "20:58 chat P2 [radiant] #40507: jakiro don't pause -..-"
+},
+{
+"t": 1442,
+"chat": true,
+"uid": 40508,
+"line": "24:02 chat P6 [dire] #40508: aie ya"
+},
+{
+"t": 1546,
+"chat": true,
+"uid": 40509,
+"line": "25:46 chat P4 [radiant] #40509: zzz [SEPA] wrong turn"
+},
+{
+"t": 1626,
+"chat": true,
+"uid": 40510,
+"line": "27:06 chat P4 [radiant] #40510: roshan"
+},
+{
+"t": 1697,
+"chat": true,
+"uid": 40511,
+"line": "28:17 chat P4 [radiant] #40511: ghost [SEPA] zzz [SEPA] im scared of ghots [SEPA] ghost"
+},
+{
+"t": 1713,
+"chat": true,
+"uid": 40512,
+"line": "28:33 chat P8 [dire] #40512: dnt b so happy pudge"
+},
+{
+"t": 1719,
+"chat": true,
+"uid": 40513,
+"line": "28:39 chat P4 [radiant] #40513: rea;;y [SEPA] really [SEPA] im not"
+},
+{
+"t": 1976,
+"chat": true,
+"uid": 40514,
+"line": "32:56 chat P8 [dire] #40514: i quit bye"
+},
+{
+"t": 1995,
+"chat": true,
+"uid": 40515,
+"line": "33:15 chat P7 [dire] #40515: he quits, then report [SEPA] simple"
+},
+{
+"t": 2001,
+"chat": true,
+"uid": 40516,
+"line": "33:21 chat P4 [radiant] #40516: ye [SEPA] haha"
+},
+{
+"t": 2006,
+"chat": true,
+"uid": 40517,
+"line": "33:26 chat P8 [dire] #40517: i will fcker"
+},
+{
+"t": 2021,
+"chat": true,
+"uid": 40518,
+"line": "33:41 chat P6 [dire] #40518: fuckin craos [SEPA] craps"
+},
+{
+"t": 2101,
+"chat": true,
+"uid": 40519,
+"line": "35:01 chat P4 [radiant] #40519: legion [SEPA] what now? [SEPA] im happy [SEPA] and"
+},
+{
+"t": 2113,
+"chat": true,
+"uid": null,
+"line": "35:13 chat P5 [radiant]: give me damage legion"
+},
+{
+"t": 2114,
+"chat": true,
+"uid": 40521,
+"line": "35:14 chat P4 [radiant] #40521: you mad?"
+},
+{
+"t": 2116,
+"chat": true,
+"uid": 40522,
+"line": "35:16 chat P8 [dire] #40522: yeah u r"
+},
+{
+"t": 2139,
+"chat": true,
+"uid": 40523,
+"line": "35:39 chat P4 [radiant] #40523: fuck you self legion"
+},
+{
+"t": 2145,
+"chat": true,
+"uid": 40524,
+"line": "35:45 chat P8 [dire] #40524: lol [SEPA] how ? teach me"
+},
+{
+"t": 2161,
+"chat": true,
+"uid": 40525,
+"line": "36:01 chat P4 [radiant] #40525: i dont know [SEPA] just fuck your self"
+},
+{
+"t": 2207,
+"chat": true,
+"uid": 40526,
+"line": "36:47 chat P1 [radiant] #40526: gg"
+},
+{
+"t": 2224,
+"chat": true,
+"uid": 40527,
+"line": "37:04 chat P3 [radiant] #40527: mega creeps"
+},
+{
+"t": 2224,
+"chat": true,
+"uid": 40528,
+"line": "37:04 chat P8 [dire] #40528: end"
+},
+{
+"t": 2235,
+"chat": true,
+"uid": 40529,
+"line": "37:15 chat P1 [radiant] #40529: ggwp"
+},
+{
+"t": 2236,
+"chat": true,
+"uid": 40530,
+"line": "37:16 chat P4 [radiant] #40530: legion noob"
+},
+{
+"t": 2238,
+"chat": true,
+"uid": 40531,
+"line": "37:18 chat P8 [dire] #40531: its d end"
+},
+{
+"t": 2238,
+"chat": true,
+"uid": 40532,
+"line": "37:18 chat P5 [radiant] #40532: gg"
+},
+{
+"t": 2239,
+"chat": true,
+"uid": 40533,
+"line": "37:19 chat P3 [radiant] #40533: wp"
+},
+{
+"t": 2245,
+"chat": true,
+"uid": 40534,
+"line": "37:25 chat P2 [radiant] #40534: GG"
+},
+{
+"t": 2246,
+"chat": true,
+"uid": 40535,
+"line": "37:26 chat P8 [dire] #40535: lol"
+},
+{
+"t": 2250,
+"chat": true,
+"uid": null,
+"line": "37:30 chat P3 [radiant]: njoobs  [SEPA] ez"
+},
+{
+"t": 2254,
+"chat": true,
+"uid": 40537,
+"line": "37:34 chat P8 [dire] #40537: check my account"
+},
+{
+"t": 2258,
+"chat": true,
+"uid": null,
+"line": "37:38 chat P4 [radiant]: then"
+},
+{
+"t": 2263,
+"chat": true,
+"uid": 40539,
+"line": "37:43 chat P3 [radiant] #40539: we saw you"
+},
+{
+"t": 2264,
+"chat": true,
+"uid": null,
+"line": "37:44 chat P4 [radiant]: what is on your acc"
+},
+{
+"t": 2265,
+"chat": true,
+"uid": 40541,
+"line": "37:45 chat P8 [dire] #40541: EZ"
+},
+{
+"t": 2268,
+"chat": true,
+"uid": 40542,
+"line": "37:48 chat P4 [radiant] #40542: 1k mmr?"
+},
+{
+"t": 2271,
+"chat": true,
+"uid": 40543,
+"line": "37:51 chat P8 [dire] #40543: ur ass"
+},
+{
+"t": 2273,
+"chat": true,
+"uid": 40544,
+"line": "37:53 chat P4 [radiant] #40544: go kill your self"
+},
+{
+"t": 2273,
+"chat": true,
+"uid": 40545,
+"line": "37:53 chat P3 [radiant] #40545: noi need for your account"
+},
+{
+"t": 2278,
+"chat": true,
+"uid": 40546,
+"line": "37:58 chat P4 [radiant] #40546: hahaha [SEPA] account then [SEPA] 1k mmr [SEPA] fuck your self dude [SEPA] HAHA [SEPA] ./."
+},
+{
+"t": 2291,
+"chat": true,
+"uid": 40547,
+"line": "38:11 chat P3 [radiant] #40547: haha"
+},
+{
+"t": 2291,
+"chat": true,
+"uid": 40548,
+"line": "38:11 chat P8 [dire] #40548: lol"
+},
+{
+"t": 2294,
+"chat": true,
+"uid": 40549,
+"line": "38:14 chat P3 [radiant] #40549: haha"
+},
+{
+"t": 2295,
+"chat": true,
+"uid": 40550,
+"line": "38:15 chat P8 [dire] #40550: u too"
+},
+{
+"t": 2296,
+"chat": true,
+"uid": 40551,
+"line": "38:16 chat P3 [radiant] #40551: haha [SEPA] wkwkwkwkw"
+}
+],
+"units": [
+{
+"id": 40497,
+"actor": 4,
+"t": 203,
+"text": "wait please [SEPA] fair game [SEPA] this is rank matched",
+"conversation": 11497
+},
+{
+"id": 40498,
+"actor": 3,
+"t": 203,
+"text": "wait pls",
+"conversation": 11497
+},
+{
+"id": 40499,
+"actor": 9,
+"t": 203,
+"text": "np",
+"conversation": 11497
+},
+{
+"id": 40500,
+"actor": 3,
+"t": 203,
+"text": "ty",
+"conversation": 11497
+},
+{
+"id": 40501,
+"actor": 4,
+"t": 203,
+"text": "if you wont wait go public then",
+"conversation": 11497
+},
+{
+"id": 40503,
+"actor": 4,
+"t": 1116,
+"text": "LOL [SEPA] Sorry",
+"conversation": 11499
+},
+{
+"id": 40504,
+"actor": 8,
+"t": 1216,
+"text": "w8 fuckers",
+"conversation": 11500
+},
+{
+"id": 40505,
+"actor": 4,
+"t": 1220,
+"text": "really? [SEPA] you guys didnt wait us",
+"conversation": 11500
+},
+{
+"id": 40506,
+"actor": 3,
+"t": 1233,
+"text": "pause guys",
+"conversation": 11500
+},
+{
+"id": 40507,
+"actor": 2,
+"t": 1258,
+"text": "jakiro don't pause -..-",
+"conversation": 11500
+},
+{
+"id": 40508,
+"actor": 6,
+"t": 1442,
+"text": "aie ya",
+"conversation": 11501
+},
+{
+"id": 40509,
+"actor": 4,
+"t": 1546,
+"text": "zzz [SEPA] wrong turn",
+"conversation": 11502
+},
+{
+"id": 40510,
+"actor": 4,
+"t": 1626,
+"text": "roshan",
+"conversation": 11503
+},
+{
+"id": 40511,
+"actor": 4,
+"t": 1697,
+"text": "ghost [SEPA] zzz [SEPA] im scared of ghots [SEPA] ghost",
+"conversation": 11504
+},
+{
+"id": 40512,
+"actor": 8,
+"t": 1713,
+"text": "dnt b so happy pudge",
+"conversation": 11504
+},
+{
+"id": 40513,
+"actor": 4,
+"t": 1719,
+"text": "rea;;y [SEPA] really [SEPA] im not",
+"conversation": 11504
+},
+{
+"id": 40514,
+"actor": 8,
+"t": 1976,
+"text": "i quit bye",
+"conversation": 11505
+},
+{
+"id": 40515,
+"actor": 7,
+"t": 1995,
+"text": "he quits, then report [SEPA] simple",
+"conversation": 11505
+},
+{
+"id": 40516,
+"actor": 4,
+"t": 2001,
+"text": "ye [SEPA] haha",
+"conversation": 11505
+},
+{
+"id": 40517,
+"actor": 8,
+"t": 2006,
+"text": "i will fcker",
+"conversation": 11505
+},
+{
+"id": 40518,
+"actor": 6,
+"t": 2021,
+"text": "fuckin craos [SEPA] craps",
+"conversation": 11505
+},
+{
+"id": 40519,
+"actor": 4,
+"t": 2101,
+"text": "legion [SEPA] what now? [SEPA] im happy [SEPA] and",
+"conversation": 11506
+},
+{
+"id": 40521,
+"actor": 4,
+"t": 2114,
+"text": "you mad?",
+"conversation": 11506
+},
+{
+"id": 40522,
+"actor": 8,
+"t": 2116,
+"text": "yeah u r",
+"conversation": 11506
+},
+{
+"id": 40523,
+"actor": 4,
+"t": 2139,
+"text": "fuck you self legion",
+"conversation": 11506
+},
+{
+"id": 40524,
+"actor": 8,
+"t": 2145,
+"text": "lol [SEPA] how ? teach me",
+"conversation": 11506
+},
+{
+"id": 40525,
+"actor": 4,
+"t": 2161,
+"text": "i dont know [SEPA] just fuck your self",
+"conversation": 11506
+},
+{
+"id": 40526,
+"actor": 1,
+"t": 2207,
+"text": "gg",
+"conversation": 11506
+},
+{
+"id": 40527,
+"actor": 3,
+"t": 2224,
+"text": "mega creeps",
+"conversation": 11506
+},
+{
+"id": 40528,
+"actor": 8,
+"t": 2224,
+"text": "end",
+"conversation": 11506
+},
+{
+"id": 40529,
+"actor": 1,
+"t": 2235,
+"text": "ggwp",
+"conversation": 11506
+},
+{
+"id": 40530,
+"actor": 4,
+"t": 2236,
+"text": "legion noob",
+"conversation": 11506
+},
+{
+"id": 40531,
+"actor": 8,
+"t": 2238,
+"text": "its d end",
+"conversation": 11506
+},
+{
+"id": 40532,
+"actor": 5,
+"t": 2238,
+"text": "gg",
+"conversation": 11506
+},
+{
+"id": 40533,
+"actor": 3,
+"t": 2239,
+"text": "wp",
+"conversation": 11506
+},
+{
+"id": 40534,
+"actor": 2,
+"t": 2245,
+"text": "GG",
+"conversation": 11506
+},
+{
+"id": 40535,
+"actor": 8,
+"t": 2246,
+"text": "lol",
+"conversation": 11506
+},
+{
+"id": 40537,
+"actor": 8,
+"t": 2254,
+"text": "check my account",
+"conversation": 11506
+},
+{
+"id": 40539,
+"actor": 3,
+"t": 2263,
+"text": "we saw you",
+"conversation": 11506
+},
+{
+"id": 40541,
+"actor": 8,
+"t": 2265,
+"text": "EZ",
+"conversation": 11506
+},
+{
+"id": 40542,
+"actor": 4,
+"t": 2268,
+"text": "1k mmr?",
+"conversation": 11506
+},
+{
+"id": 40543,
+"actor": 8,
+"t": 2271,
+"text": "ur ass",
+"conversation": 11506
+},
+{
+"id": 40544,
+"actor": 4,
+"t": 2273,
+"text": "go kill your self",
+"conversation": 11506
+},
+{
+"id": 40545,
+"actor": 3,
+"t": 2273,
+"text": "noi need for your account",
+"conversation": 11506
+},
+{
+"id": 40546,
+"actor": 4,
+"t": 2278,
+"text": "hahaha [SEPA] account then [SEPA] 1k mmr [SEPA] fuck your self dude [SEPA] HAHA [SEPA] ./.",
+"conversation": 11506
+},
+{
+"id": 40547,
+"actor": 3,
+"t": 2291,
+"text": "haha",
+"conversation": 11506
+},
+{
+"id": 40548,
+"actor": 8,
+"t": 2291,
+"text": "lol",
+"conversation": 11506
+},
+{
+"id": 40549,
+"actor": 3,
+"t": 2294,
+"text": "haha",
+"conversation": 11506
+},
+{
+"id": 40550,
+"actor": 8,
+"t": 2295,
+"text": "u too",
+"conversation": 11506
+},
+{
+"id": 40551,
+"actor": 3,
+"t": 2296,
+"text": "haha [SEPA] wkwkwkwkw",
+"conversation": 11506
+}
+]
+},
+{
+"game_id": 2860,
+"game": "dota",
+"header": "Match 2860 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 1763,
+"chat": true,
+"uid": 42458,
+"line": "29:23 chat P5 [radiant] #42458: ?"
+},
+{
+"t": 2364,
+"chat": true,
+"uid": 42459,
+"line": "39:24 chat P6 [dire] #42459: that fucking ranked game  [SEPA] games  [SEPA] i hate all of this fucking retards  [SEPA] idiots  [SEPA] any vision any sentry  [SEPA] nice team  [SEPA] we have fucking 2 support"
+},
+{
+"t": 2467,
+"chat": true,
+"uid": 42460,
+"line": "41:07 chat P6 [dire] #42460: go fucking idiots  [SEPA] nice  [SEPA] so nice"
+},
+{
+"t": 2497,
+"chat": true,
+"uid": 42461,
+"line": "41:37 chat P5 [radiant] #42461: :/"
+},
+{
+"t": 2835,
+"chat": true,
+"uid": 42462,
+"line": "47:15 chat P2 [radiant] #42462: gg"
+},
+{
+"t": 2838,
+"chat": true,
+"uid": 42463,
+"line": "47:18 chat P5 [radiant] #42463: gg guys"
+},
+{
+"t": 2840,
+"chat": true,
+"uid": 42464,
+"line": "47:20 chat P1 [radiant] #42464: wp all"
+},
+{
+"t": 2846,
+"chat": true,
+"uid": null,
+"line": "47:26 chat P10 [dire]: wp spec"
+}
+],
+"units": [
+{
+"id": 42458,
+"actor": 5,
+"t": 1763,
+"text": "?",
+"conversation": 12079
+},
+{
+"id": 42459,
+"actor": 6,
+"t": 2364,
+"text": "that fucking ranked game  [SEPA] games  [SEPA] i hate all of this fucking retards  [SEPA] idiots  [SEPA] any vision any sentry  [SEPA] nice team  [SEPA] we have fucking 2 support",
+"conversation": 12080
+},
+{
+"id": 42460,
+"actor": 6,
+"t": 2467,
+"text": "go fucking idiots  [SEPA] nice  [SEPA] so nice",
+"conversation": 12081
+},
+{
+"id": 42461,
+"actor": 5,
+"t": 2497,
+"text": ":/",
+"conversation": 12081
+},
+{
+"id": 42462,
+"actor": 2,
+"t": 2835,
+"text": "gg",
+"conversation": 12082
+},
+{
+"id": 42463,
+"actor": 5,
+"t": 2838,
+"text": "gg guys",
+"conversation": 12082
+},
+{
+"id": 42464,
+"actor": 1,
+"t": 2840,
+"text": "wp all",
+"conversation": 12082
+}
+]
+},
+{
+"game_id": 2900,
+"game": "dota",
+"header": "Match 2900 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": -224,
+"chat": true,
+"uid": 43038,
+"line": "-03:44 chat P3 [radiant] #43038: pls report yellow for ruining game on purpose [SEPA] thanks"
+},
+{
+"t": -83,
+"chat": true,
+"uid": 43039,
+"line": "-01:23 chat P3 [radiant] #43039: pls report sb for ruining game on purpose [SEPA] thanks [SEPA] all i want from this game"
+},
+{
+"t": -72,
+"chat": true,
+"uid": 43040,
+"line": "-01:12 chat P7 [dire] #43040: EZ TA HARD [SEPA] :D:D:D:D:D [SEPA] MUTED ALL"
+},
+{
+"t": 118,
+"chat": true,
+"uid": null,
+"line": "01:58 chat P3 [radiant]: Pls rpeort sb [SEPA] for ruining game on purpose"
+},
+{
+"t": 195,
+"chat": true,
+"uid": 43042,
+"line": "03:15 chat P3 [radiant] #43042: pls rpeort sb [SEPA] thanks [SEPA] fucktard ruins the game on purpose pls send him to LP"
+},
+{
+"t": 336,
+"chat": true,
+"uid": null,
+"line": "05:36 chat P3 [radiant]: Pls reprot sb"
+},
+{
+"t": 342,
+"chat": true,
+"uid": null,
+"line": "05:42 chat P7 [dire]: )))))))))))))))))))000000000000000000000000000000000 [SEPA] )000000000000000000000 [SEPA] )))))))))))))))00000000000000000000 [SEPA] 0))))))))))000000000000000"
+},
+{
+"t": 534,
+"chat": true,
+"uid": 43045,
+"line": "08:54 chat P3 [radiant] #43045: pls 9 reports for sb for ruining game on purpose [SEPA] thanks"
+},
+{
+"t": 539,
+"chat": true,
+"uid": 43046,
+"line": "08:59 chat P6 [dire] #43046: STFUUU"
+},
+{
+"t": 544,
+"chat": true,
+"uid": 43047,
+"line": "09:04 chat P3 [radiant] #43047: if u report him i shut up [SEPA] just pls reprot the braidnead monkey"
+},
+{
+"t": 797,
+"chat": true,
+"uid": null,
+"line": "13:17 chat P6 [dire]: reborn"
+},
+{
+"t": 864,
+"chat": true,
+"uid": 43049,
+"line": "14:24 chat P3 [radiant] #43049: Pls report sb thanks"
+},
+{
+"t": 1138,
+"chat": true,
+"uid": 43050,
+"line": "18:58 chat P7 [dire] #43050: ))0"
+},
+{
+"t": 1261,
+"chat": true,
+"uid": 43051,
+"line": "21:01 chat P6 [dire] #43051: bara [SEPA] stop [SEPA] nice"
+},
+{
+"t": 1336,
+"chat": true,
+"uid": 43052,
+"line": "22:16 chat P8 [dire] #43052: ggwp"
+},
+{
+"t": 1338,
+"chat": true,
+"uid": null,
+"line": "22:18 chat P6 [dire]: gg"
+},
+{
+"t": 1338,
+"chat": true,
+"uid": 43054,
+"line": "22:18 chat P7 [dire] #43054: )))))))))"
+},
+{
+"t": 1341,
+"chat": true,
+"uid": 43055,
+"line": "22:21 chat P1 [radiant] #43055: worth :)"
+},
+{
+"t": 1372,
+"chat": true,
+"uid": 43056,
+"line": "22:52 chat P6 [dire] #43056: tinker 5.7k mmr say"
+},
+{
+"t": 1893,
+"chat": true,
+"uid": 43057,
+"line": "31:33 chat P8 [dire] #43057: ggwp"
+},
+{
+"t": 1896,
+"chat": true,
+"uid": null,
+"line": "31:36 chat P2 [radiant]: gg"
+}
+],
+"units": [
+{
+"id": 43038,
+"actor": 3,
+"t": -224,
+"text": "pls report yellow for ruining game on purpose [SEPA] thanks",
+"conversation": 12264
+},
+{
+"id": 43039,
+"actor": 3,
+"t": -83,
+"text": "pls report sb for ruining game on purpose [SEPA] thanks [SEPA] all i want from this game",
+"conversation": 12265
+},
+{
+"id": 43040,
+"actor": 7,
+"t": -72,
+"text": "EZ TA HARD [SEPA] :D:D:D:D:D [SEPA] MUTED ALL",
+"conversation": 12265
+},
+{
+"id": 43042,
+"actor": 3,
+"t": 195,
+"text": "pls rpeort sb [SEPA] thanks [SEPA] fucktard ruins the game on purpose pls send him to LP",
+"conversation": 12267
+},
+{
+"id": 43045,
+"actor": 3,
+"t": 534,
+"text": "pls 9 reports for sb for ruining game on purpose [SEPA] thanks",
+"conversation": 12269
+},
+{
+"id": 43046,
+"actor": 6,
+"t": 539,
+"text": "STFUUU",
+"conversation": 12269
+},
+{
+"id": 43047,
+"actor": 3,
+"t": 544,
+"text": "if u report him i shut up [SEPA] just pls reprot the braidnead monkey",
+"conversation": 12269
+},
+{
+"id": 43049,
+"actor": 3,
+"t": 864,
+"text": "Pls report sb thanks",
+"conversation": 12271
+},
+{
+"id": 43050,
+"actor": 7,
+"t": 1138,
+"text": "))0",
+"conversation": 12272
+},
+{
+"id": 43051,
+"actor": 6,
+"t": 1261,
+"text": "bara [SEPA] stop [SEPA] nice",
+"conversation": 12273
+},
+{
+"id": 43052,
+"actor": 8,
+"t": 1336,
+"text": "ggwp",
+"conversation": 12274
+},
+{
+"id": 43054,
+"actor": 7,
+"t": 1338,
+"text": ")))))))))",
+"conversation": 12274
+},
+{
+"id": 43055,
+"actor": 1,
+"t": 1341,
+"text": "worth :)",
+"conversation": 12274
+},
+{
+"id": 43056,
+"actor": 6,
+"t": 1372,
+"text": "tinker 5.7k mmr say",
+"conversation": 12274
+},
+{
+"id": 43057,
+"actor": 8,
+"t": 1893,
+"text": "ggwp",
+"conversation": 12275
+}
+]
+},
+{
+"game_id": 2901,
+"game": "dota",
+"header": "Match 2901 (Dota 2). Chat:\n",
+"lines": [
+{
+"t": 163,
+"chat": true,
+"uid": 43059,
+"line": "02:43 chat P4 [radiant] #43059: yall buns"
+},
+{
+"t": 299,
+"chat": true,
+"uid": 43060,
+"line": "04:59 chat P9 [dire] #43060: omg"
+},
+{
+"t": 299,
+"chat": true,
+"uid": 43061,
+"line": "04:59 chat P5 [radiant] #43061: LAN party nightmare"
+},
+{
+"t": 299,
+"chat": true,
+"uid": 43062,
+"line": "04:59 chat P9 [dire] #43062: se"
+},
+{
+"t": 361,
+"chat": true,
+"uid": null,
+"line": "06:01 chat P4 [radiant]: fuck bs broken hero"
+},
+{
+"t": 412,
+"chat": true,
+"uid": 43064,
+"line": "06:52 chat P9 [dire] #43064: gg"
+},
+{
+"t": 973,
+"chat": true,
+"uid": 43065,
+"line": "16:13 chat P3 [radiant] #43065: XD [SEPA] NO!! [SEPA] OMG"
+},
+{
+"t": 973,
+"chat": true,
+"uid": 43066,
+"line": "16:13 chat P9 [dire] #43066: e.e"
+},
+{
+"t": 973,
+"chat": true,
+"uid": 43067,
+"line": "16:13 chat P3 [radiant] #43067: i have 2 mg [SEPA] just 2"
+},
+{
+"t": 973,
+"chat": true,
+"uid": 43068,
+"line": "16:13 chat P9 [dire] #43068: no"
+},
+{
+"t": 973,
+"chat": true,
+"uid": null,
+"line": "16:13 chat P3 [radiant]: and im playing right now"
+},
+{
+"t": 973,
+"chat": true,
+"uid": null,
+"line": "16:13 chat P9 [dire]: is wifi"
+},
+{
+"t": 976,
+"chat": true,
+"uid": null,
+"line": "16:16 chat P8 [dire]: they live in a mountaion"
+},
+{
+"t": 980,
+"chat": true,
+"uid": 43072,
+"line": "16:20 chat P3 [radiant] #43072: mega by"
+},
+{
+"t": 1478,
+"chat": true,
+"uid": 43073,
+"line": "24:38 chat P9 [dire] #43073: carajo"
+},
+{
+"t": 1478,
+"chat": true,
+"uid": 43074,
+"line": "24:38 chat P8 [dire] #43074: u.u"
+},
+{
+"t": 1478,
+"chat": true,
+"uid": 43075,
+"line": "24:38 chat P3 [radiant] #43075: O [SEPA] M [SEPA] G"
+},
+{
+"t": 1478,
+"chat": true,
+"uid": 43076,
+"line": "24:38 chat P8 [dire] #43076: i literally wanna cry"
+},
+{
+"t": 1593,
+"chat": true,
+"uid": null,
+"line": "26:33 chat P9 [dire]: fuk"
+},
+{
+"t": 2019,
+"chat": true,
+"uid": 43078,
+"line": "33:39 chat P3 [radiant] #43078: xd"
+},
+{
+"t": 2128,
+"chat": true,
+"uid": 43079,
+"line": "35:28 chat P8 [dire] #43079: c:"
+},
+{
+"t": 2435,
+"chat": true,
+"uid": 43080,
+"line": "40:35 chat P4 [radiant] #43080: fuck off slark"
+},
+{
+"t": 2972,
+"chat": true,
+"uid": 43081,
+"line": "49:32 chat P9 [dire] #43081: wtf"
+},
+{
+"t": 2978,
+"chat": true,
+"uid": 43082,
+"line": "49:38 chat P3 [radiant] #43082: ÑOL"
+},
+{
+"t": 3001,
+"chat": true,
+"uid": 43083,
+"line": "50:01 chat P9 [dire] #43083: pls report bs y omni"
+}
+],
+"units": [
+{
+"id": 43059,
+"actor": 4,
+"t": 163,
+"text": "yall buns",
+"conversation": 12276
+},
+{
+"id": 43060,
+"actor": 9,
+"t": 299,
+"text": "omg",
+"conversation": 12277
+},
+{
+"id": 43061,
+"actor": 5,
+"t": 299,
+"text": "LAN party nightmare",
+"conversation": 12277
+},
+{
+"id": 43062,
+"actor": 9,
+"t": 299,
+"text": "se",
+"conversation": 12277
+},
+{
+"id": 43064,
+"actor": 9,
+"t": 412,
+"text": "gg",
+"conversation": 12278
+},
+{
+"id": 43065,
+"actor": 3,
+"t": 973,
+"text": "XD [SEPA] NO!! [SEPA] OMG",
+"conversation": 12280
+},
+{
+"id": 43066,
+"actor": 9,
+"t": 973,
+"text": "e.e",
+"conversation": 12280
+},
+{
+"id": 43067,
+"actor": 3,
+"t": 973,
+"text": "i have 2 mg [SEPA] just 2",
+"conversation": 12280
+},
+{
+"id": 43068,
+"actor": 9,
+"t": 973,
+"text": "no",
+"conversation": 12280
+},
+{
+"id": 43072,
+"actor": 3,
+"t": 980,
+"text": "mega by",
+"conversation": 12280
+},
+{
+"id": 43073,
+"actor": 9,
+"t": 1478,
+"text": "carajo",
+"conversation": 12281
+},
+{
+"id": 43074,
+"actor": 8,
+"t": 1478,
+"text": "u.u",
+"conversation": 12281
+},
+{
+"id": 43075,
+"actor": 3,
+"t": 1478,
+"text": "O [SEPA] M [SEPA] G",
+"conversation": 12281
+},
+{
+"id": 43076,
+"actor": 8,
+"t": 1478,
+"text": "i literally wanna cry",
+"conversation": 12281
+},
+{
+"id": 43078,
+"actor": 3,
+"t": 2019,
+"text": "xd",
+"conversation": 12283
+},
+{
+"id": 43079,
+"actor": 8,
+"t": 2128,
+"text": "c:",
+"conversation": 12284
+},
+{
+"id": 43080,
+"actor": 4,
+"t": 2435,
+"text": "fuck off slark",
+"conversation": 12285
+},
+{
+"id": 43081,
+"actor": 9,
+"t": 2972,
+"text": "wtf",
+"conversation": 12286
+},
+{
+"id": 43082,
+"actor": 3,
+"t": 2978,
+"text": "ÑOL",
+"conversation": 12286
+},
+{
+"id": 43083,
+"actor": 9,
+"t": 3001,
+"text": "pls report bs y omni",
+"conversation": 12286
+}
+]
+}
+]

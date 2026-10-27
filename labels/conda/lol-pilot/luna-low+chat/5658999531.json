@@ -1,0 +1,145 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658999531,
+ "labels": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "P8 offers good luck and a heart; friendly greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "P4 offers good luck; friendly greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "P3 says they are a little scared; self-directed, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "P5 says “no fun allowed” playfully; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "P8 sends a sad emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "P5 clarifies the prior remark was joking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "P3 says GGwp; conventional greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "P8 sends a heart.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 48,
+   "reasoning": "P1 notes ganks would help, then says no problem and teamwork; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 291,
+   "reasoning": "P10 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 293,
+   "reasoning": "P2 says to forfeit because of a foot injury and doctor visit.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 296,
+   "reasoning": "P10 says they must leave for work and asks to end; game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658999531,
+   "id": 329,
+   "reasoning": "P7 says GG; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 331,
+   "reasoning": "P1 asks why there are so many ADCs; game-related question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 340,
+   "reasoning": "P3 says ggwp; conventional greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 341,
+   "reasoning": "P7 says GG; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 342,
+   "reasoning": "P10 says “idk”; neutral response.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 343,
+   "reasoning": "P3 says “Nice”; conventionally non-toxic praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 344,
+   "reasoning": "P5 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

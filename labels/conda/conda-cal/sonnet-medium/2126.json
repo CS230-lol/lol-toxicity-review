@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2126,
+ "labels": [
+  {
+   "game": 2126,
+   "id": 32449,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32450,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32451,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32452,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32453,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32454,
+   "reasoning": "Noob insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32455,
+   "reasoning": "F, nothing toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32456,
+   "reasoning": "wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32457,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32458,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32459,
+   "reasoning": "End per convention.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32461,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32462,
+   "reasoning": "Insults team with noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32463,
+   "reasoning": "Back call.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32464,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32465,
+   "reasoning": "Sarcastic 'what a player' mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32466,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32467,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32470,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32471,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32472,
+   "reasoning": "Mocks mid's failure.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32474,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32475,
+   "reasoning": "Blaming sf.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32478,
+   "reasoning": "Noob aimed at sf.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32479,
+   "reasoning": "Mocking score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32480,
+   "reasoning": "Score question, mild mock.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32481,
+   "reasoning": "Noob aimed at sf.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32482,
+   "reasoning": "Noob aimed at sf.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:36:37+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2306,
+ "labels": [
+  {
+   "game": 2306,
+   "id": 34841,
+   "reasoning": "Single word, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34842,
+   "reasoning": "Annoyed emoticon, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34843,
+   "reasoning": "Exclamatory shout, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34844,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34845,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34846,
+   "reasoning": "EZ gloating about winning easily.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:48+00:00"
+}

@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 545,
+ "labels": [
+  {
+   "game": 545,
+   "id": 8808,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8810,
+   "reasoning": "Interjection",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8811,
+   "reasoning": "Short reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8813,
+   "reasoning": "Bare question marks",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8814,
+   "reasoning": "Reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8816,
+   "reasoning": "Question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8817,
+   "reasoning": "Gloating ez mid",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8818,
+   "reasoning": "Ok",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8819,
+   "reasoning": "Ok",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8820,
+   "reasoning": "Mocks pudge as fat, blaming",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8821,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8822,
+   "reasoning": "Mocking laughter at enemy",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8823,
+   "reasoning": "Nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8825,
+   "reasoning": "Mocking 'end masters' at enemy",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8826,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8827,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8828,
+   "reasoning": "Insult noob aimed at wr",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8830,
+   "reasoning": "ggwp and laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8831,
+   "reasoning": "Nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8833,
+   "reasoning": "Question about buyback",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8834,
+   "reasoning": "Push talk with laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8835,
+   "reasoning": "noob aimed at wr",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8836,
+   "reasoning": "noob aimed at player",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8837,
+   "reasoning": "Mocking laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8838,
+   "reasoning": "Farewell",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8839,
+   "reasoning": "Calls enemy loozer",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8843,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8844,
+   "reasoning": "Insult dick at wr",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8845,
+   "reasoning": "Asks for commend",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:27:32+00:00"
+}

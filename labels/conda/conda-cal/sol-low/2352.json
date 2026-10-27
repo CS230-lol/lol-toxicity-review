@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2352,
+ "labels": [
+  {
+   "game": 2352,
+   "id": 35733,
+   "reasoning": "A routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35734,
+   "reasoning": "Compliments opponents for shutting the speaker down with an aggressive dual lane.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35735,
+   "reasoning": "Directly abuses opponents with 'fuck you' and 'cunts'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35736,
+   "reasoning": "Tells the abusive opponent to shut up.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35737,
+   "reasoning": "Complains about opponents' aggressive dual lane without insulting them.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35738,
+   "reasoning": "Provokes the opponent by predicting their loss.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35739,
+   "reasoning": "A neutral acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35740,
+   "reasoning": "Laughter alone, with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35741,
+   "reasoning": "Taunts opponents about losing rating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35743,
+   "reasoning": "A routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35744,
+   "reasoning": "Sarcastically challenges opponents to send even more players to gank the speaker.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35745,
+   "reasoning": "Sarcastically mocks opponents for sending four players top.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35746,
+   "reasoning": "Uses Russian insults toward opponents, roughly 'fucking scum'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35748,
+   "reasoning": "Calls out a dieback; no clear mockery in the words alone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35749,
+   "reasoning": "Calls someone a 'piece of shit'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35750,
+   "reasoning": "Sarcastically disparages the speaker's team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35751,
+   "reasoning": "Tells others to finish the game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35753,
+   "reasoning": "Mocks Dusa for being angry.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35754,
+   "reasoning": "Calls players noobs.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35755,
+   "reasoning": "A routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35756,
+   "reasoning": "A routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35757,
+   "reasoning": "Requests a report against Silencer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2352,
+   "id": 35758,
+   "reasoning": "Describes Silencer screaming into the microphone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35759,
+   "reasoning": "Calls it a bad game, without targeting a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35760,
+   "reasoning": "Continues describing Silencer's microphone behavior without a new insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35761,
+   "reasoning": "Insults opponents as 'lowskill shits' and Silencer as a 'cunt'.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:34:11+00:00"
+}

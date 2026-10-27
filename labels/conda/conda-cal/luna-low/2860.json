@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2860,
+ "labels": [
+  {
+   "game": 2860,
+   "id": 42458,
+   "reasoning": "P5 sends a bare question mark; no target is clear from chat alone.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2860,
+   "id": 42459,
+   "reasoning": "P6 attacks teammates with 'retards' and 'idiots,' blaming their support and vision.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42460,
+   "reasoning": "P6 calls others idiots and uses sarcasm about the team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42461,
+   "reasoning": "P5 sends a sad emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42462,
+   "reasoning": "P2 says gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42463,
+   "reasoning": "P5 says gg guys.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42464,
+   "reasoning": "P1 says wp all.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:27:20+00:00"
+}

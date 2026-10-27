@@ -1,0 +1,138 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659351623,
+ "labels": [
+  {
+   "game": 5659351623,
+   "id": 278,
+   "reasoning": "P1 says “welp, uh, bye”; neutral departure.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 408,
+   "reasoning": "P6 uses a standalone profanity with no clear target.",
+   "label": "O",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 411,
+   "reasoning": "P1 says lol; laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 412,
+   "reasoning": "P6 thanks an opponent for LP, gloating over the outcome.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 418,
+   "reasoning": "P1 responds that they are not the one giving P6 LP; competitive banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 419,
+   "reasoning": "P6 calls Anivia a massive pussy, a direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 421,
+   "reasoning": "P1 explains being autofilled and wanting mid; neutral context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 426,
+   "reasoning": "P6 apologizes, then directs “gigantic pussy” at P1.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 428,
+   "reasoning": "P1 laughs and says they are an OTP; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 432,
+   "reasoning": "P6 says “dodge,” a game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659351623,
+   "id": 434,
+   "reasoning": "P1 explains their mid would not trade and they could not dodge.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 443,
+   "reasoning": "P6 blames P1 for not dodging and predicts their loss; taunting blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 445,
+   "reasoning": "P1 blames the 1/10 mid and adds a non-insulting remark about Jayce’s balls.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 501,
+   "reasoning": "P2 asks how they were killed in Hourglass; game question with expletive emphasis.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 503,
+   "reasoning": "P10 explains Baron got the last hit; game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659351623,
+   "id": 536,
+   "reasoning": "P9 blames Nocturne and calls them dog shit; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659351623,
+   "id": 562,
+   "reasoning": "P6 says GGEZ, gloating at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659351623,
+   "id": 564,
+   "reasoning": "P10 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

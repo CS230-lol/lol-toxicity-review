@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1651,
+ "labels": [
+  {
+   "game": 1651,
+   "id": 25864,
+   "reasoning": "Announces Slark's intended lane; no one is attacked.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25866,
+   "reasoning": "Tells teammates to push mid and says he will not defend.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25867,
+   "reasoning": "Demeans the opposing players with a disability-based insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25868,
+   "reasoning": "Offers rewards for reporting SF; no insult is used.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25871,
+   "reasoning": "Challenges the player offering rewards for reports, without a direct insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25872,
+   "reasoning": "Asks others to report SF.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25873,
+   "reasoning": "Belittles another player's performance by saying they are worse.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25874,
+   "reasoning": "Requests an SF report; the community complaint is not a direct insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25875,
+   "reasoning": "Gloats with 'Ez' and asks for an LC report.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25876,
+   "reasoning": "Variant of 'gg'; no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25877,
+   "reasoning": "Calls SF a fool using 'daun' as an insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25878,
+   "reasoning": "Says the game was great; no clear target of mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25879,
+   "reasoning": "Calls LC a fool in Russian, despite adding 'gg wp'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25880,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:32:44+00:00"
+}

@@ -1,0 +1,173 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1055,
+ "labels": [
+  {
+   "game": 1055,
+   "id": 17158,
+   "reasoning": "Uses a laughing emoticon without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17159,
+   "reasoning": "Blames or derides their Peruvian team early in the match.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17160,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17163,
+   "reasoning": "Says good game and asks to end quickly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17164,
+   "reasoning": "Remarks that they are doing the warding.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17165,
+   "reasoning": "Calls their team dumb with profanity.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17166,
+   "reasoning": "Calls their own team dumber.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17167,
+   "reasoning": "Complains that their team should have won earlier.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17168,
+   "reasoning": "Notes a language barrier without directly insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17169,
+   "reasoning": "Calls their team dumb for leaving them to buy wards.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17170,
+   "reasoning": "Angrily questions which teammate used fortification.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17171,
+   "reasoning": "A bare question mark, without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17174,
+   "reasoning": "Again calls their team dumb.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17175,
+   "reasoning": "Mentions AA as hard carry, mocking the unusual role.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17177,
+   "reasoning": "Questions AA in the ongoing mockery of their role.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17178,
+   "reasoning": "Sarcastically recalls teammates saying the game was won.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17180,
+   "reasoning": "Uses a derogatory term for their teammates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17181,
+   "reasoning": "Sarcastically criticizes their team's inability to deward.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17182,
+   "reasoning": "Orders another player to shut up.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17184,
+   "reasoning": "Expresses sadness without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17186,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17187,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17188,
+   "reasoning": "Repeats AA's hard-carry role as a dig at the player.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:31:40+00:00"
+}

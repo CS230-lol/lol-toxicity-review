@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2700,
+ "labels": [
+  {
+   "game": 2700,
+   "id": 40497,
+   "reasoning": "Asks teammates to wait and complains about rank matching; no insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40498,
+   "reasoning": "Asks others to wait; game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40499,
+   "reasoning": "Acknowledges with 'np'; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40500,
+   "reasoning": "Thanks; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40501,
+   "reasoning": "Dismissive conditional aimed at teammates who won't wait; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40503,
+   "reasoning": "Laughter and apology; friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40504,
+   "reasoning": "'fuckers' is a profane insult aimed at the opposing team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40505,
+   "reasoning": "Sarcastic complaint at teammates for not waiting; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40506,
+   "reasoning": "Requests a pause; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40507,
+   "reasoning": "Tells a player not to pause; game action talk.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40508,
+   "reasoning": "Exclamation with no target; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40509,
+   "reasoning": "'zzz' and 'wrong turn' mock a player's play without insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40510,
+   "reasoning": "Single word game call; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40511,
+   "reasoning": "Ghost talk and joking; no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40512,
+   "reasoning": "Mocks a player for being happy about pudge; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40513,
+   "reasoning": "Self-defense reply to teasing; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40514,
+   "reasoning": "Announces quitting; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40515,
+   "reasoning": "Requests a report on the player who quit; action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40516,
+   "reasoning": "Casual agreement with laugh; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40517,
+   "reasoning": "Profane threat aimed at an opponent ('fcker').",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40518,
+   "reasoning": "Profane exclamation about craps/craos; not clearly aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40519,
+   "reasoning": "Game talk and 'im happy' jab; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40521,
+   "reasoning": "Mocking taunt asking if the opponent is mad; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40522,
+   "reasoning": "Agrees the other player is mad; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40523,
+   "reasoning": "'fuck you' aimed at a player (Legion).",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40524,
+   "reasoning": "Laughs and asks how to do it; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40525,
+   "reasoning": "'just fuck your self' aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40526,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40527,
+   "reasoning": "Game talk about creeps; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40528,
+   "reasoning": "'end' call; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40529,
+   "reasoning": "Good game well played; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40530,
+   "reasoning": "'noob' aimed at a dire player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40531,
+   "reasoning": "Game-end statement; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40532,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40533,
+   "reasoning": "'wp' closing; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40534,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40535,
+   "reasoning": "Laughter; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40537,
+   "reasoning": "Taunts opponent to check account; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40539,
+   "reasoning": "Responds about having seen the opponent; ambiguous, no insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40541,
+   "reasoning": "'EZ' gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40542,
+   "reasoning": "Mocks opponent's low mmr; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40543,
+   "reasoning": "'ur ass' insult aimed at opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40544,
+   "reasoning": "'go kill your self' aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40545,
+   "reasoning": "Dismisses the account talk; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40546,
+   "reasoning": "'fuck your self dude' aimed at opponent, plus mocking mmr.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40547,
+   "reasoning": "Laughter; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40548,
+   "reasoning": "Laughter; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40549,
+   "reasoning": "Laughter; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40550,
+   "reasoning": "'u too' replying to 'go kill yourself'; hostile but no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40551,
+   "reasoning": "Laughter; neutral.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:23:10+00:00"
+}

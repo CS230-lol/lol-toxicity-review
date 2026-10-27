@@ -1,0 +1,82 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1681,
+ "labels": [
+  {
+   "game": 1681,
+   "id": 26224,
+   "reasoning": "Calls the team retards, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1681,
+   "id": 26225,
+   "reasoning": "Requests VS be reported.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26226,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26227,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26228,
+   "reasoning": "Requests reporting WW and commends the reporter; game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26229,
+   "reasoning": "Parenthesis emoticon without discernible target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26230,
+   "reasoning": "Says EZ, gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1681,
+   "id": 26231,
+   "reasoning": "Requests reporting WW and offers commendation; game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26232,
+   "reasoning": "Bare GG; conventional closing or acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26233,
+   "reasoning": "Blames Doom for ruining the game; implicit toxicity.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:25:11+00:00"
+}

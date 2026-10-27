@@ -1,0 +1,229 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5657358954,
+ "labels": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "P1 gives a friendly start-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 38,
+   "reasoning": "P10 gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 68,
+   "reasoning": "P10's fragmented text has no clear toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 91,
+   "reasoning": "P1 tells an opponent to retreat; game-directed instruction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 93,
+   "reasoning": "P6 questions P1 and cites their poor score to mock them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 117,
+   "reasoning": "P10's excited 'see' is not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 118,
+   "reasoning": "P1 mocks someone for dying after a question.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 121,
+   "reasoning": "P6 dismisses Yuumi; no direct insult or clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 123,
+   "reasoning": "P10 celebrates gaining the lead and explains support deaths.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "P1 taunts P6 for hiding and questions their credibility.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 132,
+   "reasoning": "P10 responds with laughter and an assertive but non-toxic retort.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 133,
+   "reasoning": "P6 accuses P10 of crying to belittle them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 156,
+   "reasoning": "P10 comments that the play went badly; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 157,
+   "reasoning": "P6 acknowledges being caught, without toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 164,
+   "reasoning": "P1 describes winning a fight by killing Yuumi; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 224,
+   "reasoning": "P1 remarks on a reversal in fortunes, not clearly insulting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 225,
+   "reasoning": "P6 says 'kk'; neutral acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 240,
+   "reasoning": "P10 blames the bot lane with a diff taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 241,
+   "reasoning": "P6 echoes the preceding bot-diff criticism.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "P5 laughs and comments neutrally on the preceding exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 257,
+   "reasoning": "P10 expresses hope about the game state.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 260,
+   "reasoning": "P1 answers with mild teasing about a familiar claim.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 270,
+   "reasoning": "P10 agrees neutrally.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "P1 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 277,
+   "reasoning": "P10 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 308,
+   "reasoning": "P6 asks a question and acknowledges being caught; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 325,
+   "reasoning": "P5 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 327,
+   "reasoning": "P10 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 333,
+   "reasoning": "P6 calls teammates Jinx and Yuumi 'shit pigs,' an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657358954,
+   "id": 337,
+   "reasoning": "P5 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 339,
+   "reasoning": "P1 says good game.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:16+00:00"
+}

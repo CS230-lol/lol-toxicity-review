@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2654,
+ "labels": [
+  {
+   "game": 2654,
+   "id": 40009,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40010,
+   "reasoning": "asks to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40011,
+   "reasoning": "impatience",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40012,
+   "reasoning": "plea",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40013,
+   "reasoning": "complaint about waiting",
+   "label": "A",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40015,
+   "reasoning": "refuses to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40016,
+   "reasoning": "time info about wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40017,
+   "reasoning": "teammate returning",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40018,
+   "reasoning": "wait plus 'tard' insult at enemy",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40019,
+   "reasoning": "ellipsis",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40021,
+   "reasoning": "accepts waiting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40022,
+   "reasoning": "praise",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40023,
+   "reasoning": "name joke",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40024,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40025,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40026,
+   "reasoning": "wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40027,
+   "reasoning": "moron insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40028,
+   "reasoning": "complaint about pausing",
+   "label": "A",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40030,
+   "reasoning": "info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40031,
+   "reasoning": "boast",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2654,
+   "id": 40032,
+   "reasoning": "compliment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40033,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40034,
+   "reasoning": "gg wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40035,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40036,
+   "reasoning": "commend request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40037,
+   "reasoning": "refusal",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40038,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40039,
+   "reasoning": "stupid whore insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40040,
+   "reasoning": "commend tide",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:39:26+00:00"
+}

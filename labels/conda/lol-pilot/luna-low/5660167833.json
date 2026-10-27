@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660167833,
+ "labels": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "Single non-English letter with no interpretable toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 106,
+   "reasoning": "Single non-English letter with no interpretable toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 155,
+   "reasoning": "P2 thanks someone without a clear hostile target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 266,
+   "reasoning": "Mocks opponents' confidence about winning, then says okay.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660167833,
+   "id": 282,
+   "reasoning": "P10 gives a standard good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 287,
+   "reasoning": "Blames the opposing jungler with a role-gap taunt.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:46:29+00:00"
+}

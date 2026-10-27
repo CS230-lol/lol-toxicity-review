@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 545,
+ "labels": [
+  {
+   "game": 545,
+   "id": 8808,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8810,
+   "reasoning": "Expresses disappointment without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8811,
+   "reasoning": "Tells opponents to talk, apparently provoking their earlier laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8813,
+   "reasoning": "Question marks alone are neutral under CONDA; context does not establish mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8814,
+   "reasoning": "Adds himself to the preceding conversation without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8816,
+   "reasoning": "Questions the opponent's claim without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8817,
+   "reasoning": "Gloats about winning mid lane.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8818,
+   "reasoning": "Brief acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8819,
+   "reasoning": "Brief acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8820,
+   "reasoning": "Credits NP for making Pudge strong; 'fat' describes farm, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8821,
+   "reasoning": "Laughs in an ongoing taunting exchange, but words alone are neutral.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8822,
+   "reasoning": "Laughs at opponents and invokes a 2v5 disadvantage sarcastically.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8823,
+   "reasoning": "Calls it a nice game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8825,
+   "reasoning": "Asks opponents to end; 'masters' appears as an address, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8826,
+   "reasoning": "Laughter alone, without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8827,
+   "reasoning": "Laughter alone under CONDA, though the ongoing exchange makes it taunting.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8828,
+   "reasoning": "Directly insults Windranger as a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8830,
+   "reasoning": "Says good game and laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8831,
+   "reasoning": "Calls it a nice game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8833,
+   "reasoning": "Asks about a buyback game action, not a listed client action.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8834,
+   "reasoning": "Tells Pudge to push and laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8835,
+   "reasoning": "Asks about buyback and explicitly insults Windranger.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8836,
+   "reasoning": "Calls someone a noob while mentioning an item lock.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8837,
+   "reasoning": "Uses 'ulul' to mock others and laughs.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8838,
+   "reasoning": "Says goodbye to everyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8839,
+   "reasoning": "Calls the losing opponent a loser.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8843,
+   "reasoning": "Laughs amid ongoing opponent-directed taunting, but CONDA treats standalone laughter as neutral.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8844,
+   "reasoning": "Directly calls Windranger a dick.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8845,
+   "reasoning": "Requests a commendation for late-game play.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:30:41+00:00"
+}

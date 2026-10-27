@@ -1,0 +1,82 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1681,
+ "labels": [
+  {
+   "game": 1681,
+   "id": 26224,
+   "reasoning": "retard team",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1681,
+   "id": 26225,
+   "reasoning": "report",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26226,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26227,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26228,
+   "reasoning": "report/commend",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26229,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26230,
+   "reasoning": "ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1681,
+   "id": 26231,
+   "reasoning": "report/commend",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26232,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26233,
+   "reasoning": "sarcastic thanks blaming doom",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:42+00:00"
+}

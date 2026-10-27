@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2377,
+ "labels": [
+  {
+   "game": 2377,
+   "id": 36280,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36281,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36282,
+   "reasoning": "Tells another player to pause during mid clash.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36283,
+   "reasoning": "Dismisses the pause concern jokingly, without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36284,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36285,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36286,
+   "reasoning": "Sarcastically mocks opponents' carry-heavy picks.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36287,
+   "reasoning": "Directly insults his team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36288,
+   "reasoning": "Emoticon responding to the insult, without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36289,
+   "reasoning": "Explains the team's intention, without attacking anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36291,
+   "reasoning": "Gloats about winning top lane.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36297,
+   "reasoning": "Belittles the Anti-Mage player's ability and failed moves.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36298,
+   "reasoning": "Repeatedly gloats about top lane and mocks the opposing carry.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36299,
+   "reasoning": "Asks others not to blame teammates.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36300,
+   "reasoning": "Laughter amid arguing, without a specific target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36301,
+   "reasoning": "Laughter amid arguing, without a specific target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36302,
+   "reasoning": "Sarcastically mocks Anti-Mage's fourth-pick choice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36303,
+   "reasoning": "Calls the Anti-Mage player a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36304,
+   "reasoning": "Calls opposing players crybabies and says they are shit.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36305,
+   "reasoning": "Directs profane abuse at another player's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36306,
+   "reasoning": "States an expectation of winning, without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36307,
+   "reasoning": "Mocks the ongoing teammate-blaming argument.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36308,
+   "reasoning": "Warns opponents about a scepter-enhanced game ability.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36309,
+   "reasoning": "Directs sexualized abuse at the Anti-Mage player's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36310,
+   "reasoning": "Greets other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36313,
+   "reasoning": "Thanks other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36316,
+   "reasoning": "Requests that opponents end the match; profanity is an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36320,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36321,
+   "reasoning": "Sarcastically mocks the Anti-Mage pick after the loss.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:34:13+00:00"
+}

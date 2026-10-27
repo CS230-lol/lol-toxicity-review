@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1182,
+ "labels": [
+  {
+   "game": 1182,
+   "id": 19022,
+   "reasoning": "Filler 'ZZ' with no target; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19023,
+   "reasoning": "Bare question, no insult; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19025,
+   "reasoning": "Bare question, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19028,
+   "reasoning": "Laughter-style exclamation after grammar banter; not aimed at anyone insultingly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19029,
+   "reasoning": "Teasing P8 over their grammar; mocking without insulting words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1182,
+   "id": 19030,
+   "reasoning": "Repeats the grammar-nazi teasing aimed at P8; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1182,
+   "id": 19031,
+   "reasoning": "Statement about wanting fair game; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19033,
+   "reasoning": "Requests a pause in game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1182,
+   "id": 19035,
+   "reasoning": "Apology; self-directed, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19036,
+   "reasoning": "Game coordination about mag and warding; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19037,
+   "reasoning": "Self-deprecating remark about own rank with laughter; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19039,
+   "reasoning": "Polite end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19040,
+   "reasoning": "Polite end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19041,
+   "reasoning": "Polite end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19042,
+   "reasoning": "Insults teammate or enemy Spectre with the word 'noob'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19043,
+   "reasoning": "Polite end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:21:55+00:00"
+}

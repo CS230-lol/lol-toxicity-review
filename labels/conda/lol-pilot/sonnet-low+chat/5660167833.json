@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660167833,
+ "labels": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "Stray character.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 106,
+   "reasoning": "Stray character.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 155,
+   "reasoning": "Thanks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 266,
+   "reasoning": "Sarcastic question to enemies.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660167833,
+   "id": 282,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 287,
+   "reasoning": "Jungle gap blames, per convention.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:52:33+00:00"
+}

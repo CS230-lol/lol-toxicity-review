@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 106,
+ "labels": [
+  {
+   "game": 106,
+   "id": 1194,
+   "reasoning": "P2 asks the team to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1195,
+   "reasoning": "P7 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1196,
+   "reasoning": "P2 requests a commendation.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1199,
+   "reasoning": "P7 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1200,
+   "reasoning": "P2 uses profanity as an exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1201,
+   "reasoning": "P3 says Storm was easy, gloating at the player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1203,
+   "reasoning": "P7 says gg without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1204,
+   "reasoning": "P3 calls Storm a noob, directly insulting the player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 106,
+   "id": 1205,
+   "reasoning": "P5 says gg and ez, gloating at the opposing side.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1206,
+   "reasoning": "P3 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1207,
+   "reasoning": "P2 says gg wp without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1208,
+   "reasoning": "P1 says gg wp without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1209,
+   "reasoning": "P3 asks others to commend Jug and praises their play.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:24:02+00:00"
+}

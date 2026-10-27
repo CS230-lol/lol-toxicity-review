@@ -1,0 +1,159 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660290442,
+ "labels": [
+  {
+   "game": 5660290442,
+   "id": 51,
+   "reasoning": "Friendly banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 52,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 53,
+   "reasoning": "Friendly chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "Joking comparison.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 59,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 98,
+   "reasoning": "Joke rip.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 103,
+   "reasoning": "Joking mockery of Jhin.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 115,
+   "reasoning": "wtf exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 146,
+   "reasoning": "Condescending to Ahri about playing vs Malzahar.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 184,
+   "reasoning": "Name only.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 210,
+   "reasoning": "Report mention, joking.",
+   "label": "A",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 322,
+   "reasoning": "ez pz about drake; ez variant.",
+   "label": "I",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 342,
+   "reasoning": "Asks to report Jhin.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660290442,
+   "id": 343,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 345,
+   "reasoning": "Joke comparison.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "Joking banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 366,
+   "reasoning": "Laughing at Yi player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "Gloating EZ penta.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 390,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 396,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:48:20+00:00"
+}

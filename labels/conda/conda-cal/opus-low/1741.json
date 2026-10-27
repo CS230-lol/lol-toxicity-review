@@ -1,0 +1,376 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1741,
+ "labels": [
+  {
+   "game": 1741,
+   "id": 26880,
+   "reasoning": "asking to end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26881,
+   "reasoning": "gg end laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26883,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26884,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26886,
+   "reasoning": "asking wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26887,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26888,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26889,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26891,
+   "reasoning": "teasing about disconnect",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26894,
+   "reasoning": "ok",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26896,
+   "reasoning": "reconnecting info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26897,
+   "reasoning": "pause countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26898,
+   "reasoning": "reconnecting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26899,
+   "reasoning": "pause countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26900,
+   "reasoning": "countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26902,
+   "reasoning": "countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26904,
+   "reasoning": "countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26905,
+   "reasoning": "pause time over",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26906,
+   "reasoning": "countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26907,
+   "reasoning": "still reconnecting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26908,
+   "reasoning": "countdown",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26909,
+   "reasoning": "pause rule",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26910,
+   "reasoning": "asks wait for reconnect",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26911,
+   "reasoning": "discussing pause",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26912,
+   "reasoning": "reconnecting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26913,
+   "reasoning": "teasing connection",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26914,
+   "reasoning": "friendly reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26915,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26916,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26917,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26918,
+   "reasoning": "asks wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26919,
+   "reasoning": "asks commend",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26922,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26923,
+   "reasoning": "friendly",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26924,
+   "reasoning": "joking blame teammate unpause",
+   "label": "A",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26925,
+   "reasoning": "agree lol",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26926,
+   "reasoning": "lol",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26927,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26928,
+   "reasoning": "calls alch gay traitor, banter",
+   "label": "E",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26929,
+   "reasoning": "interjection",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26931,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26932,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26934,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26935,
+   "reasoning": "light tease",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26936,
+   "reasoning": "foreign text unclear",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26937,
+   "reasoning": "asks english",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26938,
+   "reasoning": "foreign unclear",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26940,
+   "reasoning": "self-assessment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26942,
+   "reasoning": "unpause request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26943,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26945,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26946,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:38:52+00:00"
+}

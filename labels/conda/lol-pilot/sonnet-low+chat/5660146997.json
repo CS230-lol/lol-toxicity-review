@@ -1,0 +1,110 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660146997,
+ "labels": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "Mocking enemy, embarrassment.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "Accusing trolling, blame.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "Mocking Illaoi as AI.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "Suggests reporting Lux.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "Sarcastic reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "Complaint about Lux.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "Mocking Rengar as cowardly.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "Agreement, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "Calls someone a cuck, insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "Lobotomy server insult at team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "Mocking Camille's items.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "Belittling own team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "gg ez gloating.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:52:33+00:00"
+}

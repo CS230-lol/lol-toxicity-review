@@ -1,0 +1,19 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658953953,
+ "labels": [
+  {
+   "game": 5658953953,
+   "id": 466,
+   "reasoning": "Gloating 'ez' at the enemy.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:51:24+00:00"
+}

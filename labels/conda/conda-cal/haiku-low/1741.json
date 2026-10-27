@@ -1,0 +1,376 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1741,
+ "labels": [
+  {
+   "game": 1741,
+   "id": 26880,
+   "reasoning": "Casual 'end' call, no insult, game-state talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26881,
+   "reasoning": "GG, END and laughter; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26883,
+   "reasoning": "'END' is a game-end call, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26884,
+   "reasoning": "Plain GG at match end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26886,
+   "reasoning": "Asks team to wait during the pause countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26887,
+   "reasoning": "Laughter filler, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26888,
+   "reasoning": "Plain GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26889,
+   "reasoning": "Laughter spam, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26891,
+   "reasoning": "Jab at dire's connection problems ('pay electricity'), mocking without insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26894,
+   "reasoning": "Short acknowledgement 'k' to pause timing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26896,
+   "reasoning": "'coming' announces return from disconnect; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26897,
+   "reasoning": "Timer call about the pause countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26898,
+   "reasoning": "'rc' refers to reconnecting; neutral request in pause.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26899,
+   "reasoning": "Countdown numbers for the pause timer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26900,
+   "reasoning": "Countdown number for pause timer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26902,
+   "reasoning": "Countdown numbers for pause timer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26904,
+   "reasoning": "Countdown number for pause timer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26905,
+   "reasoning": "States pause time limit is over, a pause-rule statement.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26906,
+   "reasoning": "Countdown number for pause timer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26907,
+   "reasoning": "Notes dire still reconnecting; pause-related.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26908,
+   "reasoning": "Countdown numbers for pause timer.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26909,
+   "reasoning": "States pause time rule, pause-related statement.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26910,
+   "reasoning": "Asks dire to wait for reconnect.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26911,
+   "reasoning": "Points out the pause timing rule; mild, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26912,
+   "reasoning": "Reconnecting status, asking to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26913,
+   "reasoning": "Jab at dire's connection ('pay internet bills'), mocking without insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26914,
+   "reasoning": "Joking reply about paying bills; no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26915,
+   "reasoning": "WTF exclamation at the game, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26916,
+   "reasoning": "'tf' exclamation, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26917,
+   "reasoning": "'dafuq' exclamation, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26918,
+   "reasoning": "Smiley plus asking to wait; no insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26919,
+   "reasoning": "Requests commend while sarcastically praising dire as good people.",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26922,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26923,
+   "reasoning": "Sarcastic thanks-style praise, mild, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26924,
+   "reasoning": "Calls out AM for unpausing; blame-like but a game-function callout.",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26925,
+   "reasoning": "'sure lol' reply, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26926,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26927,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26928,
+   "reasoning": "Calls alchemist player 'gay' as an insult aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1741,
+   "id": 26929,
+   "reasoning": "Filler word, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26931,
+   "reasoning": "Question about internal team problems, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26932,
+   "reasoning": "Echoing question, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26934,
+   "reasoning": "WTF exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26935,
+   "reasoning": "Taunting question about team fighting, mocking with 'lol', no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26936,
+   "reasoning": "Non-English remark with no insult or mockery evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26937,
+   "reasoning": "Asks for English, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26938,
+   "reasoning": "Non-English remark, no insult evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26940,
+   "reasoning": "Statement that the game is lost, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26942,
+   "reasoning": "Asks to unpause the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26943,
+   "reasoning": "Replies 'no' and blames players for having AM and alchemist; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26945,
+   "reasoning": "Holiday greeting, friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26946,
+   "reasoning": "Sad emoticon, no target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:30+00:00"
+}

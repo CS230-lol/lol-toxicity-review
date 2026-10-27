@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2212,
+ "labels": [
+  {
+   "game": 2212,
+   "id": 33469,
+   "reasoning": "Laughter, no target, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33471,
+   "reasoning": "Mocks teammate WR as a buying account; no profanity, belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33473,
+   "reasoning": "Exclamation reacting to events, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33474,
+   "reasoning": "Game talk about an AFK player; no insult word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33475,
+   "reasoning": "Coordination instruction plus ffs exclamation, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33476,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33477,
+   "reasoning": "Reminder to teammate about going home; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33479,
+   "reasoning": "Game commentary about enemy fighting megas.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33480,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33481,
+   "reasoning": "Self-pitying joke about being targeted; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33482,
+   "reasoning": "Coordination about defending against mega creeps.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33483,
+   "reasoning": "Game information warning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33484,
+   "reasoning": "Commend request, but sarcastically mocks WR as MVP who makes game worse.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33485,
+   "reasoning": "Blames QOP for early game; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33487,
+   "reasoning": "Coordination about defending base.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33488,
+   "reasoning": "Joking song lyric request to go home.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33489,
+   "reasoning": "Joke lyric; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33490,
+   "reasoning": "EZ gloating at enemy team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33491,
+   "reasoning": "Repeated EZ gloating at enemy over their -25 score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33492,
+   "reasoning": "Smiley reaction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33493,
+   "reasoning": "Profanity aimed at teammate's undying pick, disparaging the player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2212,
+   "id": 33494,
+   "reasoning": "Single word reaction, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33495,
+   "reasoning": "Request to commend undying; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2212,
+   "id": 33496,
+   "reasoning": "Gloating EZ over enemy -25 score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33498,
+   "reasoning": "Mocks enemy team as brainless; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33499,
+   "reasoning": "Sad face and laughter; no target insult.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:48+00:00"
+}

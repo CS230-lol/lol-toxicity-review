@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 637,
+ "labels": [
+  {
+   "game": 637,
+   "id": 10172,
+   "reasoning": "Calls Lina suck and blames their feeding; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 637,
+   "id": 10174,
+   "reasoning": "Agrees; no toxicity apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10175,
+   "reasoning": "Single letter; no clear meaning or target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10176,
+   "reasoning": "Brief question/exclamation; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10177,
+   "reasoning": "Sarcastic praise of someone's run; mocking in context.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10178,
+   "reasoning": "Exclamation; no clear target or toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10179,
+   "reasoning": "Bare question mark; no text-based toxicity.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10180,
+   "reasoning": "Tells Razor to chill; not insulting or mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10181,
+   "reasoning": "Names LD and laughs; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10184,
+   "reasoning": "Thanks; non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10185,
+   "reasoning": "Requests ending the game and thanks; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 637,
+   "id": 10186,
+   "reasoning": "Mocks mid's poor play; belittling without an insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10187,
+   "reasoning": "Laughs; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10188,
+   "reasoning": "Complains about support and carry; belittles their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10189,
+   "reasoning": "Mocks mid and carry as failing; belittling their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10190,
+   "reasoning": "Says sad; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10191,
+   "reasoning": "Sarcastically mocks botlane with ez; taunting question.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10193,
+   "reasoning": "Confidently warns not to challenge Mirana; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10194,
+   "reasoning": "Credits Mirana with winning the game; neutral praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10195,
+   "reasoning": "Uses ez to taunt Katushka; implicit mockery.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10196,
+   "reasoning": "Agrees playfully; no toxicity apparent.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:23:55+00:00"
+}

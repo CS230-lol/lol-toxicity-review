@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2516,
+ "labels": [
+  {
+   "game": 2516,
+   "id": 38376,
+   "reasoning": "Standalone smiley without a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38379,
+   "reasoning": "Uses an ableist insult against the Void player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38380,
+   "reasoning": "Laughs and makes a brief unclear remark without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38381,
+   "reasoning": "Brief game-related phrase without insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38383,
+   "reasoning": "Calls the Void player a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38384,
+   "reasoning": "Directly insults the player being chased.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38386,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38387,
+   "reasoning": "Gloats and addresses the Invoker player.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:34:13+00:00"
+}

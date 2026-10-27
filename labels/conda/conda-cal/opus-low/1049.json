@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1049,
+ "labels": [
+  {
+   "game": 1049,
+   "id": 17005,
+   "reasoning": "ward comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17006,
+   "reasoning": "ward comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17007,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17008,
+   "reasoning": "ward comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17009,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17010,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17011,
+   "reasoning": "mocking jug",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17012,
+   "reasoning": "complaint",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17013,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17014,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17015,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17017,
+   "reasoning": "agreement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17019,
+   "reasoning": "sarcasm at own team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17020,
+   "reasoning": "friendly",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17021,
+   "reasoning": "vague",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17022,
+   "reasoning": "praise",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17025,
+   "reasoning": "mocking jugg",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17026,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17027,
+   "reasoning": "complaint",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17029,
+   "reasoning": "noob insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1049,
+   "id": 17030,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17031,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17032,
+   "reasoning": "commend request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1049,
+   "id": 17033,
+   "reasoning": "sarcasm at team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17034,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17035,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17037,
+   "reasoning": "ez gloat",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17038,
+   "reasoning": "commend",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:38:15+00:00"
+}

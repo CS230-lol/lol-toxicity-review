@@ -1,0 +1,250 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659886675,
+ "labels": [
+  {
+   "game": 5659886675,
+   "id": 0,
+   "reasoning": "P10 threatens the other team and directly tells them to go to hell.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 4,
+   "reasoning": "P8 asks others to report P10.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 5,
+   "reasoning": "P10 mocks the opposing ADC's performance with a role gap claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 160,
+   "reasoning": "P10 mocks the opposing top and mid players with a gap claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 189,
+   "reasoning": "P2 expresses disappointment after being killed; no target is insulted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 192,
+   "reasoning": "P8 comments that the situation is difficult; no target is mocked.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 213,
+   "reasoning": "P8 describes the bot lane situation without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 216,
+   "reasoning": "P5 sends a friendly emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 218,
+   "reasoning": "P2 explains their pathing without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 229,
+   "reasoning": "P10 asks others to report P9.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 231,
+   "reasoning": "P2 asks why, with no clear toxic intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 232,
+   "reasoning": "P10 replies that they do not know.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 233,
+   "reasoning": "P2 explains that P9 lacks a support; not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 234,
+   "reasoning": "P9 thanks others.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 235,
+   "reasoning": "P2 empathizes with P9's difficult situation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 236,
+   "reasoning": "P5 comments on the difficulty without mocking anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 237,
+   "reasoning": "P4 defends P9 and says the game did not go his way.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 238,
+   "reasoning": "P2 clarifies the struggle is from laning one versus two.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 239,
+   "reasoning": "P8 sarcastically highlights P9's vision score, mocking his play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 243,
+   "reasoning": "P2 says P9 asked for support but did not get one.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 246,
+   "reasoning": "P9 thanks people who understand his situation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 247,
+   "reasoning": "P2 explains P9 had Shaco as support and P2 plays assassin Nocturne.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 256,
+   "reasoning": "P10 sarcastically questions what support is, mocking P9's situation.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 262,
+   "reasoning": "P4 makes a sexually explicit insult aimed at P10's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 264,
+   "reasoning": "P9 complains that P6 and P8 called him a bot and criticized bot lane.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 266,
+   "reasoning": "P4 directs a sexualized insult at P10's mother and mocks the bot-lane remark.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 269,
+   "reasoning": "P10 mocks the other team's lanes with diff claims and boasts about carrying his team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 275,
+   "reasoning": "P2 complains generally about the difficulty of relying on a support when playing ADC.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 278,
+   "reasoning": "P9 agrees with the preceding discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 279,
+   "reasoning": "P5 says gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 282,
+   "reasoning": "P2 says laning one versus two is miserable, without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 284,
+   "reasoning": "P7 asks others to report P10.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 285,
+   "reasoning": "P5 apologizes to P9.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 286,
+   "reasoning": "P2 says gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:39+00:00"
+}

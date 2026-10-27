@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2516,
+ "labels": [
+  {
+   "game": 2516,
+   "id": 38376,
+   "reasoning": "smiley",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38379,
+   "reasoning": "calls void retard",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38380,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38381,
+   "reasoning": "unclear",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38383,
+   "reasoning": "calls void noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38384,
+   "reasoning": "bitch aimed at enemy",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38386,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38387,
+   "reasoning": "ez gloat",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:29:17+00:00"
+}

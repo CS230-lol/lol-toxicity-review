@@ -1,0 +1,173 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1055,
+ "labels": [
+  {
+   "game": 1055,
+   "id": 17158,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17159,
+   "reasoning": "gg, mild.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17160,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17163,
+   "reasoning": "gg and end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17164,
+   "reasoning": "Statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17165,
+   "reasoning": "Team is dumb, insulting teammates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17166,
+   "reasoning": "Joking self-team.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17167,
+   "reasoning": "Game complaint.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17168,
+   "reasoning": "Statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17169,
+   "reasoning": "'DUMB as FUCK' at team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17170,
+   "reasoning": "Complaint, exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17171,
+   "reasoning": "Bare ?.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17174,
+   "reasoning": "Team is dumb, insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17175,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17177,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17178,
+   "reasoning": "Sarcastic at team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17180,
+   "reasoning": "'bunch of downs' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17181,
+   "reasoning": "Sarcastic blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17182,
+   "reasoning": "'SHUT UP' aggressive.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17184,
+   "reasoning": "Sad emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17186,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17187,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17188,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:28:09+00:00"
+}

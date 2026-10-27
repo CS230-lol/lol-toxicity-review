@@ -1,0 +1,376 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1741,
+ "labels": [
+  {
+   "game": 1741,
+   "id": 26880,
+   "reasoning": "General call to end the match.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26881,
+   "reasoning": "GG, end, and laughter; no clear personal target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26883,
+   "reasoning": "Repeats a call to end the match.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26884,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26886,
+   "reasoning": "Asks the others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26887,
+   "reasoning": "A variant of laughter, without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26888,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26889,
+   "reasoning": "Repeated laughter, without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26891,
+   "reasoning": "Jokes about the waiting player's electricity; mildly teases their connection problem.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26894,
+   "reasoning": "Acknowledges the discussion about waiting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26896,
+   "reasoning": "Says the disconnected player is returning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26897,
+   "reasoning": "Tells the waiting player how much pause time remains.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26898,
+   "reasoning": "Announces a reconnect attempt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26899,
+   "reasoning": "Counts down the agreed waiting period.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26900,
+   "reasoning": "Continues the waiting-period countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26902,
+   "reasoning": "Counts down to the end of the pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26904,
+   "reasoning": "Continues the waiting-period countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26905,
+   "reasoning": "Explains that the agreed two-minute wait has ended.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26906,
+   "reasoning": "Continues the waiting-period countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26907,
+   "reasoning": "Says a player is still reconnecting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26908,
+   "reasoning": "Continues the waiting-period countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26909,
+   "reasoning": "Explains the pause-time rule to the waiting player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26910,
+   "reasoning": "Requests more time for a reconnect.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26911,
+   "reasoning": "Reminds the waiting player what they said about timing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26912,
+   "reasoning": "Says the player is reconnecting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26913,
+   "reasoning": "Teases the reconnecting players about their internet bills.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26914,
+   "reasoning": "Playfully answers the internet-bill joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26915,
+   "reasoning": "An untargeted exclamation of surprise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26916,
+   "reasoning": "An untargeted exclamation of surprise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26917,
+   "reasoning": "An untargeted exclamation of surprise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26918,
+   "reasoning": "Asks the others to keep waiting.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26919,
+   "reasoning": "Boasts to the waiting opponents but chiefly asks them to commend the team.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26922,
+   "reasoning": "Laughter during the friendly pause exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26923,
+   "reasoning": "Compliments the opponents for waiting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26924,
+   "reasoning": "Identifies AM as the player who unpaused.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26925,
+   "reasoning": "Agrees and laughs at the pause discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26926,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26927,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26928,
+   "reasoning": "Calls Alchemist a traitor and uses a derogatory term for him.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1741,
+   "id": 26929,
+   "reasoning": "A playful reaction to the team exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26931,
+   "reasoning": "Asks about disagreement within the other team.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26932,
+   "reasoning": "Asks for clarification about an internal problem.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26934,
+   "reasoning": "An untargeted exclamation of confusion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26935,
+   "reasoning": "Again asks whether the other team has an internal problem.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26936,
+   "reasoning": "Non-English banter with no clear insult established by the chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26937,
+   "reasoning": "Politely asks the speaker to use English.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26938,
+   "reasoning": "Unclear phrase with no identifiable target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26940,
+   "reasoning": "Says their own team has already lost.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26942,
+   "reasoning": "Asks the others to unpause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26943,
+   "reasoning": "Declines to unpause and cites the opposing team's heroes.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26945,
+   "reasoning": "Playful holiday greeting to the other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26946,
+   "reasoning": "Sad emoticon, with no insult.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:33:18+00:00"
+}

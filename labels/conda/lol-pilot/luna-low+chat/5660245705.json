@@ -1,0 +1,117 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660245705,
+ "labels": [
+  {
+   "game": 5660245705,
+   "id": 78,
+   "reasoning": "Teammate-directed gameplay coordination about returning to base.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 166,
+   "reasoning": "Insults enemy Syndra as an AFK farmer.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 232,
+   "reasoning": "Questions enemy respect for speaker's damage; mildly confrontational.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 240,
+   "reasoning": "Asks when; no toxic target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 243,
+   "reasoning": "Likely asks about enemy's Flash; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 265,
+   "reasoning": "Calls an enemy a roach and tells them to go away.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660245705,
+   "id": 342,
+   "reasoning": "Thanks Caitlyn; friendly correction of name.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 352,
+   "reasoning": "Jokingly says carrot fits Caitlyn better this game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 386,
+   "reasoning": "Laughter without a clear toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 500,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 537,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 550,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 554,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 556,
+   "reasoning": "Gloats about the game being easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 558,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

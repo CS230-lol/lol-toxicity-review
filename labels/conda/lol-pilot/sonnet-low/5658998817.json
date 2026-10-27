@@ -1,0 +1,75 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658998817,
+ "labels": [
+  {
+   "game": 5658998817,
+   "id": 11,
+   "reasoning": "'Nice try' to enemy, no explicit mockery in words.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 21,
+   "reasoning": "Sarcastic 'too skillful' mocking Lux.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 57,
+   "reasoning": "Report request for Briar.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658998817,
+   "id": 163,
+   "reasoning": "Questioning teammate's play, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658998817,
+   "id": 174,
+   "reasoning": "Defensive reply, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658998817,
+   "id": 180,
+   "reasoning": "Retort mocking Teemo, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658998817,
+   "id": 278,
+   "reasoning": "Game coordination question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658998817,
+   "id": 301,
+   "reasoning": "Report request plus blaming jungler.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658998817,
+   "id": 338,
+   "reasoning": "Censored insult aimed at Teemo.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:47:39+00:00"
+}

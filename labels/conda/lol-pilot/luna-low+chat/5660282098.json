@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660282098,
+ "labels": [
+  {
+   "game": 5660282098,
+   "id": 0,
+   "reasoning": "Asks a question about Syndra; no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 114,
+   "reasoning": "Surprised reaction without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 128,
+   "reasoning": "Blames the jungle role for a difference in performance.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 186,
+   "reasoning": "Thanks someone for securing soul.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 206,
+   "reasoning": "Sarcastically mocks Varus's flash usage.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 220,
+   "reasoning": "Thanks someone for Baron, with a neutral question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 221,
+   "reasoning": "Friendly acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 222,
+   "reasoning": "Affectionate heart emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 252,
+   "reasoning": "Gameplay warning to run; no toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 307,
+   "reasoning": "Tells Brand player to improve; critical but not insulting.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 314,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

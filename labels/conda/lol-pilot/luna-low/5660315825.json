@@ -1,0 +1,75 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660315825,
+ "labels": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "P1 greets everyone; friendly greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "P1 says they do not care about being ganked; matter-of-fact game comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "P1 tells opponents to keep ganking, calls one a loser, and laughs; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "P1 celebrates an impressive play; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "P5 says an opponent is slow, mocking their movement after kills.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "P1 says ‘good’; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "P6 repeats a game tactic without clear mockery or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "P6 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "P3 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:49+00:00"
+}

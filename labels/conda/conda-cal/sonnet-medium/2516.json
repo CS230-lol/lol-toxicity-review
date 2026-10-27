@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2516,
+ "labels": [
+  {
+   "game": 2516,
+   "id": 38376,
+   "reasoning": "Smiley.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38379,
+   "reasoning": "Calls void retard, insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38380,
+   "reasoning": "Laughter at bog.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38381,
+   "reasoning": "Unclear short remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38383,
+   "reasoning": "Calls void noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38384,
+   "reasoning": "Bitch aimed at enemy fleeing.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38386,
+   "reasoning": "Plain GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38387,
+   "reasoning": "Ez gloating.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:37:02+00:00"
+}

@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2005,
+ "labels": [
+  {
+   "game": 2005,
+   "id": 30683,
+   "reasoning": "Asking to wait; 'my gay' is odd but not clearly aimed.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30684,
+   "reasoning": "Asking to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30688,
+   "reasoning": "Exclamation, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30689,
+   "reasoning": "Complaint about mmr, vague.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30691,
+   "reasoning": "Game talk about fair play.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30692,
+   "reasoning": "Refusing a pause; statement about pausing.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30693,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30694,
+   "reasoning": "Plain nice, compliment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30697,
+   "reasoning": "Wait statement plus laugh.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30698,
+   "reasoning": "Refusing pause, about pausing.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30699,
+   "reasoning": "Game advice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30701,
+   "reasoning": "Asks for commend if they fail.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30704,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30706,
+   "reasoning": "Asking to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30707,
+   "reasoning": "Confused question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30708,
+   "reasoning": "Banter about owing one.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30709,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30710,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30711,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30712,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30713,
+   "reasoning": "Asks for commend.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30715,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30716,
+   "reasoning": "Friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30717,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30718,
+   "reasoning": "Meaningless.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:36:37+00:00"
+}

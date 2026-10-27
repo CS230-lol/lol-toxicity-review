@@ -1,0 +1,117 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2900,
+ "labels": [
+  {
+   "game": 2900,
+   "id": 43038,
+   "reasoning": "Asks others to report yellow for intentionally ruining the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43039,
+   "reasoning": "Asks others to report Spirit Breaker for intentional disruption.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43040,
+   "reasoning": "Gloats with 'EZ' and says everyone is muted.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43042,
+   "reasoning": "Calls Spirit Breaker a fucktard while requesting reports.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43045,
+   "reasoning": "Requests nine reports against Spirit Breaker.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43046,
+   "reasoning": "Tells the complaining player to shut the fuck up.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43047,
+   "reasoning": "Requests a report while calling Spirit Breaker a braindead monkey.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43049,
+   "reasoning": "Asks others to report Spirit Breaker.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43050,
+   "reasoning": "Posts a smiling emoticon without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43051,
+   "reasoning": "Tells Bara to stop, then says nice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43052,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43054,
+   "reasoning": "Posts a smiling emoticon without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43055,
+   "reasoning": "Comments that a play was worthwhile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43056,
+   "reasoning": "Mentions Tinker's rating without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43057,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:06+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660167833,
+ "labels": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "Single character with no interpretable toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 106,
+   "reasoning": "Single character with no interpretable toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 155,
+   "reasoning": "Thanks another player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 266,
+   "reasoning": "Challenges opponents' confidence, then neutral acknowledgment.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660167833,
+   "id": 282,
+   "reasoning": "Routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 287,
+   "reasoning": "Blames jungle performance with gap phrasing.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:50:36+00:00"
+}

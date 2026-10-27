@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2212,
+ "labels": [
+  {
+   "game": 2212,
+   "id": 33469,
+   "reasoning": "General laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33471,
+   "reasoning": "Mocks WR for buying the account; no direct insult in this utterance.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33473,
+   "reasoning": "Reaction with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33474,
+   "reasoning": "Tells the opponents to end while AFK.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2212,
+   "id": 33475,
+   "reasoning": "Directs teammates to kill opponents and finish the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2212,
+   "id": 33476,
+   "reasoning": "Greeting; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33477,
+   "reasoning": "Friendly reminder to return home; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33479,
+   "reasoning": "Comment on opponents fighting despite megas; not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33480,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33481,
+   "reasoning": "Playful comment that opponents want the speaker; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33482,
+   "reasoning": "Tells team to defend against megas.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33483,
+   "reasoning": "Neutral game-related comment about Alchemist.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33484,
+   "reasoning": "Requests commendation, then sarcastically calls WR MVP for ruining the game.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33485,
+   "reasoning": "Credits QOP for the early game; neutral game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33487,
+   "reasoning": "Tells team to defend base.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33488,
+   "reasoning": "Sings a lyric; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33489,
+   "reasoning": "Continues the song lyric; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33490,
+   "reasoning": "“EZ” gloats at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33491,
+   "reasoning": "Mocks the opponents for losing despite the speaker's team losing MMR.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33492,
+   "reasoning": "Friendly emoticon; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33493,
+   "reasoning": "Profanity appears directed at Undying; message is cut off.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2212,
+   "id": 33494,
+   "reasoning": "Neutral reaction; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33495,
+   "reasoning": "Requests a comment about Undying; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33496,
+   "reasoning": "“EZ” gloats at opponents despite the loss.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33498,
+   "reasoning": "Insults the opposing team as having few brains.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2212,
+   "id": 33499,
+   "reasoning": "Sad emoticon and laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:26:35+00:00"
+}

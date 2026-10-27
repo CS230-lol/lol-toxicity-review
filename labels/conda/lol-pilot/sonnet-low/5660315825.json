@@ -1,0 +1,75 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660315825,
+ "labels": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "Complaint about ganks, dismissive.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "Calls someone 'loser' plus sarcasm.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "Complaint about slowness.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "Sarcastic 'good.'",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "Mocking repeat of enemy's complaint.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:48:20+00:00"
+}

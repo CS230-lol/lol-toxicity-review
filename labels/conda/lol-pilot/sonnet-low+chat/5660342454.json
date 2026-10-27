@@ -1,0 +1,26 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660342454,
+ "labels": [
+  {
+   "game": 5660342454,
+   "id": 265,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660342454,
+   "id": 533,
+   "reasoning": "Question about penta.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:09+00:00"
+}

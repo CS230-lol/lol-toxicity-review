@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1641,
+ "labels": [
+  {
+   "game": 1641,
+   "id": 25574,
+   "reasoning": "Asks how long the disconnected player needs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25575,
+   "reasoning": "Jokes about the length question without attacking anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25577,
+   "reasoning": "Likely asks others to wait for the reconnecting player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25580,
+   "reasoning": "Likely coordinates waiting, then asks if play can resume.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25581,
+   "reasoning": "Exclamation without a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25582,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25583,
+   "reasoning": "Says to end the game; no player is attacked.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25584,
+   "reasoning": "Bare number without enough context to identify an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25585,
+   "reasoning": "Laughs at and pities AM, mocking that player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25586,
+   "reasoning": "Laughter without an explicit insult or clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25587,
+   "reasoning": "Likely refers to Roshan; ordinary game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25588,
+   "reasoning": "Single letter without an identifiable target or request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25589,
+   "reasoning": "Expresses frustration with teammates but does not insult them.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25592,
+   "reasoning": "Profanity expresses frustration about a long death timer, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25593,
+   "reasoning": "Complains about lacking buyback; no one is targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25594,
+   "reasoning": "Bare laughter; its target is unclear from chat alone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25595,
+   "reasoning": "Asks for an ability against Necro; ordinary game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25596,
+   "reasoning": "Calls another player a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25597,
+   "reasoning": "Laughter and emoticons without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25599,
+   "reasoning": "Laughter and emoticon without an identifiable target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25600,
+   "reasoning": "Says GG to AM; no clear insult in the utterance.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25601,
+   "reasoning": "Calls a player a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25602,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25603,
+   "reasoning": "Laughs and gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25605,
+   "reasoning": "Mocks another player's item timing while boasting about himself.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:32:44+00:00"
+}

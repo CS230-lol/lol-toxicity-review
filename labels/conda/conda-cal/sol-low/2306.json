@@ -1,0 +1,54 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2306,
+ "labels": [
+  {
+   "game": 2306,
+   "id": 34841,
+   "reasoning": "Likely refers to Roshan as game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34842,
+   "reasoning": "An emoticon conveying annoyance without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34843,
+   "reasoning": "An exclamation without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34844,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34845,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34846,
+   "reasoning": "Gloats that the win was easy.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:34:11+00:00"
+}

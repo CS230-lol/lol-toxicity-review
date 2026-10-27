@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2126,
+ "labels": [
+  {
+   "game": 2126,
+   "id": 32449,
+   "reasoning": "“EZ” gloats at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32450,
+   "reasoning": "“Ez” gloats at opponents; preceding question does not change that.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32451,
+   "reasoning": "Laughter, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32452,
+   "reasoning": "“Ez” gloats at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32453,
+   "reasoning": "Laughter alone; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32454,
+   "reasoning": "Calls an opponent a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32455,
+   "reasoning": "“F” is an ambiguous standalone expression.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32456,
+   "reasoning": "“Wp” is conventional praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32457,
+   "reasoning": "“EZ” gloats at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32458,
+   "reasoning": "Laughter, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32459,
+   "reasoning": "Says “end,” a game-related request without toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32461,
+   "reasoning": "Laughter, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32462,
+   "reasoning": "Insults their team as noobs; asks Riki to end the game.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32463,
+   "reasoning": "Likely calls for CK; neutral game shorthand.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32464,
+   "reasoning": "Laughter, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32465,
+   "reasoning": "Sarcastically praises CK as overpowered and a great player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32466,
+   "reasoning": "“EZ” gloats at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32467,
+   "reasoning": "Laughter, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32470,
+   "reasoning": "“EZ” gloats at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32471,
+   "reasoning": "“Gg” is a routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32472,
+   "reasoning": "Blames or mocks mid for failing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32474,
+   "reasoning": "Laughter, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32475,
+   "reasoning": "Blames SF for providing no help; criticism without insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32478,
+   "reasoning": "Calls SF a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32479,
+   "reasoning": "Uses a poor carry score to mock or blame the player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32480,
+   "reasoning": "Questions a score without clear mockery in context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32481,
+   "reasoning": "Calls SF a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32482,
+   "reasoning": "Standalone profanity followed by calling SF a noob.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:25:52+00:00"
+}

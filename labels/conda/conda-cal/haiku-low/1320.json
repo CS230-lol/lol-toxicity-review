@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1320,
+ "labels": [
+  {
+   "game": 1320,
+   "id": 20868,
+   "reasoning": "Asks teammates to wait; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1320,
+   "id": 20869,
+   "reasoning": "Single letter surrender-style vote; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20870,
+   "reasoning": "Laughter; no target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20871,
+   "reasoning": "Calls the opposing team 'idiots' after GG; insulting word aimed at a team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20872,
+   "reasoning": "Bare question aimed at enemies after their play; mild mockery in context.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20873,
+   "reasoning": "Bare question aimed at enemies after a fight; mild mockery in context.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20874,
+   "reasoning": "Laughs and calls the enemy team 'idiots'; insulting word aimed at a team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20875,
+   "reasoning": "Mocks enemies with 'JOKE ?' and 'EZ'; gloating without insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20876,
+   "reasoning": "Mocking 'JOke ??' aimed at enemies after their loss; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20878,
+   "reasoning": "Polite GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20879,
+   "reasoning": "Laughter; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20880,
+   "reasoning": "Gloating 'EZ' aimed at enemies; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20881,
+   "reasoning": "Typo of 'idiots' aimed at enemies; insulting word.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20884,
+   "reasoning": "Sarcastic 'commend the comeback' mocking enemies' comeback; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20885,
+   "reasoning": "Laughing 'wow haha' at enemy play; mild, no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20886,
+   "reasoning": "Bare question after enemy play; no insult.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:21:55+00:00"
+}

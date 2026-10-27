@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1651,
+ "labels": [
+  {
+   "game": 1651,
+   "id": 25864,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25866,
+   "reasoning": "Coordination, wp, refusing to defend.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25867,
+   "reasoning": "Belittles enemies as worse than brain damaged chimp.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25868,
+   "reasoning": "Report request with reward.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25871,
+   "reasoning": "Question, mild confrontation without insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25872,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25873,
+   "reasoning": "Belittles player as worse, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25874,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25875,
+   "reasoning": "Gloats ez and asks report.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25876,
+   "reasoning": "Good game, gege.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25877,
+   "reasoning": "Russian insult 'top daun' aimed at SF.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25878,
+   "reasoning": "Gr8 game, plain.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25879,
+   "reasoning": "Russian insult daun at LC.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25880,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:36:23+00:00"
+}

@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660170828,
+ "labels": [
+  {
+   "game": 5660170828,
+   "id": 70,
+   "reasoning": "wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 239,
+   "reasoning": "Surrender suggestion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 316,
+   "reasoning": "gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 318,
+   "reasoning": "Suggests reportable.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:52:33+00:00"
+}

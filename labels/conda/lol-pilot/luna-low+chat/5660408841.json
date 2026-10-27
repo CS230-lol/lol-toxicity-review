@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660408841,
+ "labels": [
+  {
+   "game": 5660408841,
+   "id": 99,
+   "reasoning": "P1 says “tent,” with no clear target or toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660408841,
+   "id": 169,
+   "reasoning": "P3 sends a bare question mark; no context indicates mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660408841,
+   "id": 295,
+   "reasoning": "P3 says “mid canyon,” mocking the opposing mid’s play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660408841,
+   "id": 302,
+   "reasoning": "P5 offers a friendly good-game sign-off.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:04+00:00"
+}

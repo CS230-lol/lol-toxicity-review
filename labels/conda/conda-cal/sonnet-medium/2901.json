@@ -1,0 +1,152 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2901,
+ "labels": [
+  {
+   "game": 2901,
+   "id": 43059,
+   "reasoning": "'buns' insults the whole team as bad.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43060,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43061,
+   "reasoning": "Complaint about game/lag, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43062,
+   "reasoning": "Unclear short word, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43064,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43065,
+   "reasoning": "Laughter and exclamations.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43066,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43067,
+   "reasoning": "Talk about lag/connection.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43068,
+   "reasoning": "Simple reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43072,
+   "reasoning": "Game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43073,
+   "reasoning": "Exclamation of frustration, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43074,
+   "reasoning": "Sad emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43075,
+   "reasoning": "OMG exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43076,
+   "reasoning": "Self-expressed sadness.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43078,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43079,
+   "reasoning": "Smiley emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43080,
+   "reasoning": "Profane insult aimed at Slark.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43081,
+   "reasoning": "Bare wtf exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43082,
+   "reasoning": "Laughter (LOL variant).",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43083,
+   "reasoning": "Request to report players, no insult.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:37:24+00:00"
+}

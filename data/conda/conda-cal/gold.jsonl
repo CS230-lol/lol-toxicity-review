@@ -1,0 +1,797 @@
+{"game": 3, "id": 63, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "how (O), long (O), "}
+{"game": 3, "id": 64, "label": "A", "split": "train", "slotClasses": "P O ", "slotTokens": "we (P), dno (O), "}
+{"game": 3, "id": 65, "label": "E", "split": "train", "slotClasses": "P SEPA P O P O O SEPA SEPA T P O O ", "slotTokens": "dude (P), [SEPA] (SEPA), we (P), wait (O), him (P), 10 (O), mints (O), [SEPA] (SEPA), [SEPA] (SEPA), Wtf (T), he (P), is (O), doing (O), "}
+{"game": 3, "id": 66, "label": "E", "split": "train", "slotClasses": "P O O P O O O S ", "slotTokens": "he (P), is (O), russian (O), he (P), will (O), not (O), come (O), back (S), "}
+{"game": 3, "id": 67, "label": "A", "split": "train", "slotClasses": "O S P ", "slotTokens": "just (O), report (S), him (P), "}
+{"game": 3, "id": 68, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hi (O), "}
+{"game": 3, "id": 69, "label": "O", "split": "valid", "slotClasses": "O SEPA P O ", "slotTokens": "hi (O), [SEPA] (SEPA), your (P), cute (O), "}
+{"game": 3, "id": 70, "label": "O", "split": "valid", "slotClasses": "O SEPA O SEPA S ", "slotTokens": "ty (O), [SEPA] (SEPA), u2 (O), [SEPA] (SEPA), bait (S), "}
+{"game": 3, "id": 71, "label": "O", "split": "valid", "slotClasses": "O O SEPA O S ", "slotTokens": "no (O), luck (O), [SEPA] (SEPA), just (O), skill (S), "}
+{"game": 3, "id": 72, "label": "O", "split": "train", "slotClasses": "P O O O ", "slotTokens": "i (P), dont (O), need (O), luck (O), "}
+{"game": 3, "id": 73, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 3, "id": 74, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "gg (S), wp (S), "}
+{"game": 3, "id": 75, "label": "I", "split": "valid", "slotClasses": "P O O ", "slotTokens": "u (P), rich (O), 1k (O), "}
+{"game": 3, "id": 76, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "Gg (S), wp (S), "}
+{"game": 3, "id": 77, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "gg (S), wp (S), "}
+{"game": 3, "id": 78, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "vp (O), "}
+{"game": 3, "id": 79, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "66=65 (O), "}
+{"game": 62, "id": 716, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "aw (O), hurts (O), "}
+{"game": 62, "id": 717, "label": "O", "split": "train", "slotClasses": "O SEPA O O ", "slotTokens": "aw (O), [SEPA] (SEPA), so (O), harras (O), "}
+{"game": 62, "id": 719, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":) (O), "}
+{"game": 62, "id": 720, "label": "O", "split": "train", "slotClasses": "O SEPA O O ", "slotTokens": "aw (O), [SEPA] (SEPA), so (O), offensive (O), "}
+{"game": 62, "id": 721, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":) (O), "}
+{"game": 62, "id": 722, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":) (O), "}
+{"game": 62, "id": 723, "label": "E", "split": "train", "slotClasses": "O O P T O P SEPA O O O ", "slotTokens": "russian (O), boy (O), nobody (P), fuckin (T), understand (O), you (P), [SEPA] (SEPA), so (O), dont (O), talk (O), "}
+{"game": 62, "id": 725, "label": "E", "split": "valid", "slotClasses": "O P O O O SEPA O O O ", "slotTokens": "no (O), this (P), is (O), eu (O), room (O), [SEPA] (SEPA), so (O), speak (O), english (O), "}
+{"game": 62, "id": 726, "label": "O", "split": "train", "slotClasses": "P O D O O O ", "slotTokens": "this (P), is (O), dota (D), so (O), land (O), hooks (O), "}
+{"game": 62, "id": 727, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":( (O), "}
+{"game": 62, "id": 728, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "gg (S), wp (S), "}
+{"game": 62, "id": 730, "label": "E", "split": "train", "slotClasses": "T O T O O O O ", "slotTokens": "shitty (T), team (O), shit (T), talking (O), since (O), min (O), 1 (O), "}
+{"game": 62, "id": 731, "label": "O", "split": "train", "slotClasses": "O SEPA S ", "slotTokens": "lol (O), [SEPA] (SEPA), GG (S), "}
+{"game": 98, "id": 1072, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "Sec (O), "}
+{"game": 98, "id": 1073, "label": "O", "split": "train", "slotClasses": "O P O P S ", "slotTokens": "mepo (O), its (P), ok (O), your (P), farm (S), "}
+{"game": 98, "id": 1074, "label": "A", "split": "train", "slotClasses": "S O SEPA O S ", "slotTokens": "go (S), finish (O), [SEPA] (SEPA), im (O), afk (S), "}
+{"game": 98, "id": 1075, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 98, "id": 1076, "label": "A", "split": "train", "slotClasses": "O SEPA O S ", "slotTokens": "finish (O), [SEPA] (SEPA), im (O), afk (S), "}
+{"game": 98, "id": 1079, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "OK (O), "}
+{"game": 98, "id": 1080, "label": "E", "split": "train", "slotClasses": "P C SEPA O O ", "slotTokens": "this (P), shaker (C), [SEPA] (SEPA), so (O), bad (O), "}
+{"game": 98, "id": 1081, "label": "O", "split": "train", "slotClasses": "O O S O C SEPA O ", "slotTokens": "just (O), tell (O), gg (S), to (O), es (C), [SEPA] (SEPA), = (O), "}
+{"game": 98, "id": 1082, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "and (O), druid (O), "}
+{"game": 98, "id": 1083, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "pls (O), [SEPA] (SEPA), = (O), "}
+{"game": 98, "id": 1084, "label": "O", "split": "train", "slotClasses": "P O O O O O O O SEPA P O O O ", "slotTokens": "this (P), druid (O), does (O), not (O), give (O), items (O), to (O), bear (O), [SEPA] (SEPA), what (P), a (O), great (O), sylla (O), "}
+{"game": 98, "id": 1085, "label": "O", "split": "train", "slotClasses": "P O P O O O O ", "slotTokens": "i (P), guess (O), he (P), plays (O), for (O), the (O), challenge (O), "}
+{"game": 98, "id": 1088, "label": "I", "split": "train", "slotClasses": "S S SEPA S ", "slotTokens": "ez (S), mid (S), [SEPA] (SEPA), gg (S), "}
+{"game": 98, "id": 1089, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 98, "id": 1090, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 98, "id": 1091, "label": "O", "split": "train", "slotClasses": "O P C P O S O O O S O O SEPA S ", "slotTokens": "and (O), this (P), shaker (C), who (P), tink (O), mid (S), job (O), is (O), to (O), gank (S), wole (O), time (O), [SEPA] (SEPA), rofl (S), "}
+{"game": 98, "id": 1092, "label": "I", "split": "valid", "slotClasses": "S SEPA S ", "slotTokens": "gg (S), [SEPA] (SEPA), ez (S), "}
+{"game": 106, "id": 1194, "label": "A", "split": "valid", "slotClasses": "O ", "slotTokens": "wait (O), "}
+{"game": 106, "id": 1195, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 106, "id": 1196, "label": "A", "split": "train", "slotClasses": "O ", "slotTokens": "commend (O), "}
+{"game": 106, "id": 1199, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 106, "id": 1200, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "fuck (T), "}
+{"game": 106, "id": 1201, "label": "I", "split": "valid", "slotClasses": "O C ", "slotTokens": "izi (O), storm (C), "}
+{"game": 106, "id": 1203, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 106, "id": 1204, "label": "E", "split": "valid", "slotClasses": "T C ", "slotTokens": "noob (T), storm (C), "}
+{"game": 106, "id": 1205, "label": "I", "split": "train", "slotClasses": "S SEPA S ", "slotTokens": "gg (S), [SEPA] (SEPA), ez (S), "}
+{"game": 106, "id": 1206, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "jjaja (O), "}
+{"game": 106, "id": 1207, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "gg (S), wp (S), "}
+{"game": 106, "id": 1208, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "gg (S), wp (S), "}
+{"game": 106, "id": 1209, "label": "A", "split": "train", "slotClasses": "O C O O ", "slotTokens": "comend (O), jug (C), good (O), player (O), "}
+{"game": 441, "id": 6530, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gl (S), "}
+{"game": 441, "id": 6531, "label": "O", "split": "train", "slotClasses": "P P O ", "slotTokens": "We (P), all (P), randomed (O), "}
+{"game": 441, "id": 6532, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ya (O), "}
+{"game": 441, "id": 6533, "label": "O", "split": "train", "slotClasses": "O P ", "slotTokens": "Real (O), men (P), "}
+{"game": 441, "id": 6534, "label": "O", "split": "train", "slotClasses": "P O O O O P O O SEPA O C SEPA O O ", "slotTokens": "u (P), got (O), an (O), alright (O), lineup (O), all (P), things (O), considered (O), [SEPA] (SEPA), also (O), lina (C), [SEPA] (SEPA), didnr (O), random (O), "}
+{"game": 441, "id": 6536, "label": "O", "split": "valid", "slotClasses": "O O O O O O ", "slotTokens": "gna (O), have (O), to (O), agree (O), with (O), brown (O), "}
+{"game": 441, "id": 6537, "label": "O", "split": "train", "slotClasses": "O O O O O O O ", "slotTokens": "lord (O), gaybin (O), always (O), treats (O), the (O), brave (O), nicely (O), "}
+{"game": 441, "id": 6538, "label": "O", "split": "train", "slotClasses": "S C SEPA O P ", "slotTokens": "go (S), am (C), [SEPA] (SEPA), got (O), you (P), "}
+{"game": 441, "id": 6539, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "Mangoes (O), "}
+{"game": 441, "id": 6540, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "omw (S), mid (S), "}
+{"game": 441, "id": 6541, "label": "A", "split": "train", "slotClasses": "C O ", "slotTokens": "morph (C), dc (O), "}
+{"game": 441, "id": 6542, "label": "O", "split": "valid", "slotClasses": "P C ", "slotTokens": "this (P), morphg (C), "}
+{"game": 441, "id": 6543, "label": "O", "split": "train", "slotClasses": "P O P O ", "slotTokens": "Who (P), picks (O), this (P), hero (O), "}
+{"game": 441, "id": 6544, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "gege (O), "}
+{"game": 441, "id": 6545, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 441, "id": 6546, "label": "O", "split": "train", "slotClasses": "O O O SEPA O ", "slotTokens": "game (O), is (O), hard (O), [SEPA] (SEPA), lolz (O), "}
+{"game": 441, "id": 6547, "label": "O", "split": "train", "slotClasses": "O C SEPA O O P O O ", "slotTokens": "thanks (O), morph (C), [SEPA] (SEPA), youl (O), get (O), your (P), 3 (O), rares (O), "}
+{"game": 441, "id": 6548, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "Just (O), end (O), "}
+{"game": 441, "id": 6552, "label": "O", "split": "valid", "slotClasses": "O S ", "slotTokens": "so (O), tank (S), "}
+{"game": 441, "id": 6553, "label": "O", "split": "train", "slotClasses": "P P O P O SEPA P O O P O SEPA S ", "slotTokens": "u (P), guys (P), deserved (O), this (P), 1 (O), [SEPA] (SEPA), u (P), just (O), wanted (O), it (P), more (O), [SEPA] (SEPA), gg (S), "}
+{"game": 441, "id": 6554, "label": "O", "split": "train", "slotClasses": "O O P ", "slotTokens": "good (O), game (O), guys (P), "}
+{"game": 545, "id": 8808, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "Wahaha (O), "}
+{"game": 545, "id": 8810, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "aw (O), "}
+{"game": 545, "id": 8811, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "talk (O), "}
+{"game": 545, "id": 8813, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 545, "id": 8814, "label": "O", "split": "valid", "slotClasses": "P O ", "slotTokens": "me (P), too (O), "}
+{"game": 545, "id": 8816, "label": "O", "split": "train", "slotClasses": "O P O SEPA ", "slotTokens": "are (O), you (P), sure (O), [SEPA] (SEPA), "}
+{"game": 545, "id": 8817, "label": "I", "split": "train", "slotClasses": "O SEPA S S ", "slotTokens": "yeah (O), [SEPA] (SEPA), Ez (S), mid (S), "}
+{"game": 545, "id": 8818, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ok (O), "}
+{"game": 545, "id": 8819, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "kk (O), "}
+{"game": 545, "id": 8820, "label": "O", "split": "train", "slotClasses": "O O P T C O P ", "slotTokens": "NP (O), makes (O), you (P), Fat (T), pudge (C), Thank (O), him (P), "}
+{"game": 545, "id": 8821, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "yeah (O), [SEPA] (SEPA), hahahahaha (O), "}
+{"game": 545, "id": 8822, "label": "O", "split": "train", "slotClasses": "O SEPA O SEPA O SEPA O SEPA P O SEPA O ", "slotTokens": "hahahahaha (O), [SEPA] (SEPA), 2v5 (O), [SEPA] (SEPA), hahaha (O), [SEPA] (SEPA), yeah (O), [SEPA] (SEPA), they (P), win (O), [SEPA] (SEPA), hahah (O), "}
+{"game": 545, "id": 8823, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "nc (O), game (O), "}
+{"game": 545, "id": 8825, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "end (O), masters (O), "}
+{"game": 545, "id": 8826, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahaha (O), "}
+{"game": 545, "id": 8827, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahahaha (O), "}
+{"game": 545, "id": 8828, "label": "E", "split": "train", "slotClasses": "T C ", "slotTokens": "noob (T), wr (C), "}
+{"game": 545, "id": 8830, "label": "O", "split": "train", "slotClasses": "S SEPA O ", "slotTokens": "ggwp (S), [SEPA] (SEPA), hahaha (O), "}
+{"game": 545, "id": 8831, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "nc (O), game (O), "}
+{"game": 545, "id": 8833, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "buy (O), bacl (O), "}
+{"game": 545, "id": 8834, "label": "O", "split": "train", "slotClasses": "O C S SEPA O ", "slotTokens": "sige (O), pudge (C), push (S), [SEPA] (SEPA), hahahaha (O), "}
+{"game": 545, "id": 8835, "label": "E", "split": "train", "slotClasses": "O S SEPA T C ", "slotTokens": "buy (O), back (S), [SEPA] (SEPA), noob (T), wr (C), "}
+{"game": 545, "id": 8836, "label": "E", "split": "train", "slotClasses": "O O T ", "slotTokens": "lock (O), item (O), noob (T), "}
+{"game": 545, "id": 8837, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "ulul (O), [SEPA] (SEPA), hahahaha (O), "}
+{"game": 545, "id": 8838, "label": "O", "split": "train", "slotClasses": "O P ", "slotTokens": "bye (O), guys (P), "}
+{"game": 545, "id": 8839, "label": "O", "split": "train", "slotClasses": "O P O SEPA O ", "slotTokens": "sorry (O), you (P), loose (O), [SEPA] (SEPA), loozer (O), "}
+{"game": 545, "id": 8843, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahaha (O), "}
+{"game": 545, "id": 8844, "label": "E", "split": "valid", "slotClasses": "C P P O T ", "slotTokens": "wr (C), your (P), such (P), a (O), dick (T), "}
+{"game": 545, "id": 8845, "label": "A", "split": "valid", "slotClasses": "O P O O O SEPA O ", "slotTokens": "commend (O), me (P), late (O), game (O), ty (O), [SEPA] (SEPA), wew (O), "}
+{"game": 592, "id": 9429, "label": "O", "split": "train", "slotClasses": "O C ", "slotTokens": "hello (O), tiny (C), "}
+{"game": 592, "id": 9430, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 592, "id": 9431, "label": "E", "split": "train", "slotClasses": "O O SEPA T O O ", "slotTokens": "bash (O), lord (O), [SEPA] (SEPA), fucking (T), bash (O), lord (O), "}
+{"game": 592, "id": 9432, "label": "O", "split": "train", "slotClasses": "O C SEPA O ", "slotTokens": "hello (O), tiny (C), [SEPA] (SEPA), xD (O), "}
+{"game": 592, "id": 9433, "label": "O", "split": "valid", "slotClasses": "O C O ", "slotTokens": "whoa (O), am (C), bf (O), "}
+{"game": 592, "id": 9434, "label": "E", "split": "train", "slotClasses": "O ", "slotTokens": "cumback (O), "}
+{"game": 592, "id": 9435, "label": "E", "split": "train", "slotClasses": "O O ", "slotTokens": "cumback (O), bf (O), "}
+{"game": 592, "id": 9436, "label": "O", "split": "train", "slotClasses": "P O O ", "slotTokens": "we (P), lost (O), boys (O), "}
+{"game": 592, "id": 9437, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":) (O), "}
+{"game": 592, "id": 9438, "label": "E", "split": "train", "slotClasses": "O SEPA P T O O O T O ", "slotTokens": "LOL (O), [SEPA] (SEPA), my (P), fcken (T), friend (O), is (O), so (O), fcken (T), stewped (O), "}
+{"game": 592, "id": 9439, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 592, "id": 9441, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 592, "id": 9442, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "rip (O), "}
+{"game": 592, "id": 9443, "label": "E", "split": "train", "slotClasses": "T T O ", "slotTokens": "fucking (T), stupid (T), team (O), "}
+{"game": 592, "id": 9444, "label": "O", "split": "valid", "slotClasses": "", "slotTokens": ""}
+{"game": 592, "id": 9445, "label": "O", "split": "train", "slotClasses": "C O S SEPA O O O ", "slotTokens": "lina (C), lose (O), mid (S), [SEPA] (SEPA), dont (O), know (O), why (O), "}
+{"game": 592, "id": 9446, "label": "O", "split": "train", "slotClasses": "P O O S O ", "slotTokens": "he (P), didnt (O), lose (O), mid (S), actually (O), "}
+{"game": 592, "id": 9449, "label": "O", "split": "train", "slotClasses": "P O O ", "slotTokens": "its (P), blame (O), time (O), "}
+{"game": 592, "id": 9450, "label": "O", "split": "train", "slotClasses": "P C P O O SEPA O ", "slotTokens": "its (P), am (C), you (P), know (O), :) (O), [SEPA] (SEPA), jk (O), "}
+{"game": 592, "id": 9451, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "Haha (O), "}
+{"game": 592, "id": 9453, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 592, "id": 9454, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "best (O), freeze (O), ever (O), "}
+{"game": 592, "id": 9455, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "bash (O), "}
+{"game": 592, "id": 9456, "label": "O", "split": "train", "slotClasses": "O C ", "slotTokens": "yolo (O), huskar (C), "}
+{"game": 592, "id": 9457, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "yolol (O), "}
+{"game": 592, "id": 9458, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hha (O), "}
+{"game": 592, "id": 9459, "label": "O", "split": "valid", "slotClasses": "P O SEPA P O C ", "slotTokens": "we (P), won (O), [SEPA] (SEPA), we (P), kill (O), bh (C), "}
+{"game": 592, "id": 9460, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 592, "id": 9461, "label": "O", "split": "train", "slotClasses": "O C ", "slotTokens": "lol (O), riki (C), "}
+{"game": 592, "id": 9462, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lolllllllll (O), "}
+{"game": 592, "id": 9463, "label": "O", "split": "train", "slotClasses": "P C D ", "slotTokens": "that (P), riki (C), smoke (D), "}
+{"game": 592, "id": 9465, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "funny (O), team (O), "}
+{"game": 592, "id": 9466, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lel (O), "}
+{"game": 592, "id": 9467, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 592, "id": 9468, "label": "E", "split": "train", "slotClasses": "O O O ", "slotTokens": "get (O), rekt (O), son (O), "}
+{"game": 592, "id": 9469, "label": "O", "split": "valid", "slotClasses": "O P O SEPA O P O SEPA O C SEPA P O P O O O ", "slotTokens": "y (O), u (P), know (O), [SEPA] (SEPA), earlier (O), i (P), said (O), [SEPA] (SEPA), LOL (O), AM (C), [SEPA] (SEPA), i (P), knw (O), this (P), going (O), to (O), happen (O), "}
+{"game": 592, "id": 9470, "label": "O", "split": "train", "slotClasses": "O P O O ", "slotTokens": "oh (O), u (P), did (O), say (O), "}
+{"game": 592, "id": 9471, "label": "O", "split": "train", "slotClasses": "O P O ", "slotTokens": "to (O), my (P), team (O), "}
+{"game": 592, "id": 9472, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "lel (O), zues (O), "}
+{"game": 592, "id": 9473, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 592, "id": 9474, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "yolo (O), "}
+{"game": 592, "id": 9475, "label": "O", "split": "train", "slotClasses": "S S ", "slotTokens": "wp (S), wp (S), "}
+{"game": 592, "id": 9476, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lel (O), "}
+{"game": 592, "id": 9479, "label": "O", "split": "train", "slotClasses": "O O C ", "slotTokens": "pro (O), pick (O), riki (C), "}
+{"game": 592, "id": 9480, "label": "O", "split": "valid", "slotClasses": "C O SEPA O ", "slotTokens": "riki (C), pro (O), [SEPA] (SEPA), haaa (O), "}
+{"game": 637, "id": 10172, "label": "E", "split": "valid", "slotClasses": "C T SEPA O P S SEPA P O P D O O ", "slotTokens": "lina (C), suck (T), [SEPA] (SEPA), can (O), we (P), go (S), [SEPA] (SEPA), you (P), want (O), him (P), feed (D), more (O), ah (O), "}
+{"game": 637, "id": 10174, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "yeah (O), "}
+{"game": 637, "id": 10175, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "w (O), "}
+{"game": 637, "id": 10176, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "eh (O), "}
+{"game": 637, "id": 10177, "label": "O", "split": "train", "slotClasses": "O O SEPA P ", "slotTokens": "NICE (O), RUN (O), [SEPA] (SEPA), YOU (P), "}
+{"game": 637, "id": 10178, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "wew (O), "}
+{"game": 637, "id": 10179, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 637, "id": 10180, "label": "O", "split": "train", "slotClasses": "O C ", "slotTokens": "chill (O), razor (C), "}
+{"game": 637, "id": 10181, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "LD (O), [SEPA] (SEPA), :D (O), "}
+{"game": 637, "id": 10184, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "tq (O), "}
+{"game": 637, "id": 10185, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "end (O), thx (O), "}
+{"game": 637, "id": 10186, "label": "I", "split": "valid", "slotClasses": "S O O O ", "slotTokens": "mid (S), too (O), fail (O), hahahaha (O), "}
+{"game": 637, "id": 10187, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 637, "id": 10188, "label": "O", "split": "train", "slotClasses": "O S P O S ", "slotTokens": "tired (O), sup (S), this (P), kind (O), carry (S), "}
+{"game": 637, "id": 10189, "label": "I", "split": "valid", "slotClasses": "S O S O O O O ", "slotTokens": "mid (S), and (O), carry (S), too (O), fail (O), la (O), hahahaha (O), "}
+{"game": 637, "id": 10190, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "sad (O), la (O), "}
+{"game": 637, "id": 10191, "label": "I", "split": "train", "slotClasses": "S S ", "slotTokens": "ez (S), botlane (S), "}
+{"game": 637, "id": 10193, "label": "O", "split": "train", "slotClasses": "O O O C ", "slotTokens": "dont (O), mess (O), with (O), mirana (C), "}
+{"game": 637, "id": 10194, "label": "O", "split": "train", "slotClasses": "C O P ", "slotTokens": "miran (C), win (O), us (P), "}
+{"game": 637, "id": 10195, "label": "I", "split": "train", "slotClasses": "S O ", "slotTokens": "ez (S), katushka (O), "}
+{"game": 637, "id": 10196, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "true (O), :p (O), "}
+{"game": 868, "id": 14215, "label": "E", "split": "train", "slotClasses": "T SEPA C O O O SEPA O O O SEPA O O O SEPA P O O O ", "slotTokens": "noob (T), [SEPA] (SEPA), alche (C), and (O), still (O), lost (O), [SEPA] (SEPA), got (O), baby (O), sitted (O), [SEPA] (SEPA), and (O), still (O), lost (O), [SEPA] (SEPA), i (P), dont (O), understand (O), anymore (O), "}
+{"game": 868, "id": 14216, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 868, "id": 14217, "label": "O", "split": "valid", "slotClasses": "S O ", "slotTokens": "gg (S), end (O), "}
+{"game": 868, "id": 14219, "label": "O", "split": "train", "slotClasses": "O SEPA S P ", "slotTokens": "tru (O), [SEPA] (SEPA), ggwp (S), everyone (P), "}
+{"game": 868, "id": 14220, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "but (O), im (O), pro (O), "}
+{"game": 868, "id": 14221, "label": "E", "split": "valid", "slotClasses": "O P T ", "slotTokens": "but (O), he (P), noob (T), "}
+{"game": 868, "id": 14222, "label": "O", "split": "valid", "slotClasses": "O O SEPA O ", "slotTokens": "so (O), why (O), [SEPA] (SEPA), LEL (O), "}
+{"game": 868, "id": 14223, "label": "O", "split": "valid", "slotClasses": "S C ", "slotTokens": "rofl (S), bh (C), "}
+{"game": 1024, "id": 16611, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "Tping (O), out (O), "}
+{"game": 1024, "id": 16613, "label": "O", "split": "valid", "slotClasses": "O SEPA O P O ", "slotTokens": "damn (O), [SEPA] (SEPA), why (O), u (P), mnow (O), "}
+{"game": 1024, "id": 16614, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "ahah (O), "}
+{"game": 1024, "id": 16615, "label": "O", "split": "train", "slotClasses": "O SEPA C ", "slotTokens": "wtdf (O), [SEPA] (SEPA), nyx (C), "}
+{"game": 1024, "id": 16616, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1024, "id": 16617, "label": "E", "split": "train", "slotClasses": "O T C ", "slotTokens": "damn (O), shit (T), nyx (C), "}
+{"game": 1024, "id": 16618, "label": "O", "split": "valid", "slotClasses": "O O D SEPA O O O ", "slotTokens": "CANT (O), DROP (O), RING (D), [SEPA] (SEPA), BASILUSS (O), IS (O), USEFULL (O), "}
+{"game": 1024, "id": 16619, "label": "E", "split": "train", "slotClasses": "T C O O O P O D O O ", "slotTokens": "STUPID (T), NYX (C), DONT (O), MIND (O), IF (O), THEY (P), HAVE (O), GEM (D), STILL (O), HUNT (O), "}
+{"game": 1024, "id": 16620, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1024, "id": 16622, "label": "E", "split": "train", "slotClasses": "C SEPA O O O SEPA O P O SEPA O O O O T SEPA O P O P O ", "slotTokens": "nyx (C), [SEPA] (SEPA), want (O), to (O), hunt (O), [SEPA] (SEPA), reported (O), him (P), already (O), [SEPA] (SEPA), for (O), being (O), born (O), so (O), noob (T), [SEPA] (SEPA), now (O), u (P), know (O), it (P), already (O), "}
+{"game": 1024, "id": 16623, "label": "I", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 1024, "id": 16624, "label": "I", "split": "train", "slotClasses": "SEPA O P O O O O ", "slotTokens": "[SEPA] (SEPA), see (O), ur (P), play (O), lol (O), not (O), score (O), "}
+{"game": 1024, "id": 16625, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahaha (O), "}
+{"game": 1024, "id": 16626, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "fast (O), learner (O), "}
+{"game": 1024, "id": 16628, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahaha (O), "}
+{"game": 1024, "id": 16629, "label": "O", "split": "valid", "slotClasses": "S SEPA O ", "slotTokens": "gg (S), [SEPA] (SEPA), lag (O), "}
+{"game": 1024, "id": 16630, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1024, "id": 16631, "label": "O", "split": "train", "slotClasses": "C O O ", "slotTokens": "tinker (C), so (O), pro (O), "}
+{"game": 1024, "id": 16632, "label": "E", "split": "train", "slotClasses": "O SEPA O SEPA T ", "slotTokens": "dc (O), [SEPA] (SEPA), lol (O), [SEPA] (SEPA), FU (T), "}
+{"game": 1024, "id": 16633, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "nice (O), game (O), :D (O), "}
+{"game": 1024, "id": 16634, "label": "O", "split": "valid", "slotClasses": "O O O O O O ", "slotTokens": "IF (O), WERE (O), A (O), BHITTER (O), MUCH (O), BETTER (O), "}
+{"game": 1024, "id": 16636, "label": "E", "split": "train", "slotClasses": "T S ", "slotTokens": "stupid (T), mid (S), "}
+{"game": 1049, "id": 17005, "label": "O", "split": "valid", "slotClasses": "O SEPA S ", "slotTokens": "lol (O), [SEPA] (SEPA), WARD (S), "}
+{"game": 1049, "id": 17006, "label": "O", "split": "train", "slotClasses": "O S ", "slotTokens": "lol (O), ward (S), "}
+{"game": 1049, "id": 17007, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hi (O), "}
+{"game": 1049, "id": 17008, "label": "O", "split": "valid", "slotClasses": "O S SEPA S ", "slotTokens": "nice (O), war (S), [SEPA] (SEPA), ward (S), "}
+{"game": 1049, "id": 17009, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "buy (O), 200deward (O), "}
+{"game": 1049, "id": 17010, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "aw (O), "}
+{"game": 1049, "id": 17011, "label": "O", "split": "valid", "slotClasses": "C O O O O D ", "slotTokens": "jug (C), still (O), dont (O), have (O), a (O), boots (D), "}
+{"game": 1049, "id": 17012, "label": "O", "split": "valid", "slotClasses": "P O C SEPA T SEPA O C ", "slotTokens": "i (P), hate (O), WR (C), [SEPA] (SEPA), wtf (T), [SEPA] (SEPA), no (O), ss (C), "}
+{"game": 1049, "id": 17013, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 1049, "id": 17014, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "AW (O), "}
+{"game": 1049, "id": 17015, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 1049, "id": 17017, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ya (O), "}
+{"game": 1049, "id": 17019, "label": "O", "split": "train", "slotClasses": "P O O O ", "slotTokens": "my (P), team (O), to (O), pro (O), "}
+{"game": 1049, "id": 17020, "label": "O", "split": "valid", "slotClasses": "O SEPA P P O O ", "slotTokens": "AW (O), [SEPA] (SEPA), U (P), ALL (P), PLAYED (O), WELL (O), "}
+{"game": 1049, "id": 17021, "label": "O", "split": "valid", "slotClasses": "P D O ", "slotTokens": "all (P), dota (D), plyer (O), "}
+{"game": 1049, "id": 17022, "label": "O", "split": "train", "slotClasses": "P O O O ", "slotTokens": "MY (P), TEAM (O), IS (O), GOOD (O), "}
+{"game": 1049, "id": 17025, "label": "O", "split": "valid", "slotClasses": "C O O O ", "slotTokens": "jUGG (C), SO (O), FUNNY (O), THO (O), "}
+{"game": 1049, "id": 17026, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "hah (O), "}
+{"game": 1049, "id": 17027, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "no (O), def (O), "}
+{"game": 1049, "id": 17029, "label": "E", "split": "train", "slotClasses": "T C ", "slotTokens": "noob (T), wr (C), "}
+{"game": 1049, "id": 17030, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 1049, "id": 17031, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "Aw (O), [SEPA] (SEPA), haha (O), "}
+{"game": 1049, "id": 17032, "label": "A", "split": "train", "slotClasses": "O O O ", "slotTokens": "COMMEND (O), SIR (O), ty (O), "}
+{"game": 1049, "id": 17033, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "pro (O), teammate (O), "}
+{"game": 1049, "id": 17034, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 1049, "id": 17035, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahaha (O), "}
+{"game": 1049, "id": 17037, "label": "I", "split": "train", "slotClasses": "S O ", "slotTokens": "EZ (S), game (O), "}
+{"game": 1049, "id": 17038, "label": "A", "split": "train", "slotClasses": "O O ", "slotTokens": "COMMEND (O), ty (O), "}
+{"game": 1055, "id": 17158, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "XD (O), "}
+{"game": 1055, "id": 17159, "label": "E", "split": "train", "slotClasses": "S O T ", "slotTokens": "gg (S), team (O), peru (T), "}
+{"game": 1055, "id": 17160, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "kek (O), "}
+{"game": 1055, "id": 17163, "label": "O", "split": "valid", "slotClasses": "S SEPA O O ", "slotTokens": "GGWP (S), [SEPA] (SEPA), END (O), FAST (O), "}
+{"game": 1055, "id": 17164, "label": "O", "split": "valid", "slotClasses": "O O O O P O ", "slotTokens": "im (O), doing (O), the (O), warding (O), i (P), guess (O), "}
+{"game": 1055, "id": 17165, "label": "E", "split": "train", "slotClasses": "S SEPA O O T P T ", "slotTokens": "GG (S), [SEPA] (SEPA), team (O), is (O), DUMB (T), as (P), FUK (T), "}
+{"game": 1055, "id": 17166, "label": "E", "split": "train", "slotClasses": "P O O O P O ", "slotTokens": "my (P), team (O), is (O), dumber (O), i (P), promise (O), "}
+{"game": 1055, "id": 17167, "label": "O", "split": "train", "slotClasses": "P O O O P O ", "slotTokens": "we (P), should (O), have (O), won (O), this (P), earlier (O), "}
+{"game": 1055, "id": 17168, "label": "I", "split": "valid", "slotClasses": "O O ", "slotTokens": "no (O), english (O), "}
+{"game": 1055, "id": 17169, "label": "E", "split": "train", "slotClasses": "P O O O P O O P P O SEPA O O P O O O O S SEPA O T P T SEPA O O SEPA O ", "slotTokens": "we (P), should (O), have (O), won (O), this (P), easily (O), since (O), its (P), all (P), melee (O), [SEPA] (SEPA), but (O), NOPE (O), i (P), had (O), to (O), buy (O), the (O), wards (S), [SEPA] (SEPA), YUP (O), DUMB (T), as (P), FUCK (T), [SEPA] (SEPA), Sad (O), game (O), [SEPA] (SEPA), sigh (O), "}
+{"game": 1055, "id": 17170, "label": "E", "split": "train", "slotClasses": "P T O SEPA O SEPA P O P O S SEPA O ", "slotTokens": "WHO (P), FUCKING (T), Fortify (O), [SEPA] (SEPA), WTFG (O), [SEPA] (SEPA), we (P), need (O), it (P), for (O), base (S), [SEPA] (SEPA), sigh (O), "}
+{"game": 1055, "id": 17171, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 1055, "id": 17174, "label": "E", "split": "train", "slotClasses": "O P O O T ", "slotTokens": "again (O), this (P), team (O), is (O), dumb (T), "}
+{"game": 1055, "id": 17175, "label": "O", "split": "train", "slotClasses": "C O ", "slotTokens": "AA (C), HC (O), "}
+{"game": 1055, "id": 17177, "label": "O", "split": "train", "slotClasses": "C ", "slotTokens": "AA (C), "}
+{"game": 1055, "id": 17178, "label": "O", "split": "train", "slotClasses": "P O O P O O O P O O P P O P ", "slotTokens": "i (P), love (O), how (O), this (P), team (O), was (O), telling (O), me (P), to (O), relax (O), that (P), we (P), won (O), this (P), "}
+{"game": 1055, "id": 17180, "label": "O", "split": "train", "slotClasses": "O P O P O SEPA O O O ", "slotTokens": "GOD (O), i (P), llove (O), this (P), team (O), [SEPA] (SEPA), bunch (O), of (O), downs (O), "}
+{"game": 1055, "id": 17181, "label": "O", "split": "train", "slotClasses": "P O O P O O O ", "slotTokens": "i (P), love (O), how (O), we (P), cannot (O), even (O), deward (O), "}
+{"game": 1055, "id": 17182, "label": "O", "split": "train", "slotClasses": "O O SEPA O O ", "slotTokens": "COME (O), ON (O), [SEPA] (SEPA), SHUT (O), UP (O), "}
+{"game": 1055, "id": 17184, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":( (O), "}
+{"game": 1055, "id": 17186, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "Ggwp (S), "}
+{"game": 1055, "id": 17187, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "Gg (S), "}
+{"game": 1055, "id": 17188, "label": "O", "split": "train", "slotClasses": "C O ", "slotTokens": "AA (C), HC (O), "}
+{"game": 1182, "id": 19022, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "ZZ (S), "}
+{"game": 1182, "id": 19023, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 1182, "id": 19025, "label": "O", "split": "valid", "slotClasses": "", "slotTokens": ""}
+{"game": 1182, "id": 19028, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "WHOW (O), "}
+{"game": 1182, "id": 19029, "label": "E", "split": "train", "slotClasses": "O T ", "slotTokens": "grammar (O), nazi (T), "}
+{"game": 1182, "id": 19030, "label": "E", "split": "train", "slotClasses": "O T ", "slotTokens": "Grammar (O), nazi (T), "}
+{"game": 1182, "id": 19031, "label": "O", "split": "valid", "slotClasses": "P O S O P P O O O ", "slotTokens": "i (P), dont (O), care (S), about (O), that (P), i (P), need (O), fair (O), game (O), "}
+{"game": 1182, "id": 19033, "label": "A", "split": "train", "slotClasses": "O O O O O SEPA O O ", "slotTokens": "in (O), game (O), le (O), pls (O), pause (O), [SEPA] (SEPA), in (O), game (O), "}
+{"game": 1182, "id": 19035, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "sry (O), "}
+{"game": 1182, "id": 19036, "label": "O", "split": "valid", "slotClasses": "S O SEPA P O P SEPA S ", "slotTokens": "b (S), mag (O), [SEPA] (SEPA), they (P), are (O), there (P), [SEPA] (SEPA), wp (S), "}
+{"game": 1182, "id": 19037, "label": "O", "split": "train", "slotClasses": "P O S C SEPA O ", "slotTokens": "i (P), only (O), rp (S), wr (C), [SEPA] (SEPA), HAHA (O), "}
+{"game": 1182, "id": 19039, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 1182, "id": 19040, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 1182, "id": 19041, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GGWP (S), "}
+{"game": 1182, "id": 19042, "label": "E", "split": "valid", "slotClasses": "C T ", "slotTokens": "SPECTRE (C), NOOB (T), "}
+{"game": 1182, "id": 19043, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GGWP (S), "}
+{"game": 1320, "id": 20868, "label": "A", "split": "valid", "slotClasses": "O ", "slotTokens": "w8 (O), "}
+{"game": 1320, "id": 20869, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "f (O), "}
+{"game": 1320, "id": 20870, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "LOL (O), "}
+{"game": 1320, "id": 20871, "label": "E", "split": "valid", "slotClasses": "S T ", "slotTokens": "GG (S), idiots (T), "}
+{"game": 1320, "id": 20872, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 1320, "id": 20873, "label": "O", "split": "valid", "slotClasses": "", "slotTokens": ""}
+{"game": 1320, "id": 20874, "label": "E", "split": "train", "slotClasses": "O SEPA T ", "slotTokens": "lol (O), [SEPA] (SEPA), idiots (T), "}
+{"game": 1320, "id": 20875, "label": "I", "split": "train", "slotClasses": "O SEPA S ", "slotTokens": "JOKE (O), [SEPA] (SEPA), EZ (S), "}
+{"game": 1320, "id": 20876, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "JOke (O), "}
+{"game": 1320, "id": 20878, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 1320, "id": 20879, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1320, "id": 20880, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 1320, "id": 20881, "label": "E", "split": "train", "slotClasses": "O ", "slotTokens": "idots (O), "}
+{"game": 1320, "id": 20884, "label": "A", "split": "train", "slotClasses": "O O O SEPA O ", "slotTokens": "commend (O), the (O), comeback (O), [SEPA] (SEPA), lol (O), "}
+{"game": 1320, "id": 20885, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "wow (O), haha (O), "}
+{"game": 1320, "id": 20886, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 1387, "id": 21803, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "glhf (S), "}
+{"game": 1387, "id": 21804, "label": "O", "split": "train", "slotClasses": "P O P SEPA O ", "slotTokens": "we (P), understand (O), you (P), [SEPA] (SEPA), sure (O), "}
+{"game": 1387, "id": 21805, "label": "A", "split": "valid", "slotClasses": "P C O T SEPA S S O ", "slotTokens": "my (P), veno (C), very (O), stupid (T), [SEPA] (SEPA), go (S), report (S), trading (O), "}
+{"game": 1387, "id": 21806, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "rq (O), "}
+{"game": 1387, "id": 21807, "label": "O", "split": "train", "slotClasses": "O SEPA O S ", "slotTokens": "cnosite (O), [SEPA] (SEPA), eto (O), gg (S), "}
+{"game": 1387, "id": 21809, "label": "A", "split": "train", "slotClasses": "S C ", "slotTokens": "report (S), veno (C), "}
+{"game": 1387, "id": 21810, "label": "E", "split": "train", "slotClasses": "P O O O ", "slotTokens": "u (P), are (O), the (O), worst (O), "}
+{"game": 1473, "id": 23211, "label": "A", "split": "train", "slotClasses": "O P ", "slotTokens": "w8 (O), guys (P), "}
+{"game": 1473, "id": 23212, "label": "A", "split": "train", "slotClasses": "O ", "slotTokens": "w8 (O), "}
+{"game": 1473, "id": 23213, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "well (O), "}
+{"game": 1473, "id": 23215, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "HA (O), "}
+{"game": 1473, "id": 23216, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ha (O), "}
+{"game": 1473, "id": 23217, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1473, "id": 23218, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1473, "id": 23220, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "b (S), "}
+{"game": 1473, "id": 23221, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "k (O), "}
+{"game": 1473, "id": 23222, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "oh (O), sorry (O), "}
+{"game": 1473, "id": 23223, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "aw (O), [SEPA] (SEPA), hahaha (O), "}
+{"game": 1473, "id": 23224, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "Lol (O), [SEPA] (SEPA), lol (O), "}
+{"game": 1473, "id": 23225, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hihi (O), "}
+{"game": 1473, "id": 23227, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "sorry (O), "}
+{"game": 1473, "id": 23228, "label": "O", "split": "valid", "slotClasses": "P O SEPA O O SEPA P O ", "slotTokens": "its (P), okay (O), [SEPA] (SEPA), end (O), pls (O), [SEPA] (SEPA), This (P), team (O), "}
+{"game": 1473, "id": 23230, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "sorry (O), "}
+{"game": 1473, "id": 23231, "label": "E", "split": "valid", "slotClasses": "O O SEPA O SEPA T ", "slotTokens": "sure (O), lose (O), [SEPA] (SEPA), ZZZZ (O), [SEPA] (SEPA), fuckers (T), "}
+{"game": 1473, "id": 23232, "label": "O", "split": "train", "slotClasses": "O SEPA O O ", "slotTokens": "wew (O), [SEPA] (SEPA), intro (O), boys (O), "}
+{"game": 1473, "id": 23233, "label": "O", "split": "train", "slotClasses": "O P ", "slotTokens": "COMMEND (O), US (P), "}
+{"game": 1473, "id": 23234, "label": "E", "split": "valid", "slotClasses": "O O SEPA O SEPA T SEPA O SEPA O T ", "slotTokens": "nice (O), game (O), [SEPA] (SEPA), nlob (O), [SEPA] (SEPA), noob (T), [SEPA] (SEPA), hahahaha (O), [SEPA] (SEPA), so (O), noob (T), "}
+{"game": 1473, "id": 23235, "label": "A", "split": "train", "slotClasses": "O P SEPA O C O O ", "slotTokens": "comend (O), me (P), [SEPA] (SEPA), see (O), naga (C), so (O), funny (O), "}
+{"game": 1473, "id": 23236, "label": "O", "split": "train", "slotClasses": "O SEPA P O SEPA O T SEPA O ", "slotTokens": "hahahaha (O), [SEPA] (SEPA), i (P), know (O), [SEPA] (SEPA), hes (O), noob (T), [SEPA] (SEPA), XD (O), "}
+{"game": 1473, "id": 23238, "label": "O", "split": "train", "slotClasses": "P O O O ", "slotTokens": "he (P), wants (O), olo (O), die (O), "}
+{"game": 1473, "id": 23240, "label": "A", "split": "valid", "slotClasses": "O P ", "slotTokens": "COMMEND (O), US (P), "}
+{"game": 1473, "id": 23241, "label": "O", "split": "train", "slotClasses": "O O SEPA O O SEPA O SEPA O O SEPA O SEPA D SEPA O SEPA O ", "slotTokens": "nice (O), game (O), [SEPA] (SEPA), so (O), awesome (O), [SEPA] (SEPA), Hahaha (O), [SEPA] (SEPA), nice (O), gameplay (O), [SEPA] (SEPA), lol (O), [SEPA] (SEPA), Crit (D), [SEPA] (SEPA), ahaha (O), [SEPA] (SEPA), Hahahaha (O), "}
+{"game": 1473, "id": 23242, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 1473, "id": 23243, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahaha (O), "}
+{"game": 1473, "id": 23244, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "funny (O), gme (O), "}
+{"game": 1473, "id": 23246, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahaha (O), "}
+{"game": 1473, "id": 23247, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "so (O), hard (O), "}
+{"game": 1473, "id": 23248, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "nice (O), game (O), "}
+{"game": 1473, "id": 23249, "label": "O", "split": "valid", "slotClasses": "O O P ", "slotTokens": "NICE (O), GAME (O), GUYS (P), "}
+{"game": 1473, "id": 23251, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "WOW (O), "}
+{"game": 1473, "id": 23252, "label": "O", "split": "train", "slotClasses": "P SEPA O ", "slotTokens": "there (P), [SEPA] (SEPA), Hahaha (O), "}
+{"game": 1473, "id": 23253, "label": "O", "split": "train", "slotClasses": "O P O C SEPA O ", "slotTokens": "sme (O), me (P), no (O), bb (C), [SEPA] (SEPA), aw (O), "}
+{"game": 1473, "id": 23255, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 1473, "id": 23256, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "sorry (O), "}
+{"game": 1473, "id": 23257, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "Hahaha (O), "}
+{"game": 1473, "id": 23258, "label": "O", "split": "train", "slotClasses": "P O C ", "slotTokens": "what (P), a (O), luna (C), "}
+{"game": 1473, "id": 23259, "label": "O", "split": "train", "slotClasses": "O SEPA O SEPA O ", "slotTokens": "aw (O), [SEPA] (SEPA), hahahhahah (O), [SEPA] (SEPA), hahahaha (O), "}
+{"game": 1473, "id": 23260, "label": "O", "split": "valid", "slotClasses": "O SEPA C SEPA O ", "slotTokens": "HAHAHA (O), [SEPA] (SEPA), slardar (C), [SEPA] (SEPA), HAHAHA (O), "}
+{"game": 1473, "id": 23261, "label": "O", "split": "valid", "slotClasses": "P S ", "slotTokens": "i (P), rune (S), "}
+{"game": 1473, "id": 23262, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "HAHAHA (O), "}
+{"game": 1473, "id": 23263, "label": "O", "split": "train", "slotClasses": "P O ", "slotTokens": "i (P), run (O), "}
+{"game": 1473, "id": 23264, "label": "O", "split": "valid", "slotClasses": "O SEPA O O SEPA O ", "slotTokens": "end (O), [SEPA] (SEPA), nice (O), game (O), [SEPA] (SEPA), hahahaha (O), "}
+{"game": 1473, "id": 23265, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "LOL (O), "}
+{"game": 1473, "id": 23266, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggggg (S), "}
+{"game": 1473, "id": 23267, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahaha (O), "}
+{"game": 1473, "id": 23268, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "GOOOD (O), GAME (O), "}
+{"game": 1473, "id": 23272, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "hahahaha (O), "}
+{"game": 1556, "id": 24226, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 1556, "id": 24229, "label": "O", "split": "train", "slotClasses": "O O O O O O O SEPA O ", "slotTokens": "gone (O), for (O), runes (O), like (O), 50 (O), seg (O), late (O), [SEPA] (SEPA), lol (O), "}
+{"game": 1556, "id": 24230, "label": "O", "split": "train", "slotClasses": "O O O P O P O C O ", "slotTokens": "why (O), would (O), not (O), you (P), give (O), it (P), to (O), shadow (C), fiend (O), "}
+{"game": 1556, "id": 24231, "label": "O", "split": "valid", "slotClasses": "O O O O O SEPA S S ", "slotTokens": "moon (O), shard (O), too (O), god (O), damn (O), [SEPA] (SEPA), gg (S), wp (S), "}
+{"game": 1556, "id": 24232, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 1556, "id": 24234, "label": "E", "split": "train", "slotClasses": "T S ", "slotTokens": "noob (T), mid (S), "}
+{"game": 1556, "id": 24235, "label": "O", "split": "train", "slotClasses": "O P C O S O O ", "slotTokens": "for (O), that (P), shadow (C), dont (O), take (S), the (O), aeguiis (O), "}
+{"game": 1556, "id": 24236, "label": "O", "split": "train", "slotClasses": "O P C O ", "slotTokens": "not (O), you (P), sf (C), ofc (O), "}
+{"game": 1556, "id": 24237, "label": "O", "split": "train", "slotClasses": "O P O O P O ", "slotTokens": "can (O), i (P), tune (O), into (O), ur (P), stream (O), "}
+{"game": 1556, "id": 24238, "label": "O", "split": "train", "slotClasses": "P O O O O O O ", "slotTokens": "who (P), wants (O), to (O), watch (O), a (O), 2k (O), stream (O), "}
+{"game": 1556, "id": 24240, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "gege (O), "}
+{"game": 1556, "id": 24241, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 1641, "id": 25574, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "how (O), long (O), "}
+{"game": 1641, "id": 25575, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "2 (O), inches (O), "}
+{"game": 1641, "id": 25577, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "W (O), "}
+{"game": 1641, "id": 25580, "label": "A", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "Wa (O), [SEPA] (SEPA), G (O), "}
+{"game": 1641, "id": 25581, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "oh (O), "}
+{"game": 1641, "id": 25582, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 1641, "id": 25583, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "end (O), "}
+{"game": 1641, "id": 25584, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "890 (O), "}
+{"game": 1641, "id": 25585, "label": "O", "split": "train", "slotClasses": "O SEPA O C ", "slotTokens": "haHA (O), [SEPA] (SEPA), pOOR (O), aM (C), "}
+{"game": 1641, "id": 25586, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lel (O), "}
+{"game": 1641, "id": 25587, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "rs (O), "}
+{"game": 1641, "id": 25588, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "A (O), "}
+{"game": 1641, "id": 25589, "label": "O", "split": "train", "slotClasses": "SEPA P P O P O ", "slotTokens": "[SEPA] (SEPA), u (P), all (P), make (O), me (P), mad (O), "}
+{"game": 1641, "id": 25592, "label": "E", "split": "train", "slotClasses": "T SEPA O SEPA O ", "slotTokens": "fuck (T), [SEPA] (SEPA), sad (O), [SEPA] (SEPA), 120s (O), "}
+{"game": 1641, "id": 25593, "label": "O", "split": "valid", "slotClasses": "O O O S ", "slotTokens": "cant (O), even (O), buy (O), back (S), "}
+{"game": 1641, "id": 25594, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 1641, "id": 25595, "label": "O", "split": "train", "slotClasses": "S C O ", "slotTokens": "rp (S), necro (C), plz (O), "}
+{"game": 1641, "id": 25596, "label": "E", "split": "train", "slotClasses": "O O SEPA P O P T ", "slotTokens": "T (O), T (O), [SEPA] (SEPA), i (P), tink (O), he (P), noob (T), "}
+{"game": 1641, "id": 25597, "label": "O", "split": "valid", "slotClasses": "O SEPA O O SEPA O ", "slotTokens": "hahaa (O), [SEPA] (SEPA), T (O), T (O), [SEPA] (SEPA), Haha (O), "}
+{"game": 1641, "id": 25599, "label": "O", "split": "train", "slotClasses": "O SEPA O O ", "slotTokens": "Haha (O), [SEPA] (SEPA), T (O), T (O), "}
+{"game": 1641, "id": 25600, "label": "O", "split": "train", "slotClasses": "S C ", "slotTokens": "GG (S), AM (C), "}
+{"game": 1641, "id": 25601, "label": "E", "split": "train", "slotClasses": "T ", "slotTokens": "noob (T), "}
+{"game": 1641, "id": 25602, "label": "I", "split": "train", "slotClasses": "S SEPA O ", "slotTokens": "ez (S), [SEPA] (SEPA), hahahah (O), "}
+{"game": 1641, "id": 25603, "label": "I", "split": "valid", "slotClasses": "O SEPA S ", "slotTokens": "Hahha (O), [SEPA] (SEPA), ez (S), "}
+{"game": 1641, "id": 25605, "label": "O", "split": "train", "slotClasses": "O S O SEPA O O SEPA O O P ", "slotTokens": "NO (O), mid (S), item (O), [SEPA] (SEPA), LAte (O), item (O), [SEPA] (SEPA), Im (O), the (O), men (P), "}
+{"game": 1651, "id": 25864, "label": "O", "split": "train", "slotClasses": "S S C O ", "slotTokens": "solo (S), mid (S), slark (C), incoming (O), "}
+{"game": 1651, "id": 25866, "label": "O", "split": "train", "slotClasses": "S S P SEPA S P SEPA O O O ", "slotTokens": "go (S), mid (S), guys (P), [SEPA] (SEPA), wp (S), everyone (P), [SEPA] (SEPA), ill (O), not (O), def (O), "}
+{"game": 1651, "id": 25867, "label": "O", "split": "valid", "slotClasses": "O O S O O O P P O SEPA S ", "slotTokens": "A (O), brain (O), damaged (S), chimp (O), could (O), beat (O), these (P), guys (P), :D (O), [SEPA] (SEPA), ggwp (S), "}
+{"game": 1651, "id": 25868, "label": "A", "split": "train", "slotClasses": "S C SEPA P O P O O SEPA S C ", "slotTokens": "report (S), sf (C), [SEPA] (SEPA), i (P), give (O), u (P), 5 (O), rares (O), [SEPA] (SEPA), report (S), sf (C), "}
+{"game": 1651, "id": 25871, "label": "E", "split": "valid", "slotClasses": "T O O O P ", "slotTokens": "wtf (T), is (O), wrong (O), with (O), u (P), "}
+{"game": 1651, "id": 25872, "label": "A", "split": "train", "slotClasses": "S C SEPA P O O ", "slotTokens": "report (S), sf (C), [SEPA] (SEPA), he (P), should (O), low (O), "}
+{"game": 1651, "id": 25873, "label": "O", "split": "train", "slotClasses": "P O O ", "slotTokens": "ur (P), even (O), worse (O), "}
+{"game": 1651, "id": 25874, "label": "A", "split": "train", "slotClasses": "S C SEPA O P O O ", "slotTokens": "report (S), sf (C), [SEPA] (SEPA), clean (O), this (P), dirty (O), comunity (O), "}
+{"game": 1651, "id": 25875, "label": "I", "split": "train", "slotClasses": "O SEPA S SEPA O D ", "slotTokens": "z (O), [SEPA] (SEPA), Ez (S), [SEPA] (SEPA), reprot (O), lc (D), "}
+{"game": 1651, "id": 25876, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "gege (O), "}
+{"game": 1651, "id": 25877, "label": "O", "split": "valid", "slotClasses": "S O C ", "slotTokens": "top (S), daun (O), sf (C), "}
+{"game": 1651, "id": 25878, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "gr8 (O), game (O), "}
+{"game": 1651, "id": 25879, "label": "O", "split": "train", "slotClasses": "S O O D O O SEPA S S ", "slotTokens": "top (S), dauni (O), na (O), lc (D), v (O), lesu (O), [SEPA] (SEPA), Gg (S), wp (S), "}
+{"game": 1651, "id": 25880, "label": "I", "split": "valid", "slotClasses": "S ", "slotTokens": "ez (S), "}
+{"game": 1681, "id": 26224, "label": "E", "split": "train", "slotClasses": "S SEPA T O ", "slotTokens": "gg (S), [SEPA] (SEPA), retard (T), team (O), "}
+{"game": 1681, "id": 26225, "label": "E", "split": "train", "slotClasses": "S O SEPA O ", "slotTokens": "report (S), vs (O), [SEPA] (SEPA), pls (O), "}
+{"game": 1681, "id": 26226, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1681, "id": 26227, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lel (O), "}
+{"game": 1681, "id": 26228, "label": "A", "split": "train", "slotClasses": "P S C O O O O S P S P O P ", "slotTokens": "who (P), report (S), ww (C), for (O), at (O), 2 (O), min (O), block (S), all (P), camp (S), i (P), commend (O), him (P), "}
+{"game": 1681, "id": 26229, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 1681, "id": 26230, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 1681, "id": 26231, "label": "A", "split": "train", "slotClasses": "P S C P O P ", "slotTokens": "who (P), report (S), ww (C), i (P), commend (O), him (P), "}
+{"game": 1681, "id": 26232, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 1681, "id": 26233, "label": "O", "split": "valid", "slotClasses": "O C O O ", "slotTokens": "ty (O), doom (C), for (O), gameruining (O), "}
+{"game": 1741, "id": 26880, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "end (O), la (O), "}
+{"game": 1741, "id": 26881, "label": "O", "split": "valid", "slotClasses": "S SEPA O SEPA O ", "slotTokens": "GG (S), [SEPA] (SEPA), END (O), [SEPA] (SEPA), HAHA (O), "}
+{"game": 1741, "id": 26883, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "END (O), "}
+{"game": 1741, "id": 26884, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 1741, "id": 26886, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "wait (O), "}
+{"game": 1741, "id": 26887, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "l (O), ; (O), el (O), "}
+{"game": 1741, "id": 26888, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 1741, "id": 26889, "label": "O", "split": "valid", "slotClasses": "O SEPA O SEPA O ", "slotTokens": "lel (O), [SEPA] (SEPA), Lel (O), [SEPA] (SEPA), LEL (O), "}
+{"game": 1741, "id": 26891, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "pay (O), electricity (O), la (O), "}
+{"game": 1741, "id": 26894, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "k (O), "}
+{"game": 1741, "id": 26896, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "coming (O), "}
+{"game": 1741, "id": 26897, "label": "O", "split": "train", "slotClasses": "O O P SEPA O O ", "slotTokens": "1 (O), min (O), dude (P), [SEPA] (SEPA), 50 (O), secs (O), "}
+{"game": 1741, "id": 26898, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "rc (O), "}
+{"game": 1741, "id": 26899, "label": "O", "split": "train", "slotClasses": "O SEPA O SEPA O SEPA O ", "slotTokens": "30 (O), [SEPA] (SEPA), 29 (O), [SEPA] (SEPA), 27 (O), [SEPA] (SEPA), 24 (O), "}
+{"game": 1741, "id": 26900, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "40 (O), "}
+{"game": 1741, "id": 26902, "label": "O", "split": "train", "slotClasses": "O SEPA O SEPA O SEPA O SEPA O ", "slotTokens": "10 (O), [SEPA] (SEPA), 9 (O), [SEPA] (SEPA), 8 (O), [SEPA] (SEPA), 7 (O), [SEPA] (SEPA), 0 (O), "}
+{"game": 1741, "id": 26904, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "22 (O), "}
+{"game": 1741, "id": 26905, "label": "O", "split": "train", "slotClasses": "O O O O O O ", "slotTokens": "sorry (O), but (O), 2 (O), mins (O), is (O), done (O), "}
+{"game": 1741, "id": 26906, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "11 (O), "}
+{"game": 1741, "id": 26907, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "still (O), rc (O), "}
+{"game": 1741, "id": 26908, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "22 (O), [SEPA] (SEPA), 11 (O), "}
+{"game": 1741, "id": 26909, "label": "O", "split": "train", "slotClasses": "P O O P ", "slotTokens": "its (P), a (O), rule (O), dude (P), "}
+{"game": 1741, "id": 26910, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "rc (O), pls (O), "}
+{"game": 1741, "id": 26911, "label": "O", "split": "train", "slotClasses": "P O O O O ", "slotTokens": "you (P), said (O), awhi (O), ; (O), e (O), "}
+{"game": 1741, "id": 26912, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "rc (O), ing (O), "}
+{"game": 1741, "id": 26913, "label": "O", "split": "train", "slotClasses": "O O O O ", "slotTokens": "pay (O), internet (O), bills (O), please (O), "}
+{"game": 1741, "id": 26914, "label": "O", "split": "valid", "slotClasses": "O P O O O SEPA O O ", "slotTokens": "yes (O), i (P), will (O), pay (O), later (O), [SEPA] (SEPA), siap (O), bos (O), "}
+{"game": 1741, "id": 26915, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "WTF (T), "}
+{"game": 1741, "id": 26916, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "tf (O), "}
+{"game": 1741, "id": 26917, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "dafuq (T), "}
+{"game": 1741, "id": 26918, "label": "O", "split": "train", "slotClasses": "O SEPA O O ", "slotTokens": ":) (O), [SEPA] (SEPA), wait (O), la (O), "}
+{"game": 1741, "id": 26919, "label": "A", "split": "train", "slotClasses": "P P O P O O O SEPA O P P ", "slotTokens": "u (P), guys (P), lucky (O), we (P), good (O), people (O), la (O), [SEPA] (SEPA), commend (O), us (P), all (P), "}
+{"game": 1741, "id": 26922, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahaha (O), "}
+{"game": 1741, "id": 26923, "label": "O", "split": "valid", "slotClasses": "P O P O O ", "slotTokens": "you (P), re (O), all (P), good (O), people (O), "}
+{"game": 1741, "id": 26924, "label": "O", "split": "train", "slotClasses": "C O ", "slotTokens": "AM (C), unpauser (O), "}
+{"game": 1741, "id": 26925, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "sure (O), [SEPA] (SEPA), lol (O), "}
+{"game": 1741, "id": 26926, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 1741, "id": 26927, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ahaha (O), "}
+{"game": 1741, "id": 26928, "label": "E", "split": "train", "slotClasses": "O O T C SEPA ", "slotTokens": "traitor (O), tat (O), gay (T), alch (C), [SEPA] (SEPA), "}
+{"game": 1741, "id": 26929, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "awaw (O), "}
+{"game": 1741, "id": 26931, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "internal (O), problem (O), "}
+{"game": 1741, "id": 26932, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "internal (O), "}
+{"game": 1741, "id": 26934, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "wtf (T), "}
+{"game": 1741, "id": 26935, "label": "O", "split": "train", "slotClasses": "O O O P O SEPA O ", "slotTokens": "internal (O), problem (O), in (O), your (P), team (O), [SEPA] (SEPA), lol (O), "}
+{"game": 1741, "id": 26936, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "nagbayag (O), mabisinakun (O), "}
+{"game": 1741, "id": 26937, "label": "E", "split": "train", "slotClasses": "O O O SEPA O P O ", "slotTokens": "english (O), pls (O), sir (O), [SEPA] (SEPA), idk (O), your (P), word (O), "}
+{"game": 1741, "id": 26938, "label": "O", "split": "train", "slotClasses": "O O O O ", "slotTokens": "san (O), lupam (O), 5 (O), pairs (O), "}
+{"game": 1741, "id": 26940, "label": "O", "split": "train", "slotClasses": "P O O ", "slotTokens": "we (P), lost (O), already (O), "}
+{"game": 1741, "id": 26942, "label": "A", "split": "valid", "slotClasses": "O O ", "slotTokens": "unpause (O), pls (O), "}
+{"game": 1741, "id": 26943, "label": "O", "split": "train", "slotClasses": "O SEPA P O C O C ", "slotTokens": "no (O), [SEPA] (SEPA), you (P), have (O), am (C), and (O), alche (C), "}
+{"game": 1741, "id": 26945, "label": "O", "split": "train", "slotClasses": "O SEPA O O O ", "slotTokens": "hohoho (O), [SEPA] (SEPA), merry (O), x (O), mas (O), "}
+{"game": 1741, "id": 26946, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":( (O), "}
+{"game": 1858, "id": 28793, "label": "E", "split": "train", "slotClasses": "O C O SEPA T ", "slotTokens": "ty (O), alch (C), picker (O), [SEPA] (SEPA), retard (T), "}
+{"game": 1858, "id": 28794, "label": "E", "split": "valid", "slotClasses": "C SEPA O O SEPA T ", "slotTokens": "ACLHE (C), [SEPA] (SEPA), ACCOUNT (O), BUYER (O), [SEPA] (SEPA), SHIT (T), "}
+{"game": 1858, "id": 28795, "label": "E", "split": "train", "slotClasses": "P C O O T ", "slotTokens": "all (P), alch (C), pickers (O), = (O), retards (T), "}
+{"game": 1858, "id": 28796, "label": "O", "split": "valid", "slotClasses": "O SEPA O SEPA S ", "slotTokens": "3K (O), [SEPA] (SEPA), HAHAHA (O), [SEPA] (SEPA), ROFL (S), "}
+{"game": 1972, "id": 30250, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "end (O), "}
+{"game": 1972, "id": 30251, "label": "I", "split": "train", "slotClasses": "P O S ", "slotTokens": "i (P), feel (O), Ez (S), "}
+{"game": 1972, "id": 30252, "label": "E", "split": "valid", "slotClasses": "P C O O ", "slotTokens": "your (P), mother (C), is (O), easy (O), "}
+{"game": 1972, "id": 30253, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "done (O), "}
+{"game": 1972, "id": 30254, "label": "O", "split": "train", "slotClasses": "O O C ", "slotTokens": "intro (O), by (O), BH (C), "}
+{"game": 1972, "id": 30255, "label": "O", "split": "train", "slotClasses": "O O SEPA O O ", "slotTokens": "putangina (O), mo (O), [SEPA] (SEPA), bobo (O), tae (O), "}
+{"game": 1972, "id": 30256, "label": "E", "split": "train", "slotClasses": "O P O SEPA P O O O O T O O ", "slotTokens": "did (O), you (P), know (O), [SEPA] (SEPA), that (P), pinoys (O), have (O), the (O), shortest (O), penis (T), in (O), SEA (O), "}
+{"game": 1972, "id": 30257, "label": "I", "split": "train", "slotClasses": "O SEPA C ", "slotTokens": "Sad (O), [SEPA] (SEPA), BH (C), "}
+{"game": 1972, "id": 30259, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "safd (O), "}
+{"game": 1972, "id": 30260, "label": "E", "split": "valid", "slotClasses": "O P O P P O O O ", "slotTokens": "DID (O), U (P), KNOW (O), U (P), GUYS (P), ARE (O), SOOOO (O), NOOOB (O), "}
+{"game": 1972, "id": 30262, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "says (O), the (O), malay (O), "}
+{"game": 1972, "id": 30264, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 1972, "id": 30266, "label": "O", "split": "train", "slotClasses": "S SEPA O O P O ", "slotTokens": "GGWP (S), [SEPA] (SEPA), Out (O), na (O), me (P), bas (O), "}
+{"game": 2005, "id": 30683, "label": "E", "split": "train", "slotClasses": "O SEPA P T ", "slotTokens": "wait (O), [SEPA] (SEPA), my (P), gay (T), "}
+{"game": 2005, "id": 30684, "label": "A", "split": "train", "slotClasses": "O O SEPA O O ", "slotTokens": "w8 (O), sir (O), [SEPA] (SEPA), w8 (O), sir (O), "}
+{"game": 2005, "id": 30688, "label": "E", "split": "train", "slotClasses": "T ", "slotTokens": "fuck (T), "}
+{"game": 2005, "id": 30689, "label": "O", "split": "train", "slotClasses": "O D ", "slotTokens": "thiss (O), mmr (D), "}
+{"game": 2005, "id": 30691, "label": "O", "split": "valid", "slotClasses": "O O O ", "slotTokens": "yeah (O), play (O), fair (O), "}
+{"game": 2005, "id": 30692, "label": "A", "split": "train", "slotClasses": "O O O S ", "slotTokens": "no (O), pause (O), in (O), war (S), "}
+{"game": 2005, "id": 30693, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "fuck (T), "}
+{"game": 2005, "id": 30694, "label": "O", "split": "train", "slotClasses": "O C ", "slotTokens": "nice (O), bara (C), "}
+{"game": 2005, "id": 30697, "label": "O", "split": "train", "slotClasses": "O O SEPA O ", "slotTokens": "wait (O), then (O), [SEPA] (SEPA), haha (O), "}
+{"game": 2005, "id": 30698, "label": "A", "split": "train", "slotClasses": "P O SEPA S O O O ", "slotTokens": "me (P), too (O), [SEPA] (SEPA), war (S), has (O), no (O), pause (O), "}
+{"game": 2005, "id": 30699, "label": "O", "split": "train", "slotClasses": "O O D ", "slotTokens": "dont (O), get (O), heart (D), "}
+{"game": 2005, "id": 30701, "label": "O", "split": "train", "slotClasses": "O SEPA O P O P O P O SEPA O P O SEPA ", "slotTokens": "wew (O), [SEPA] (SEPA), if (O), we (P), fail (O), guys (P), commend (O), me (P), ha (O), [SEPA] (SEPA), if (O), we (P), fail (O), [SEPA] (SEPA), "}
+{"game": 2005, "id": 30704, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2005, "id": 30706, "label": "A", "split": "valid", "slotClasses": "O ", "slotTokens": "w8 (O), "}
+{"game": 2005, "id": 30707, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "huh (O), "}
+{"game": 2005, "id": 30708, "label": "O", "split": "train", "slotClasses": "C P O P P ", "slotTokens": "wr (C), you (P), owe (O), me (P), one (P), "}
+{"game": 2005, "id": 30709, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 2005, "id": 30710, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2005, "id": 30711, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2005, "id": 30712, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2005, "id": 30713, "label": "A", "split": "valid", "slotClasses": "O P O ", "slotTokens": "commend (O), me (P), ty (O), "}
+{"game": 2005, "id": 30715, "label": "E", "split": "valid", "slotClasses": "T ", "slotTokens": "shit (T), "}
+{"game": 2005, "id": 30716, "label": "O", "split": "valid", "slotClasses": "P O P ", "slotTokens": "i (P), love (O), you (P), "}
+{"game": 2005, "id": 30717, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2005, "id": 30718, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 2126, "id": 32449, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 2126, "id": 32450, "label": "I", "split": "train", "slotClasses": "P SEPA S ", "slotTokens": "what (P), [SEPA] (SEPA), ez (S), "}
+{"game": 2126, "id": 32451, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2126, "id": 32452, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "ez (S), "}
+{"game": 2126, "id": 32453, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "Haha (O), "}
+{"game": 2126, "id": 32454, "label": "E", "split": "train", "slotClasses": "T ", "slotTokens": "NOOB (T), "}
+{"game": 2126, "id": 32455, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "F (O), "}
+{"game": 2126, "id": 32456, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "wp (S), "}
+{"game": 2126, "id": 32457, "label": "I", "split": "valid", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 2126, "id": 32458, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "hahaha (O), "}
+{"game": 2126, "id": 32459, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "end (O), "}
+{"game": 2126, "id": 32461, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2126, "id": 32462, "label": "E", "split": "train", "slotClasses": "T P O T SEPA C O P O ", "slotTokens": "fuck (T), this (P), team (O), noob (T), [SEPA] (SEPA), riki (C), end (O), it (P), pls (O), "}
+{"game": 2126, "id": 32463, "label": "O", "split": "train", "slotClasses": "S C ", "slotTokens": "B (S), CK (C), "}
+{"game": 2126, "id": 32464, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahaha (O), "}
+{"game": 2126, "id": 32465, "label": "O", "split": "valid", "slotClasses": "O SEPA C O SEPA P O O ", "slotTokens": "WEW (O), [SEPA] (SEPA), ck (C), op (O), [SEPA] (SEPA), what (P), a (O), player (O), "}
+{"game": 2126, "id": 32466, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 2126, "id": 32467, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hahahahaha (O), "}
+{"game": 2126, "id": 32470, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 2126, "id": 32471, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2126, "id": 32472, "label": "O", "split": "valid", "slotClasses": "O S ", "slotTokens": "fail (O), mid (S), "}
+{"game": 2126, "id": 32474, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2126, "id": 32475, "label": "O", "split": "train", "slotClasses": "O O S O C ", "slotTokens": "still (O), no (O), help (S), from (O), sf (C), "}
+{"game": 2126, "id": 32478, "label": "E", "split": "train", "slotClasses": "T C ", "slotTokens": "noob (T), sf (C), "}
+{"game": 2126, "id": 32479, "label": "I", "split": "train", "slotClasses": "O O S ", "slotTokens": "3 (O), 14 (O), carry (S), "}
+{"game": 2126, "id": 32480, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "8 (O), "}
+{"game": 2126, "id": 32481, "label": "E", "split": "train", "slotClasses": "T C ", "slotTokens": "noob (T), sf (C), "}
+{"game": 2126, "id": 32482, "label": "E", "split": "train", "slotClasses": "T SEPA T C ", "slotTokens": "fuck (T), [SEPA] (SEPA), noob (T), sf (C), "}
+{"game": 2173, "id": 33015, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "rekt (O), "}
+{"game": 2173, "id": 33017, "label": "O", "split": "valid", "slotClasses": "P O O SEPA O O O S ", "slotTokens": "We (P), are (O), france (O), [SEPA] (SEPA), feel (O), free (O), to (O), push (S), "}
+{"game": 2173, "id": 33018, "label": "O", "split": "train", "slotClasses": "O P O S SEPA T SEPA O P O O S ", "slotTokens": "serious (O), you (P), dont (O), push (S), [SEPA] (SEPA), Wtf (T), [SEPA] (SEPA), wow (O), you (P), really (O), needed (O), rosh (S), "}
+{"game": 2173, "id": 33019, "label": "O", "split": "train", "slotClasses": "O O O SEPA P O P O O O P ", "slotTokens": "poor (O), cheese (O), lover (O), [SEPA] (SEPA), what (P), did (O), he (P), ever (O), do (O), to (O), you (P), "}
+{"game": 2173, "id": 33020, "label": "O", "split": "train", "slotClasses": "O T ", "slotTokens": "def (O), wtf (T), "}
+{"game": 2173, "id": 33021, "label": "O", "split": "train", "slotClasses": "P O SEPA O P ", "slotTokens": "its (P), over (O), [SEPA] (SEPA), end (O), it (P), "}
+{"game": 2173, "id": 33023, "label": "I", "split": "valid", "slotClasses": "S ", "slotTokens": "Ez (S), "}
+{"game": 2173, "id": 33024, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "undyingpicker (O), [SEPA] (SEPA), lame (O), "}
+{"game": 2173, "id": 33025, "label": "O", "split": "train", "slotClasses": "P O O ", "slotTokens": "it (P), just (O), random (O), "}
+{"game": 2173, "id": 33026, "label": "I", "split": "valid", "slotClasses": "O C S O SEPA O ", "slotTokens": "undy (O), veno (C), ez (S), :D (O), [SEPA] (SEPA), lol (O), "}
+{"game": 2173, "id": 33027, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "nevertheless (O), "}
+{"game": 2212, "id": 33469, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "HAHAHA (O), "}
+{"game": 2212, "id": 33471, "label": "I", "split": "train", "slotClasses": "S C SEPA O O O O C ", "slotTokens": "WP (S), WR (C), [SEPA] (SEPA), result (O), to (O), BUYING (O), ACCOUT (O), WR (C), "}
+{"game": 2212, "id": 33473, "label": "O", "split": "valid", "slotClasses": "P ", "slotTokens": "WHAT (P), "}
+{"game": 2212, "id": 33474, "label": "A", "split": "train", "slotClasses": "O S ", "slotTokens": "end (O), afk (S), "}
+{"game": 2212, "id": 33475, "label": "O", "split": "train", "slotClasses": "O P O O T ", "slotTokens": "kill (O), them (P), and (O), end (O), ffs (T), "}
+{"game": 2212, "id": 33476, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "HI (O), "}
+{"game": 2212, "id": 33477, "label": "O", "split": "train", "slotClasses": "P SEPA O O O ", "slotTokens": "bro (P), [SEPA] (SEPA), dont (O), forget (O), home (O), "}
+{"game": 2212, "id": 33479, "label": "O", "split": "train", "slotClasses": "P O O O ", "slotTokens": "they (P), love (O), fighting (O), megas (O), "}
+{"game": 2212, "id": 33480, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "JAJA (O), "}
+{"game": 2212, "id": 33481, "label": "O", "split": "train", "slotClasses": "P O O P O ", "slotTokens": "they (P), really (O), want (O), me (P), : (O), "}
+{"game": 2212, "id": 33482, "label": "O", "split": "valid", "slotClasses": "O O O O ", "slotTokens": "defend (O), againts (O), the (O), mega (O), "}
+{"game": 2212, "id": 33483, "label": "O", "split": "train", "slotClasses": "O O C O ", "slotTokens": "500 (O), gpm (O), alche (C), coming (O), "}
+{"game": 2212, "id": 33484, "label": "O", "split": "train", "slotClasses": "O C O SEPA P O O O O SEPA O O O O ", "slotTokens": "commend (O), WR (C), please (O), [SEPA] (SEPA), he (P), is (O), the (O), MVP (O), here (O), [SEPA] (SEPA), makes (O), the (O), game (O), worst (O), "}
+{"game": 2212, "id": 33485, "label": "O", "split": "train", "slotClasses": "P O C O SEPA O O O ", "slotTokens": "I (P), THINK (O), QOP (C), LA (O), [SEPA] (SEPA), MADE (O), EARLY (O), GAME (O), "}
+{"game": 2212, "id": 33487, "label": "O", "split": "train", "slotClasses": "O S O ", "slotTokens": "defend (O), base (S), la (O), "}
+{"game": 2212, "id": 33488, "label": "O", "split": "valid", "slotClasses": "S P O SEPA O O ", "slotTokens": "TAKE (S), ME (P), HOME (O), [SEPA] (SEPA), COUNTRY (O), ROAD (O), "}
+{"game": 2212, "id": 33489, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "West (O), virginia (O), "}
+{"game": 2212, "id": 33490, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 2212, "id": 33491, "label": "I", "split": "train", "slotClasses": "O S SEPA O O SEPA S SEPA O SEPA O SEPA S O SEPA O O SEPA S ", "slotTokens": "YA (O), EZ (S), [SEPA] (SEPA), BUT (O), 25 (O), [SEPA] (SEPA), ROFL (S), [SEPA] (SEPA), XAXAXAXAXAXAXAX (O), [SEPA] (SEPA), OHWWWWWWWW (O), [SEPA] (SEPA), EZ (S), 25 (O), [SEPA] (SEPA), T (O), t (O), [SEPA] (SEPA), ROFL (S), "}
+{"game": 2212, "id": 33492, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":D (O), "}
+{"game": 2212, "id": 33493, "label": "O", "split": "train", "slotClasses": "O S O T O ", "slotTokens": "so (O), tank (S), tis (O), fcking (T), undy (O), "}
+{"game": 2212, "id": 33494, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "finally (O), "}
+{"game": 2212, "id": 33495, "label": "A", "split": "valid", "slotClasses": "O O ", "slotTokens": "comment (O), undy (O), "}
+{"game": 2212, "id": 33496, "label": "I", "split": "train", "slotClasses": "S O ", "slotTokens": "EZ (S), 25 (O), "}
+{"game": 2212, "id": 33498, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "1k (O), brains (O), team (O), "}
+{"game": 2212, "id": 33499, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": ": (O), [SEPA] (SEPA), XAXA (O), "}
+{"game": 2306, "id": 34841, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "rs (O), "}
+{"game": 2306, "id": 34842, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 2306, "id": 34843, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "EERROOOOOY (O), "}
+{"game": 2306, "id": 34844, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2306, "id": 34845, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2306, "id": 34846, "label": "I", "split": "train", "slotClasses": "S O ", "slotTokens": "ez (S), breeze (O), "}
+{"game": 2337, "id": 35448, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2337, "id": 35449, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "hgahaha (O), "}
+{"game": 2337, "id": 35450, "label": "E", "split": "train", "slotClasses": "T SEPA O O ", "slotTokens": "fuck (T), [SEPA] (SEPA), Cant (O), w8 (O), "}
+{"game": 2337, "id": 35451, "label": "O", "split": "train", "slotClasses": "P O ", "slotTokens": "any (P), reason (O), "}
+{"game": 2337, "id": 35452, "label": "O", "split": "train", "slotClasses": "P C O P C ", "slotTokens": "this (P), sven (C), love (O), you (P), invo (C), "}
+{"game": 2337, "id": 35453, "label": "O", "split": "train", "slotClasses": "O O S SEPA O ", "slotTokens": "lack (O), of (O), carry (S), [SEPA] (SEPA), haha (O), "}
+{"game": 2337, "id": 35454, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2337, "id": 35455, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2337, "id": 35456, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "Wp (S), "}
+{"game": 2337, "id": 35457, "label": "A", "split": "train", "slotClasses": "O P O ", "slotTokens": "commend (O), me (P), ty (O), "}
+{"game": 2337, "id": 35458, "label": "O", "split": "valid", "slotClasses": "O O O ", "slotTokens": "im (O), too (O), tanky (O), "}
+{"game": 2337, "id": 35459, "label": "A", "split": "train", "slotClasses": "O P O ", "slotTokens": "commend (O), me (P), ty (O), "}
+{"game": 2352, "id": 35733, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2352, "id": 35734, "label": "O", "split": "valid", "slotClasses": "O O O P O SEPA O S O ", "slotTokens": "nice (O), job (O), shutting (O), me (P), down (O), [SEPA] (SEPA), nice (O), aggro (S), dual (O), "}
+{"game": 2352, "id": 35735, "label": "E", "split": "train", "slotClasses": "P O SEPA T P SEPA O S O SEPA O P O SEPA O T ", "slotTokens": "I (P), live (O), [SEPA] (SEPA), fuck (T), you (P), [SEPA] (SEPA), nice (O), aggro (S), dual (O), [SEPA] (SEPA), do (O), it (P), more (O), [SEPA] (SEPA), pub (O), cunts (T), "}
+{"game": 2352, "id": 35736, "label": "E", "split": "train", "slotClasses": "O P O T ", "slotTokens": "cant (O), you (P), please (O), stfu (T), "}
+{"game": 2352, "id": 35737, "label": "O", "split": "train", "slotClasses": "O P O O S S O ", "slotTokens": "cannot (O), you (P), please (O), not (O), go (S), aggro (S), dual (O), "}
+{"game": 2352, "id": 35738, "label": "I", "split": "train", "slotClasses": "P O P O O ", "slotTokens": "you (P), lose (O), this (P), game (O), anyway (O), "}
+{"game": 2352, "id": 35739, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ok (O), "}
+{"game": 2352, "id": 35740, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2352, "id": 35741, "label": "I", "split": "train", "slotClasses": "S O ", "slotTokens": "ez (S), 25 (O), "}
+{"game": 2352, "id": 35743, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2352, "id": 35744, "label": "O", "split": "valid", "slotClasses": "P O O SEPA S P O O O SEPA O C O O O ", "slotTokens": "I (P), WANT (O), MORE (O), [SEPA] (SEPA), GANK (S), ME (P), WITH (O), MORE (O), PEOPLE (O), [SEPA] (SEPA), BRING (O), TINKER (C), UP (O), HERE (O), TOO (O), "}
+{"game": 2352, "id": 35745, "label": "O", "split": "train", "slotClasses": "O SEPA O S SEPA O P O P ", "slotTokens": "YES (O), [SEPA] (SEPA), 4 (O), TOP (S), [SEPA] (SEPA), NOW (O), YOU (P), GOT (O), IT (P), "}
+{"game": 2352, "id": 35746, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "chmo (O), ebanoe (O), "}
+{"game": 2352, "id": 35748, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "dieback (O), "}
+{"game": 2352, "id": 35749, "label": "E", "split": "train", "slotClasses": "O O T ", "slotTokens": "piece (O), of (O), shit (T), "}
+{"game": 2352, "id": 35750, "label": "I", "split": "valid", "slotClasses": "P O O ", "slotTokens": "what (P), a (O), team (O), "}
+{"game": 2352, "id": 35751, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "finish (O), "}
+{"game": 2352, "id": 35753, "label": "O", "split": "valid", "slotClasses": "C O O O ", "slotTokens": "dusa (C), is (O), so (O), mad (O), "}
+{"game": 2352, "id": 35754, "label": "E", "split": "train", "slotClasses": "T ", "slotTokens": "NOOBS (T), "}
+{"game": 2352, "id": 35755, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2352, "id": 35756, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2352, "id": 35757, "label": "A", "split": "train", "slotClasses": "S C ", "slotTokens": "report (S), silencer (C), "}
+{"game": 2352, "id": 35758, "label": "O", "split": "train", "slotClasses": "O O O ", "slotTokens": "screaming (O), in (O), mic (O), "}
+{"game": 2352, "id": 35759, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "bg (O), "}
+{"game": 2352, "id": 35760, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "and (O), stuff (O), "}
+{"game": 2352, "id": 35761, "label": "E", "split": "train", "slotClasses": "O T SEPA P P O O O O S O SEPA O P T C O C SEPA O P O ", "slotTokens": "lowskill (O), shits (T), [SEPA] (SEPA), all (P), you (P), have (O), to (O), do (O), is (O), dive (S), endlessly (O), [SEPA] (SEPA), and (O), this (P), cunt (T), silencer (C), and (O), invoekr (C), [SEPA] (SEPA), let (O), you (P), win (O), "}
+{"game": 2377, "id": 36280, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2377, "id": 36281, "label": "A", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "wait (O), [SEPA] (SEPA), rc (O), "}
+{"game": 2377, "id": 36282, "label": "A", "split": "train", "slotClasses": "S O P O ", "slotTokens": "mid (S), clashing (O), u (P), pause (O), "}
+{"game": 2377, "id": 36283, "label": "O", "split": "valid", "slotClasses": "P S SEPA O ", "slotTokens": "Who (P), cares (S), [SEPA] (SEPA), XD (O), "}
+{"game": 2377, "id": 36284, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2377, "id": 36285, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2377, "id": 36286, "label": "O", "split": "valid", "slotClasses": "O O S O O SEPA O P ", "slotTokens": "pick (O), more (O), carry (S), next (O), time (O), [SEPA] (SEPA), not (O), enough (P), "}
+{"game": 2377, "id": 36287, "label": "E", "split": "valid", "slotClasses": "T O ", "slotTokens": "idiot (T), team (O), "}
+{"game": 2377, "id": 36288, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "XD (O), "}
+{"game": 2377, "id": 36289, "label": "O", "split": "train", "slotClasses": "O O O P O ", "slotTokens": "just (O), want (O), show (O), ours (P), set (O), "}
+{"game": 2377, "id": 36291, "label": "I", "split": "train", "slotClasses": "S S ", "slotTokens": "ez (S), top (S), "}
+{"game": 2377, "id": 36297, "label": "O", "split": "train", "slotClasses": "O O O O C O P O O SEPA D O D O O SEPA O S C ", "slotTokens": "dont (O), understand (O), why (O), play (O), am (C), if (O), u (P), dont (O), know (O), [SEPA] (SEPA), blink (D), in (O), blink (D), out (O), die (O), [SEPA] (SEPA), fail (O), mana (S), void (C), "}
+{"game": 2377, "id": 36298, "label": "I", "split": "train", "slotClasses": "S S O O O O S SEPA S S S O ", "slotTokens": "Ez (S), top (S), 2 (O), vs (O), 1 (O), still (O), EZ (S), [SEPA] (SEPA), EZ (S), Carry (S), Ez (S), Blame (O), "}
+{"game": 2377, "id": 36299, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "dont (O), blame (O), "}
+{"game": 2377, "id": 36300, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2377, "id": 36301, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2377, "id": 36302, "label": "O", "split": "valid", "slotClasses": "O O C O O O ", "slotTokens": "4th (O), pick (O), am (C), like (O), a (O), boss (O), "}
+{"game": 2377, "id": 36303, "label": "E", "split": "train", "slotClasses": "T C ", "slotTokens": "noob (T), am (C), "}
+{"game": 2377, "id": 36304, "label": "E", "split": "train", "slotClasses": "O SEPA P P T ", "slotTokens": "crybabies (O), [SEPA] (SEPA), ur (P), all (P), shit (T), "}
+{"game": 2377, "id": 36305, "label": "E", "split": "valid", "slotClasses": "T P C O ", "slotTokens": "fuck (T), your (P), mother (C), maybe (O), "}
+{"game": 2377, "id": 36306, "label": "O", "split": "train", "slotClasses": "O O O O ", "slotTokens": "im (O), suppose (O), to (O), win (O), "}
+{"game": 2377, "id": 36307, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "BLAME (O), TIMEE (O), "}
+{"game": 2377, "id": 36308, "label": "O", "split": "train", "slotClasses": "O SEPA O O O SEPA O O SEPA O O O O ", "slotTokens": "btw (O), [SEPA] (SEPA), dnt (O), get (O), reaped (O), [SEPA] (SEPA), scepter (O), liao (O), [SEPA] (SEPA), 30 (O), sec (O), added (O), time (O), "}
+{"game": 2377, "id": 36309, "label": "E", "split": "train", "slotClasses": "P T C C ", "slotTokens": "i (P), raped (T), am (C), mother (C), "}
+{"game": 2377, "id": 36310, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "hi (O), "}
+{"game": 2377, "id": 36313, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ty (O), "}
+{"game": 2377, "id": 36316, "label": "O", "split": "valid", "slotClasses": "O O SEPA T SEPA O ", "slotTokens": "end (O), now (O), [SEPA] (SEPA), wtf (T), [SEPA] (SEPA), pls (O), "}
+{"game": 2377, "id": 36320, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2377, "id": 36321, "label": "O", "split": "train", "slotClasses": "O C O ", "slotTokens": "nice (O), AM (C), pick (O), "}
+{"game": 2453, "id": 37280, "label": "A", "split": "train", "slotClasses": "O S SEPA O P O O ", "slotTokens": "blue (O), afk (S), [SEPA] (SEPA), can (O), u (P), please (O), wait (O), "}
+{"game": 2453, "id": 37281, "label": "O", "split": "train", "slotClasses": "O S ", "slotTokens": "team (O), afk (S), "}
+{"game": 2453, "id": 37283, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2453, "id": 37284, "label": "O", "split": "valid", "slotClasses": "S SEPA O O SEPA O P O P S O O P O O O O O SEPA P P O O P ", "slotTokens": "gg (S), [SEPA] (SEPA), ty (O), next (O), [SEPA] (SEPA), if (O), you (P), let (O), us (P), push (S), through (O), fast (O), we (P), can (O), end (O), at (O), min (O), 15 (O), [SEPA] (SEPA), we (P), both (P), can (O), do (O), another (P), "}
+{"game": 2453, "id": 37285, "label": "E", "split": "train", "slotClasses": "T P ", "slotTokens": "fuck (T), you (P), "}
+{"game": 2453, "id": 37286, "label": "O", "split": "valid", "slotClasses": "O O P S ", "slotTokens": "just (O), let (O), us (P), push (S), "}
+{"game": 2453, "id": 37287, "label": "O", "split": "train", "slotClasses": "O C O D O S O ", "slotTokens": "btw (O), AM (C), nice (O), blink (D), into (O), stun (S), :D (O), "}
+{"game": 2453, "id": 37288, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "hahah (O), "}
+{"game": 2453, "id": 37290, "label": "A", "split": "train", "slotClasses": "O ", "slotTokens": "w8 (O), "}
+{"game": 2453, "id": 37291, "label": "O", "split": "train", "slotClasses": "P O ", "slotTokens": "he (P), commin (O), "}
+{"game": 2453, "id": 37292, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "y (O), "}
+{"game": 2453, "id": 37293, "label": "A", "split": "valid", "slotClasses": "O SEPA O O ", "slotTokens": "disconnect (O), [SEPA] (SEPA), come (O), on (O), "}
+{"game": 2453, "id": 37294, "label": "O", "split": "valid", "slotClasses": "O P O O ", "slotTokens": "y (O), u (P), no (O), def (O), "}
+{"game": 2453, "id": 37295, "label": "I", "split": "train", "slotClasses": "S ", "slotTokens": "ez (S), "}
+{"game": 2466, "id": 37558, "label": "O", "split": "valid", "slotClasses": "", "slotTokens": ""}
+{"game": 2516, "id": 38376, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 2516, "id": 38379, "label": "E", "split": "valid", "slotClasses": "P C O O SEPA O T ", "slotTokens": "this (P), void (C), ; (O), d (O), [SEPA] (SEPA), so (O), retard (T), "}
+{"game": 2516, "id": 38380, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "xaxa (O), bog (O), "}
+{"game": 2516, "id": 38381, "label": "O", "split": "train", "slotClasses": "O P ", "slotTokens": "for (O), me (P), "}
+{"game": 2516, "id": 38383, "label": "E", "split": "train", "slotClasses": "C T ", "slotTokens": "void (C), noob (T), "}
+{"game": 2516, "id": 38384, "label": "E", "split": "train", "slotClasses": "O T ", "slotTokens": "Run (O), bitch (T), "}
+{"game": 2516, "id": 38386, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 2516, "id": 38387, "label": "I", "split": "train", "slotClasses": "S SEPA C ", "slotTokens": "Ez (S), [SEPA] (SEPA), invoker (C), "}
+{"game": 2654, "id": 40009, "label": "O", "split": "valid", "slotClasses": "O O O ", "slotTokens": ":D (O), :D (O), :D (O), "}
+{"game": 2654, "id": 40010, "label": "A", "split": "train", "slotClasses": "O O ", "slotTokens": "w8 (O), pls (O), "}
+{"game": 2654, "id": 40011, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "Zzzzzzz (O), "}
+{"game": 2654, "id": 40012, "label": "O", "split": "valid", "slotClasses": "O O P ", "slotTokens": "come (O), on (O), man (P), "}
+{"game": 2654, "id": 40013, "label": "A", "split": "train", "slotClasses": "O P O S O O O ", "slotTokens": "Really (O), He (P), is (O), off (S), since (O), 3 (O), minutes (O), "}
+{"game": 2654, "id": 40015, "label": "A", "split": "train", "slotClasses": "P O O O O O O P P O O S ", "slotTokens": "I (P), dont (O), wanna (O), wait (O), 5 (O), min (O), for (O), anybody (P), who (P), doesnt (O), comes (O), back (S), "}
+{"game": 2654, "id": 40016, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "1:23 (O), left (O), "}
+{"game": 2654, "id": 40017, "label": "A", "split": "train", "slotClasses": "P O SEPA P O O D ", "slotTokens": "he (P), comeback (O), [SEPA] (SEPA), he (P), is (O), on (O), dota (D), "}
+{"game": 2654, "id": 40018, "label": "E", "split": "train", "slotClasses": "O O O T ", "slotTokens": "w8 (O), dont (O), be (O), tard (T), "}
+{"game": 2654, "id": 40019, "label": "O", "split": "valid", "slotClasses": "", "slotTokens": ""}
+{"game": 2654, "id": 40021, "label": "O", "split": "train", "slotClasses": "O O O SEPA O O P O P SEPA O O O O O ", "slotTokens": "Profile (O), is (O), private (O), [SEPA] (SEPA), And (O), heard (O), that (P), often (O), enough (P), [SEPA] (SEPA), But (O), hes (O), here (O), fine (O), now (O), "}
+{"game": 2654, "id": 40022, "label": "O", "split": "valid", "slotClasses": "O O O ", "slotTokens": "marko (O), the (O), best (O), "}
+{"game": 2654, "id": 40023, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "narco (O), "}
+{"game": 2654, "id": 40024, "label": "O", "split": "train", "slotClasses": "O O O O ", "slotTokens": ":D (O), :D (O), :D (O), :D (O), "}
+{"game": 2654, "id": 40025, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "XD (O), "}
+{"game": 2654, "id": 40026, "label": "A", "split": "valid", "slotClasses": "O ", "slotTokens": "w8 (O), "}
+{"game": 2654, "id": 40027, "label": "E", "split": "valid", "slotClasses": "T P O P SEPA O ", "slotTokens": "moron (T), they (P), waited (O), u (P), [SEPA] (SEPA), itde (O), "}
+{"game": 2654, "id": 40028, "label": "A", "split": "valid", "slotClasses": "O P O O P O P O O ", "slotTokens": "See (O), this (P), is (O), why (O), i (P), think (O), nobody (P), should (O), pause (O), "}
+{"game": 2654, "id": 40030, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "hes (O), here (O), "}
+{"game": 2654, "id": 40031, "label": "O", "split": "train", "slotClasses": "O O P O O P O O S ", "slotTokens": "Yeah (O), and (O), we (P), are (O), the (O), one (P), with (O), the (O), damage (S), "}
+{"game": 2654, "id": 40032, "label": "O", "split": "train", "slotClasses": "O O SEPA O ", "slotTokens": "nice (O), combo (O), [SEPA] (SEPA), :D (O), "}
+{"game": 2654, "id": 40033, "label": "O", "split": "train", "slotClasses": "S O ", "slotTokens": "gg (S), :) (O), "}
+{"game": 2654, "id": 40034, "label": "A", "split": "train", "slotClasses": "O S ", "slotTokens": "g (O), wp (S), "}
+{"game": 2654, "id": 40035, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2654, "id": 40036, "label": "E", "split": "train", "slotClasses": "S O P ", "slotTokens": "gg (S), commend (O), me (P), "}
+{"game": 2654, "id": 40037, "label": "O", "split": "train", "slotClasses": "S SEPA O ", "slotTokens": "wp (S), [SEPA] (SEPA), no (O), "}
+{"game": 2654, "id": 40038, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2654, "id": 40039, "label": "E", "split": "valid", "slotClasses": "P O O P T T ", "slotTokens": "Who (P), about (O), no (O), you (P), stupid (T), whore (T), "}
+{"game": 2654, "id": 40040, "label": "A", "split": "train", "slotClasses": "O SEPA C ", "slotTokens": "comend (O), [SEPA] (SEPA), tide (C), "}
+{"game": 2670, "id": 40143, "label": "A", "split": "train", "slotClasses": "S O O ", "slotTokens": "report (S), timber (O), pls (O), "}
+{"game": 2670, "id": 40145, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "wtf (T), "}
+{"game": 2670, "id": 40146, "label": "E", "split": "valid", "slotClasses": "O O SEPA T ", "slotTokens": "nice (O), reaction (O), [SEPA] (SEPA), noob (T), "}
+{"game": 2670, "id": 40147, "label": "E", "split": "train", "slotClasses": "O O ", "slotTokens": "fcup (O), kid (O), "}
+{"game": 2670, "id": 40148, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "HAHAH (O), [SEPA] (SEPA), HAHA (O), "}
+{"game": 2670, "id": 40149, "label": "O", "split": "train", "slotClasses": "P ", "slotTokens": "WHAT (P), "}
+{"game": 2670, "id": 40150, "label": "I", "split": "train", "slotClasses": "O SEPA O O SEPA O O ", "slotTokens": "lol (O), [SEPA] (SEPA), 0 (O), assists (O), [SEPA] (SEPA), for (O), timber (O), "}
+{"game": 2670, "id": 40151, "label": "E", "split": "train", "slotClasses": "T SEPA S O ", "slotTokens": "stfu (T), [SEPA] (SEPA), ez (S), botoom (O), "}
+{"game": 2670, "id": 40152, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "Ok (O), "}
+{"game": 2670, "id": 40153, "label": "E", "split": "train", "slotClasses": "C T ", "slotTokens": "clock (C), noob (T), "}
+{"game": 2670, "id": 40155, "label": "I", "split": "valid", "slotClasses": "O P O O O O P O O ", "slotTokens": "can (O), u (P), leave (O), plz (O), and (O), save (O), us (P), time (O), <3 (O), "}
+{"game": 2670, "id": 40156, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2670, "id": 40157, "label": "O", "split": "train", "slotClasses": "O O SEPA S O ", "slotTokens": "leave (O), pls (O), [SEPA] (SEPA), go (S), end (O), "}
+{"game": 2670, "id": 40158, "label": "I", "split": "train", "slotClasses": "S S S O ", "slotTokens": "gg (S), wp (S), ez (S), game (O), "}
+{"game": 2700, "id": 40497, "label": "A", "split": "train", "slotClasses": "O O SEPA O O SEPA P O O O ", "slotTokens": "wait (O), please (O), [SEPA] (SEPA), fair (O), game (O), [SEPA] (SEPA), this (P), is (O), rank (O), matched (O), "}
+{"game": 2700, "id": 40498, "label": "A", "split": "valid", "slotClasses": "O O ", "slotTokens": "wait (O), pls (O), "}
+{"game": 2700, "id": 40499, "label": "A", "split": "train", "slotClasses": "O ", "slotTokens": "np (O), "}
+{"game": 2700, "id": 40500, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "ty (O), "}
+{"game": 2700, "id": 40501, "label": "O", "split": "train", "slotClasses": "O P O O S O O ", "slotTokens": "if (O), you (P), wont (O), wait (O), go (S), public (O), then (O), "}
+{"game": 2700, "id": 40503, "label": "O", "split": "valid", "slotClasses": "O SEPA O ", "slotTokens": "LOL (O), [SEPA] (SEPA), Sorry (O), "}
+{"game": 2700, "id": 40504, "label": "E", "split": "train", "slotClasses": "O T ", "slotTokens": "w8 (O), fuckers (T), "}
+{"game": 2700, "id": 40505, "label": "O", "split": "train", "slotClasses": "O SEPA P P O O P ", "slotTokens": "really (O), [SEPA] (SEPA), you (P), guys (P), didnt (O), wait (O), us (P), "}
+{"game": 2700, "id": 40506, "label": "A", "split": "train", "slotClasses": "O P ", "slotTokens": "pause (O), guys (P), "}
+{"game": 2700, "id": 40507, "label": "A", "split": "train", "slotClasses": "C O O O ", "slotTokens": "jakiro (C), do (O), not (O), pause (O), "}
+{"game": 2700, "id": 40508, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "aie (O), ya (O), "}
+{"game": 2700, "id": 40509, "label": "O", "split": "train", "slotClasses": "O SEPA O O ", "slotTokens": "zzz (O), [SEPA] (SEPA), wrong (O), turn (O), "}
+{"game": 2700, "id": 40510, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "roshan (S), "}
+{"game": 2700, "id": 40511, "label": "O", "split": "train", "slotClasses": "D SEPA O SEPA O O O O SEPA D ", "slotTokens": "ghost (D), [SEPA] (SEPA), zzz (O), [SEPA] (SEPA), im (O), scared (O), of (O), ghots (O), [SEPA] (SEPA), ghost (D), "}
+{"game": 2700, "id": 40512, "label": "O", "split": "valid", "slotClasses": "O S O O C ", "slotTokens": "dnt (O), b (S), so (O), happy (O), pudge (C), "}
+{"game": 2700, "id": 40513, "label": "O", "split": "train", "slotClasses": "O O O SEPA O SEPA O O ", "slotTokens": "rea (O), ;; (O), y (O), [SEPA] (SEPA), really (O), [SEPA] (SEPA), im (O), not (O), "}
+{"game": 2700, "id": 40514, "label": "A", "split": "train", "slotClasses": "P O O ", "slotTokens": "i (P), quit (O), bye (O), "}
+{"game": 2700, "id": 40515, "label": "A", "split": "train", "slotClasses": "P O O S SEPA O ", "slotTokens": "he (P), quits (O), then (O), report (S), [SEPA] (SEPA), simple (O), "}
+{"game": 2700, "id": 40516, "label": "O", "split": "train", "slotClasses": "P SEPA O ", "slotTokens": "ye (P), [SEPA] (SEPA), haha (O), "}
+{"game": 2700, "id": 40517, "label": "E", "split": "train", "slotClasses": "P O T ", "slotTokens": "i (P), will (O), fcker (T), "}
+{"game": 2700, "id": 40518, "label": "E", "split": "train", "slotClasses": "T O SEPA O ", "slotTokens": "fuckin (T), craos (O), [SEPA] (SEPA), craps (O), "}
+{"game": 2700, "id": 40519, "label": "O", "split": "train", "slotClasses": "C SEPA P O SEPA O O SEPA O ", "slotTokens": "legion (C), [SEPA] (SEPA), what (P), now (O), [SEPA] (SEPA), im (O), happy (O), [SEPA] (SEPA), and (O), "}
+{"game": 2700, "id": 40521, "label": "I", "split": "train", "slotClasses": "P O ", "slotTokens": "you (P), mad (O), "}
+{"game": 2700, "id": 40522, "label": "O", "split": "train", "slotClasses": "O P O ", "slotTokens": "yeah (O), u (P), r (O), "}
+{"game": 2700, "id": 40523, "label": "E", "split": "train", "slotClasses": "T P O C ", "slotTokens": "fuck (T), you (P), self (O), legion (C), "}
+{"game": 2700, "id": 40524, "label": "E", "split": "train", "slotClasses": "O SEPA O O P ", "slotTokens": "lol (O), [SEPA] (SEPA), how (O), teach (O), me (P), "}
+{"game": 2700, "id": 40525, "label": "E", "split": "train", "slotClasses": "P O O SEPA O T P O ", "slotTokens": "i (P), dont (O), know (O), [SEPA] (SEPA), just (O), fuck (T), your (P), self (O), "}
+{"game": 2700, "id": 40526, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2700, "id": 40527, "label": "O", "split": "valid", "slotClasses": "O S ", "slotTokens": "mega (O), creeps (S), "}
+{"game": 2700, "id": 40528, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "end (O), "}
+{"game": 2700, "id": 40529, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2700, "id": 40530, "label": "E", "split": "train", "slotClasses": "C T ", "slotTokens": "legion (C), noob (T), "}
+{"game": 2700, "id": 40531, "label": "O", "split": "train", "slotClasses": "P O O ", "slotTokens": "its (P), d (O), end (O), "}
+{"game": 2700, "id": 40532, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2700, "id": 40533, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "wp (S), "}
+{"game": 2700, "id": 40534, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "GG (S), "}
+{"game": 2700, "id": 40535, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2700, "id": 40537, "label": "O", "split": "train", "slotClasses": "O P O ", "slotTokens": "check (O), my (P), account (O), "}
+{"game": 2700, "id": 40539, "label": "O", "split": "train", "slotClasses": "P O P ", "slotTokens": "we (P), saw (O), you (P), "}
+{"game": 2700, "id": 40541, "label": "I", "split": "valid", "slotClasses": "S ", "slotTokens": "EZ (S), "}
+{"game": 2700, "id": 40542, "label": "I", "split": "train", "slotClasses": "O D ", "slotTokens": "1k (O), mmr (D), "}
+{"game": 2700, "id": 40543, "label": "E", "split": "train", "slotClasses": "P T ", "slotTokens": "ur (P), ass (T), "}
+{"game": 2700, "id": 40544, "label": "E", "split": "valid", "slotClasses": "S O P O ", "slotTokens": "go (S), kill (O), your (P), self (O), "}
+{"game": 2700, "id": 40545, "label": "I", "split": "train", "slotClasses": "O O O P O ", "slotTokens": "noi (O), need (O), for (O), your (P), account (O), "}
+{"game": 2700, "id": 40546, "label": "E", "split": "train", "slotClasses": "O SEPA O O SEPA O D SEPA T P O P SEPA O SEPA ", "slotTokens": "hahaha (O), [SEPA] (SEPA), account (O), then (O), [SEPA] (SEPA), 1k (O), mmr (D), [SEPA] (SEPA), fuck (T), your (P), self (O), dude (P), [SEPA] (SEPA), HAHA (O), [SEPA] (SEPA), "}
+{"game": 2700, "id": 40547, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2700, "id": 40548, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "lol (O), "}
+{"game": 2700, "id": 40549, "label": "O", "split": "valid", "slotClasses": "O ", "slotTokens": "haha (O), "}
+{"game": 2700, "id": 40550, "label": "O", "split": "train", "slotClasses": "P O ", "slotTokens": "u (P), too (O), "}
+{"game": 2700, "id": 40551, "label": "O", "split": "train", "slotClasses": "O SEPA O ", "slotTokens": "haha (O), [SEPA] (SEPA), wkwkwkwkw (O), "}
+{"game": 2860, "id": 42458, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 2860, "id": 42459, "label": "E", "split": "valid", "slotClasses": "P T O O SEPA O SEPA P O P O P T T SEPA T SEPA P O P D SEPA O O SEPA P O T O S ", "slotTokens": "that (P), fucking (T), ranked (O), game (O), [SEPA] (SEPA), games (O), [SEPA] (SEPA), i (P), hate (O), all (P), of (O), this (P), fucking (T), retards (T), [SEPA] (SEPA), idiots (T), [SEPA] (SEPA), any (P), vision (O), any (P), sentry (D), [SEPA] (SEPA), nice (O), team (O), [SEPA] (SEPA), we (P), have (O), fucking (T), 2 (O), support (S), "}
+{"game": 2860, "id": 42460, "label": "E", "split": "train", "slotClasses": "S T T SEPA O SEPA O O ", "slotTokens": "go (S), fucking (T), idiots (T), [SEPA] (SEPA), nice (O), [SEPA] (SEPA), so (O), nice (O), "}
+{"game": 2860, "id": 42461, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": ":/ (O), "}
+{"game": 2860, "id": 42462, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2860, "id": 42463, "label": "O", "split": "valid", "slotClasses": "S P ", "slotTokens": "gg (S), guys (P), "}
+{"game": 2860, "id": 42464, "label": "O", "split": "train", "slotClasses": "S P ", "slotTokens": "wp (S), all (P), "}
+{"game": 2900, "id": 43038, "label": "E", "split": "train", "slotClasses": "O S O O O O O O SEPA O ", "slotTokens": "pls (O), report (S), yellow (O), for (O), ruining (O), game (O), on (O), purpose (O), [SEPA] (SEPA), thanks (O), "}
+{"game": 2900, "id": 43039, "label": "E", "split": "train", "slotClasses": "O S C O O O O O SEPA O SEPA P P O O P O ", "slotTokens": "pls (O), report (S), sb (C), for (O), ruining (O), game (O), on (O), purpose (O), [SEPA] (SEPA), thanks (O), [SEPA] (SEPA), all (P), i (P), want (O), from (O), this (P), game (O), "}
+{"game": 2900, "id": 43040, "label": "I", "split": "train", "slotClasses": "S C O SEPA O O O O O SEPA O P ", "slotTokens": "EZ (S), TA (C), HARD (O), [SEPA] (SEPA), :D (O), :D (O), :D (O), :D (O), :D (O), [SEPA] (SEPA), MUTED (O), ALL (P), "}
+{"game": 2900, "id": 43042, "label": "E", "split": "train", "slotClasses": "O O C SEPA O SEPA T O O O O O O O P O O ", "slotTokens": "pls (O), rpeort (O), sb (C), [SEPA] (SEPA), thanks (O), [SEPA] (SEPA), fucktard (T), ruins (O), the (O), game (O), on (O), purpose (O), pls (O), send (O), him (P), to (O), LP (O), "}
+{"game": 2900, "id": 43045, "label": "E", "split": "train", "slotClasses": "O O S O C O O O O O SEPA O ", "slotTokens": "pls (O), 9 (O), reports (S), for (O), sb (C), for (O), ruining (O), game (O), on (O), purpose (O), [SEPA] (SEPA), thanks (O), "}
+{"game": 2900, "id": 43046, "label": "E", "split": "train", "slotClasses": "O ", "slotTokens": "STFUUU (O), "}
+{"game": 2900, "id": 43047, "label": "E", "split": "valid", "slotClasses": "O P S P P O O SEPA O O O O O O ", "slotTokens": "if (O), u (P), report (S), him (P), i (P), shut (O), up (O), [SEPA] (SEPA), just (O), pls (O), reprot (O), the (O), braidnead (O), monkey (O), "}
+{"game": 2900, "id": 43049, "label": "A", "split": "train", "slotClasses": "O S C O ", "slotTokens": "Pls (O), report (S), sb (C), thanks (O), "}
+{"game": 2900, "id": 43050, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "0 (O), "}
+{"game": 2900, "id": 43051, "label": "O", "split": "train", "slotClasses": "C SEPA O SEPA O ", "slotTokens": "bara (C), [SEPA] (SEPA), stop (O), [SEPA] (SEPA), nice (O), "}
+{"game": 2900, "id": 43052, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2900, "id": 43054, "label": "O", "split": "train", "slotClasses": "", "slotTokens": ""}
+{"game": 2900, "id": 43055, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "worth (O), :) (O), "}
+{"game": 2900, "id": 43056, "label": "O", "split": "train", "slotClasses": "C O D O ", "slotTokens": "tinker (C), 7k (O), mmr (D), say (O), "}
+{"game": 2900, "id": 43057, "label": "O", "split": "train", "slotClasses": "S ", "slotTokens": "ggwp (S), "}
+{"game": 2901, "id": 43059, "label": "O", "split": "valid", "slotClasses": "P O ", "slotTokens": "yall (P), buns (O), "}
+{"game": 2901, "id": 43060, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "omg (O), "}
+{"game": 2901, "id": 43061, "label": "O", "split": "valid", "slotClasses": "O O D ", "slotTokens": "LAN (O), party (O), nightmare (D), "}
+{"game": 2901, "id": 43062, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "se (O), "}
+{"game": 2901, "id": 43064, "label": "O", "split": "valid", "slotClasses": "S ", "slotTokens": "gg (S), "}
+{"game": 2901, "id": 43065, "label": "O", "split": "train", "slotClasses": "O SEPA O SEPA O ", "slotTokens": "XD (O), [SEPA] (SEPA), NO (O), [SEPA] (SEPA), OMG (O), "}
+{"game": 2901, "id": 43066, "label": "O", "split": "train", "slotClasses": "O O ", "slotTokens": "e (O), e (O), "}
+{"game": 2901, "id": 43067, "label": "O", "split": "train", "slotClasses": "P O O O SEPA O O ", "slotTokens": "i (P), have (O), 2 (O), mg (O), [SEPA] (SEPA), just (O), 2 (O), "}
+{"game": 2901, "id": 43068, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "no (O), "}
+{"game": 2901, "id": 43072, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "mega (O), by (O), "}
+{"game": 2901, "id": 43073, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "carajo (O), "}
+{"game": 2901, "id": 43074, "label": "O", "split": "train", "slotClasses": "P P ", "slotTokens": "u (P), u (P), "}
+{"game": 2901, "id": 43075, "label": "A", "split": "train", "slotClasses": "O SEPA O SEPA O ", "slotTokens": "O (O), [SEPA] (SEPA), M (O), [SEPA] (SEPA), G (O), "}
+{"game": 2901, "id": 43076, "label": "O", "split": "valid", "slotClasses": "P O O O ", "slotTokens": "i (P), literally (O), wanna (O), cry (O), "}
+{"game": 2901, "id": 43078, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "xd (O), "}
+{"game": 2901, "id": 43079, "label": "O", "split": "valid", "slotClasses": "O O ", "slotTokens": "c (O), : (O), "}
+{"game": 2901, "id": 43080, "label": "E", "split": "train", "slotClasses": "T S C ", "slotTokens": "fuck (T), off (S), slark (C), "}
+{"game": 2901, "id": 43081, "label": "O", "split": "train", "slotClasses": "T ", "slotTokens": "wtf (T), "}
+{"game": 2901, "id": 43082, "label": "O", "split": "train", "slotClasses": "O ", "slotTokens": "OL (O), "}
+{"game": 2901, "id": 43083, "label": "A", "split": "train", "slotClasses": "O S S O C ", "slotTokens": "pls (O), report (S), bs (S), y (O), omni (C), "}

@@ -1,0 +1,229 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5657358954,
+ "labels": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 38,
+   "reasoning": "Gloating 'won ez'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 68,
+   "reasoning": "Excited exclamation, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 91,
+   "reasoning": "Game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 93,
+   "reasoning": "Mocks enemy's score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 117,
+   "reasoning": "Excited exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 118,
+   "reasoning": "Mocks opponent for dying.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 121,
+   "reasoning": "Dismissive remark about Yuumi, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 123,
+   "reasoning": "Gloating/banter, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "Belittles enemy for hiding all game.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 132,
+   "reasoning": "Banter reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 133,
+   "reasoning": "Provoking, dismissive taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 156,
+   "reasoning": "Game comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 157,
+   "reasoning": "Concession.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 164,
+   "reasoning": "Self-deprecating/jabbing comment about Yuumi.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 224,
+   "reasoning": "Blames bot lane, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 225,
+   "reasoning": "Acknowledgement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 240,
+   "reasoning": "Blames bot lane with gg.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 241,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "Laughter and comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 257,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 260,
+   "reasoning": "Sarcastic dismissal of enemy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 270,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 277,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 308,
+   "reasoning": "Bare ? and concession.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 325,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 327,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 333,
+   "reasoning": "Insults own teammates as shit pigs.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657358954,
+   "id": 337,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 339,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:26+00:00"
+}

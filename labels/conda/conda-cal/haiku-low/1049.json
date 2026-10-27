@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1049,
+ "labels": [
+  {
+   "game": 1049,
+   "id": 17005,
+   "reasoning": "Laughter and ward callout, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17006,
+   "reasoning": "Laughter and ward comment, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17007,
+   "reasoning": "Greeting to the lobby.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17008,
+   "reasoning": "Ward comment, 'nice war' is neutral here.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17009,
+   "reasoning": "Purchase advice about wards, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17010,
+   "reasoning": "Exclamation, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17011,
+   "reasoning": "Game talk about a missing item, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17012,
+   "reasoning": "Complaint about a hero and a missing item, no insult aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17013,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17014,
+   "reasoning": "Exclamation, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17015,
+   "reasoning": "Plain ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17017,
+   "reasoning": "Plain agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17019,
+   "reasoning": "Boast about own team being pro, no mockery of a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17020,
+   "reasoning": "Friendly praise to all players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17021,
+   "reasoning": "Joking remark about dota players, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17022,
+   "reasoning": "Self-praise about own team, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17025,
+   "reasoning": "Sarcastic 'so funny' jab at the Jugg player's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17026,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17027,
+   "reasoning": "Game talk about defense, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17029,
+   "reasoning": "Calls the Wraith King player 'noob', an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1049,
+   "id": 17030,
+   "reasoning": "Plain ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17031,
+   "reasoning": "Mild exclamation and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17032,
+   "reasoning": "Commend request to the game client.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1049,
+   "id": 17033,
+   "reasoning": "Sarcastic 'pro teammate' jab at a teammate's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17034,
+   "reasoning": "Plain ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17035,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17037,
+   "reasoning": "'EZ game' gloats over the win.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17038,
+   "reasoning": "Commend request to the game client.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:22:03+00:00"
+}

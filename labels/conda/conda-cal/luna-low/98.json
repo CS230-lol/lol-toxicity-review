@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 98,
+ "labels": [
+  {
+   "game": 98,
+   "id": 1072,
+   "reasoning": "P9 says they will wait; no target or toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1073,
+   "reasoning": "P5 asks Mepo about their farm; game-related question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1074,
+   "reasoning": "P5 urges the team to finish, then says they are AFK.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 98,
+   "id": 1075,
+   "reasoning": "P5 says gg without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1076,
+   "reasoning": "P5 urges the team to finish and announces being AFK.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 98,
+   "id": 1079,
+   "reasoning": "P9's bare question has no clear target or mocking context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1080,
+   "reasoning": "P3 calls the opposing or teammate Shaker very bad, mocking their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1081,
+   "reasoning": "P5 jokingly asks someone to tell Earthshaker gg; laughter softens it.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1082,
+   "reasoning": "P3 adds Druid to the criticism, but gives no direct insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1083,
+   "reasoning": "P5 says please with laughter; no clear toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1084,
+   "reasoning": "P3 sarcastically praises Druid after criticizing item choices.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1085,
+   "reasoning": "P9 comments that someone plays for the challenge; mild teasing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1088,
+   "reasoning": "P6 gloats that mid was easy; followed by gg.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1089,
+   "reasoning": "P9 says gg without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1090,
+   "reasoning": "P8 says gg without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1091,
+   "reasoning": "P3 blames Shaker's mid play for not ganking; complaint mocks their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1092,
+   "reasoning": "P5 says gg and ez, gloating at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:24:02+00:00"
+}

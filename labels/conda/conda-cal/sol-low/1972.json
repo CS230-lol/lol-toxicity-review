@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1972,
+ "labels": [
+  {
+   "game": 1972,
+   "id": 30250,
+   "reasoning": "Calls for the match to end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30251,
+   "reasoning": "Gloats to the opponents that the match feels easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30252,
+   "reasoning": "Insults the opponent by targeting their mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30253,
+   "reasoning": "Briefly says the match is done.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30254,
+   "reasoning": "References BH's introduction without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30255,
+   "reasoning": "Direct Filipino insults aimed at an opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30256,
+   "reasoning": "Demeans Filipino players with a sexual stereotype.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30257,
+   "reasoning": "Belittles BH by calling them sad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30259,
+   "reasoning": "Unclear typo without an identifiable insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30260,
+   "reasoning": "Directly calls the opponents noobs.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30262,
+   "reasoning": "Retorts by identifying the opponent as Malay, without an insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30264,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30266,
+   "reasoning": "Good-game message followed by a departure announcement.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:33:18+00:00"
+}

@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 3,
+ "labels": [
+  {
+   "game": 3,
+   "id": 63,
+   "reasoning": "Question about waiting time for absent player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 64,
+   "reasoning": "Answer, don't know.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 65,
+   "reasoning": "Complaint about waiting for absent player; wait mention.",
+   "label": "A",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 66,
+   "reasoning": "Statement about Russian teammate leaving; mild stereotype.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 67,
+   "reasoning": "Request to report absent player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 68,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 69,
+   "reasoning": "Greeting and flirt compliment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 70,
+   "reasoning": "Thanks and teasing 'bait', not insulting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 71,
+   "reasoning": "Boast about skill, mild gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 72,
+   "reasoning": "Mild boast reply.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 73,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 74,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 75,
+   "reasoning": "Odd comment about being rich; unclear, possibly mocking.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 76,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 77,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 78,
+   "reasoning": "Well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 79,
+   "reasoning": "Unclear numeric remark.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:27:36+00:00"
+}

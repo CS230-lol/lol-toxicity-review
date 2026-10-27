@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1641,
+ "labels": [
+  {
+   "game": 1641,
+   "id": 25574,
+   "reasoning": "asking pause length",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25575,
+   "reasoning": "joke reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25577,
+   "reasoning": "wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25580,
+   "reasoning": "wait/go",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25581,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25582,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25583,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25584,
+   "reasoning": "number",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25585,
+   "reasoning": "mocking enemy AM",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25586,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25587,
+   "reasoning": "roshan call",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25588,
+   "reasoning": "meaningless",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25589,
+   "reasoning": "frustration at team, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25592,
+   "reasoning": "exclamation, respawn time",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25593,
+   "reasoning": "complaint",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25594,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25595,
+   "reasoning": "report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25596,
+   "reasoning": "calls someone noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25597,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25599,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25600,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25601,
+   "reasoning": "insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25602,
+   "reasoning": "gloating ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25603,
+   "reasoning": "gloating ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25605,
+   "reasoning": "bragging over enemy",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:42+00:00"
+}

@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660323725,
+ "labels": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "Complaint, exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "Reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "Argument about timing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "Sarcastic complaint about enemies in jungle.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "Mocking 'first time?'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:09+00:00"
+}

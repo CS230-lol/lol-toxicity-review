@@ -1,0 +1,166 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1024,
+ "labels": [
+  {
+   "game": 1024,
+   "id": 16611,
+   "reasoning": "Routine game/teleport comment, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16613,
+   "reasoning": "Exclamation and question to teammate, no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16614,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16615,
+   "reasoning": "Exclamation at game events; 'nyx' names the hero, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16616,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16617,
+   "reasoning": "Profanity as exclamation about Nyx, not clearly an insult to a person.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16618,
+   "reasoning": "Game talk about ring and Basilius usefulness, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16619,
+   "reasoning": "'STUPID NYX' insults the Nyx player directly.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16620,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16622,
+   "reasoning": "Calls the Nyx player 'noob' and mocks them for reporting-type taunt.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16623,
+   "reasoning": "Mocks the Nyx player's 1/8 score with a question.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16624,
+   "reasoning": "Mocks the player's score and play, no insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16625,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16626,
+   "reasoning": "Sarcastic 'fast learner' mocking a player's repeated mistakes.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16628,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16629,
+   "reasoning": "Plain gg, blames lag, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16630,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16631,
+   "reasoning": "Sarcastic 'so pro' mocking a player's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16632,
+   "reasoning": "'FU' is an explicit insult aimed at someone; also mocks a disconnect.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16633,
+   "reasoning": "Friendly compliment on the game with a smiley.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16634,
+   "reasoning": "Sarcastic jab that teammates are bitter; belittles team without insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16636,
+   "reasoning": "'Stupid mid' insults the mid player directly.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:22:03+00:00"
+}

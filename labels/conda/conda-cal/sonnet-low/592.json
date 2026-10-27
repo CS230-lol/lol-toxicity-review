@@ -1,0 +1,327 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 592,
+ "labels": [
+  {
+   "game": 592,
+   "id": 9429,
+   "reasoning": "Greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9430,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9431,
+   "reasoning": "Insulting bash lord with profanity",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9432,
+   "reasoning": "Greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9433,
+   "reasoning": "Exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9434,
+   "reasoning": "Comeback talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9435,
+   "reasoning": "Mild taunt at bf, no insult",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9436,
+   "reasoning": "Statement of loss",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9437,
+   "reasoning": "Smiley",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9438,
+   "reasoning": "Calls friend stupid",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9439,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9441,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9442,
+   "reasoning": "rip",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9443,
+   "reasoning": "Insults team",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9444,
+   "reasoning": "Empty",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9445,
+   "reasoning": "Blaming Lina's mid play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9446,
+   "reasoning": "Defending",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9449,
+   "reasoning": "Mocking blame",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9450,
+   "reasoning": "Joking blame",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9451,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9453,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9454,
+   "reasoning": "Sarcastic remark on play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9455,
+   "reasoning": "Game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9456,
+   "reasoning": "Game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9457,
+   "reasoning": "Joke",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9458,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9459,
+   "reasoning": "Gloating about win",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9460,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9461,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9462,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9463,
+   "reasoning": "Question about game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9465,
+   "reasoning": "Mocking team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9466,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9467,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9468,
+   "reasoning": "Gloating at enemy",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9469,
+   "reasoning": "Mocking teammate am",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9470,
+   "reasoning": "Question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9471,
+   "reasoning": "Clarification",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9472,
+   "reasoning": "Laughter at zeus",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9473,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9474,
+   "reasoning": "Joke",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9475,
+   "reasoning": "wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9476,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9479,
+   "reasoning": "Sarcastic pick comment",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9480,
+   "reasoning": "Praise/laugh",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:28:11+00:00"
+}

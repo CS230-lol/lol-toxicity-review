@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1387,
+ "labels": [
+  {
+   "game": 1387,
+   "id": 21803,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21804,
+   "reasoning": "sarcastic reply",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1387,
+   "id": 21805,
+   "reasoning": "calls Veno stupid, plus report",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1387,
+   "id": 21806,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21807,
+   "reasoning": "Russian: 'that's it, gg'",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21809,
+   "reasoning": "report",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1387,
+   "id": 21810,
+   "reasoning": "demeans a player directly",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:38:26+00:00"
+}

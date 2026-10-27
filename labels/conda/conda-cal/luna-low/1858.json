@@ -1,0 +1,40 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1858,
+ "labels": [
+  {
+   "game": 1858,
+   "id": 28793,
+   "reasoning": "P2 calls the Alchemist picker a retard, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28794,
+   "reasoning": "P10 calls someone an account buyer and shit; explicit insults.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28795,
+   "reasoning": "P2 generalizes that Alchemist pickers are retards; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28796,
+   "reasoning": "P10 mocks an opponent's 5.3K rating with laughter.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:25:50+00:00"
+}

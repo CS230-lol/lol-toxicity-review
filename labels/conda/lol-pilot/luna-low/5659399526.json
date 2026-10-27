@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659399526,
+ "labels": [
+  {
+   "game": 5659399526,
+   "id": 391,
+   "reasoning": "P3 asks about the ultimates; complaint about gameplay, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659399526,
+   "id": 711,
+   "reasoning": "P10 says gg; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659399526,
+   "id": 713,
+   "reasoning": "P4 says gg; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:14+00:00"
+}

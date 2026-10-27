@@ -1,0 +1,19 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2466,
+ "labels": [
+  {
+   "game": 2466,
+   "id": 37558,
+   "reasoning": "bare ??",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:39:17+00:00"
+}

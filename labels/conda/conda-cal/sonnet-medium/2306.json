@@ -1,0 +1,54 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2306,
+ "labels": [
+  {
+   "game": 2306,
+   "id": 34841,
+   "reasoning": "Rune/game abbreviation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34842,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34843,
+   "reasoning": "Excited shout.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34844,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34845,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34846,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:36:55+00:00"
+}

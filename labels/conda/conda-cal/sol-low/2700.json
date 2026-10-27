@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2700,
+ "labels": [
+  {
+   "game": 2700,
+   "id": 40497,
+   "reasoning": "Asks players to wait for a fair ranked game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40498,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40499,
+   "reasoning": "Accepts the request to wait.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40500,
+   "reasoning": "Thanks the other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40501,
+   "reasoning": "Tells opponents to wait, arguing ranked games should be fair.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40503,
+   "reasoning": "Laughs and apologizes without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40504,
+   "reasoning": "Asks others to wait while calling them fuckers.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40505,
+   "reasoning": "Complains that opponents did not wait earlier.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40506,
+   "reasoning": "Asks players to pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40507,
+   "reasoning": "Tells Jakiro not to pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40508,
+   "reasoning": "Exclaims in frustration without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40509,
+   "reasoning": "Remarks on a wrong turn.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40510,
+   "reasoning": "Calls attention to Roshan.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40511,
+   "reasoning": "Jokes about being scared of a ghost.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40512,
+   "reasoning": "Tells Pudge not to celebrate; mildly taunting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40513,
+   "reasoning": "Responds to Pudge-related taunt without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40514,
+   "reasoning": "Announces quitting the game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40515,
+   "reasoning": "Says to report the player if he quits.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40516,
+   "reasoning": "Agrees and laughs without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40517,
+   "reasoning": "Directs a profane insult at another player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40518,
+   "reasoning": "Swears about the situation, not clearly at a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40519,
+   "reasoning": "Addresses Legion and says he is happy.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40521,
+   "reasoning": "Provokes Legion by asking if he is mad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40522,
+   "reasoning": "Replies that Pudge is mad, continuing the taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40523,
+   "reasoning": "Tells Legion to fuck himself.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40524,
+   "reasoning": "Sarcastically asks Pudge to teach him how.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40525,
+   "reasoning": "Again tells Legion to fuck himself.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40526,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40527,
+   "reasoning": "Notes the arrival of mega creeps.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40528,
+   "reasoning": "Says to end the match.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40529,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40530,
+   "reasoning": "Explicitly calls Legion a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40531,
+   "reasoning": "States that the match is ending.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40532,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40533,
+   "reasoning": "Says well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40534,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40535,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40537,
+   "reasoning": "Tells others to check his account.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40539,
+   "reasoning": "Responds that they saw him, implying his play was unimpressive.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40541,
+   "reasoning": "Gloats with 'EZ' after the match.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40542,
+   "reasoning": "Mocks the opponent's account as low-ranked.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40543,
+   "reasoning": "Directs a crude insult at the opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40544,
+   "reasoning": "Tells the opponent to kill himself.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40545,
+   "reasoning": "Dismisses the opponent's account boast.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40546,
+   "reasoning": "Mocks the account and tells the opponent to fuck himself.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40547,
+   "reasoning": "Laughs during the exchange without adding an insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40548,
+   "reasoning": "Laughs during the exchange without adding an insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40549,
+   "reasoning": "Laughs during the exchange without adding an insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40550,
+   "reasoning": "Returns the preceding insult to the other player.",
+   "label": "O",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40551,
+   "reasoning": "Laughs at the opponent after the hostile exchange.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:35:06+00:00"
+}

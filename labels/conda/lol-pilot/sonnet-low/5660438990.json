@@ -1,0 +1,159 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660438990,
+ "labels": [
+  {
+   "game": 5660438990,
+   "id": 5,
+   "reasoning": "Threat-ish but no insult; typo ruder.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 16,
+   "reasoning": "Report request against Pyke.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660438990,
+   "id": 25,
+   "reasoning": "Heart emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 28,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 29,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 34,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 62,
+   "reasoning": "Neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 82,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 89,
+   "reasoning": "Calls enemy trash and mocks feeding stacks.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660438990,
+   "id": 114,
+   "reasoning": "Heart emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 116,
+   "reasoning": "Sarcastic 'nice int' mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 125,
+   "reasoning": "Complaining about luck, mild.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 132,
+   "reasoning": "Mocking, lethality diff, 'lose buddy'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 152,
+   "reasoning": "Mocking enemy's kill.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 180,
+   "reasoning": "Complaint about 2v5, gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 181,
+   "reasoning": "ez variant gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 182,
+   "reasoning": "Short gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 183,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 185,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 186,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 187,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:48:23+00:00"
+}

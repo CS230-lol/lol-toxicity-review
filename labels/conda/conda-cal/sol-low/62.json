@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 62,
+ "labels": [
+  {
+   "game": 62,
+   "id": 716,
+   "reasoning": "Remarks that something hurts without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 717,
+   "reasoning": "Complains about harassment in the lane without insulting a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 719,
+   "reasoning": "Smiles without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 720,
+   "reasoning": "Sarcastically describes an opponent's play as offensive.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 721,
+   "reasoning": "Smiles without enough context to identify mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 722,
+   "reasoning": "Smiles without enough context to identify mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 723,
+   "reasoning": "Abuses the Russian-speaking player and tells him not to talk.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 725,
+   "reasoning": "Tells the player to speak English without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 726,
+   "reasoning": "Tells a player to land hooks, implying poor play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 62,
+   "id": 727,
+   "reasoning": "Expresses sadness without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 728,
+   "reasoning": "Offers a sportsmanlike good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 730,
+   "reasoning": "Insults the team as shitty while complaining about its chat.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 731,
+   "reasoning": "Laughs and says good game without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:30:46+00:00"
+}

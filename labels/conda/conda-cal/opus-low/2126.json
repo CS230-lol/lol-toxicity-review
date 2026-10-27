@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2126,
+ "labels": [
+  {
+   "game": 2126,
+   "id": 32449,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "gloating"
+  },
+  {
+   "game": 2126,
+   "id": 32450,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez retort"
+  },
+  {
+   "game": 2126,
+   "id": 32451,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32452,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "gloating"
+  },
+  {
+   "game": 2126,
+   "id": 32453,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32454,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "insult"
+  },
+  {
+   "game": 2126,
+   "id": 32455,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "exclamation"
+  },
+  {
+   "game": 2126,
+   "id": 32456,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "wp"
+  },
+  {
+   "game": 2126,
+   "id": 32457,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "gloating"
+  },
+  {
+   "game": 2126,
+   "id": 32458,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32459,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "end"
+  },
+  {
+   "game": 2126,
+   "id": 32461,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32462,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "insults own team"
+  },
+  {
+   "game": 2126,
+   "id": 32463,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "unclear"
+  },
+  {
+   "game": 2126,
+   "id": 32464,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32465,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "praise for CK"
+  },
+  {
+   "game": 2126,
+   "id": 32466,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "gloating"
+  },
+  {
+   "game": 2126,
+   "id": 32467,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32470,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "gloating"
+  },
+  {
+   "game": 2126,
+   "id": 32471,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2126,
+   "id": 32472,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "blames mid"
+  },
+  {
+   "game": 2126,
+   "id": 32474,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2126,
+   "id": 32475,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "blames sf"
+  },
+  {
+   "game": 2126,
+   "id": 32478,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "insult sf"
+  },
+  {
+   "game": 2126,
+   "id": 32479,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "mocks carry score"
+  },
+  {
+   "game": 2126,
+   "id": 32480,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "score question"
+  },
+  {
+   "game": 2126,
+   "id": 32481,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "insult sf"
+  },
+  {
+   "game": 2126,
+   "id": 32482,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "insult sf"
+  }
+ ],
+ "at": "2026-10-26T22:39:01+00:00"
+}

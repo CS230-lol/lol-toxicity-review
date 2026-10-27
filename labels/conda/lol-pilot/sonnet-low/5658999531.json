@@ -1,0 +1,145 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658999531,
+ "labels": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "Friendly banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "Joking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "Joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 48,
+   "reasoning": "Sarcastic 'teamwork' after being ignored.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658999531,
+   "id": 291,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 293,
+   "reasoning": "Asks to ff.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 296,
+   "reasoning": "Asks to end game, excuse.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 329,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 331,
+   "reasoning": "Draft complaint question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 340,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 341,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 342,
+   "reasoning": "idk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 343,
+   "reasoning": "Plain nice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 344,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:39+00:00"
+}

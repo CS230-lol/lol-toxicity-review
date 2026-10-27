@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2453,
+ "labels": [
+  {
+   "game": 2453,
+   "id": 37280,
+   "reasoning": "Accuses teammate of being afk, asks them to wait; blame without insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37281,
+   "reasoning": "Blames team as afk; no insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37283,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37284,
+   "reasoning": "Friendly gg and ty, game plan talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37285,
+   "reasoning": "Direct profane insult aimed at opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2453,
+   "id": 37286,
+   "reasoning": "Requests to push; game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37287,
+   "reasoning": "Sarcastic praise of AM's blink into stun mocking play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37288,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37290,
+   "reasoning": "Asks teammates to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37291,
+   "reasoning": "Question asking whether teammate is coming.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37292,
+   "reasoning": "Single-letter reply answering a question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37293,
+   "reasoning": "Reports disconnect and urges teammates; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37294,
+   "reasoning": "Questions teammate's defense; no insulting word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37295,
+   "reasoning": "'Ez' gloating over enemy play.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:47+00:00"
+}

@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659399526,
+ "labels": [
+  {
+   "game": 5659399526,
+   "id": 391,
+   "reasoning": "P3 complains about the ults; profanity is not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659399526,
+   "id": 711,
+   "reasoning": "P10 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659399526,
+   "id": 713,
+   "reasoning": "P4 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

@@ -1,0 +1,40 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1858,
+ "labels": [
+  {
+   "game": 1858,
+   "id": 28793,
+   "reasoning": "'retard' is an insult aimed at alchemist pickers.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28794,
+   "reasoning": "'SHIT' and 'account buyer' aimed at the alchemist player, insulting.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28795,
+   "reasoning": "Calls all alchemist pickers 'retards', explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28796,
+   "reasoning": "Mocks an opponent's 5.3K MMR with laughter, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:30+00:00"
+}

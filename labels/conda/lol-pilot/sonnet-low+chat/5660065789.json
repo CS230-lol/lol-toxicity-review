@@ -1,0 +1,355 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660065789,
+ "labels": [
+  {
+   "game": 5660065789,
+   "id": 149,
+   "reasoning": "Complaint about exhaust, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 250,
+   "reasoning": "Defending teammate, mild sarcasm.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 254,
+   "reasoning": "Exclamation of disgust.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 255,
+   "reasoning": "Echo of ew.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 286,
+   "reasoning": "Calls Thresh a ped, insulting.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 288,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 294,
+   "reasoning": "Mocking P2's champion.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 295,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 296,
+   "reasoning": "Mocking P2, belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 297,
+   "reasoning": "Mocking P8 as single, no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 314,
+   "reasoning": "Confused question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 319,
+   "reasoning": "Tells P8 they're bad, belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 322,
+   "reasoning": "Mocking P8 as dumb.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 333,
+   "reasoning": "Insults enemy team as god awful.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 341,
+   "reasoning": "Mocking P8's death.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 352,
+   "reasoning": "Mocking P2 as chronically online.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 354,
+   "reasoning": "Question marks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 355,
+   "reasoning": "Mocking level guess.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 356,
+   "reasoning": "'sped kid' insult at P8.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 359,
+   "reasoning": "Tells P2 to buy a rope, suicide taunt.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 361,
+   "reasoning": "Mocking P2 as extra Thresh.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 364,
+   "reasoning": "Gloating about Thresh gapping enemies.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 365,
+   "reasoning": "Dismissive retort.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 377,
+   "reasoning": "Calls P2 bunz, mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 384,
+   "reasoning": "Mocking P8 dying.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 392,
+   "reasoning": "Calls P2 ape, insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 393,
+   "reasoning": "Mocking P8 for gray screen.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 394,
+   "reasoning": "Retort, mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 396,
+   "reasoning": "Dismissive retort.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 397,
+   "reasoning": "Mocking P2 for playing all day.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 398,
+   "reasoning": "Joking comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 399,
+   "reasoning": "Belittling P8 as unemployed.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 400,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 403,
+   "reasoning": "Sexual mocking of P8.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 439,
+   "reasoning": "Calls enemies AI, belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 444,
+   "reasoning": "Mocking P8 for dying.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 453,
+   "reasoning": "Sarcastic jab.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 454,
+   "reasoning": "Dismissive 'big dog'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 455,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 456,
+   "reasoning": "Sarcastic mock.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 459,
+   "reasoning": "Praise for Thresh.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 469,
+   "reasoning": "Thanks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 472,
+   "reasoning": "Sarcastic thanks, gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 484,
+   "reasoning": "Calls P8 loser.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 502,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 503,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 506,
+   "reasoning": "Blames/mocks with supp diff.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 516,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 517,
+   "reasoning": "Good luck.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:33+00:00"
+}

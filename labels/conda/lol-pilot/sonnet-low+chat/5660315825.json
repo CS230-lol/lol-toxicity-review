@@ -1,0 +1,75 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660315825,
+ "labels": [
+  {
+   "game": 5660315825,
+   "id": 1,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 63,
+   "reasoning": "Provoking enemy jungle.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660315825,
+   "id": 89,
+   "reasoning": "Calls enemy 'loser'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660315825,
+   "id": 309,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 380,
+   "reasoning": "Complaint about speed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 451,
+   "reasoning": "Terse remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 493,
+   "reasoning": "Mocking repeat of taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660315825,
+   "id": 550,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660315825,
+   "id": 579,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:09+00:00"
+}

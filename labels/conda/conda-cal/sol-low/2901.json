@@ -1,0 +1,152 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2901,
+ "labels": [
+  {
+   "game": 2901,
+   "id": 43059,
+   "reasoning": "Insults the opposing players as bad.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43060,
+   "reasoning": "Exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43061,
+   "reasoning": "Comments on a frustrating game experience, without targeting a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43062,
+   "reasoning": "Unclear fragment, with no apparent target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43064,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43065,
+   "reasoning": "Expresses surprise and amusement, without belittling anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43066,
+   "reasoning": "Emoticon with no apparent target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43067,
+   "reasoning": "Describes the speaker's internet connection.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43068,
+   "reasoning": "Brief response about the connection, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43072,
+   "reasoning": "Unclear fragment, with no evident toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43073,
+   "reasoning": "Spanish exclamation of frustration, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43074,
+   "reasoning": "Sad emoticon, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43075,
+   "reasoning": "Surprised exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43076,
+   "reasoning": "Expresses personal distress, without blaming anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43078,
+   "reasoning": "Laughter shorthand, with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43079,
+   "reasoning": "Friendly emoticon, with no apparent target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43080,
+   "reasoning": "Profane dismissal aimed at Slark.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43081,
+   "reasoning": "Profane exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43082,
+   "reasoning": "Variant of laughter, with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43083,
+   "reasoning": "Requests reports for Bloodseeker and Omniknight without an explicit insult.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:35:02+00:00"
+}

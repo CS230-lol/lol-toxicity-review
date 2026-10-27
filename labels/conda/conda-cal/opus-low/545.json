@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 545,
+ "labels": [
+  {
+   "game": 545,
+   "id": 8808,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8810,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8811,
+   "reasoning": "provoking enemy",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8813,
+   "reasoning": "bare question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8814,
+   "reasoning": "reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8816,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8817,
+   "reasoning": "ez mid gloat",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8818,
+   "reasoning": "ok",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8819,
+   "reasoning": "kk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8820,
+   "reasoning": "mocking pudge",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8821,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8822,
+   "reasoning": "mocking 2v5",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8823,
+   "reasoning": "nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8825,
+   "reasoning": "end request, sarcastic masters",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8826,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8827,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8828,
+   "reasoning": "noob at wr",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8830,
+   "reasoning": "ggwp laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8831,
+   "reasoning": "nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8833,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8834,
+   "reasoning": "game talk with laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8835,
+   "reasoning": "noob wr",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8836,
+   "reasoning": "noob insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8837,
+   "reasoning": "ulul Filipino insult (fool)",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8838,
+   "reasoning": "farewell",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8839,
+   "reasoning": "loser insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8843,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8844,
+   "reasoning": "calls wr a dick",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8845,
+   "reasoning": "commend request",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:37:55+00:00"
+}

@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2377,
+ "labels": [
+  {
+   "game": 2377,
+   "id": 36280,
+   "reasoning": "General laughter; no target or mockery apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36281,
+   "reasoning": "Asks others to wait; game-function request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36282,
+   "reasoning": "Asks to pause during mid clash.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36283,
+   "reasoning": "Dismissive response and laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36284,
+   "reasoning": "General laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36285,
+   "reasoning": "Ordinary game-end greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36286,
+   "reasoning": "Criticizes opponents' team composition without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36287,
+   "reasoning": "Calls the team idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36288,
+   "reasoning": "Laughter/emote; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36289,
+   "reasoning": "Explains wanting to display their set.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36291,
+   "reasoning": "“Ez” taunts the opposing top lane.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36297,
+   "reasoning": "Mocks AM's play and calls the player a failure.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36298,
+   "reasoning": "Repeated “EZ” taunts opponents about lane and carry.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36299,
+   "reasoning": "Tells others not to blame; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36300,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36301,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36302,
+   "reasoning": "Sarcastically mocks AM's pick.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36303,
+   "reasoning": "Calls AM a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36304,
+   "reasoning": "Calls opponents crybabies and says they are shit.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36305,
+   "reasoning": "Aimed profanity toward someone's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36306,
+   "reasoning": "Self-focused statement; no toxicity apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36307,
+   "reasoning": "Taunts opponents with blame-time sarcasm.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36308,
+   "reasoning": "Game-related timing and item talk; no clear toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36309,
+   "reasoning": "Explicitly boasts of sexual violence toward AM's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36310,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36313,
+   "reasoning": "Thanks; no toxicity apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36316,
+   "reasoning": "Requests ending; “wtf” is an exclamation.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36320,
+   "reasoning": "Ordinary “gg.”",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36321,
+   "reasoning": "Sarcastically mocks the AM pick.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:26:24+00:00"
+}

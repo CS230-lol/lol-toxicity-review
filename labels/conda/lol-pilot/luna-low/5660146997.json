@@ -1,0 +1,110 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660146997,
+ "labels": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "Criticizes an opponent's delayed dragon play and calls it embarrassing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "Accuses someone of trolling, blaming their gameplay.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "Mocks P1's passive play by asking whether she is AI.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "Requests reporting P3, an action directed at Lux.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "P3 responds sarcastically to P2's report suggestion.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "P8 praises Lux and admits she is outperforming them; self-deprecation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "Mocks P2's retreat on seeing the enemy support.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "Agrees and credits Lux for carrying; no clear mockery of a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "Calls someone a cuck, a profane personal insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "Complains about teammates' fight and calls the server a lobotomy server.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "Questions how Camille has only two items; frustration, not personal insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "P1 expresses surprise without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "Calls the opposing team the worst ever.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "Uses the established taunting phrase GG EZ.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:46:29+00:00"
+}

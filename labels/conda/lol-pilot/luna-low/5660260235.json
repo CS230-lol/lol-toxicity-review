@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660260235,
+ "labels": [
+  {
+   "game": 5660260235,
+   "id": 210,
+   "reasoning": "P1 requests jungle reporting and calls someone dogshit; explicit insult aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660260235,
+   "id": 213,
+   "reasoning": "P6 mocks P1 for being cooked twice after killing them repeatedly.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660260235,
+   "id": 260,
+   "reasoning": "P1 requests a report; action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660260235,
+   "id": 263,
+   "reasoning": "P3 asks others to report someone; reporting request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660260235,
+   "id": 279,
+   "reasoning": "P1 calls an opponent blind, belittling their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660260235,
+   "id": 305,
+   "reasoning": "P3 comments on movement speed and boots; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 306,
+   "reasoning": "P8 explains an ability’s range; game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 321,
+   "reasoning": "P4 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 322,
+   "reasoning": "P3 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 323,
+   "reasoning": "P1 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 328,
+   "reasoning": "P8 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:49+00:00"
+}

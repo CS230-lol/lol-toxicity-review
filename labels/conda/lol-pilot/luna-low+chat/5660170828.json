@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660170828,
+ "labels": [
+  {
+   "game": 5660170828,
+   "id": 70,
+   "reasoning": "Routine praise for play.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 239,
+   "reasoning": "FF is neutral; bare question mark remains neutral without context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 316,
+   "reasoning": "Routine good-game and well-played messages.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 318,
+   "reasoning": "Good-game followed by suggestion to report someone.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:50:36+00:00"
+}

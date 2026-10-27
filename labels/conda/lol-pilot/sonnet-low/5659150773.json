@@ -1,0 +1,124 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659150773,
+ "labels": [
+  {
+   "game": 5659150773,
+   "id": 39,
+   "reasoning": "'Sit down dog' insult at enemy.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 43,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 52,
+   "reasoning": "'You suck' insult at Amumu.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 60,
+   "reasoning": "Mocking opponent as mad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 62,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 69,
+   "reasoning": "'nub' insult at top laner.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 82,
+   "reasoning": "Mocking feeding Ahri.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 88,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 103,
+   "reasoning": "'nub' insult at Darius.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 277,
+   "reasoning": "Gloating about easy game.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 324,
+   "reasoning": "Sarcastic belittling of enemy rank.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 328,
+   "reasoning": "Sarcastic remark, mild.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 330,
+   "reasoning": "'Karma sit down dog' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 337,
+   "reasoning": "Agreement, banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 338,
+   "reasoning": "Mocking enemy comp suggestions.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 356,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:39+00:00"
+}

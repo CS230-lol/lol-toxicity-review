@@ -1,0 +1,173 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1055,
+ "labels": [
+  {
+   "game": 1055,
+   "id": 17158,
+   "reasoning": "Laughter emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17159,
+   "reasoning": "gg with team name.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17160,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17163,
+   "reasoning": "ggwp and end request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17164,
+   "reasoning": "Statement about warding.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17165,
+   "reasoning": "Calls own team dumb as fuk.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17166,
+   "reasoning": "Self-team banter, 'dumber'.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17167,
+   "reasoning": "Game complaint.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17168,
+   "reasoning": "Statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17169,
+   "reasoning": "'DUMB as FUCK' aimed at team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17170,
+   "reasoning": "Angry complaint about fortify pick, 'who fucking' aimed at teammate.",
+   "label": "O",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17171,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17174,
+   "reasoning": "Calls team dumb.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17175,
+   "reasoning": "Spanish game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17177,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17178,
+   "reasoning": "Sarcastic 'i love how' at team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17180,
+   "reasoning": "'bunch of downs' insults team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17181,
+   "reasoning": "Sarcastic jab at team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17182,
+   "reasoning": "'SHUT UP' aimed at teammate.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17184,
+   "reasoning": "Sad emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17186,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17187,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17188,
+   "reasoning": "Spanish game talk.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:36:08+00:00"
+}

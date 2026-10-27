@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1049,
+ "labels": [
+  {
+   "game": 1049,
+   "id": 17005,
+   "reasoning": "Laughs and mentions ward; not targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17006,
+   "reasoning": "Laughs and mentions ward; not targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17007,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17008,
+   "reasoning": "Comments about war/ward; not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17009,
+   "reasoning": "Suggests buying dewarding items; game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17010,
+   "reasoning": "Brief exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17011,
+   "reasoning": "Comments on Juggernaut's boots; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17012,
+   "reasoning": "Expresses dislike of WR and complains about missing signal; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17013,
+   "reasoning": "Good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17014,
+   "reasoning": "Brief exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17015,
+   "reasoning": "Good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17017,
+   "reasoning": "Acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17019,
+   "reasoning": "Sarcastically calls his team too pro.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17020,
+   "reasoning": "Compliments teammates' play.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17021,
+   "reasoning": "General statement about Dota players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17022,
+   "reasoning": "Compliments own team.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17025,
+   "reasoning": "Joking comment about Juggernaut; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17026,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17027,
+   "reasoning": "Game strategy comment about defending.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17029,
+   "reasoning": "Calls Windranger a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1049,
+   "id": 17030,
+   "reasoning": "Good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17031,
+   "reasoning": "Exclamation and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17032,
+   "reasoning": "Asks for commendation; action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1049,
+   "id": 17033,
+   "reasoning": "Sarcastically calls teammate pro.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17034,
+   "reasoning": "Good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17035,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17037,
+   "reasoning": "Gloating that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17038,
+   "reasoning": "Asks for commendation; action request.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:24:39+00:00"
+}

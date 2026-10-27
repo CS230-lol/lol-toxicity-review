@@ -1,0 +1,159 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660290442,
+ "labels": [
+  {
+   "game": 5660290442,
+   "id": 51,
+   "reasoning": "P4 asks Jhin about watching Breaking Bad; friendly conversation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 52,
+   "reasoning": "P3 laughs; no target or mockery evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 53,
+   "reasoning": "P4 shares their episode progress; casual conversation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "P7 jokes that Jhin is Todd, a Breaking Bad reference.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 59,
+   "reasoning": "P4 greets or reacts enthusiastically; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 98,
+   "reasoning": "P4 jokingly references Walter Jr.; no clear insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 103,
+   "reasoning": "P7 jokes that Jhin has palsy; demeans Jhin through a disability reference.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660290442,
+   "id": 115,
+   "reasoning": "P3 uses ‘wtf’ as an exclamation; not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 146,
+   "reasoning": "P3 taunts Ahri about matchup knowledge and ignite, mocking their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 184,
+   "reasoning": "P4 says Jhin’s name alone; no clear meaning or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 210,
+   "reasoning": "P3 asks to report Ahri; reporting request, with laughter but no insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660290442,
+   "id": 322,
+   "reasoning": "P3 gloats that taking dragon was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 342,
+   "reasoning": "P7 asks others to report Jhin; reporting request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660290442,
+   "id": 343,
+   "reasoning": "P3 agrees; friendly response to the report request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 345,
+   "reasoning": "P7 mocks Jhin by saying their play makes Walter Jr. look normal.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "P4 calls the remark mean, then jokes ‘penta krill’; no direct insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 366,
+   "reasoning": "P2 mocks Yi players generally after Yi’s penta kill.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "P7 boasts about a penta and calls it easy; gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 390,
+   "reasoning": "P3 says good game and addresses Yone; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "P4 says good game, everyone; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 396,
+   "reasoning": "P5 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:49+00:00"
+}

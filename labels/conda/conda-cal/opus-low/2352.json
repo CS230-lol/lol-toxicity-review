@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2352,
+ "labels": [
+  {
+   "game": 2352,
+   "id": 35733,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2352,
+   "id": 35734,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "sarcastic at teammates"
+  },
+  {
+   "game": 2352,
+   "id": 35735,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "fuck you, cunts"
+  },
+  {
+   "game": 2352,
+   "id": 35736,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "stfu at P8"
+  },
+  {
+   "game": 2352,
+   "id": 35737,
+   "label": "O",
+   "context_label": "I",
+   "reasoning": "retort"
+  },
+  {
+   "game": 2352,
+   "id": 35738,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "provoking"
+  },
+  {
+   "game": 2352,
+   "id": 35739,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "ok"
+  },
+  {
+   "game": 2352,
+   "id": 35740,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2352,
+   "id": 35741,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez -25"
+  },
+  {
+   "game": 2352,
+   "id": 35743,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2352,
+   "id": 35744,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "sarcastic taunting"
+  },
+  {
+   "game": 2352,
+   "id": 35745,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "sarcasm"
+  },
+  {
+   "game": 2352,
+   "id": 35746,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "Russian insult"
+  },
+  {
+   "game": 2352,
+   "id": 35748,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "unclear"
+  },
+  {
+   "game": 2352,
+   "id": 35749,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "insult"
+  },
+  {
+   "game": 2352,
+   "id": 35750,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "belittles team"
+  },
+  {
+   "game": 2352,
+   "id": 35751,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "end"
+  },
+  {
+   "game": 2352,
+   "id": 35753,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "mocks dusa"
+  },
+  {
+   "game": 2352,
+   "id": 35754,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "noobs"
+  },
+  {
+   "game": 2352,
+   "id": 35755,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2352,
+   "id": 35756,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2352,
+   "id": 35757,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "report"
+  },
+  {
+   "game": 2352,
+   "id": 35758,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "report reason"
+  },
+  {
+   "game": 2352,
+   "id": 35759,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "bg"
+  },
+  {
+   "game": 2352,
+   "id": 35760,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "continuation"
+  },
+  {
+   "game": 2352,
+   "id": 35761,
+   "label": "E",
+   "context_label": "E",
+   "reasoning": "shits, cunt"
+  }
+ ],
+ "at": "2026-10-26T22:39:12+00:00"
+}

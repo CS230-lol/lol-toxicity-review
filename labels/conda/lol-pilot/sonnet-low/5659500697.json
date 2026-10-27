@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659500697,
+ "labels": [
+  {
+   "game": 5659500697,
+   "id": 147,
+   "reasoning": "Meaningless fragment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 237,
+   "reasoning": "Honor request for teammate.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659500697,
+   "id": 244,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 248,
+   "reasoning": "Score question.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659500697,
+   "id": 249,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "Honor request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659500697,
+   "id": 369,
+   "reasoning": "Complaint about champion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 380,
+   "reasoning": "gg typo.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:52+00:00"
+}

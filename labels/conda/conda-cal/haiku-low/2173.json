@@ -1,0 +1,89 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2173,
+ "labels": [
+  {
+   "game": 2173,
+   "id": 33015,
+   "reasoning": "'rekt' celebratory, conventionally O",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33017,
+   "reasoning": "Taunt about team and push, no insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33018,
+   "reasoning": "Mocks opponent's rosh decision with wtf and wow, no insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33019,
+   "reasoning": "Mocking nickname and sarcastic jab at opponent",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33020,
+   "reasoning": "Exclamation about play, wtf alone is O",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33021,
+   "reasoning": "Taunting end-game statement aimed at opponents",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33023,
+   "reasoning": "Gloating 'Ez' with no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33024,
+   "reasoning": "Mocking 'lame' aimed at opponent's hero pick",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33025,
+   "reasoning": "Excuse about random, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33026,
+   "reasoning": "Gloating 'ez' with laughter",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33027,
+   "reasoning": "Resigned remark, no insult",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:26+00:00"
+}

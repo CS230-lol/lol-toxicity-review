@@ -1,0 +1,124 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659150773,
+ "labels": [
+  {
+   "game": 5659150773,
+   "id": 39,
+   "reasoning": "P9 calls an opponent a dog and tells them to sit down.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 43,
+   "reasoning": "P3 says lol; laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 52,
+   "reasoning": "P1 insults Amumu and mocks their inability to climb.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 60,
+   "reasoning": "P7 taunts P1 as mad; mocking provocation without an insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 62,
+   "reasoning": "P1 says to keep coming top; game-related comment, not clearly taunting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 69,
+   "reasoning": "P7 calls top a nub, an insult directed at the opposing laner.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 82,
+   "reasoning": "P9 blames their feeding on Ahri, then laughs; blame without an insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 88,
+   "reasoning": "P6 sends a bare question mark; conventionally neutral absent context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 103,
+   "reasoning": "P7 calls Darius a nub and says they are doomed; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 277,
+   "reasoning": "P1 boasts this is an exceptionally easy game, gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 324,
+   "reasoning": "P2 questions how the opponents are in gold with their team composition; belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 328,
+   "reasoning": "P8 comments on Karma ADC; game discussion, not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 330,
+   "reasoning": "P3 tells Karma to sit down and calls them a dog.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 337,
+   "reasoning": "P8 says “lol right,” conversational agreement without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 338,
+   "reasoning": "P2 discusses armor choices for Leona or Fizz; game advice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 356,
+   "reasoning": "P5 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

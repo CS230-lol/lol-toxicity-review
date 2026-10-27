@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2005,
+ "labels": [
+  {
+   "game": 2005,
+   "id": 30683,
+   "reasoning": "Asks others to wait; “my gay” is unclear, not a directed insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30684,
+   "reasoning": "Asks others to wait politely.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30688,
+   "reasoning": "Standalone profanity, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30689,
+   "reasoning": "Fragment about MMR; no clear insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30691,
+   "reasoning": "Comments on fair play without targeting or mocking anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30692,
+   "reasoning": "States that pausing is not allowed in the war.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30693,
+   "reasoning": "Standalone profanity, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30694,
+   "reasoning": "“Nice Bara” is praise or neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30697,
+   "reasoning": "Asks others to wait; laughter is non-toxic.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30698,
+   "reasoning": "Agrees to wait; says the war has no pause.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30699,
+   "reasoning": "Tells someone not to be upset; no clear mockery in context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30701,
+   "reasoning": "Lightly jokes about being commended if the team fails; asks a question.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30704,
+   "reasoning": "Laughter, not directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30706,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30707,
+   "reasoning": "Asks “huh?”; no toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30708,
+   "reasoning": "Addresses WR with a playful favor reminder; no insult evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30709,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30710,
+   "reasoning": "Laughter, not directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30711,
+   "reasoning": "Laughter, not directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30712,
+   "reasoning": "Routine “ggwp” sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30713,
+   "reasoning": "Asks teammates to commend them.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30715,
+   "reasoning": "Standalone profanity, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30716,
+   "reasoning": "Affectionate statement, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30717,
+   "reasoning": "Laughter, not directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30718,
+   "reasoning": "Emoticon-like text; no toxicity evident.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:52+00:00"
+}

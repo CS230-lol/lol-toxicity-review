@@ -1,0 +1,26 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660234160,
+ "labels": [
+  {
+   "game": 5660234160,
+   "id": 208,
+   "reasoning": "Bare question mark, no chat context indicating target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660234160,
+   "id": 424,
+   "reasoning": "Routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:36+00:00"
+}

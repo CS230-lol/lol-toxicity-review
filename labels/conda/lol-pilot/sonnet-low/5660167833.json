@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660167833,
+ "labels": [
+  {
+   "game": 5660167833,
+   "id": 8,
+   "reasoning": "Stray character.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 106,
+   "reasoning": "Stray character.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 155,
+   "reasoning": "Thanks, likely sarcastic but unclear.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 266,
+   "reasoning": "Questions enemy's confidence, mild mockery.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660167833,
+   "id": 282,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660167833,
+   "id": 287,
+   "reasoning": "'jg gap' blames/mocks enemy jungler.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:48:10+00:00"
+}

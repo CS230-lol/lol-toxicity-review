@@ -1,0 +1,397 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659792621,
+ "labels": [
+  {
+   "game": 5659792621,
+   "id": 0,
+   "reasoning": "P8 asks P4 about their main account’s rank.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 1,
+   "reasoning": "P5 answers the rank question plainly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 2,
+   "reasoning": "P8 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 3,
+   "reasoning": "P6 asks if they are bad, apparently self-deprecating.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 5,
+   "reasoning": "P4 asks why P8 assumes this is not their main.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 6,
+   "reasoning": "P7 makes a playful question without clear antagonism.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 7,
+   "reasoning": "P8 states an average statistic without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 8,
+   "reasoning": "P4 states a rank without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 9,
+   "reasoning": "P8 adds context about the small number of games.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 10,
+   "reasoning": "P6 asks what DPM means.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 11,
+   "reasoning": "P4 asks if the statistic is good, laughing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 12,
+   "reasoning": "P6 makes a sexual wordplay joke, not clearly directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 18,
+   "reasoning": "P6 complains about the tower, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 64,
+   "reasoning": "P1 asks whether someone is causing lag, with an exclamatory wtf.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 65,
+   "reasoning": "P8 comments on P6’s repeated solo kills of P1; mildly belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 66,
+   "reasoning": "P1 calls P6 terrible, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 67,
+   "reasoning": "P6 admits poor play and describes the team’s rank.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 72,
+   "reasoning": "P5 corrects the team’s rank description.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 74,
+   "reasoning": "P6 asks whether P5 is low Iron, potentially belittling their rank.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 77,
+   "reasoning": "P5 clarifies they are unranked.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 86,
+   "reasoning": "P6 asks what “unranked” means.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 102,
+   "reasoning": "P8 complains about crowd control and the wait; profanity is not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 105,
+   "reasoning": "P5 repeats the game term cc.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 109,
+   "reasoning": "P8 directs “fuck you” at another player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 110,
+   "reasoning": "P5 complains about League, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 113,
+   "reasoning": "P8 calls an event stupid; criticism is not clearly aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 120,
+   "reasoning": "P6 tells someone to get out, then laughs; “gtfo” is aimed at a person.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 126,
+   "reasoning": "P8 sarcastically praises P1’s flash after a fight.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 128,
+   "reasoning": "P1 sarcastically blames P6 for denying fault and blaming the game.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 131,
+   "reasoning": "P6 acknowledges the dive was their fault.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 163,
+   "reasoning": "P6 says bro and laughs, without clear target or hostility.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 166,
+   "reasoning": "P8 expresses amazement and says ggf.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 191,
+   "reasoning": "P6 belittles the players’ rank and directs profanity at them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 197,
+   "reasoning": "P3 asks a sexualized question, likely teasing the ongoing wordplay.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 202,
+   "reasoning": "P6 asks why others are low rank, belittling them; other profanity is exclamatory.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 209,
+   "reasoning": "P2 mocks P6’s skill by saying knowing a word does not make them challenger.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 213,
+   "reasoning": "P6 argues about DPM and uses profanity as an exclamation, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 221,
+   "reasoning": "P4 posts a neutral emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 223,
+   "reasoning": "P3 calls P6 slow, an explicit personal insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 228,
+   "reasoning": "P6 asks what DPM means; wtf is exclamatory.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 230,
+   "reasoning": "P3 explains the abbreviation neutrally.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 232,
+   "reasoning": "P7 apologizes for an accidental ultimate.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 235,
+   "reasoning": "P6 expresses surprise without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 236,
+   "reasoning": "P7 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 240,
+   "reasoning": "P6 debates DPM and uses profanity in a general question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 250,
+   "reasoning": "P3 explains that League is measured in minutes, not seconds.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 259,
+   "reasoning": "P6 says “yo” without a clear target or toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 260,
+   "reasoning": "P8 mocks P6 for repeatedly losing solo to Riven despite the counter matchup.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 261,
+   "reasoning": "P6 addresses the group without a clear insult or taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 262,
+   "reasoning": "P8 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 265,
+   "reasoning": "P6 gloats “real ez” and directs a sexual insult at P3.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 296,
+   "reasoning": "P8 qualifies gg; no clear target or toxic intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 298,
+   "reasoning": "P3 says gg without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 301,
+   "reasoning": "P5 says gg without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 303,
+   "reasoning": "P7 says gg without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:55+00:00"
+}

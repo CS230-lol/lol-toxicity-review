@@ -1,0 +1,19 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2466,
+ "labels": [
+  {
+   "game": 2466,
+   "id": 37558,
+   "reasoning": "Bare question marks.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:37:02+00:00"
+}

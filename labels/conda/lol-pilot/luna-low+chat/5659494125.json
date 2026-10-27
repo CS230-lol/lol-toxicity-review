@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659494125,
+ "labels": [
+  {
+   "game": 5659494125,
+   "id": 110,
+   "reasoning": "P2 insults their team as stupid and asks others to report them; explicit toxicity dominates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 127,
+   "reasoning": "P7 tells Ekko to stay in their jungle; game advice, not clearly hostile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 128,
+   "reasoning": "P2 calls their team stupid; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 129,
+   "reasoning": "P6 asks “28?”; neutral question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 130,
+   "reasoning": "P2 repeatedly calls their team trash and low-IQ; insults dominate.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 197,
+   "reasoning": "P2 calls their team trash despite the typo; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 219,
+   "reasoning": "P2 asks to report the team and calls them trash and stupid.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 344,
+   "reasoning": "P9 calls someone a “fuckin rat,” an insulting profanity aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 569,
+   "reasoning": "P2 calls opponents noobs, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 572,
+   "reasoning": "P1 says gg; conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 573,
+   "reasoning": "P7 says the team is disorganized; criticism without an insult.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

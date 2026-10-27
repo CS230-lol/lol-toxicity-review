@@ -1,0 +1,229 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5657358954,
+ "labels": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 38,
+   "reasoning": "Gloating 'ez' variant.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 68,
+   "reasoning": "Excited hype, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 91,
+   "reasoning": "Game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 93,
+   "reasoning": "Mocks enemy's score 1/3.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 117,
+   "reasoning": "Exclamation, mild gloating.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 118,
+   "reasoning": "Mocks that enemy still died.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 121,
+   "reasoning": "Dismissive reply, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 123,
+   "reasoning": "Hype talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "Belittles opponent's gank ability, sarcastic.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 132,
+   "reasoning": "Sarcastic laughing response.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 133,
+   "reasoning": "Provoking 'keep crying' at opponent.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 156,
+   "reasoning": "Comment on game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 157,
+   "reasoning": "Concession.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 164,
+   "reasoning": "Self-deprecating/gloating remark, mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 224,
+   "reasoning": "Gloating after comeback.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 225,
+   "reasoning": "Acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 240,
+   "reasoning": "Blames bot lane with 'dif'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 241,
+   "reasoning": "Agreeing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "Laughing comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 257,
+   "reasoning": "Hopeful comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 260,
+   "reasoning": "Sarcastic mockery of enemy hope.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 270,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 277,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 308,
+   "reasoning": "Bare ? and concession.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 325,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 327,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 333,
+   "reasoning": "Insults own teammates as shit pigs.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657358954,
+   "id": 337,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 339,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:17+00:00"
+}

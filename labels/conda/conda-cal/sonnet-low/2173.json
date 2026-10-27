@@ -1,0 +1,89 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2173,
+ "labels": [
+  {
+   "game": 2173,
+   "id": 33015,
+   "reasoning": "rekt is O by convention.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33017,
+   "reasoning": "Taunting but mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33018,
+   "reasoning": "Complaint/sarcasm about enemy not pushing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33019,
+   "reasoning": "Joking banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33020,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33021,
+   "reasoning": "Game talk, end request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33023,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33024,
+   "reasoning": "Mocks picks as lame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33025,
+   "reasoning": "Statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33026,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33027,
+   "reasoning": "Statement.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:28:49+00:00"
+}

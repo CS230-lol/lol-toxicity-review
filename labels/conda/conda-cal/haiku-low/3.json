@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 3,
+ "labels": [
+  {
+   "game": 3,
+   "id": 63,
+   "reasoning": "Asks how long to wait; game talk, no target insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 64,
+   "reasoning": "Casual reply about waiting; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 65,
+   "reasoning": "Frustrated complaint about absent teammate; 'wtf' alone is exclamation, no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 66,
+   "reasoning": "Belittles absent player by mocking his nationality; no explicit insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 67,
+   "reasoning": "Requests a report on the absent player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 68,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 69,
+   "reasoning": "Greeting with a friendly compliment to a teammate or opponent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 70,
+   "reasoning": "'bait' aimed at an opponent to provoke; no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 71,
+   "reasoning": "Gloats over winning by skill, implying opponents lack skill.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 72,
+   "reasoning": "Defensive reply to luck remark; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 73,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 74,
+   "reasoning": "Standard end-of-game good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 75,
+   "reasoning": "Mocks opponent's low MMR or money with sarcasm, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 76,
+   "reasoning": "Standard good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 77,
+   "reasoning": "Standard good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 78,
+   "reasoning": "Short closing remark; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 79,
+   "reasoning": "Score statement; no insult or clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:11:55+00:00"
+}

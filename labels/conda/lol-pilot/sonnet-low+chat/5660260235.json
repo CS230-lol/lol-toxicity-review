@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660260235,
+ "labels": [
+  {
+   "game": 5660260235,
+   "id": 210,
+   "reasoning": "Report request plus 'dogshit' insult at jungler.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660260235,
+   "id": 213,
+   "reasoning": "Mocking enemy for dying twice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660260235,
+   "id": 260,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660260235,
+   "id": 263,
+   "reasoning": "Asks to report someone.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660260235,
+   "id": 279,
+   "reasoning": "Blames/comments on blindness; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 305,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 306,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 321,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 322,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 323,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660260235,
+   "id": 328,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:09+00:00"
+}

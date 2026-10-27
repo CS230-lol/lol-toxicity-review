@@ -1,0 +1,54 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2306,
+ "labels": [
+  {
+   "game": 2306,
+   "id": 34841,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "rune call"
+  },
+  {
+   "game": 2306,
+   "id": 34842,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "emote"
+  },
+  {
+   "game": 2306,
+   "id": 34843,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "exclamation"
+  },
+  {
+   "game": 2306,
+   "id": 34844,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "ggwp"
+  },
+  {
+   "game": 2306,
+   "id": 34845,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "ggwp"
+  },
+  {
+   "game": 2306,
+   "id": 34846,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez gloat"
+  }
+ ],
+ "at": "2026-10-26T22:39:12+00:00"
+}

@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2337,
+ "labels": [
+  {
+   "game": 2337,
+   "id": 35448,
+   "reasoning": "GG; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35449,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35450,
+   "reasoning": "Expletive appears as an exclamation; waiting is not toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35451,
+   "reasoning": "Asks for an explanation; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35452,
+   "reasoning": "Odd affectionate comment to Invoker; no clear insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35453,
+   "reasoning": "Blames lack of carry, then laughs; criticism without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35454,
+   "reasoning": "GGWP; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35455,
+   "reasoning": "GGWP; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35456,
+   "reasoning": "“Wp” is conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35457,
+   "reasoning": "Requests a commendation.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2337,
+   "id": 35458,
+   "reasoning": "Matter-of-fact comment about being tanky.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35459,
+   "reasoning": "Requests a commendation.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:26:35+00:00"
+}

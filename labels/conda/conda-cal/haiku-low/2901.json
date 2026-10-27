@@ -1,0 +1,152 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2901,
+ "labels": [
+  {
+   "game": 2901,
+   "id": 43059,
+   "reasoning": "Greeting-like slang to team, no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43060,
+   "reasoning": "Exclamation reacting to game, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43061,
+   "reasoning": "Joking complaint about game situation, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43062,
+   "reasoning": "Short reaction word, no target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43064,
+   "reasoning": "Standard good-game closing, friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43065,
+   "reasoning": "Laughter and exclamations about a situation, not aimed at a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43066,
+   "reasoning": "Emoticon reaction, no insult or mockery evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43067,
+   "reasoning": "Personal explanation about connection, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43068,
+   "reasoning": "Single-word reply, no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43072,
+   "reasoning": "Joking remark about game content, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43073,
+   "reasoning": "Spanish exclamation of frustration, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43074,
+   "reasoning": "Emoticon expressing sadness, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43075,
+   "reasoning": "Spelled-out exclamation, no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43076,
+   "reasoning": "Emotional expression about game, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43078,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43079,
+   "reasoning": "Emoticon, no target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43080,
+   "reasoning": "Profane dismissal aimed at the Slark player/hero, explicitly toxic.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43081,
+   "reasoning": "Exclamation about game events, not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43082,
+   "reasoning": "Laughter in Spanish, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43083,
+   "reasoning": "Requests a report of a player for a bad omni, an action request.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:23:05+00:00"
+}

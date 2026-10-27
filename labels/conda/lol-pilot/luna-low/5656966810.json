@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5656966810,
+ "labels": [
+  {
+   "game": 5656966810,
+   "id": 9,
+   "reasoning": "Playful challenge, not clearly aimed as an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5656966810,
+   "id": 141,
+   "reasoning": "Blames the blue jungler for a recurring role gap.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5656966810,
+   "id": 323,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:07+00:00"
+}

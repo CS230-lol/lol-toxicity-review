@@ -1,0 +1,145 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658999531,
+ "labels": [
+  {
+   "game": 5658999531,
+   "id": 0,
+   "reasoning": "P8 offers a friendly good-luck greeting and heart.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 1,
+   "reasoning": "P4 offers a friendly good-luck greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 3,
+   "reasoning": "P3 says they are a little scared; self-disclosure, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 5,
+   "reasoning": "P5 jokes that no fun is allowed; lighthearted banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 6,
+   "reasoning": "P8 posts a sad emoticon; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 7,
+   "reasoning": "P5 clarifies the previous joke with “jk.”",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 9,
+   "reasoning": "P3 says GGwp; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 10,
+   "reasoning": "P8 posts a heart; friendly expression.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 48,
+   "reasoning": "P1 asks for ganks, then says np and teamwork; game coordination and encouragement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 291,
+   "reasoning": "P10 says gg; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 293,
+   "reasoning": "P2 says they must leave for a doctor visit and explains the foot injury.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 296,
+   "reasoning": "P10 explains needing to leave for work and a meeting; no taunt intended.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 329,
+   "reasoning": "P7 says GG; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 331,
+   "reasoning": "P1 asks about the number of ADCs; neutral game-related question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 340,
+   "reasoning": "P3 says ggwp; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 341,
+   "reasoning": "P7 says GG; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 342,
+   "reasoning": "P10 says “idk”; neutral response.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 343,
+   "reasoning": "P3 says “Nice”; no target or mocking context in the words.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658999531,
+   "id": 344,
+   "reasoning": "P5 says gg; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:14+00:00"
+}

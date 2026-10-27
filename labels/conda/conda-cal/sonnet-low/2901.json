@@ -1,0 +1,152 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2901,
+ "labels": [
+  {
+   "game": 2901,
+   "id": 43059,
+   "reasoning": "'buns' insults the team's play, aimed at teammates",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43060,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43061,
+   "reasoning": "complaint about game situation, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43062,
+   "reasoning": "unclear short word",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43064,
+   "reasoning": "plain gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43065,
+   "reasoning": "laughter and exclamations",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43066,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43067,
+   "reasoning": "game/connection talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43068,
+   "reasoning": "simple reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43072,
+   "reasoning": "talk about connection, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43073,
+   "reasoning": "exclamation, not aimed",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43074,
+   "reasoning": "sad emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43075,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43076,
+   "reasoning": "self expression of sadness",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43078,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43079,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43080,
+   "reasoning": "profane insult aimed at Slark",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43081,
+   "reasoning": "wtf exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43082,
+   "reasoning": "laughter in Spanish",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43083,
+   "reasoning": "asks to report players, no insult",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:29:48+00:00"
+}

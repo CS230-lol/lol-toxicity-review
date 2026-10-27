@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658876434,
+ "labels": [
+  {
+   "game": 5658876434,
+   "id": 253,
+   "reasoning": "Gloating 'winions' at enemy team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658876434,
+   "id": 398,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 400,
+   "reasoning": "Standard ggwp.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:39+00:00"
+}

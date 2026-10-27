@@ -1,0 +1,61 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660359514,
+ "labels": [
+  {
+   "game": 5660359514,
+   "id": 1,
+   "reasoning": "Gloating/mocking about nerfs and being back, aimed at enemy Yasuo/Yone.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 129,
+   "reasoning": "Sarcastic question to Yasuo mocking his play.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 175,
+   "reasoning": "Mocking enemy for flash usage, mild provocation.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 209,
+   "reasoning": "Mocking player for lacking flash.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660359514,
+   "id": 241,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 242,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660359514,
+   "id": 244,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:52:19+00:00"
+}

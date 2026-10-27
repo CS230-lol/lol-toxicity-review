@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660170828,
+ "labels": [
+  {
+   "game": 5660170828,
+   "id": 70,
+   "reasoning": "P3 gives a plain positive acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 239,
+   "reasoning": "P1 says forfeit, followed by a bare question mark; no target evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 316,
+   "reasoning": "P1 sends routine good-game and well-played greetings.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660170828,
+   "id": 318,
+   "reasoning": "P9 says gg, then calls P1 reportable, but not a report request.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:46:29+00:00"
+}

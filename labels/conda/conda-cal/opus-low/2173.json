@@ -1,0 +1,89 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2173,
+ "labels": [
+  {
+   "game": 2173,
+   "id": 33015,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "rekt"
+  },
+  {
+   "game": 2173,
+   "id": 33017,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "sarcastic surrender taunt"
+  },
+  {
+   "game": 2173,
+   "id": 33018,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "sarcasm at enemy"
+  },
+  {
+   "game": 2173,
+   "id": 33019,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "joke"
+  },
+  {
+   "game": 2173,
+   "id": 33020,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "question"
+  },
+  {
+   "game": 2173,
+   "id": 33021,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "end"
+  },
+  {
+   "game": 2173,
+   "id": 33023,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "gloating"
+  },
+  {
+   "game": 2173,
+   "id": 33024,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "belittles pick"
+  },
+  {
+   "game": 2173,
+   "id": 33025,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "explanation"
+  },
+  {
+   "game": 2173,
+   "id": 33026,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez mocking"
+  },
+  {
+   "game": 2173,
+   "id": 33027,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "neutral"
+  }
+ ],
+ "at": "2026-10-26T22:39:01+00:00"
+}

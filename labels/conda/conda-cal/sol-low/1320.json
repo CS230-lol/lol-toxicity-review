@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1320,
+ "labels": [
+  {
+   "game": 1320,
+   "id": 20868,
+   "reasoning": "Asks other players to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1320,
+   "id": 20869,
+   "reasoning": "A brief exclamation without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20870,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20871,
+   "reasoning": "Calls opposing players idiots after the game.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20872,
+   "reasoning": "A standalone question mark responding to an insult; no insult of its own.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20873,
+   "reasoning": "A standalone question mark responding to an insult; no insult of its own.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20874,
+   "reasoning": "Calls opposing players idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20875,
+   "reasoning": "Gloats at opponents with an 'EZ' claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20876,
+   "reasoning": "Questions the opponents' response; likely continues the winners' taunting.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20878,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20879,
+   "reasoning": "Laughs amid teammates' taunts, but does not itself target anyone.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20880,
+   "reasoning": "Gloats at opponents with an 'EZ' claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20881,
+   "reasoning": "Misspells 'idiots' while insulting opposing players.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20884,
+   "reasoning": "Asks others to commend the comeback.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1320,
+   "id": 20885,
+   "reasoning": "Reacts with surprise and laughter to the exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20886,
+   "reasoning": "A standalone question mark expressing confusion at the taunts.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:32:05+00:00"
+}

@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659494125,
+ "labels": [
+  {
+   "game": 5659494125,
+   "id": 110,
+   "reasoning": "Insults team 'big stupid', reports.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 127,
+   "reasoning": "Blaming jungler, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659494125,
+   "id": 128,
+   "reasoning": "'big stupid' insult at team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 129,
+   "reasoning": "Question about LP.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 130,
+   "reasoning": "'team trash' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 197,
+   "reasoning": "'trsh' team insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 219,
+   "reasoning": "'stupid team' insult plus report.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 344,
+   "reasoning": "'fuckin rat' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 569,
+   "reasoning": "'NOOBS' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 572,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 573,
+   "reasoning": "Complaint about team.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:39+00:00"
+}

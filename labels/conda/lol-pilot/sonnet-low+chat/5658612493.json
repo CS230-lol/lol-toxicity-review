@@ -1,0 +1,201 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658612493,
+ "labels": [
+  {
+   "game": 5658612493,
+   "id": 50,
+   "reasoning": "Bare ?.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 54,
+   "reasoning": "Sympathetic-ish apology, mildly mocking.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 170,
+   "reasoning": "Asks to report Olaf.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658612493,
+   "id": 171,
+   "reasoning": "Game statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 196,
+   "reasoning": "Mocks jungler and asks to report.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 205,
+   "reasoning": "Belittles Ashe's pick.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 215,
+   "reasoning": "Mocks Ashe as troll.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 227,
+   "reasoning": "Mocks Ashe's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 238,
+   "reasoning": "Sarcastic mocking of Ashe.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 242,
+   "reasoning": "Mocks enemy Rumble as against bad Ashe; mild.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 247,
+   "reasoning": "Boast about mastery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 256,
+   "reasoning": "Defending self.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 258,
+   "reasoning": "Joking plea.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 261,
+   "reasoning": "Blames jungler for no ganks.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 262,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 272,
+   "reasoning": "Joking, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 287,
+   "reasoning": "Surrender suggestion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 289,
+   "reasoning": "Declines ff.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 290,
+   "reasoning": "Declines ff.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 292,
+   "reasoning": "Condescending but mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 293,
+   "reasoning": "Joking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 295,
+   "reasoning": "Mocks Ashe top pick.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 299,
+   "reasoning": "Game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 300,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 308,
+   "reasoning": "Mild mocking of Ashe.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 312,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 314,
+   "reasoning": "Joking request.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:26+00:00"
+}

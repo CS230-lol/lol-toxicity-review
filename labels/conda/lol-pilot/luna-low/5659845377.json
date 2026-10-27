@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659845377,
+ "labels": [
+  {
+   "game": 5659845377,
+   "id": 491,
+   "reasoning": "P9 says gg and requests a report of mid; report is an action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659845377,
+   "id": 498,
+   "reasoning": "P5 jokingly asks whether P9 paid the masonry to win.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659845377,
+   "id": 511,
+   "reasoning": "P3 says GG without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:55+00:00"
+}

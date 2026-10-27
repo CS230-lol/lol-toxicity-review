@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5657538135,
+ "labels": [
+  {
+   "game": 5657538135,
+   "id": 10,
+   "reasoning": "P5 calls Nocturne trash and garbage; explicit insults.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 18,
+   "reasoning": "P8 laughs at P5's insults; laughter alone is O by convention.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657538135,
+   "id": 95,
+   "reasoning": "P4 questions the decision to gank a losing lane; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 97,
+   "reasoning": "P5 calls someone ass; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 269,
+   "reasoning": "P1 mocks the top lane with 'gap' after a question.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657538135,
+   "id": 279,
+   "reasoning": "P5 calls Nocturne a loser and taunts him; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 284,
+   "reasoning": "P4 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 285,
+   "reasoning": "P5's 'fat L' mocks the opposing player's loss.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:49:16+00:00"
+}

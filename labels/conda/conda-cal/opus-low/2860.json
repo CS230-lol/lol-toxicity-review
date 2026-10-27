@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2860,
+ "labels": [
+  {
+   "game": 2860,
+   "id": 42458,
+   "reasoning": "bare ?",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42459,
+   "reasoning": "retards idiots at team",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42460,
+   "reasoning": "idiots",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42461,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42462,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42463,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42464,
+   "reasoning": "wp",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:39:42+00:00"
+}

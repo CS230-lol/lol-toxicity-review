@@ -1,0 +1,117 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2900,
+ "labels": [
+  {
+   "game": 2900,
+   "id": 43038,
+   "reasoning": "P3 asks others to report Yellow for ruining the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43039,
+   "reasoning": "P3 asks others to report SB for ruining the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43040,
+   "reasoning": "P7 boasts the TA matchup was easy; emojis and mute claim do not change it.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43042,
+   "reasoning": "P3 asks for reports and calls SB a fucktard.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43045,
+   "reasoning": "P3 asks for nine reports against SB.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43046,
+   "reasoning": "P6's 'STFUUU' tells someone to shut up with profanity.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43047,
+   "reasoning": "P3 asks for reports and calls SB a braindead monkey.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43049,
+   "reasoning": "P3 asks others to report SB.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43050,
+   "reasoning": "P7 sends a string of symbols; no clear meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43051,
+   "reasoning": "P6 tells Bara to stop, then says nice; not clearly toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43052,
+   "reasoning": "P8 says ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43054,
+   "reasoning": "P7 sends repeated parentheses.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43055,
+   "reasoning": "P1 says the exchange was worth it, with a smiley.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43056,
+   "reasoning": "P6 asks Tinker to state their MMR; no clear mockery from chat alone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43057,
+   "reasoning": "P8 says ggwp.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:27:20+00:00"
+}

@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1473,
+ "labels": [
+  {
+   "game": 1473,
+   "id": 23211,
+   "reasoning": "asking to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23212,
+   "reasoning": "wait request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23213,
+   "reasoning": "filler",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23215,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23216,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23217,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23218,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23220,
+   "reasoning": "unclear letter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23221,
+   "reasoning": "ok",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23222,
+   "reasoning": "apology",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23223,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23224,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23225,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23227,
+   "reasoning": "apology",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23228,
+   "reasoning": "complains about own team mildly",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23230,
+   "reasoning": "apology",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23231,
+   "reasoning": "calls players fuckers",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23232,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23233,
+   "reasoning": "commend request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23234,
+   "reasoning": "calls someone noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23235,
+   "reasoning": "commend request, laughing at naga",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23236,
+   "reasoning": "hes noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23238,
+   "reasoning": "comment on player",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23240,
+   "reasoning": "commend request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23241,
+   "reasoning": "sarcastic nice gameplay with laughter",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23242,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23243,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23244,
+   "reasoning": "comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23246,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23247,
+   "reasoning": "comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23248,
+   "reasoning": "nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23249,
+   "reasoning": "nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23251,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23252,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23253,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23255,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23256,
+   "reasoning": "apology",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23257,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23258,
+   "reasoning": "mocking luna play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23259,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23260,
+   "reasoning": "laughing at slardar",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23261,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23262,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23263,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23264,
+   "reasoning": "end, nice game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23265,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23266,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23267,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23268,
+   "reasoning": "good game",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23272,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:38:32+00:00"
+}

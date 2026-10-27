@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1473,
+ "labels": [
+  {
+   "game": 1473,
+   "id": 23211,
+   "reasoning": "Teammate-directed waiting request, no insult; asks team to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23212,
+   "reasoning": "Same wait request to team, no insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23213,
+   "reasoning": "Filler word, no insult or mockery aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23215,
+   "reasoning": "Laughter exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23216,
+   "reasoning": "Laughter emote, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23217,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23218,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23220,
+   "reasoning": "Single letter reply, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23221,
+   "reasoning": "Acknowledgment, no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23222,
+   "reasoning": "Apology-style remark, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23223,
+   "reasoning": "Laughter after a teammate's event; no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23224,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23225,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23227,
+   "reasoning": "Apology to team, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23228,
+   "reasoning": "Mild end-game request and remark about team; no insult words.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23230,
+   "reasoning": "Apology, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23231,
+   "reasoning": "'fuckers' is profanity aimed at the opposing team, so explicitly toxic.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23232,
+   "reasoning": "Wew and intro request to teammates, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23233,
+   "reasoning": "Request to be commended, so action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23234,
+   "reasoning": "'noob' aimed at an enemy player, explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23235,
+   "reasoning": "Commend request plus mocking remark about a player's play; no insult word.",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23236,
+   "reasoning": "'hes noob' aimed at a player, explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23238,
+   "reasoning": "Sarcastic remark about a player's play, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23240,
+   "reasoning": "Commend request, so action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23241,
+   "reasoning": "Sarcastic praise ('so awesome', 'nice gameplay') mocking enemies, no insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23242,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23243,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23244,
+   "reasoning": "'funny gme' sarcastic mockery of the game, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23246,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23247,
+   "reasoning": "'so hard' sarcastic gloating, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23248,
+   "reasoning": "Friendly-ish post-game remark, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23249,
+   "reasoning": "Friendly post-game greeting to all.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23251,
+   "reasoning": "Exclamation, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23252,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23253,
+   "reasoning": "Sarcastic mocking about a missing bounty/ability use, no insult word; apology-like 'aw' mockery.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23255,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23256,
+   "reasoning": "Apology, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23257,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23258,
+   "reasoning": "'what a luna' mocks a teammate's hero play, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1473,
+   "id": 23259,
+   "reasoning": "Laughter and 'aw' amused reaction, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23260,
+   "reasoning": "Laughter with hero name, no insult aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23261,
+   "reasoning": "Game talk about rune, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23262,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23263,
+   "reasoning": "Game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23264,
+   "reasoning": "Post-game remark with laughter, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23265,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23266,
+   "reasoning": "Good game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23267,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23268,
+   "reasoning": "Good game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23272,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:06+00:00"
+}

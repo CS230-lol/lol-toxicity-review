@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 3,
+ "labels": [
+  {
+   "game": 3,
+   "id": 63,
+   "reasoning": "Asks how long the wait will be.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 64,
+   "reasoning": "Answers that they do not know.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 65,
+   "reasoning": "Complains about waiting for an absent player without insulting him.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 66,
+   "reasoning": "Uses the absent player's nationality to dismiss his return.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 67,
+   "reasoning": "Requests a report against the absent player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 68,
+   "reasoning": "Greets the other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 69,
+   "reasoning": "Returns the greeting with a compliment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 70,
+   "reasoning": "Thanks P7 and replies playfully.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 71,
+   "reasoning": "Boasts that skill, not luck, explains the result.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 72,
+   "reasoning": "Responds confidently without belittling anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 73,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 74,
+   "reasoning": "Offers a sportsmanlike good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 75,
+   "reasoning": "Comments on another player's wealth without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 76,
+   "reasoning": "Offers a sportsmanlike good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 77,
+   "reasoning": "Offers a sportsmanlike good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 78,
+   "reasoning": "Brief acknowledgment without a clear toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 79,
+   "reasoning": "States numbers without a clear insulting target or meaning.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:30:46+00:00"
+}

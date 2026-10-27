@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1182,
+ "labels": [
+  {
+   "game": 1182,
+   "id": 19022,
+   "reasoning": "Unclear exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19023,
+   "reasoning": "Bare question mark; no clear target or mockery in text.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19025,
+   "reasoning": "Bare question mark; no clear target or mockery in text.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19028,
+   "reasoning": "Surprised exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19029,
+   "reasoning": "Calls another player a grammar nazi, a mild insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19030,
+   "reasoning": "Echoes the insult directed at the grammar critic.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19031,
+   "reasoning": "Complains about wanting a fair game, not attacking anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19033,
+   "reasoning": "Asks for a pause; game-function request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1182,
+   "id": 19035,
+   "reasoning": "Apology, not toxic or action-related.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19036,
+   "reasoning": "Game coordination and praise, not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19037,
+   "reasoning": "Self-referential game comment followed by laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19039,
+   "reasoning": "Conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19040,
+   "reasoning": "Conventional end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19041,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1182,
+   "id": 19042,
+   "reasoning": "Calls Spectre a noob, directly insulting the player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1182,
+   "id": 19043,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:24:28+00:00"
+}

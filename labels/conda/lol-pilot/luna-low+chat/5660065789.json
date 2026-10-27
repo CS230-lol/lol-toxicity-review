@@ -1,0 +1,355 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660065789,
+ "labels": [
+  {
+   "game": 5660065789,
+   "id": 149,
+   "reasoning": "Criticizes exhaust strategy, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 250,
+   "reasoning": "Defends Yone against others targeting him.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 254,
+   "reasoning": "Dismissive reaction without clear target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 255,
+   "reasoning": "Dismissive reaction without clear target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 286,
+   "reasoning": "Insults Thresh with a demeaning slur.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 288,
+   "reasoning": "Neutral question responding to preceding exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 294,
+   "reasoning": "Mocks Ekko's champion choice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 295,
+   "reasoning": "Bare question mark; possibly directed mockery in context.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 296,
+   "reasoning": "Calls the other person's champion disgusting mockingly.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 297,
+   "reasoning": "Personal insult targeting Yasuo's player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 314,
+   "reasoning": "Asks what was meant; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 319,
+   "reasoning": "Calls Yasuo bad and tells him to get kills elsewhere.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 322,
+   "reasoning": "Belittles Yasuo's intelligence.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 333,
+   "reasoning": "Calls the opposing players awful.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 341,
+   "reasoning": "Mocks Yasuo for dying again.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 352,
+   "reasoning": "Belittles Yasuo as chronically online.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 354,
+   "reasoning": "Bare question marks; likely reaction, not clearly toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 355,
+   "reasoning": "Provokes Yasuo about his account level.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 356,
+   "reasoning": "Uses an ableist insult against Yasuo.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 359,
+   "reasoning": "Encourages Thresh to use a rope, implying suicide.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 361,
+   "reasoning": "Dismissively compares Tryndamere to Thresh.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 364,
+   "reasoning": "Praises own Thresh while belittling opponents' play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 365,
+   "reasoning": "Accuses Yasuo of projecting; taunting in exchange.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 377,
+   "reasoning": "Mocks Yasuo as bad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 384,
+   "reasoning": "Mocks Yasuo's repeated deaths.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 392,
+   "reasoning": "Calls Yasuo an ape, a direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 393,
+   "reasoning": "Mocks Yasuo for repeatedly being dead.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 394,
+   "reasoning": "Defensive reply without clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 396,
+   "reasoning": "Continues taunting Yasuo as projecting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 397,
+   "reasoning": "Mocks Yasuo for playing all day.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 398,
+   "reasoning": "Observes the players' banter, without judgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 399,
+   "reasoning": "Belittles Yasuo as unemployed.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 400,
+   "reasoning": "Asks what the players are arguing about.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 403,
+   "reasoning": "Sexual taunt directed at Yasuo, without explicit insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 439,
+   "reasoning": "Mocks Ekko and Syndra as incompetent AI.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 444,
+   "reasoning": "Question followed by mockery of Yasuo's deaths.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 453,
+   "reasoning": "Provocative question about bootlicking, aimed at opponent.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 454,
+   "reasoning": "Belittles Yasuo's argument as empty buzzwords.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 455,
+   "reasoning": "Laughter marker; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 456,
+   "reasoning": "Sarcastically questions Yasuo's intelligence.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 459,
+   "reasoning": "Praises Thresh without belittling anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 469,
+   "reasoning": "Simple thanks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 472,
+   "reasoning": "Sarcastically thanks Yasuo for giving towers and ults.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 484,
+   "reasoning": "Calls Yasuo a loser and asks him to stop targeting speaker.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 502,
+   "reasoning": "Neutral statement about baiting a play.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 503,
+   "reasoning": "Question and asks where Yasuo went; neutral in wording.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 506,
+   "reasoning": "Sarcastically calls support play a difference; mocks opponent.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 516,
+   "reasoning": "Routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 517,
+   "reasoning": "Likely friendly thanks, text unclear.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:36+00:00"
+}

@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2670,
+ "labels": [
+  {
+   "game": 2670,
+   "id": 40143,
+   "reasoning": "Requests reporting Timber.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2670,
+   "id": 40145,
+   "reasoning": "Standalone exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40146,
+   "reasoning": "Calls the player a noob after sarcastic praise.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40147,
+   "reasoning": "Insults someone as a kid.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40148,
+   "reasoning": "Laughter, not targeted in available context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40149,
+   "reasoning": "Surprised exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40150,
+   "reasoning": "Mocks Timber's zero assists.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40151,
+   "reasoning": "Tells someone to shut up and gloats about easy bottom lane.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40152,
+   "reasoning": "Neutral acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40153,
+   "reasoning": "Calls Clock a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40155,
+   "reasoning": "Asks opponent to leave and end the game.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40156,
+   "reasoning": "Laughs, not clearly targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40157,
+   "reasoning": "Requests the opposing team leave and end.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40158,
+   "reasoning": "“Ez game” gloats after victory.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:26:51+00:00"
+}

@@ -1,0 +1,250 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659886675,
+ "labels": [
+  {
+   "game": 5659886675,
+   "id": 0,
+   "reasoning": "P10 threatens others and directs profanity at them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 4,
+   "reasoning": "P8 requests reporting Shaco.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 5,
+   "reasoning": "P10 blames the ADC with a role-gap taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 160,
+   "reasoning": "P10 mocks opposing lanes as gaps.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 189,
+   "reasoning": "P2 expresses dismay without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 192,
+   "reasoning": "P8 offers a brief reaction, not targeted mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 213,
+   "reasoning": "P8 blames the bot lane with a canyon taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 216,
+   "reasoning": "P5 sends a friendly emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 218,
+   "reasoning": "P2 describes their pathing choice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 229,
+   "reasoning": "P10 requests reporting Aphelios.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 231,
+   "reasoning": "P2 asks a neutral question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 232,
+   "reasoning": "P10 gives a neutral explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 233,
+   "reasoning": "P2 explains Aphelios lacks a support.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 234,
+   "reasoning": "P9 thanks others.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 235,
+   "reasoning": "P2 expresses empathy for Aphelios.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 236,
+   "reasoning": "P5 comments on the difficulty without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 237,
+   "reasoning": "P4 defends Aphelios and says the game went poorly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 238,
+   "reasoning": "P2 clarifies the 1v2 situation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 239,
+   "reasoning": "P8 mocks Shaco's vision score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 243,
+   "reasoning": "P2 says Aphelios asked for support but did not get one.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 246,
+   "reasoning": "P9 thanks understanding players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 247,
+   "reasoning": "P2 explains Shaco filled support and their own role choice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 256,
+   "reasoning": "P10 sarcastically mocks the lack of support knowledge.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 262,
+   "reasoning": "P4 uses sexually explicit profanity aimed at others' mothers.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 264,
+   "reasoning": "P9 recounts insults directed at them and vents.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 266,
+   "reasoning": "P4 directs sexualized mockery at opponents' mothers.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 269,
+   "reasoning": "P10 blames every role, then boasts they carry the team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 275,
+   "reasoning": "P2 complains generally about the ADC support experience.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 278,
+   "reasoning": "P9 agrees without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 279,
+   "reasoning": "P5 says gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 282,
+   "reasoning": "P2 says laning alone is miserable, not as an attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 284,
+   "reasoning": "P7 requests nine-player reports against Shaco.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 285,
+   "reasoning": "P5 apologizes to Aphelios.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 286,
+   "reasoning": "P2 says gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:44+00:00"
+}

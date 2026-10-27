@@ -1,0 +1,82 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1681,
+ "labels": [
+  {
+   "game": 1681,
+   "id": 26224,
+   "reasoning": "Calls the speaker's team 'retard'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1681,
+   "id": 26225,
+   "reasoning": "Asks others to report VS.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26226,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26227,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26228,
+   "reasoning": "Offers a commendation for reporting WW and blames WW for blocking camps.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26229,
+   "reasoning": "A smiley without an identifiable target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26230,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1681,
+   "id": 26231,
+   "reasoning": "Offers to commend whoever reports WW.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26232,
+   "reasoning": "Says good game; no insult or mockery is evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26233,
+   "reasoning": "Sarcastically thanks Doom for allegedly ruining the game.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:32:44+00:00"
+}

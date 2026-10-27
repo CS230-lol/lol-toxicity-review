@@ -1,0 +1,201 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658612493,
+ "labels": [
+  {
+   "game": 5658612493,
+   "id": 50,
+   "reasoning": "Bare question mark; no explicit target in wording.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 54,
+   "reasoning": "Apologizes to Ashe for an unlucky outcome.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 170,
+   "reasoning": "Requests that Olaf be reported.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658612493,
+   "id": 171,
+   "reasoning": "Counters the report request by citing Olaf's score.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 196,
+   "reasoning": "Blames Olaf for no ganks and asks others to report him.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 205,
+   "reasoning": "Criticizes Ashe's top-lane pick as trolling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 215,
+   "reasoning": "Calls the play trolling, criticizing the player's choice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 227,
+   "reasoning": "Blames Ashe for repeated deaths and poor ultimate use; exclamation is non-targeted.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 238,
+   "reasoning": "Defends Ashe and compliments Rumble's skill.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 242,
+   "reasoning": "Calls Ashe very bad, directly belittling the player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 247,
+   "reasoning": "States mastery points and corrects the number; no taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 256,
+   "reasoning": "Defends their performance by explaining repeated ganks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 258,
+   "reasoning": "Playful plea and self-description, not targeted mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 261,
+   "reasoning": "Blames Olaf for not ganking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 262,
+   "reasoning": "Agrees that the criticism is fair.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 272,
+   "reasoning": "Thanks, makes a non-directed joke, corrects it, and reacts.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 287,
+   "reasoning": "Asks whether the opposing team wants to forfeit.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 289,
+   "reasoning": "Answers the forfeit question negatively.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 290,
+   "reasoning": "Declines, saying the opponents are wasting time.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 292,
+   "reasoning": "Says the opponents need to learn; mild provocation.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 293,
+   "reasoning": "Playful request to let the team win, addressed as “twin.”",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 295,
+   "reasoning": "Suggests Ashe play a bruiser; gameplay advice, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 299,
+   "reasoning": "Requests that top be left open so the speaker can push.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 300,
+   "reasoning": "Explains the bruiser suggestion in game terms.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 308,
+   "reasoning": "Casual address to Ashe, no apparent taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 312,
+   "reasoning": "“Jungle canyon” mocks the enemy jungle's poor play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 314,
+   "reasoning": "Playful request for opponents to spare Yuumi for a funny win.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:07+00:00"
+}

@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1387,
+ "labels": [
+  {
+   "game": 1387,
+   "id": 21803,
+   "reasoning": "Offers a routine good-luck greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21804,
+   "reasoning": "Acknowledges another player without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21805,
+   "reasoning": "Calls teammate Veno stupid and asks for a report.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1387,
+   "id": 21806,
+   "reasoning": "Asks whether someone rage-quit; no clear insult or request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21807,
+   "reasoning": "Appears to discuss the game ending, without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21809,
+   "reasoning": "Asks other players to report Veno.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1387,
+   "id": 21810,
+   "reasoning": "Directly belittles another player as the worst.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:32:05+00:00"
+}

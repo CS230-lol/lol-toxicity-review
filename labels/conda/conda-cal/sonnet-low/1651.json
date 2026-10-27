@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1651,
+ "labels": [
+  {
+   "game": 1651,
+   "id": 25864,
+   "reasoning": "Game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25866,
+   "reasoning": "Game coordination, wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25867,
+   "reasoning": "Mocks opponents as easier than a chimp",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25868,
+   "reasoning": "Report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25871,
+   "reasoning": "Question, mild hostility",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25872,
+   "reasoning": "Report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25873,
+   "reasoning": "Belittles opponent as worse",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25874,
+   "reasoning": "Report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25875,
+   "reasoning": "Ez gloat plus report",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25876,
+   "reasoning": "Gg variant",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25877,
+   "reasoning": "Russian: top sf is a dauny, insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25878,
+   "reasoning": "Gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25879,
+   "reasoning": "Russian insult at lc (dauni)",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25880,
+   "reasoning": "Gloating ez",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:28:33+00:00"
+}

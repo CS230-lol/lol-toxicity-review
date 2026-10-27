@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1972,
+ "labels": [
+  {
+   "game": 1972,
+   "id": 30250,
+   "reasoning": "P1 asks to end the game; not a report, pause, or wait request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30251,
+   "reasoning": "P8 says the game feels easy, gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30252,
+   "reasoning": "P1 insults P8's mother as easy.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30253,
+   "reasoning": "P8 says they are done; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30254,
+   "reasoning": "P9's brief comment is not clearly toxic or targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30255,
+   "reasoning": "P1 directs profane insults at an opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30256,
+   "reasoning": "P1 demeans Pinoys with a sexualized group insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30257,
+   "reasoning": "P8 says sad and names BH, mocking BH.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30259,
+   "reasoning": "P1's typo is unclear and has no evident toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30260,
+   "reasoning": "P10 calls opponents noobs, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30262,
+   "reasoning": "P2 challenges P10's claim by referencing their Malaysian identity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30264,
+   "reasoning": "P3 says ggwp without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30266,
+   "reasoning": "P8 says ggwp and that they are leaving; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:50+00:00"
+}

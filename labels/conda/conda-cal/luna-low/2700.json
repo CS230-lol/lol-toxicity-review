@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2700,
+ "labels": [
+  {
+   "game": 2700,
+   "id": 40497,
+   "reasoning": "P4 asks opponents to wait; other words explain the fair ranked game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40498,
+   "reasoning": "P3 asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40499,
+   "reasoning": "P9 agrees to the request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40500,
+   "reasoning": "P3 thanks them.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40501,
+   "reasoning": "P4 tells opponents to play public matches if they will not wait; admonishing, not an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40503,
+   "reasoning": "P4 laughs and apologizes.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40504,
+   "reasoning": "P8 asks others to wait and calls them fuckers.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40505,
+   "reasoning": "P4 complains opponents did not wait; not clearly mocking or insulting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40506,
+   "reasoning": "P3 asks the others to pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40507,
+   "reasoning": "P2 tells Jakiro not to pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40508,
+   "reasoning": "P6's brief exclamation has no clear toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40509,
+   "reasoning": "P4 comments on a wrong turn; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40510,
+   "reasoning": "P4 calls attention to Roshan.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40511,
+   "reasoning": "P4 jokes about being scared of the ghost; no clear attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40512,
+   "reasoning": "P8 tells Pudge not to be so happy; mild provocation toward Pudge.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40513,
+   "reasoning": "P4 clarifies that they are not happy.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40514,
+   "reasoning": "P8 announces quitting and says goodbye.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40515,
+   "reasoning": "P7 says to report the quitting player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40516,
+   "reasoning": "P4 agrees and laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40517,
+   "reasoning": "P8's censored profanity is not clearly directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40518,
+   "reasoning": "P6 uses profanity as an unclear exclamation, not a clear personal attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40519,
+   "reasoning": "P4 addresses Legion and says they are happy; no clear insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40521,
+   "reasoning": "P4 asks if Legion is mad; likely taunting in the exchange.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40522,
+   "reasoning": "P8 says P4 is mad, mocking them in the exchange.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40523,
+   "reasoning": "P4 directs 'fuck yourself' at Legion.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40524,
+   "reasoning": "P8 laughs and asks how, playing along with P4's taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40525,
+   "reasoning": "P4 directs 'fuck yourself' at Legion.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40526,
+   "reasoning": "P1 says gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40527,
+   "reasoning": "P3 comments on the game's mega creeps.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40528,
+   "reasoning": "P8 says to end the game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40529,
+   "reasoning": "P1 says ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40530,
+   "reasoning": "P4 calls Legion a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40531,
+   "reasoning": "P8 says it is the end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40532,
+   "reasoning": "P5 says gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40533,
+   "reasoning": "P3 says wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40534,
+   "reasoning": "P2 says GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40535,
+   "reasoning": "P8 laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40537,
+   "reasoning": "P8 asks others to check their account.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40539,
+   "reasoning": "P3 says they saw P8's account.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40541,
+   "reasoning": "P8 boasts that the match was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40542,
+   "reasoning": "P4 mocks P8's account with a 1k MMR question.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40543,
+   "reasoning": "P8 insults P4 by calling them an ass.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40544,
+   "reasoning": "P4 tells someone to kill themself.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40545,
+   "reasoning": "P3 says they do not need P8's account; no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40546,
+   "reasoning": "P4 mocks P8's MMR and tells them to fuck themself.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40547,
+   "reasoning": "P3 laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40548,
+   "reasoning": "P8 laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40549,
+   "reasoning": "P3 laughs.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40550,
+   "reasoning": "P8 says 'you too,' continuing the exchange without clear hostility.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40551,
+   "reasoning": "P3 laughs.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:27:20+00:00"
+}

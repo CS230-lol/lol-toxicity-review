@@ -1,0 +1,229 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5657358954,
+ "labels": [
+  {
+   "game": 5657358954,
+   "id": 0,
+   "reasoning": "Friendly start-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 38,
+   "reasoning": "Gloating that the speaker's team won easily.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 68,
+   "reasoning": "Fragmented reaction, with no clear target or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 91,
+   "reasoning": "Tells an opponent to retreat; game-related direction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 93,
+   "reasoning": "Mocks P1's 1/3 score after P1's death.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 117,
+   "reasoning": "Excited reaction without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 118,
+   "reasoning": "Mocks P6 for dying after killing P10.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 121,
+   "reasoning": "Dismissively says Yuumi is irrelevant; no explicit insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 123,
+   "reasoning": "Celebrates taking the lead and comments on support deaths.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 129,
+   "reasoning": "Insults P6's jungling and belittles their experience.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657358954,
+   "id": 132,
+   "reasoning": "Amused, challenging response without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 133,
+   "reasoning": "Provokes P1 by telling them to keep crying.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 156,
+   "reasoning": "Reaction to a bad outcome, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 157,
+   "reasoning": "Acknowledges being caught; not directed as mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 164,
+   "reasoning": "Gloats about winning a kill on Yuumi.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 224,
+   "reasoning": "Comments on the changed game situation without taunting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 225,
+   "reasoning": "Neutral acknowledgement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 240,
+   "reasoning": "Blames the bottom lane with a role-difference taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 241,
+   "reasoning": "Agrees with the preceding bottom-lane-difference taunt.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657358954,
+   "id": 251,
+   "reasoning": "Laughter and comment on the situation, not targeted.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 257,
+   "reasoning": "Hopeful game-related comment, not taunting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 260,
+   "reasoning": "Playfully skeptical reply to P10's hope.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 270,
+   "reasoning": "Neutral agreement with the preceding joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 274,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 277,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 308,
+   "reasoning": "Question and acknowledgement after P6 is killed; not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 325,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 327,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 333,
+   "reasoning": "Calls P9 and P10 profane, demeaning names.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657358954,
+   "id": 337,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657358954,
+   "id": 339,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:07+00:00"
+}

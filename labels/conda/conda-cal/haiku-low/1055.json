@@ -1,0 +1,173 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1055,
+ "labels": [
+  {
+   "game": 1055,
+   "id": 17158,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17159,
+   "reasoning": "Friendly gg to opponents, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17160,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17163,
+   "reasoning": "Plain ggwp and a game-end remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17164,
+   "reasoning": "Self-directed game comment about warding.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17165,
+   "reasoning": "'DUMB as FUK' is profanity and an insult aimed at the team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17166,
+   "reasoning": "Self-deprecating joke about own team, not clearly hostile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17167,
+   "reasoning": "Frustrated game comment, no insult aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17168,
+   "reasoning": "Jab at teammate's language, mocking without an insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17169,
+   "reasoning": "'DUMB as FUCK' is profane insult aimed at the team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17170,
+   "reasoning": "Profane outburst aimed at a teammate who fortified.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17171,
+   "reasoning": "Single question mark, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17174,
+   "reasoning": "'this team is dumb' insults the team directly.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17175,
+   "reasoning": "Ability-style call with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17177,
+   "reasoning": "Short question, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17178,
+   "reasoning": "Sarcastic jab that teammates told them to relax.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17180,
+   "reasoning": "Sarcastic 'bunch of downs' insults the team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1055,
+   "id": 17181,
+   "reasoning": "Sarcastic mockery of teammates for not warding.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17182,
+   "reasoning": "Rude 'shut up' aimed at teammates, no explicit insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1055,
+   "id": 17184,
+   "reasoning": "Sad emoticon, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17186,
+   "reasoning": "Plain ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17187,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1055,
+   "id": 17188,
+   "reasoning": "Ability-style call with no clear target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:03+00:00"
+}

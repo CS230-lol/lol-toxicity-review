@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660323725,
+ "labels": [
+  {
+   "game": 5660323725,
+   "id": 153,
+   "reasoning": "Neutral question about game mechanics.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 333,
+   "reasoning": "Frustrated question about wards; profanity is an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 337,
+   "reasoning": "Neutral reply that the situation is obvious.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 341,
+   "reasoning": "Explains Baron timing and asks why it was obvious.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 494,
+   "reasoning": "Complains that enemies invade the speaker's jungle; sarcastic cookie remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 496,
+   "reasoning": "Sarcastic question implying this is a first-time mistake.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660323725,
+   "id": 531,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660323725,
+   "id": 534,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

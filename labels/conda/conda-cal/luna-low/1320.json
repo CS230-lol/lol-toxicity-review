@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1320,
+ "labels": [
+  {
+   "game": 1320,
+   "id": 20868,
+   "reasoning": "Wait request; action class.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1320,
+   "id": 20869,
+   "reasoning": "Brief exclamation, no target or toxic meaning evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20870,
+   "reasoning": "Laughter/exclamation without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20871,
+   "reasoning": "Calls opponents idiots, a direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20872,
+   "reasoning": "Bare question mark; context suggests possible reaction, but no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20873,
+   "reasoning": "Bare question mark; context suggests possible reaction, but no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20874,
+   "reasoning": "Calls others idiots; explicit insult despite laughter.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20875,
+   "reasoning": "Joke question then ez; ez gloats at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20876,
+   "reasoning": "Mocking or challenging question, following opponents' complaint.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20878,
+   "reasoning": "Conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20879,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20880,
+   "reasoning": "Ez gloats at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20881,
+   "reasoning": "Calls opponents idiots, a direct insult despite typo.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20884,
+   "reasoning": "Requests commendation and celebrates comeback; action request takes precedence.",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20885,
+   "reasoning": "Surprise and laughter, not clearly aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20886,
+   "reasoning": "Question mark after opponents' taunts; no target or mockery apparent.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:24:28+00:00"
+}

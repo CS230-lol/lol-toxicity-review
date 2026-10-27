@@ -1,0 +1,89 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2173,
+ "labels": [
+  {
+   "game": 2173,
+   "id": 33015,
+   "reasoning": "rekt is O by convention.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33017,
+   "reasoning": "Joking about not pushing.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33018,
+   "reasoning": "Sarcastic complaint at enemies not pushing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33019,
+   "reasoning": "Sarcastic jokes.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33020,
+   "reasoning": "Wtf exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33021,
+   "reasoning": "Game talk, end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33023,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33024,
+   "reasoning": "Mocking pick as lame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33025,
+   "reasoning": "Explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33026,
+   "reasoning": "Ez gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33027,
+   "reasoning": "Neutral.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:36:37+00:00"
+}

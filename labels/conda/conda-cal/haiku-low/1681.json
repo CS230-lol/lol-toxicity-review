@@ -1,0 +1,82 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1681,
+ "labels": [
+  {
+   "game": 1681,
+   "id": 26224,
+   "reasoning": "'retard team' insults the team with a slur-like insult; gg is neutral",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1681,
+   "id": 26225,
+   "reasoning": "Requests report of vs, reporting action",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26226,
+   "reasoning": "'lol' laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26227,
+   "reasoning": "'lel' laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26228,
+   "reasoning": "Asks for report and commend of ww; reporting/commending action",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26229,
+   "reasoning": "Single ')' emote, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26230,
+   "reasoning": "'EZ' gloating at the enemy team",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1681,
+   "id": 26231,
+   "reasoning": "Asks for report and commend of ww, reporting action",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1681,
+   "id": 26232,
+   "reasoning": "Closing gg, neutral",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1681,
+   "id": 26233,
+   "reasoning": "Sarcastic 'ty' thanking a teammate for game-ruining, mocking blame",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:14+00:00"
+}

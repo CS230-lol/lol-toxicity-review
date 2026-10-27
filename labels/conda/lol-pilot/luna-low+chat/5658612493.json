@@ -1,0 +1,201 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658612493,
+ "labels": [
+  {
+   "game": 5658612493,
+   "id": 50,
+   "reasoning": "P3 posts a bare question mark; no textual toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 54,
+   "reasoning": "P6 sympathizes with Ashe about an unlucky event.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 170,
+   "reasoning": "P1 asks others to report Olaf.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5658612493,
+   "id": 171,
+   "reasoning": "P7 states Olaf's score without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 196,
+   "reasoning": "P1 blames Olaf for crying and asks others to report him.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 205,
+   "reasoning": "P6 says Ashe's top-lane choice is trolling; criticizing play, not insulting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 215,
+   "reasoning": "P3 calls the play troll, criticizing it.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 227,
+   "reasoning": "P3 mocks Ashe's repeated deaths and lack of ultimate use; expletive is not aimed.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 238,
+   "reasoning": "P6 defends Ashe and attributes the difficulty to a strong Rumble.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 242,
+   "reasoning": "P4 calls Ashe very bad; targeted belittlement.",
+   "label": "I",
+   "context_label": "E"
+  },
+  {
+   "game": 5658612493,
+   "id": 247,
+   "reasoning": "P6 clarifies their mastery score; neutral game-related statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 256,
+   "reasoning": "P1 explains their performance after being ganked; self-defense.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 258,
+   "reasoning": "P5 playfully asks to be spared and calls themself a little guy.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 261,
+   "reasoning": "P1 complains about receiving no ganks, blaming jungle implicitly.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 262,
+   "reasoning": "P6 agrees that the complaint is fair.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 272,
+   "reasoning": "P5's remarks are joking and unrelated; no clear target or abuse.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 287,
+   "reasoning": "P7 asks whether to surrender; game action discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 289,
+   "reasoning": "P4 answers no to the surrender question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 290,
+   "reasoning": "P2 says the opponents are wasting time; neutral game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 292,
+   "reasoning": "P4 says opponents need to learn; mildly belittling them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 293,
+   "reasoning": "P5 asks the opponents to let their team win; playful request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 295,
+   "reasoning": "P7 mocks Ashe's top pick and suggests a bruiser.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 299,
+   "reasoning": "P5 requests that top be left open so they can push.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 300,
+   "reasoning": "P7 explains the threat of an assassin; game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 308,
+   "reasoning": "P9 addresses Ashe casually without clear criticism.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658612493,
+   "id": 312,
+   "reasoning": "P3 mocks the jungle gap and blames the jungle player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5658612493,
+   "id": 314,
+   "reasoning": "P5 proposes a humorous agreement to leave Yuumi alone.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:16+00:00"
+}

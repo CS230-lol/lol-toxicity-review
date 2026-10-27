@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1651,
+ "labels": [
+  {
+   "game": 1651,
+   "id": 25864,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25866,
+   "reasoning": "coordination",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25867,
+   "reasoning": "demeans enemies",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25868,
+   "reasoning": "report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25871,
+   "reasoning": "provoking question",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25872,
+   "reasoning": "report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25873,
+   "reasoning": "belittling",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25874,
+   "reasoning": "report sf, calls dirty",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25875,
+   "reasoning": "ez gloat plus report",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25876,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25877,
+   "reasoning": "Russian insult daun at sf",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25878,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25879,
+   "reasoning": "daun insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25880,
+   "reasoning": "ez",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:42+00:00"
+}

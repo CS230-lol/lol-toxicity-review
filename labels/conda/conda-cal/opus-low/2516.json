@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2516,
+ "labels": [
+  {
+   "game": 2516,
+   "id": 38376,
+   "reasoning": "emote",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38379,
+   "reasoning": "insults void",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38380,
+   "reasoning": "laughing 'god'",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38381,
+   "reasoning": "unclear",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38383,
+   "reasoning": "noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38384,
+   "reasoning": "insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38386,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38387,
+   "reasoning": "ez gloat",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:39:17+00:00"
+}

@@ -1,0 +1,47 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5657392040,
+ "labels": [
+  {
+   "game": 5657392040,
+   "id": 2,
+   "reasoning": "Complains about the opponents being mean; no insult or taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657392040,
+   "id": 23,
+   "reasoning": "Insults opponents with a profane slur.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657392040,
+   "id": 283,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657392040,
+   "id": 285,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657392040,
+   "id": 286,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:07+00:00"
+}

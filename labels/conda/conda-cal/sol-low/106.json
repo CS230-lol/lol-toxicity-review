@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 106,
+ "labels": [
+  {
+   "game": 106,
+   "id": 1194,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1195,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1196,
+   "reasoning": "Mentions the commend function.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1199,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1200,
+   "reasoning": "Swears as an exclamation, not at a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1201,
+   "reasoning": "Gloats that Storm was easy to beat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1203,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1204,
+   "reasoning": "Directly calls Storm a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 106,
+   "id": 1205,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1206,
+   "reasoning": "Laughs without adding an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1207,
+   "reasoning": "Offers a sportsmanlike good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1208,
+   "reasoning": "Offers a sportsmanlike good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1209,
+   "reasoning": "Asks others to commend Jug for good play.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:30:46+00:00"
+}

@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2337,
+ "labels": [
+  {
+   "game": 2337,
+   "id": 35448,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "gg"
+  },
+  {
+   "game": 2337,
+   "id": 35449,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2337,
+   "id": 35450,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "about waiting"
+  },
+  {
+   "game": 2337,
+   "id": 35451,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "question"
+  },
+  {
+   "game": 2337,
+   "id": 35452,
+   "label": "O",
+   "context_label": "I",
+   "reasoning": "teasing invoker"
+  },
+  {
+   "game": 2337,
+   "id": 35453,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "game comment"
+  },
+  {
+   "game": 2337,
+   "id": 35454,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "ggwp"
+  },
+  {
+   "game": 2337,
+   "id": 35455,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "ggwp"
+  },
+  {
+   "game": 2337,
+   "id": 35456,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "wp"
+  },
+  {
+   "game": 2337,
+   "id": 35457,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "commend request"
+  },
+  {
+   "game": 2337,
+   "id": 35458,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "self comment"
+  },
+  {
+   "game": 2337,
+   "id": 35459,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "commend request"
+  }
+ ],
+ "at": "2026-10-26T22:39:12+00:00"
+}

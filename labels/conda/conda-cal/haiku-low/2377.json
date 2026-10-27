@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2377,
+ "labels": [
+  {
+   "game": 2377,
+   "id": 36280,
+   "reasoning": "Bare laughter, no target, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36281,
+   "reasoning": "Asks teammates to wait; game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36282,
+   "reasoning": "Requests a pause during mid clash; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36283,
+   "reasoning": "Dismissive 'who cares' toward teammate's complaint; no insulting word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36284,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36285,
+   "reasoning": "Standard end-of-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36286,
+   "reasoning": "Blames teammates for bad picks; no insulting word aimed at a person.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36287,
+   "reasoning": "Insults own team with 'idiot' aimed at teammates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36288,
+   "reasoning": "Laughter mocking teammate's complaint; no insult word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36289,
+   "reasoning": "Game talk about wanting to show team's setup.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36291,
+   "reasoning": "'Ez' gloating at top lane opponent's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36297,
+   "reasoning": "Belittles teammate AM's play with 'fail' and mockery; no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36298,
+   "reasoning": "Repeated 'ez' gloating and blaming teammates; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36299,
+   "reasoning": "Asks teammate not to blame; no mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36300,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36301,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36302,
+   "reasoning": "Sarcastic self-gloat about AM pick aimed at teammates' pick quality.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36303,
+   "reasoning": "'noob' insult aimed at teammate AM.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36304,
+   "reasoning": "Insults team with 'shit' and 'crybabies'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36305,
+   "reasoning": "Profane insult aimed at opponent or teammate's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36306,
+   "reasoning": "Assertion of own expected win; no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36307,
+   "reasoning": "Blames teammate TIMEE; no insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36308,
+   "reasoning": "Game information about reaper, scepter and added time.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36309,
+   "reasoning": "Crude sexual insult aimed at teammate AM's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36310,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36313,
+   "reasoning": "Thanks at end of game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36316,
+   "reasoning": "Requests end of game; 'wtf' exclamation, 'pls' request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36320,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36321,
+   "reasoning": "Sarcastic 'nice' mocking teammate AM's pick.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:47+00:00"
+}

@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658850101,
+ "labels": [
+  {
+   "game": 5658850101,
+   "id": 38,
+   "reasoning": "Game question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658850101,
+   "id": 446,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658850101,
+   "id": 448,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658850101,
+   "id": 449,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:51:26+00:00"
+}

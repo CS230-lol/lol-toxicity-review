@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 637,
+ "labels": [
+  {
+   "game": 637,
+   "id": 10172,
+   "reasoning": "lina suck, blames teammate",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 637,
+   "id": 10174,
+   "reasoning": "agreeing to wait",
+   "label": "O",
+   "context_label": "A"
+  },
+  {
+   "game": 637,
+   "id": 10175,
+   "reasoning": "wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 637,
+   "id": 10176,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10177,
+   "reasoning": "sarcastic nice run",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10178,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10179,
+   "reasoning": "bare ?",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10180,
+   "reasoning": "chill",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10181,
+   "reasoning": "remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10184,
+   "reasoning": "thanks",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10185,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10186,
+   "reasoning": "mocks mid",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10187,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10188,
+   "reasoning": "blames carry",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10189,
+   "reasoning": "mocks mid and carry",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10190,
+   "reasoning": "sad",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10191,
+   "reasoning": "ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10193,
+   "reasoning": "boast",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10194,
+   "reasoning": "praise",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10195,
+   "reasoning": "ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10196,
+   "reasoning": "agreement",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:38:10+00:00"
+}

@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2126,
+ "labels": [
+  {
+   "game": 2126,
+   "id": 32449,
+   "reasoning": "'EZ' gloating at a kill or lead, no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32450,
+   "reasoning": "Mocking 'ez' after questioning opponent's play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32451,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32452,
+   "reasoning": "Gloating 'ez' with no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32453,
+   "reasoning": "Laughter, mocking reaction, no insult word",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32454,
+   "reasoning": "Insult 'NOOB' aimed at an opponent",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32455,
+   "reasoning": "Single F, respect-style emote, not aimed at anyone",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32456,
+   "reasoning": "Good game message",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32457,
+   "reasoning": "Gloating 'EZ' with no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32458,
+   "reasoning": "Laughter, mocking tone after kill",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32459,
+   "reasoning": "Requesting game end, not an insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32461,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32462,
+   "reasoning": "Insults team with 'fuck' and 'noob' aimed at opponents",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32463,
+   "reasoning": "Taunting 'B CK' likely mocking an opponent, no insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32464,
+   "reasoning": "Laughter at opponent's misfortune",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32465,
+   "reasoning": "Sarcastic 'what a player' mocking opponent",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32466,
+   "reasoning": "Gloating 'EZ' with no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32467,
+   "reasoning": "Laughter, mocking tone",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32470,
+   "reasoning": "Gloating 'EZ' with no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32471,
+   "reasoning": "Good game message",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32472,
+   "reasoning": "Blames teammate mid for failing, no insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32474,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32475,
+   "reasoning": "Blames teammate sf for lack of help, no insult",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32478,
+   "reasoning": "Insult 'noob' aimed at teammate sf",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32479,
+   "reasoning": "Mocking score report at a teammate",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2126,
+   "id": 32480,
+   "reasoning": "Score question, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2126,
+   "id": 32481,
+   "reasoning": "Insult 'noob' aimed at teammate sf",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2126,
+   "id": 32482,
+   "reasoning": "Profanity and 'noob' aimed at teammate sf",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:22:26+00:00"
+}

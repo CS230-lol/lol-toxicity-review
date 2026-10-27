@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5657538135,
+ "labels": [
+  {
+   "game": 5657538135,
+   "id": 10,
+   "reasoning": "Calls Nocturne trash and garbage, directly insulting them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 18,
+   "reasoning": "Laughter without a clear target or mocking context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 95,
+   "reasoning": "Complains about a gank on a losing lane; no direct insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 97,
+   "reasoning": "Calls the opponent ass, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 269,
+   "reasoning": "Mocks the top-lane player with a role-gap taunt.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5657538135,
+   "id": 279,
+   "reasoning": "Calls Nocturne a loser repeatedly, explicitly insulting them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 284,
+   "reasoning": "Ordinary end-of-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 285,
+   "reasoning": "“Fat L” mocks the opponent's loss.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:45:07+00:00"
+}

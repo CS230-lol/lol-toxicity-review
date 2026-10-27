@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 868,
+ "labels": [
+  {
+   "game": 868,
+   "id": 14215,
+   "reasoning": "noob at alche",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14216,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14217,
+   "reasoning": "gg end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14219,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14220,
+   "reasoning": "boast",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14221,
+   "reasoning": "calls noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14222,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14223,
+   "reasoning": "laughing at bh",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:10+00:00"
+}

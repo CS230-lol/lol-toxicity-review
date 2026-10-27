@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 3,
+ "labels": [
+  {
+   "game": 3,
+   "id": 63,
+   "reasoning": "asking how long to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 64,
+   "reasoning": "neutral reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 65,
+   "reasoning": "complaint about waiting for absent player",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 66,
+   "reasoning": "nationality jab at absent player, no insult word",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 67,
+   "reasoning": "report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 3,
+   "id": 68,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 69,
+   "reasoning": "friendly flirt",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 70,
+   "reasoning": "friendly banter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 71,
+   "reasoning": "gloating about skill",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 3,
+   "id": 72,
+   "reasoning": "banter reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 73,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 74,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 75,
+   "reasoning": "comment on gold",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 76,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 77,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 78,
+   "reasoning": "wp typo",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 3,
+   "id": 79,
+   "reasoning": "unclear",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:37:51+00:00"
+}

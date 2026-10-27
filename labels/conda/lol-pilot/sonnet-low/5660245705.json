@@ -1,0 +1,117 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660245705,
+ "labels": [
+  {
+   "game": 5660245705,
+   "id": 78,
+   "reasoning": "Telling team to return faster; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 166,
+   "reasoning": "Mocking enemy Syndra as afk farmer; belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 232,
+   "reasoning": "Sarcastic complaint toward enemies, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 240,
+   "reasoning": "Bare question, unclear.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 243,
+   "reasoning": "Callout of enemy flash; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 265,
+   "reasoning": "Mocking Neeko following him around, laughing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 342,
+   "reasoning": "Thanking enemy Caitlyn, sarcastic, name correction.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 352,
+   "reasoning": "Banter about name joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 386,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 500,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 537,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 550,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 554,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 556,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 558,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:48:20+00:00"
+}

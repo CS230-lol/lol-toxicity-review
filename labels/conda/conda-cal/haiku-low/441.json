@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 441,
+ "labels": [
+  {
+   "game": 441,
+   "id": 6530,
+   "reasoning": "'gl!' good luck greeting, friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6531,
+   "reasoning": "Complaint about team randoming; game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6532,
+   "reasoning": "'ya' agreement, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6533,
+   "reasoning": "'Real men' jabs at players who randomed; mild, no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6534,
+   "reasoning": "Backhanded criticism of teammate's lineup and random choice; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6536,
+   "reasoning": "Agrees with another player's remark; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6537,
+   "reasoning": "Uses 'gaybin' as a derogatory jab at a player; insulting word aimed at person.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 441,
+   "id": 6538,
+   "reasoning": "Coordination: asks teammate to go AM and says got you.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6539,
+   "reasoning": "'Mangoes' game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6540,
+   "reasoning": "Announces going mid; coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6541,
+   "reasoning": "Reports a morph disconnect; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6542,
+   "reasoning": "Game talk about morph; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6543,
+   "reasoning": "Question about who picks this hero; complaint, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6544,
+   "reasoning": "'gege' casual chat, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6545,
+   "reasoning": "Plain 'gg' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6546,
+   "reasoning": "Comments the game is hard with laughter; no target insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6547,
+   "reasoning": "Sarcastic thanks and 'youl get your 3 rares' mocks teammate morph.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6548,
+   "reasoning": "'Just end' is a surrender call; conventionally O.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6552,
+   "reasoning": "'so tank' sarcastically mocks a teammate's tanking; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6553,
+   "reasoning": "Condescending gloat that enemies deserved the win, followed by gg.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6554,
+   "reasoning": "Friendly 'good game guys' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:21:39+00:00"
+}

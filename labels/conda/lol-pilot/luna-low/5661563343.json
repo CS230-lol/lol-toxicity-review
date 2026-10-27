@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5661563343,
+ "labels": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "P1 sarcastically provokes P7 after killing them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "P1 mocks P6’s purchase choice after P6 killed them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "P7 asks others to report teammates, with no insult in the request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "P2 blames the jungle role for the team’s performance.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "P4 says “gg” as a routine end-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "P1 mocks the opposing top laner with “top gap.”",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:46:58+00:00"
+}

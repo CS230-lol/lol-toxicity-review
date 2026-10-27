@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660408841,
+ "labels": [
+  {
+   "game": 5660408841,
+   "id": 99,
+   "reasoning": "P1’s “tent” has no clear toxic or action-related meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660408841,
+   "id": 169,
+   "reasoning": "P3’s bare question mark follows killing P8, likely mocking the opponent.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660408841,
+   "id": 295,
+   "reasoning": "P3’s “mid canyon” appears to be a typo or unclear game comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660408841,
+   "id": 302,
+   "reasoning": "P5 says “ggs guys” as a friendly game-ending message.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:58+00:00"
+}

@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5657538135,
+ "labels": [
+  {
+   "game": 5657538135,
+   "id": 10,
+   "reasoning": "Calls Noct trash and garbage.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 18,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 95,
+   "reasoning": "Question about ganking, mild criticism.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 97,
+   "reasoning": "'you are ass' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 269,
+   "reasoning": "Lane gap blame, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5657538135,
+   "id": 279,
+   "reasoning": "Calls Noct loser.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657538135,
+   "id": 284,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657538135,
+   "id": 285,
+   "reasoning": "Gloating 'fat L' at enemies.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:51:26+00:00"
+}

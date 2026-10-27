@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 868,
+ "labels": [
+  {
+   "game": 868,
+   "id": 14215,
+   "reasoning": "Calls an opponent noob and mocks their loss despite help.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14216,
+   "reasoning": "Offers a conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14217,
+   "reasoning": "Says gg and asks to end; neither is toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14219,
+   "reasoning": "Agrees and offers everyone a good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14220,
+   "reasoning": "Boasts about himself without insulting another player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14221,
+   "reasoning": "Explicitly calls another player noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14222,
+   "reasoning": "Asks why and laughs without adding an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14223,
+   "reasoning": "Laughs at Bounty Hunter amid the preceding trash talk.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:31:33+00:00"
+}

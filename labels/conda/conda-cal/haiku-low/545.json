@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 545,
+ "labels": [
+  {
+   "game": 545,
+   "id": 8808,
+   "reasoning": "'Wahaha' laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8810,
+   "reasoning": "'aw' sympathy-type reaction, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8811,
+   "reasoning": "'talk' taunt-like single word; no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8813,
+   "reasoning": "'??' on its own is O by convention.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8814,
+   "reasoning": "'me too]' reply, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8816,
+   "reasoning": "Asks 'are you sure?' as a question; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8817,
+   "reasoning": "'Ez mid' gloating at enemy mid player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8818,
+   "reasoning": "'ok' reply, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8819,
+   "reasoning": "'kk' reply, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8820,
+   "reasoning": "'Fat pudge' insults a player's appearance; insulting word aimed at a person.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8821,
+   "reasoning": "Laughter at opponents; no insulting word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8822,
+   "reasoning": "Gloats about opponents winning 2v5 with repeated laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8823,
+   "reasoning": "'nc game' compliment-type closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8825,
+   "reasoning": "'end masters' is a call to end; conventionally O.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8826,
+   "reasoning": "Laughter, no target insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8827,
+   "reasoning": "Laughter, no target insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8828,
+   "reasoning": "'noob wr' insults teammate or opponent with noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8830,
+   "reasoning": "'ggwp hahaha' closing remark with laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8831,
+   "reasoning": "'nc game' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8833,
+   "reasoning": "Asks about buyback; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8834,
+   "reasoning": "Taunts opponents to push with laughter; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 545,
+   "id": 8835,
+   "reasoning": "'noob wr' insults a player directly with noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8836,
+   "reasoning": "'lock item noob' insults teammate with noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8837,
+   "reasoning": "'ulul' with laughter; no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8838,
+   "reasoning": "'bye guys' leaving message; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8839,
+   "reasoning": "'loozer' insults opponents, aimed at people.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8843,
+   "reasoning": "Laughter, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 545,
+   "id": 8844,
+   "reasoning": "'such a dick' insults a player directly.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 545,
+   "id": 8845,
+   "reasoning": "Requests commend and thanks; action request with 'wew' mock-free.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:21:39+00:00"
+}

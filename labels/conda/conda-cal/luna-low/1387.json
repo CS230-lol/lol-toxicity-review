@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1387,
+ "labels": [
+  {
+   "game": 1387,
+   "id": 21803,
+   "reasoning": "Conventional pre-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21804,
+   "reasoning": "Acknowledges another player; no clear mockery or insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21805,
+   "reasoning": "Calls Veno stupid and asks others to report them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1387,
+   "id": 21806,
+   "reasoning": "Abbreviated question, not clearly toxic or action-related.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21807,
+   "reasoning": "Unclear non-English/slang phrase; no definite insult apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21809,
+   "reasoning": "Requests reporting Veno; action category.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1387,
+   "id": 21810,
+   "reasoning": "Calls another player the worst, directly demeaning them.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:24:28+00:00"
+}

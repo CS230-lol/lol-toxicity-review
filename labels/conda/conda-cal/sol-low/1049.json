@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1049,
+ "labels": [
+  {
+   "game": 1049,
+   "id": 17005,
+   "reasoning": "Laughs and mentions a ward without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17006,
+   "reasoning": "Laughs about a ward without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17007,
+   "reasoning": "Greets the other players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17008,
+   "reasoning": "Comments on a ward without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17009,
+   "reasoning": "Suggests buying dewarding supplies.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17010,
+   "reasoning": "Brief exclamation without a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17011,
+   "reasoning": "Points out Juggernaut still lacks boots, criticizing their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17012,
+   "reasoning": "Complains about WR not calling missing, without an insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17013,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17014,
+   "reasoning": "Brief exclamation without a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17015,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17017,
+   "reasoning": "Brief agreement without a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17019,
+   "reasoning": "Sarcastically calls their team pro after the loss.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17020,
+   "reasoning": "Tells the other players they played well.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17021,
+   "reasoning": "Makes an unclear comment about Dota players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17022,
+   "reasoning": "Praises their own team.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17025,
+   "reasoning": "Calls Juggernaut funny without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17026,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17027,
+   "reasoning": "Notes that there is no defense.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17029,
+   "reasoning": "Calls WR a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1049,
+   "id": 17030,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17031,
+   "reasoning": "Exclaims and laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17032,
+   "reasoning": "Requests a commendation.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1049,
+   "id": 17033,
+   "reasoning": "Calls a teammate pro without clear evidence of sarcasm.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17034,
+   "reasoning": "Says good game, well played.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17035,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17037,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17038,
+   "reasoning": "Requests a commendation.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:31:40+00:00"
+}

@@ -1,0 +1,159 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660438990,
+ "labels": [
+  {
+   "game": 5660438990,
+   "id": 5,
+   "reasoning": "P1 says they will get P6 after P6 killed them; a retaliatory game remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 16,
+   "reasoning": "P6 requests reporting Pyke, a game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660438990,
+   "id": 25,
+   "reasoning": "P10 sends a friendly heart emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 28,
+   "reasoning": "P6 sends a bare question mark with no clear target or context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 29,
+   "reasoning": "P10 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 34,
+   "reasoning": "P6 sends a bare question mark with no clear target or context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 62,
+   "reasoning": "P6 says “OKAY,” with no clear toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 82,
+   "reasoning": "P2 laughs without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 89,
+   "reasoning": "P6 insults an opponent as “trash,” then taunts them about granting stacks.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660438990,
+   "id": 114,
+   "reasoning": "P10 sends a friendly heart emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 116,
+   "reasoning": "P6 mocks P4’s death as an intentional feed (“int”).",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 125,
+   "reasoning": "P4 comments on lucky critical hits, without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 132,
+   "reasoning": "P6 taunts P1 about losing and mocks their lethality advantage.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 152,
+   "reasoning": "P6 belittles P1’s kill and laughs at them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 180,
+   "reasoning": "P4 gloats that their side can win despite being outnumbered.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 181,
+   "reasoning": "P6 says “ERZ,” unclear slang with no evident target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 182,
+   "reasoning": "P7 says “g,” likely shorthand for “good game.”",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 183,
+   "reasoning": "P10 says “GG” as a routine end-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 185,
+   "reasoning": "P6 says “EZ,” gloating over the win.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 186,
+   "reasoning": "P8 says “gg” as a routine end-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 187,
+   "reasoning": "P6 says “EZ,” gloating over the win.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:46:58+00:00"
+}

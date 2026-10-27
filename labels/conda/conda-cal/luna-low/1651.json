@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1651,
+ "labels": [
+  {
+   "game": 1651,
+   "id": 25864,
+   "reasoning": "Announces solo mid Slark; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25866,
+   "reasoning": "Suggests going mid and says they will not defend; game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25867,
+   "reasoning": "Compares opponents to a brain-damaged chimp, explicitly demeaning them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1651,
+   "id": 25868,
+   "reasoning": "Requests SF be reported; offering rares does not change the action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25871,
+   "reasoning": "Challenges another player's behavior without an insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25872,
+   "reasoning": "Requests reporting SF and says he should be low priority.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25873,
+   "reasoning": "Tells another player they are worse, belittling them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25874,
+   "reasoning": "Requests SF be reported; criticizes the community, not a player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1651,
+   "id": 25875,
+   "reasoning": "Says ez to gloat and requests LC be reported.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25876,
+   "reasoning": "Unclear abbreviated greeting or acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25877,
+   "reasoning": "Appears to criticize SF's top-lane play; no clear insult in the text.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1651,
+   "id": 25878,
+   "reasoning": "Positive or neutral game evaluation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25879,
+   "reasoning": "Unclear non-English lane/game comment followed by GG wp; no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1651,
+   "id": 25880,
+   "reasoning": "Says ez, gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:25:11+00:00"
+}

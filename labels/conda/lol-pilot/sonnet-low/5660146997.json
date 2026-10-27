@@ -1,0 +1,110 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660146997,
+ "labels": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "Mocks enemy as embarrassment.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "Accuses teammate of trolling; blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "Mocks Illaoi as AI.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "Suggests reporting Lux.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "Sarcastic dismissal.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "Praise of Lux and complaint; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "Mocks Rengar as scared.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "Taunts that enemies would have been cooked.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "'cuck' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "Belittles team, 'lobotomy server'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "Mocking Camille's items.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "Belittles own team as worst.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "'GG EZ' gloating.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:48:10+00:00"
+}

@@ -1,0 +1,124 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659150773,
+ "labels": [
+  {
+   "game": 5659150773,
+   "id": 39,
+   "reasoning": "P9 tells an opponent to sit down and calls them a dog; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 43,
+   "reasoning": "P3 says “lol”; laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 52,
+   "reasoning": "P1 tells Mumu they suck and mocks their inability to climb; direct insult and belittling.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 60,
+   "reasoning": "P7 taunts the angry opponent after their insult; mocking provocation.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 62,
+   "reasoning": "P1 tells the opponent to keep coming top; game talk, not clearly a taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 69,
+   "reasoning": "P7 calls the opponent a “nub” and says top is done; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 82,
+   "reasoning": "P9 blames their own feeding for helping Ahri; self-deprecation, then laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 88,
+   "reasoning": "P6 sends a bare question mark; convention labels it other.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 103,
+   "reasoning": "P7 calls Darius a “nub” and mocks their impending defeat.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 277,
+   "reasoning": "P1 boasts that the game is exceptionally easy; gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 324,
+   "reasoning": "P2 belittles the red team’s rank given their composition; mocking their skill.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 328,
+   "reasoning": "P8 comments on the unusual ADC pick; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 330,
+   "reasoning": "P3 calls Karma a dog and tells them to sit down; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 337,
+   "reasoning": "P8 replies “lol right”; laughter and agreement, not clearly toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 338,
+   "reasoning": "P2 discusses armor and champion choices; game-related commentary.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 356,
+   "reasoning": "P5 says gg; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:14+00:00"
+}

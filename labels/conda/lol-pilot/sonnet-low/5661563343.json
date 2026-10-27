@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5661563343,
+ "labels": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "Provoking enemy with 'mad bro?'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "Sarcastic mockery of enemy's back.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "Report request for teammates.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "Role diff blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "Gap taunt on enemy top.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:48:23+00:00"
+}

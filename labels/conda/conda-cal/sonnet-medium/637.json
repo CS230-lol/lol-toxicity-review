@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 637,
+ "labels": [
+  {
+   "game": 637,
+   "id": 10172,
+   "reasoning": "Blames Lina, 'suck' aimed at player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 637,
+   "id": 10174,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10175,
+   "reasoning": "Wait request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 637,
+   "id": 10176,
+   "reasoning": "Confusion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10177,
+   "reasoning": "Sarcastic 'nice run'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10178,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10179,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10180,
+   "reasoning": "Telling Razor to chill.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10181,
+   "reasoning": "Hero mention and smile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10184,
+   "reasoning": "Thanks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10185,
+   "reasoning": "Asks to end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10186,
+   "reasoning": "Mocks enemy mid as fail with laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10187,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10188,
+   "reasoning": "Complaint about teammates, mild belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10189,
+   "reasoning": "Mocks mid and carry as fail.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10190,
+   "reasoning": "Sad comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10191,
+   "reasoning": "ez variant, gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10193,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10194,
+   "reasoning": "Praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10195,
+   "reasoning": "ez variant.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10196,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:46+00:00"
+}

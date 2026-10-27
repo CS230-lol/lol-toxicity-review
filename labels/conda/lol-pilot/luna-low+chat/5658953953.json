@@ -1,0 +1,19 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658953953,
+ "labels": [
+  {
+   "game": 5658953953,
+   "id": 466,
+   "reasoning": "P4 says ez, conventionally a taunt toward the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:49:20+00:00"
+}

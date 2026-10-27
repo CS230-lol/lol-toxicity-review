@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 98,
+ "labels": [
+  {
+   "game": 98,
+   "id": 1072,
+   "reasoning": "Asks others for a moment.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 98,
+   "id": 1073,
+   "reasoning": "Asks Meepo about his farm.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1074,
+   "reasoning": "Tells opponents to finish and announces going AFK.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1075,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1076,
+   "reasoning": "Tells opponents to finish and announces going AFK.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1079,
+   "reasoning": "Asks whether the opponents agree to let them forfeit.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1080,
+   "reasoning": "Calls Shaker bad, directly demeaning his play.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 98,
+   "id": 1081,
+   "reasoning": "Asks others to tell Earthshaker good game without a clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1082,
+   "reasoning": "Adds Druid to the criticism of bad teammates.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1083,
+   "reasoning": "Says please with a smile, without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1084,
+   "reasoning": "Mocks Druid's item use with sarcastic praise.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1085,
+   "reasoning": "Jokes that Druid's poor play is a deliberate challenge.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1088,
+   "reasoning": "Gloats over the opposing mid player with 'ez mid.'",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1089,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1090,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1091,
+   "reasoning": "Ridicules Shaker's understanding of the mid role.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1092,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:30:46+00:00"
+}

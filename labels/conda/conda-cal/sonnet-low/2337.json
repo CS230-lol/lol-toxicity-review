@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2337,
+ "labels": [
+  {
+   "game": 2337,
+   "id": 35448,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35449,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35450,
+   "reasoning": "Exclamation and cant wait.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35451,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35452,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35453,
+   "reasoning": "Game complaint with laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35454,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35455,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35456,
+   "reasoning": "wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35457,
+   "reasoning": "Asks for commend.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2337,
+   "id": 35458,
+   "reasoning": "Self remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35459,
+   "reasoning": "Asks for commend.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:29:41+00:00"
+}

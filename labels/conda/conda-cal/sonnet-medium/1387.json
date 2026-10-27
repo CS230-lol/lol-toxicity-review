@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1387,
+ "labels": [
+  {
+   "game": 1387,
+   "id": 21803,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21804,
+   "reasoning": "Dismissive but no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21805,
+   "reasoning": "Self-criticism and report request about trading.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1387,
+   "id": 21806,
+   "reasoning": "Likely asking about a rq/remake or question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21807,
+   "reasoning": "Non-English game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1387,
+   "id": 21809,
+   "reasoning": "Report request on Veno.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1387,
+   "id": 21810,
+   "reasoning": "Says u are the worst, belittling a player.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:35:57+00:00"
+}

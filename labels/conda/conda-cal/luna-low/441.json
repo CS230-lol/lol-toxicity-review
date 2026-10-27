@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 441,
+ "labels": [
+  {
+   "game": 441,
+   "id": 6530,
+   "reasoning": "P4 offers a good-luck greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6531,
+   "reasoning": "P10 states that everyone randomed; game discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6532,
+   "reasoning": "P4 agrees without toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6533,
+   "reasoning": "P8 calls the players real men; not insulting in context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6534,
+   "reasoning": "P4 compliments Dire's lineup and notes Lina did not random.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6536,
+   "reasoning": "P6 agrees with Brown; no apparent insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6537,
+   "reasoning": "P8's playful remark about Lord Gaybin is not clearly hostile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6538,
+   "reasoning": "P2 encourages AM and says they have their back.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6539,
+   "reasoning": "P4 mentions mangoes; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6540,
+   "reasoning": "P2 announces they are on the way to mid.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6541,
+   "reasoning": "P6 notes Morph disconnected; informational.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6542,
+   "reasoning": "P2 begins a comment about Morph, with no clear toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6543,
+   "reasoning": "P10 questions who chose the hero, criticizing the pick rather than a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6544,
+   "reasoning": "P7 says gg in abbreviated form; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6545,
+   "reasoning": "P2 says gg without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6546,
+   "reasoning": "P7 says the game is hard and laughs; no target or clear taunt.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6547,
+   "reasoning": "P2 sarcastically thanks Morph and references a reward, mocking their play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6548,
+   "reasoning": "P10 tells the team to end the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 441,
+   "id": 6552,
+   "reasoning": "P4 says the target is tanky; game-related comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6553,
+   "reasoning": "P8 says Dire deserved the win and closes with gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6554,
+   "reasoning": "P6 says good game to everyone.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:24:02+00:00"
+}

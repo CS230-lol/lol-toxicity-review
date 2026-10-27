@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 98,
+ "labels": [
+  {
+   "game": 98,
+   "id": 1072,
+   "reasoning": "Asks to wait a second.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 98,
+   "id": 1073,
+   "reasoning": "Question to teammate about farm.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1074,
+   "reasoning": "Announces afk, tells team to finish.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1075,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1076,
+   "reasoning": "Announces afk, finish.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1079,
+   "reasoning": "Question after ff request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1080,
+   "reasoning": "Blames shaker as so bad; no explicit insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1081,
+   "reasoning": "Suggests enemy gg, laughing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1082,
+   "reasoning": "Continues blaming druid.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1083,
+   "reasoning": "Pleading with laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1084,
+   "reasoning": "Sarcastic blame of druid.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1085,
+   "reasoning": "Sarcastic remark on teammate's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1088,
+   "reasoning": "Gloating ez mid.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1089,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1090,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1091,
+   "reasoning": "Mocks shaker's play with rofl.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1092,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:35:24+00:00"
+}

@@ -1,0 +1,40 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1858,
+ "labels": [
+  {
+   "game": 1858,
+   "id": 28793,
+   "reasoning": "calls alch picker retard",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28794,
+   "reasoning": "insults alch account buyer shit",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28795,
+   "reasoning": "retards insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28796,
+   "reasoning": "mocking mmr laughter",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:38:52+00:00"
+}

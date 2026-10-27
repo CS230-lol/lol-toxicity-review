@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2212,
+ "labels": [
+  {
+   "game": 2212,
+   "id": 33469,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2212,
+   "id": 33471,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "mocks WR as account buyer"
+  },
+  {
+   "game": 2212,
+   "id": 33473,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "question"
+  },
+  {
+   "game": 2212,
+   "id": 33474,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "asks to end"
+  },
+  {
+   "game": 2212,
+   "id": 33475,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "exasperated coordination"
+  },
+  {
+   "game": 2212,
+   "id": 33476,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "greeting"
+  },
+  {
+   "game": 2212,
+   "id": 33477,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "game reminder"
+  },
+  {
+   "game": 2212,
+   "id": 33479,
+   "label": "O",
+   "context_label": "I",
+   "reasoning": "light mockery of enemy"
+  },
+  {
+   "game": 2212,
+   "id": 33480,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "laughter"
+  },
+  {
+   "game": 2212,
+   "id": 33481,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "joke"
+  },
+  {
+   "game": 2212,
+   "id": 33482,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "coordination"
+  },
+  {
+   "game": 2212,
+   "id": 33483,
+   "label": "O",
+   "context_label": "I",
+   "reasoning": "possible gloat"
+  },
+  {
+   "game": 2212,
+   "id": 33484,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "sarcastic commend of WR"
+  },
+  {
+   "game": 2212,
+   "id": 33485,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "game talk"
+  },
+  {
+   "game": 2212,
+   "id": 33487,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "coordination"
+  },
+  {
+   "game": 2212,
+   "id": 33488,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "song banter"
+  },
+  {
+   "game": 2212,
+   "id": 33489,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "song banter"
+  },
+  {
+   "game": 2212,
+   "id": 33490,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez gloat"
+  },
+  {
+   "game": 2212,
+   "id": 33491,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez -25 mocking"
+  },
+  {
+   "game": 2212,
+   "id": 33492,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "emote"
+  },
+  {
+   "game": 2212,
+   "id": 33493,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "profanity as praise for undying"
+  },
+  {
+   "game": 2212,
+   "id": 33494,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "relief"
+  },
+  {
+   "game": 2212,
+   "id": 33495,
+   "label": "A",
+   "context_label": "A",
+   "reasoning": "commend request"
+  },
+  {
+   "game": 2212,
+   "id": 33496,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "ez -25"
+  },
+  {
+   "game": 2212,
+   "id": 33498,
+   "label": "I",
+   "context_label": "I",
+   "reasoning": "belittles team intelligence"
+  },
+  {
+   "game": 2212,
+   "id": 33499,
+   "label": "O",
+   "context_label": "O",
+   "reasoning": "emote laugh"
+  }
+ ],
+ "at": "2026-10-26T22:39:12+00:00"
+}

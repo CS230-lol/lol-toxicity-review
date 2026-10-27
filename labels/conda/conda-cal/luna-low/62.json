@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 62,
+ "labels": [
+  {
+   "game": 62,
+   "id": 716,
+   "reasoning": "Expresses that something hurts; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 717,
+   "reasoning": "Says the harassment is intense; apparent complaint, not insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 719,
+   "reasoning": "Smiley reaction, not clearly directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 720,
+   "reasoning": "Sarcastic-sounding complaint about something being offensive.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 721,
+   "reasoning": "Smiley reaction, no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 722,
+   "reasoning": "Smiley reaction, no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 723,
+   "reasoning": "Insults a Russian player and tells them not to talk.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 725,
+   "reasoning": "Requests English in the EU room; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 726,
+   "reasoning": "Tells a teammate to land hooks; game-related direction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 727,
+   "reasoning": "Sad face, no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 728,
+   "reasoning": "Says gg wp, conventionally sportsmanlike.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 62,
+   "id": 730,
+   "reasoning": "Calls the team shitty, aimed at teammates.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 62,
+   "id": 731,
+   "reasoning": "Laughs and says GG; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:12:16+00:00"
+}

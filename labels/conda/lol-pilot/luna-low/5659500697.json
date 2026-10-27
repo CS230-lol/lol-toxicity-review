@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659500697,
+ "labels": [
+  {
+   "game": 5659500697,
+   "id": 147,
+   "reasoning": "P9’s emote has no clear target or toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 237,
+   "reasoning": "P5 praises the engage and asks others to honor J4.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659500697,
+   "id": 244,
+   "reasoning": "P7 points attention to their top lane, not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 248,
+   "reasoning": "P5’s score question has no clear mocking intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 249,
+   "reasoning": "P7 insults an implied person, saying they deserve a loss.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "P5 praises the engage, asks for honor, and says gg.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659500697,
+   "id": 369,
+   "reasoning": "P5 jokes that Locke is overpowered after their strong performance.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 380,
+   "reasoning": "P3 says a routine farewell.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:55+00:00"
+}

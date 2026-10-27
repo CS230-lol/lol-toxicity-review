@@ -1,0 +1,159 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660290442,
+ "labels": [
+  {
+   "game": 5660290442,
+   "id": 51,
+   "reasoning": "Friendly question to Jhin about a TV show.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 52,
+   "reasoning": "Laughter without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 53,
+   "reasoning": "Continues friendly TV discussion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 55,
+   "reasoning": "Jokes that Jhin resembles a character; not clearly insulting in context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 59,
+   "reasoning": "Friendly exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 98,
+   "reasoning": "Playful reference to Walter Jr.; not clearly toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 103,
+   "reasoning": "Makes a mocking ableist claim about Jhin.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660290442,
+   "id": 115,
+   "reasoning": "Profanity as an exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 146,
+   "reasoning": "Questions Ahri's skill and criticizes their summoner spell choice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 184,
+   "reasoning": "Calls out Jhin without a clear toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 210,
+   "reasoning": "Asks whether Ahri should also be reported; request with laughter.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660290442,
+   "id": 322,
+   "reasoning": "Says the dragon objective was easy; no directed taunt apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 342,
+   "reasoning": "Requests a report for Jhin.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660290442,
+   "id": 343,
+   "reasoning": "Agrees with the preceding report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660290442,
+   "id": 345,
+   "reasoning": "Mocks Jhin by comparing them unfavorably to Walter Jr.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 347,
+   "reasoning": "Calls out meanness, then playfully says 'penta krill.'",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 366,
+   "reasoning": "Mocks Yi players; directed jab at the enemy jungler.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 371,
+   "reasoning": "Asks to have fun, then gloats about an easy pentakill.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660290442,
+   "id": 390,
+   "reasoning": "Friendly post-game greeting with a name typo.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 391,
+   "reasoning": "Friendly post-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660290442,
+   "id": 396,
+   "reasoning": "Routine game-ending greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

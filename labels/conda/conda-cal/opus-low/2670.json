@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2670,
+ "labels": [
+  {
+   "game": 2670,
+   "id": 40143,
+   "reasoning": "report request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2670,
+   "id": 40145,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40146,
+   "reasoning": "noob insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40147,
+   "reasoning": "fuck you kid",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40148,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40149,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40150,
+   "reasoning": "mocking timber stats",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40151,
+   "reasoning": "stfu aimed, ez",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40152,
+   "reasoning": "ok",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40153,
+   "reasoning": "noob insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40155,
+   "reasoning": "sarcastic leave request",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40156,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40157,
+   "reasoning": "telling player leave",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40158,
+   "reasoning": "ez game gloat",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:39:26+00:00"
+}

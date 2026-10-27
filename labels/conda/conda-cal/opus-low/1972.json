@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1972,
+ "labels": [
+  {
+   "game": 1972,
+   "id": 30250,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30251,
+   "reasoning": "ez gloat",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30252,
+   "reasoning": "mother insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30253,
+   "reasoning": "neutral",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30254,
+   "reasoning": "unclear comment",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30255,
+   "reasoning": "tagalog profanity insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30256,
+   "reasoning": "ethnic insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30257,
+   "reasoning": "sad BH, mild mocking",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30259,
+   "reasoning": "gibberish",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30260,
+   "reasoning": "calls team noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30262,
+   "reasoning": "ethnic jab retort",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30264,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30266,
+   "reasoning": "ggwp leaving",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:38:52+00:00"
+}

@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2654,
+ "labels": [
+  {
+   "game": 2654,
+   "id": 40009,
+   "reasoning": "Laughter emote, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40010,
+   "reasoning": "Asks teammates to wait for a player who is away; wait request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40011,
+   "reasoning": "Sleepy emote mocking the waiting; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2654,
+   "id": 40012,
+   "reasoning": "Impatient plea to teammate to wait; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40013,
+   "reasoning": "Complains about player being away; no insult aimed at person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40015,
+   "reasoning": "Complains about waiting for absent player; no insulting word.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40016,
+   "reasoning": "Timer status update about pause duration.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40017,
+   "reasoning": "Defends absent player, informing team he returned.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40018,
+   "reasoning": "Telling teammate to wait and insults with 'tard', aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40019,
+   "reasoning": "Ellipsis, irritation; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40021,
+   "reasoning": "Complains about player's private profile and returning; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40022,
+   "reasoning": "Compliment to a teammate; friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40023,
+   "reasoning": "Single word name, no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40024,
+   "reasoning": "Laughter emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40025,
+   "reasoning": "Laughter emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40026,
+   "reasoning": "Wait request to teammates.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40027,
+   "reasoning": "Calls teammate 'moron' aimed at a person.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40028,
+   "reasoning": "Opinion about pausing; no insult aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40030,
+   "reasoning": "Announces the absent player is back.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40031,
+   "reasoning": "Statement about damage; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40032,
+   "reasoning": "Sarcastic praise 'nice combo' with emote, mocking a play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2654,
+   "id": 40033,
+   "reasoning": "Friendly gg at game end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40034,
+   "reasoning": "Post-game wp greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40035,
+   "reasoning": "Post-game gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40036,
+   "reasoning": "Post-game gg with request to commend.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2654,
+   "id": 40037,
+   "reasoning": "Post-game wp; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40038,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2654,
+   "id": 40039,
+   "reasoning": "Insults opponent with 'stupid whore'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2654,
+   "id": 40040,
+   "reasoning": "Requests commend for teammate Tide.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:23:00+00:00"
+}

@@ -1,0 +1,117 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2900,
+ "labels": [
+  {
+   "game": 2900,
+   "id": 43038,
+   "reasoning": "Asks others to report a player for ruining the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43039,
+   "reasoning": "Asks others to report a player; action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43040,
+   "reasoning": "'EZ' gloating over the opponents after winning.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43042,
+   "reasoning": "'fucktard' insult aimed at a player, plus report request.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43045,
+   "reasoning": "Requests reports on a player; action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43046,
+   "reasoning": "'STFUUU' rude command aimed at an opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43047,
+   "reasoning": "'braindead monkey' insult aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43049,
+   "reasoning": "Asks others to report a player; action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43050,
+   "reasoning": "Emoticon-like text; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43051,
+   "reasoning": "Sarcastic 'nice' and 'stop' aimed at a teammate's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43052,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43054,
+   "reasoning": "Emoticon-like text; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43055,
+   "reasoning": "'worth :)' sarcastic jab, no insult word; ambiguous.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43056,
+   "reasoning": "Mocks an opponent's 5.7k mmr claim; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43057,
+   "reasoning": "Good game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:23:10+00:00"
+}

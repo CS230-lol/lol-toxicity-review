@@ -1,0 +1,40 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1858,
+ "labels": [
+  {
+   "game": 1858,
+   "id": 28793,
+   "reasoning": "Directly calls the Alchemist picker a slur.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28794,
+   "reasoning": "Calls Alchemist an account buyer and directs profanity at them.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28795,
+   "reasoning": "Uses a slur against all Alchemist pickers.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1858,
+   "id": 28796,
+   "reasoning": "Mocks a player's claimed skill rating with laughter.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:33:18+00:00"
+}

@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1556,
+ "labels": [
+  {
+   "game": 1556,
+   "id": 24226,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24229,
+   "reasoning": "Complaint about teammate late to runes.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24230,
+   "reasoning": "Question about itemization.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24231,
+   "reasoning": "Complaint, gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24232,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24234,
+   "reasoning": "Calls mid noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1556,
+   "id": 24235,
+   "reasoning": "Item advice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24236,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24237,
+   "reasoning": "Sarcastic stream request.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24238,
+   "reasoning": "Mocks player's 2k mmr.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24240,
+   "reasoning": "GG variant.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24241,
+   "reasoning": "GG.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:28:33+00:00"
+}

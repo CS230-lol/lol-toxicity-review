@@ -1,0 +1,355 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660065789,
+ "labels": [
+  {
+   "game": 5660065789,
+   "id": 149,
+   "reasoning": "Criticizes enemy P6's exhaust use as lame; targets the play, not the person.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 250,
+   "reasoning": "Defends teammate Yone P1 from further mockery after repeated deaths.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 254,
+   "reasoning": "P8 reacts with a brief non-directed expression.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 255,
+   "reasoning": "P2 mirrors P8's brief reaction without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 286,
+   "reasoning": "Insults P5 with a derogatory slur.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 288,
+   "reasoning": "P2 asks a neutral question; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 294,
+   "reasoning": "Mocks P5's champion choice with a taunting remark.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 295,
+   "reasoning": "A standalone question mark with no explicit target.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 296,
+   "reasoning": "Calls P5's champion disgusting, with mocking laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 297,
+   "reasoning": "Insults P8 by calling them single.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 314,
+   "reasoning": "P8 asks what P2 means, then adds a bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 319,
+   "reasoning": "Calls P8 bad and tells them to get kills elsewhere.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 322,
+   "reasoning": "Belittles P8 by telling them to read a book.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 333,
+   "reasoning": "Calls the opposing team awful.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 341,
+   "reasoning": "Taunts P8 about dying again.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 352,
+   "reasoning": "Mocks P5 as chronically online and criticizes their champion.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 354,
+   "reasoning": "Standalone question marks express reaction, not direct abuse.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 355,
+   "reasoning": "P8 sarcastically guesses P2's high account level to mock them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 356,
+   "reasoning": "Insults P8 with a slur, phrased as a question.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 359,
+   "reasoning": "Encourages P2 to commit suicide using a self-harm insinuation.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 361,
+   "reasoning": "Mocks P5 as an extra, interchangeable Thresh.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 364,
+   "reasoning": "P3 praises teammate Thresh while implicitly belittling the opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 365,
+   "reasoning": "Accuses P8 of projecting to dismiss their criticism.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 377,
+   "reasoning": "Calls P2 bad using slang, with mocking laughter.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 384,
+   "reasoning": "Mocks P8's repeated deaths and celebrates another death.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 392,
+   "reasoning": "Insults P2 as an ape.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 393,
+   "reasoning": "Mocks P8's frequent deaths as living on a gray screen.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 394,
+   "reasoning": "P8 responds to P2's online-use jab without insulting them.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 396,
+   "reasoning": "Dismisses P8 again by accusing them of projecting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 397,
+   "reasoning": "Mocks P2 for playing League all day.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 398,
+   "reasoning": "P4 lightly describes the pair's argument as bromance; not hostile.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 399,
+   "reasoning": "Belittles P8 as unemployed and unable to understand employment.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 400,
+   "reasoning": "P4 asks neutrally what the others are arguing about.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 403,
+   "reasoning": "Sexualized taunt insinuating P8 wants P2's attention.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 439,
+   "reasoning": "Calls P2 and P3 AI, mocking their gameplay.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 444,
+   "reasoning": "Question marks react to P8; asks why they keep dying to the team.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 453,
+   "reasoning": "Mocks P2 as a bootlicker.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 454,
+   "reasoning": "Dismisses P8 as merely using buzzwords; mild belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 455,
+   "reasoning": "P4's laughter is non-directed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 456,
+   "reasoning": "Sarcastically pretends P2 is intelligent to mock them.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 459,
+   "reasoning": "P3 praises teammate Thresh.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 469,
+   "reasoning": "P8 says thanks without a clear hostile target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 472,
+   "reasoning": "P2 thanks opponents sarcastically for towers and ultimates.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 484,
+   "reasoning": "Calls someone a loser and asks them to leave P3 alone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660065789,
+   "id": 502,
+   "reasoning": "P3 says they baited the opponents; game-related statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 503,
+   "reasoning": "P2 asks where P8 went after a bare question mark.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 506,
+   "reasoning": "Mocks opponents with sarcastic carry and support-diff remarks.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660065789,
+   "id": 516,
+   "reasoning": "P2 offers a neutral good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660065789,
+   "id": 517,
+   "reasoning": "P8 offers a likely misspelled good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:29+00:00"
+}

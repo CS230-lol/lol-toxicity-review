@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2700,
+ "labels": [
+  {
+   "game": 2700,
+   "id": 40497,
+   "reasoning": "Asking enemies to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40498,
+   "reasoning": "Asking to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40499,
+   "reasoning": "Acknowledgement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40500,
+   "reasoning": "Thanks",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40501,
+   "reasoning": "Complaint about not waiting, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40503,
+   "reasoning": "Laughter and apology",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40504,
+   "reasoning": "Wait request with 'fuckers' aimed at enemies",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40505,
+   "reasoning": "Complaint about not waiting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40506,
+   "reasoning": "Pause request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40507,
+   "reasoning": "Telling teammate not to pause",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40508,
+   "reasoning": "Exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40509,
+   "reasoning": "Game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40510,
+   "reasoning": "Game coordination",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40511,
+   "reasoning": "Teasing about ghost, mild",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40512,
+   "reasoning": "Telling player not to be happy",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40513,
+   "reasoning": "Reply, no toxicity",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40514,
+   "reasoning": "Announcing quitting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40515,
+   "reasoning": "Suggests reporting quitter",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40516,
+   "reasoning": "Agreement, laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40517,
+   "reasoning": "Insult 'fcker' aimed at someone",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40518,
+   "reasoning": "Swearing about opponents/game, unclear target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40519,
+   "reasoning": "Taunting legion about being happy",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40521,
+   "reasoning": "Provocative question to legion",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40522,
+   "reasoning": "Retort, mild",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40523,
+   "reasoning": "Fuck yourself aimed at legion",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40524,
+   "reasoning": "Laughter and question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40525,
+   "reasoning": "Fuck yourself aimed at player",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40526,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40527,
+   "reasoning": "Game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40528,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40529,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40530,
+   "reasoning": "noob aimed at legion",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40531,
+   "reasoning": "Game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40532,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40533,
+   "reasoning": "wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40534,
+   "reasoning": "GG",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40535,
+   "reasoning": "lol",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40537,
+   "reasoning": "Statement about account",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40539,
+   "reasoning": "Reply, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40541,
+   "reasoning": "ez gloating",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40542,
+   "reasoning": "Mocking low mmr",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40543,
+   "reasoning": "Insult 'ass' aimed at player",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40544,
+   "reasoning": "Kill yourself",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40545,
+   "reasoning": "Dismissive of account, mild",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40546,
+   "reasoning": "Fuck yourself dude, mocking mmr",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40547,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40548,
+   "reasoning": "lol",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40549,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40550,
+   "reasoning": "Retort, mild",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40551,
+   "reasoning": "Laughter",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:37:34+00:00"
+}

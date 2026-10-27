@@ -1,0 +1,54 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5661563343,
+ "labels": [
+  {
+   "game": 5661563343,
+   "id": 111,
+   "reasoning": "Taunting enemy, provoking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 158,
+   "reasoning": "Mocking enemy's recall purchase.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 351,
+   "reasoning": "Requests reporting of teammates for AFK.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5661563343,
+   "id": 352,
+   "reasoning": "Blames jungler, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5661563343,
+   "id": 358,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5661563343,
+   "id": 359,
+   "reasoning": "Top gap blame/mock after gg.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:52:19+00:00"
+}

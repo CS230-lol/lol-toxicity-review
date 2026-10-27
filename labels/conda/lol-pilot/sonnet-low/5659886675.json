@@ -1,0 +1,250 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659886675,
+ "labels": [
+  {
+   "game": 5659886675,
+   "id": 0,
+   "reasoning": "Threat and profane abuse aimed at the enemy team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 4,
+   "reasoning": "Requests reporting of Shaco.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 5,
+   "reasoning": "Role gap blaming the enemy ADC, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 160,
+   "reasoning": "Lane gap blame, no insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 189,
+   "reasoning": "Exclamation of dismay.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 192,
+   "reasoning": "Mild comment; not clearly mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 213,
+   "reasoning": "Game talk about canyon location.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 216,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 218,
+   "reasoning": "Explaining pathing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 229,
+   "reasoning": "Asks to report Aphelios.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659886675,
+   "id": 231,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 232,
+   "reasoning": "Neutral reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 233,
+   "reasoning": "Game observation about enemy ADC's support.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 234,
+   "reasoning": "Thanks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 235,
+   "reasoning": "Sympathy, though slightly patronizing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 236,
+   "reasoning": "Continuation of sympathetic banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 237,
+   "reasoning": "Sarcastic-sounding consolation toward enemy ADC.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 238,
+   "reasoning": "Continuation of sympathy banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 239,
+   "reasoning": "Game stat remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 243,
+   "reasoning": "Game talk about support.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 246,
+   "reasoning": "Sarcasm-free thanks, mild praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 247,
+   "reasoning": "Game explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 256,
+   "reasoning": "Question, possibly sarcastic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 262,
+   "reasoning": "Crude insult about opponent's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 264,
+   "reasoning": "Complaint about teammates' comments.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 266,
+   "reasoning": "Crude mom joke aimed at enemy.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659886675,
+   "id": 269,
+   "reasoning": "Role diff blame of own team, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 275,
+   "reasoning": "General opinion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 278,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 279,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 282,
+   "reasoning": "General remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 284,
+   "reasoning": "Mocks Shaco's score with a kill count.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659886675,
+   "id": 285,
+   "reasoning": "Apology.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659886675,
+   "id": 286,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:50+00:00"
+}

@@ -1,0 +1,208 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1049,
+ "labels": [
+  {
+   "game": 1049,
+   "id": 17005,
+   "reasoning": "Ward callout.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17006,
+   "reasoning": "Ward callout.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17007,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17008,
+   "reasoning": "Ward talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17009,
+   "reasoning": "Suggestion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17010,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17011,
+   "reasoning": "Game talk, mild blame.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17012,
+   "reasoning": "Complaint, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17013,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17014,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17015,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17017,
+   "reasoning": "Agreement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17019,
+   "reasoning": "Sarcastic about own team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17020,
+   "reasoning": "Friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17021,
+   "reasoning": "Sarcastic.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17022,
+   "reasoning": "Friendly/joking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17025,
+   "reasoning": "Laughing at jungler.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17026,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17027,
+   "reasoning": "Complaint about defense.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17029,
+   "reasoning": "'noob wr' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1049,
+   "id": 17030,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17031,
+   "reasoning": "Emote and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17032,
+   "reasoning": "Commend request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1049,
+   "id": 17033,
+   "reasoning": "Sarcastic.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17034,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17035,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1049,
+   "id": 17037,
+   "reasoning": "ez game gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1049,
+   "id": 17038,
+   "reasoning": "Commend request.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:28:09+00:00"
+}

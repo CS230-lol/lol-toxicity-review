@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659754213,
+ "labels": [
+  {
+   "game": 5659754213,
+   "id": 295,
+   "reasoning": "Hesitation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659754213,
+   "id": 612,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659754213,
+   "id": 622,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659754213,
+   "id": 623,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:52+00:00"
+}

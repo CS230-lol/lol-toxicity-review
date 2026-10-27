@@ -1,0 +1,110 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660146997,
+ "labels": [
+  {
+   "game": 5660146997,
+   "id": 110,
+   "reasoning": "Criticizes delay getting dragon and calls it embarrassing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 146,
+   "reasoning": "Accuses another player of trolling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 204,
+   "reasoning": "Questions Illaoi's play and sarcastically asks if she is AI.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 221,
+   "reasoning": "Requests reporting Lux.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660146997,
+   "id": 223,
+   "reasoning": "Skeptical reply without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 225,
+   "reasoning": "Acknowledges Lux is outperforming him; self-deprecating, not mocking.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 304,
+   "reasoning": "Mocks Rengar for fleeing from the support.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 306,
+   "reasoning": "Agrees and credits Lux, no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 311,
+   "reasoning": "Calls someone a cuck, a direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660146997,
+   "id": 326,
+   "reasoning": "Calls the server a bronze lobotomy server, insulting players.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660146997,
+   "id": 444,
+   "reasoning": "Comments on Camille's items and expresses disbelief.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 519,
+   "reasoning": "Surprised exclamation without target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660146997,
+   "id": 520,
+   "reasoning": "Insults the opposing team as the worst ever.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660146997,
+   "id": 521,
+   "reasoning": "GG EZ gloats over the win.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:50:36+00:00"
+}

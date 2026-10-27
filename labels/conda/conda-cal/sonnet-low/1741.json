@@ -1,0 +1,376 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1741,
+ "labels": [
+  {
+   "game": 1741,
+   "id": 26880,
+   "reasoning": "Asks to end game; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26881,
+   "reasoning": "gg, end, laughter; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26883,
+   "reasoning": "End request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26884,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26886,
+   "reasoning": "Asks to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26887,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26888,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26889,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26891,
+   "reasoning": "Jokey jab at paused player; mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26894,
+   "reasoning": "Acknowledgement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26896,
+   "reasoning": "Says coming back.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26897,
+   "reasoning": "Pause countdown/wait time.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26898,
+   "reasoning": "Reconnecting statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26899,
+   "reasoning": "Countdown about pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26900,
+   "reasoning": "Countdown number.",
+   "label": "O",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26902,
+   "reasoning": "Countdown for pause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26904,
+   "reasoning": "Number.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26905,
+   "reasoning": "Pause time limit statement.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26906,
+   "reasoning": "Number.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26907,
+   "reasoning": "Reconnecting, asking to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26908,
+   "reasoning": "Numbers.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26909,
+   "reasoning": "Pause rule statement.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26910,
+   "reasoning": "Asks to wait for reconnect.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26911,
+   "reasoning": "Complaint about wait time.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26912,
+   "reasoning": "Reconnecting statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26913,
+   "reasoning": "Jokey jab about bills.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26914,
+   "reasoning": "Joking reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26915,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26916,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26917,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26918,
+   "reasoning": "Asks to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26919,
+   "reasoning": "Asks for commends.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26922,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26923,
+   "reasoning": "Friendly/sarcastic reply.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26924,
+   "reasoning": "Calls for reporting AM.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26925,
+   "reasoning": "Agreement, laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26926,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26927,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26928,
+   "reasoning": "Calls teammate traitor and gay alch as insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1741,
+   "id": 26929,
+   "reasoning": "Interjection.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26931,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26932,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26934,
+   "reasoning": "wtf alone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26935,
+   "reasoning": "Mild teasing question.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26936,
+   "reasoning": "Non-English, unclear.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26937,
+   "reasoning": "Asks for English.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26938,
+   "reasoning": "Non-English chatter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26940,
+   "reasoning": "Statement about game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26942,
+   "reasoning": "Asks to unpause.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26943,
+   "reasoning": "Refuses unpause; wait request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26945,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26946,
+   "reasoning": "Sad emote.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:29:04+00:00"
+}

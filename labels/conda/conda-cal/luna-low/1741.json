@@ -1,0 +1,376 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1741,
+ "labels": [
+  {
+   "game": 1741,
+   "id": 26880,
+   "reasoning": "P3 asks to end the match; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26881,
+   "reasoning": "P1 says gg/end and laughs; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26883,
+   "reasoning": "P1 asks to end the game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26884,
+   "reasoning": "P3 says gg without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26886,
+   "reasoning": "P8 asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26887,
+   "reasoning": "P3 sends laughter, not directed mockery in context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26888,
+   "reasoning": "P1 says gg without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26889,
+   "reasoning": "P3 laughs; no clear target or belittling context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26891,
+   "reasoning": "P3 asks teammates to pay electricity; ordinary coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26894,
+   "reasoning": "P8 acknowledges with k.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26896,
+   "reasoning": "P8 says they are coming; ordinary coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26897,
+   "reasoning": "P5 tells P8 the wait time remaining.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26898,
+   "reasoning": "P8 refers to reconnecting; ordinary game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26899,
+   "reasoning": "P2 counts down the wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26900,
+   "reasoning": "P1 gives a countdown number.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26902,
+   "reasoning": "P3 counts down the wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26904,
+   "reasoning": "P1 gives a countdown number.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26905,
+   "reasoning": "P5 says the agreed two-minute wait has ended.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26906,
+   "reasoning": "P1 gives a countdown number.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26907,
+   "reasoning": "P8 says they are still reconnecting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26908,
+   "reasoning": "P1 continues the countdown.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26909,
+   "reasoning": "P5 invokes the rule about waiting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26910,
+   "reasoning": "P9 asks to reconnect.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26911,
+   "reasoning": "P2 says P9 promised to be quick; no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26912,
+   "reasoning": "P9 says reconnecting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26913,
+   "reasoning": "P5 sarcastically tells P9 to pay internet bills; mild mockery.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26914,
+   "reasoning": "P9 agrees to pay later; ordinary response.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26915,
+   "reasoning": "P1 exclaims WTF without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26916,
+   "reasoning": "P5 exclaims tf without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26917,
+   "reasoning": "P3 exclaims dafuq without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26918,
+   "reasoning": "P9 asks others to wait; no insult or mockery.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26919,
+   "reasoning": "P3 says the team is good and asks for commendations.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26922,
+   "reasoning": "P1 laughs; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26923,
+   "reasoning": "P9 compliments the radiant players.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26924,
+   "reasoning": "P3 labels AM an unpauser, blaming them for unpausing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26925,
+   "reasoning": "P9 responds with agreement and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26926,
+   "reasoning": "P5 laughs; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26927,
+   "reasoning": "P4 laughs; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26928,
+   "reasoning": "P2 calls the alchemist a gay traitor, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1741,
+   "id": 26929,
+   "reasoning": "P9 sends an unclear exclamation; no toxicity evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26931,
+   "reasoning": "P9 asks whether there is an internal team problem.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26932,
+   "reasoning": "P5 asks for clarification.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26934,
+   "reasoning": "P5 says wtf as an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26935,
+   "reasoning": "P9 teases radiant about an internal team problem.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1741,
+   "id": 26936,
+   "reasoning": "P3's non-English phrase is not clearly interpretable as toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26937,
+   "reasoning": "P9 asks P3 to use English; not insulting in context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26938,
+   "reasoning": "P1's non-English phrase is not clearly interpretable as toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26940,
+   "reasoning": "P3 says radiant has already lost; not directed mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26942,
+   "reasoning": "P3 asks the game to be unpaused.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1741,
+   "id": 26943,
+   "reasoning": "P9 refuses, citing radiant's AM and Alchemist; game-related banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26945,
+   "reasoning": "P3 offers a holiday greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1741,
+   "id": 26946,
+   "reasoning": "P9 sends a sad emoticon.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:50+00:00"
+}

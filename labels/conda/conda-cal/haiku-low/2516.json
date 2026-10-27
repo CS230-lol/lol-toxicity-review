@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2516,
+ "labels": [
+  {
+   "game": 2516,
+   "id": 38376,
+   "reasoning": "Single punctuation emoticon, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38379,
+   "reasoning": "'retard' insult aimed at void play.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38380,
+   "reasoning": "Casual chat with 'bog' name; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38381,
+   "reasoning": "Short comment 'for me'; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38383,
+   "reasoning": "'noob' insult aimed at void player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38384,
+   "reasoning": "'bitch' insult aimed at a teammate to run.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2516,
+   "id": 38386,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2516,
+   "id": 38387,
+   "reasoning": "'Ez' gloating over win, plus invoker mention.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:22:47+00:00"
+}

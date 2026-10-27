@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1556,
+ "labels": [
+  {
+   "game": 1556,
+   "id": 24226,
+   "reasoning": "Good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24229,
+   "reasoning": "Blames late rune-taking, but not clearly aimed as mockery.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24230,
+   "reasoning": "Asks why the Aegis was not given to Shadow Fiend.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24231,
+   "reasoning": "Neutral item comment and good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24232,
+   "reasoning": "Good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24234,
+   "reasoning": "Calls the mid player a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1556,
+   "id": 24235,
+   "reasoning": "Advises Shadow not to take the Aegis.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24236,
+   "reasoning": "Clarifies the criticism was not aimed at SF.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24237,
+   "reasoning": "Asks to watch or join the stream.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24238,
+   "reasoning": "Mocks the stream's low 2k rank; belittling sarcasm.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24240,
+   "reasoning": "Likely good-game shorthand; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24241,
+   "reasoning": "Good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:05+00:00"
+}

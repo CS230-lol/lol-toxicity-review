@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5658876434,
+ "labels": [
+  {
+   "game": 5658876434,
+   "id": 253,
+   "reasoning": "P3’s all-chat about minions; playful game talk, not aimed at a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 398,
+   "reasoning": "P3 says gg at the game’s end; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658876434,
+   "id": 400,
+   "reasoning": "P1 says ggwp at the game’s end; conventional sportsmanship.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:14+00:00"
+}

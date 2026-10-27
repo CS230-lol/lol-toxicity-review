@@ -1,0 +1,54 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2306,
+ "labels": [
+  {
+   "game": 2306,
+   "id": 34841,
+   "reasoning": "Likely shorthand for Roshan; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34842,
+   "reasoning": "Emoticon; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34843,
+   "reasoning": "Exclamation/name call; no clear toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34844,
+   "reasoning": "GGWP; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34845,
+   "reasoning": "GGWP; conventionally non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2306,
+   "id": 34846,
+   "reasoning": "“EZ” taunts the opponents after the game.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:26:35+00:00"
+}

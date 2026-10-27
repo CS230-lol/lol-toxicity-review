@@ -1,0 +1,117 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2900,
+ "labels": [
+  {
+   "game": 2900,
+   "id": 43038,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43039,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43040,
+   "reasoning": "Gloating EZ.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43042,
+   "reasoning": "'fucktard' insult with report request.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43045,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43046,
+   "reasoning": "STFU aimed at player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43047,
+   "reasoning": "Calls player braindead monkey.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2900,
+   "id": 43049,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2900,
+   "id": 43050,
+   "reasoning": "Laughter-like noise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43051,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43052,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43054,
+   "reasoning": "Laughter-like noise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43055,
+   "reasoning": "Smiley remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2900,
+   "id": 43056,
+   "reasoning": "Mocking mmr claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2900,
+   "id": 43057,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:30:02+00:00"
+}

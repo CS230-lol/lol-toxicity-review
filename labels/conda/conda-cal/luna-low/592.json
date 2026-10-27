@@ -1,0 +1,327 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 592,
+ "labels": [
+  {
+   "game": 592,
+   "id": 9429,
+   "reasoning": "Greets Tiny; no target of hostility.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9430,
+   "reasoning": "Laughter; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9431,
+   "reasoning": "Complains about bash; profanity is not aimed at a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9432,
+   "reasoning": "Greets Tiny, then laughs; no clear hostility.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9433,
+   "reasoning": "Comments on AM and BF; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9434,
+   "reasoning": "Says comeback; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9435,
+   "reasoning": "Comments on comeback and BF; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9436,
+   "reasoning": "Predicts team loss; not insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9437,
+   "reasoning": "Smiley; no clear hostile target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9438,
+   "reasoning": "Calls his friend stupid with profanity; explicitly insulting.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9439,
+   "reasoning": "Conventional ggwp; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9441,
+   "reasoning": "Conventional ggwp; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9442,
+   "reasoning": "Rip is conventional non-toxic chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9443,
+   "reasoning": "Calls the team fucking stupid; direct insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9444,
+   "reasoning": "Emote only; no hostile meaning apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9445,
+   "reasoning": "Blames Lina for losing mid without an insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9446,
+   "reasoning": "Corrects the claim about mid; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9449,
+   "reasoning": "Says it is blame time; playful commentary, no direct insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9450,
+   "reasoning": "Playful remark about AM, explicitly followed by jk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9451,
+   "reasoning": "Laughs; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9453,
+   "reasoning": "Laughter; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9454,
+   "reasoning": "Comments on a freeze; neutral game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9455,
+   "reasoning": "Game-action comment about bash; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9456,
+   "reasoning": "Encouraging game comment about Huskar; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9457,
+   "reasoning": "Playful slang; no target or clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9458,
+   "reasoning": "Laughter; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9459,
+   "reasoning": "Celebrates win and kill; not clearly taunting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9460,
+   "reasoning": "Conventional gg; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9461,
+   "reasoning": "Laughs at Riki; mild mockery of the player.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9462,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9463,
+   "reasoning": "Asks about Riki's smoke; neutral game question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9465,
+   "reasoning": "Calls the opposing team funny; mocking them.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9466,
+   "reasoning": "Laughter; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9467,
+   "reasoning": "Laughter; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9468,
+   "reasoning": "Tauntingly tells someone to get rekt; directed mockery.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9469,
+   "reasoning": "Explains prediction to teammates; no hostility apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9470,
+   "reasoning": "Asks whether P1 said it earlier; neutral question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9471,
+   "reasoning": "Clarifies who heard the earlier remark; neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9472,
+   "reasoning": "Laughs at Zeus; mild mockery in context.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9473,
+   "reasoning": "Conventional gg; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9474,
+   "reasoning": "Yolo; no clear hostility.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9475,
+   "reasoning": "Conventional wp; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9476,
+   "reasoning": "Laughter; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9479,
+   "reasoning": "Sarcastically calls Riki a pro pick; mocks the pick.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9480,
+   "reasoning": "Echoes pro-pick sarcasm about Riki; mocking the pick.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:23:55+00:00"
+}

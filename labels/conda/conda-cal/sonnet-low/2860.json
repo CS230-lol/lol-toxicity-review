@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2860,
+ "labels": [
+  {
+   "game": 2860,
+   "id": 42458,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42459,
+   "reasoning": "Calls teammates retards and idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42460,
+   "reasoning": "Calls teammates idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42461,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42462,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42463,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42464,
+   "reasoning": "wp.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:30:02+00:00"
+}

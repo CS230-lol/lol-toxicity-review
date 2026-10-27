@@ -1,0 +1,327 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 592,
+ "labels": [
+  {
+   "game": 592,
+   "id": 9429,
+   "reasoning": "Greeting to tiny hero/player, friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9430,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9431,
+   "reasoning": "Profanity aimed at bash lord player/hero to mock.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9432,
+   "reasoning": "Greeting and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9433,
+   "reasoning": "Comment on AM player's play, no insult word.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9434,
+   "reasoning": "Comeback joke, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9435,
+   "reasoning": "Jokes about radiant comeback, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9436,
+   "reasoning": "Game commentary about losing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9437,
+   "reasoning": "Smiley reaction, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9438,
+   "reasoning": "Profane 'fcken stewped' aimed at a teammate friend.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9439,
+   "reasoning": "Standard gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9441,
+   "reasoning": "Standard gg wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9442,
+   "reasoning": "RIP after death, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9443,
+   "reasoning": "Profane insult aimed at own team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9444,
+   "reasoning": "Empty message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9445,
+   "reasoning": "Blames teammate's lane loss without insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9446,
+   "reasoning": "Correcting teammate's claim, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9449,
+   "reasoning": "Blame jab at teammate with no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9450,
+   "reasoning": "Mocks AM player with smiley and jk, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9451,
+   "reasoning": "Laughter, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9453,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9454,
+   "reasoning": "Sarcastic mock of a freeze play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9455,
+   "reasoning": "Hero callout, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9456,
+   "reasoning": "Sarcastic remark about huskar pick.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9457,
+   "reasoning": "Joking reaction, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9458,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9459,
+   "reasoning": "Gloating over winning and killing enemy BH.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9460,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9461,
+   "reasoning": "Laughing at riki pick, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9462,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9463,
+   "reasoning": "Question about riki smoke, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9465,
+   "reasoning": "Sarcastic jab at own team, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9466,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9467,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9468,
+   "reasoning": "Gloating taunt at enemy, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9469,
+   "reasoning": "Mocks AM for failing, self-justifying, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9470,
+   "reasoning": "Sarcastic mock of teammate's claim.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9471,
+   "reasoning": "Clarification to team, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9472,
+   "reasoning": "Laughter at zeus.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9473,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9474,
+   "reasoning": "Joking reaction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9475,
+   "reasoning": "Standard wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9476,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9479,
+   "reasoning": "Sarcastic mock of riki pick, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9480,
+   "reasoning": "Sarcastic mock of riki pick with laughter.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:21:39+00:00"
+}

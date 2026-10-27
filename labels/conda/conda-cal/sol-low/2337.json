@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2337,
+ "labels": [
+  {
+   "game": 2337,
+   "id": 35448,
+   "reasoning": "A routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35449,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35450,
+   "reasoning": "Swears as an exclamation and says they cannot wait.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35451,
+   "reasoning": "Asks for an explanation without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35452,
+   "reasoning": "Jokes that Sven keeps targeting Invoker.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35453,
+   "reasoning": "Blames the team's carry for its lack of impact.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2337,
+   "id": 35454,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35455,
+   "reasoning": "Offers a routine good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35456,
+   "reasoning": "Offers routine praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35457,
+   "reasoning": "Requests a commendation.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2337,
+   "id": 35458,
+   "reasoning": "Boasts about the speaker's tankiness without belittling anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2337,
+   "id": 35459,
+   "reasoning": "Repeats the request for a commendation.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:34:11+00:00"
+}

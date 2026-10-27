@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 868,
+ "labels": [
+  {
+   "game": 868,
+   "id": 14215,
+   "reasoning": "Calls someone noob and mocks their loss despite help; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14216,
+   "reasoning": "Conventional ggwp; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14217,
+   "reasoning": "Says gg and asks to end; game action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 868,
+   "id": 14219,
+   "reasoning": "Agrees and says ggwp everyone; non-toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14220,
+   "reasoning": "Self-directed boast in playful exchange; not toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14221,
+   "reasoning": "Calls another player noob; explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14222,
+   "reasoning": "Laughs and says lel; not clearly aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14223,
+   "reasoning": "Laughs at BH; mild mockery in context.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:23:55+00:00"
+}

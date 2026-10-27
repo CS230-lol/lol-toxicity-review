@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 1641,
+ "labels": [
+  {
+   "game": 1641,
+   "id": 25574,
+   "reasoning": "Question about wait time, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25575,
+   "reasoning": "Joke reply, sexual banter, not aimed insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25577,
+   "reasoning": "Partial 'wait' typing, requesting wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25580,
+   "reasoning": "'Wa G' means wait, g; wait request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1641,
+   "id": 25581,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25582,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25583,
+   "reasoning": "Says end, neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25584,
+   "reasoning": "Number, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25585,
+   "reasoning": "Mocks poor AM player, no insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25586,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25587,
+   "reasoning": "Roshan talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25588,
+   "reasoning": "Single letter, nothing toxic.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25589,
+   "reasoning": "Complaint at teammates, not insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25592,
+   "reasoning": "Exclamation, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25593,
+   "reasoning": "Game complaint.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25594,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25595,
+   "reasoning": "Request for rapier/necro, game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25596,
+   "reasoning": "Calls enemy noob, insulting.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25597,
+   "reasoning": "Laughter and emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25599,
+   "reasoning": "Laughter and emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25600,
+   "reasoning": "GG to AM, praise/neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25601,
+   "reasoning": "Calls someone noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25602,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25603,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25605,
+   "reasoning": "Self-bragging, not aimed at anyone.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:36:23+00:00"
+}

@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2453,
+ "labels": [
+  {
+   "game": 2453,
+   "id": 37280,
+   "reasoning": "Asks to wait for afk player.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37281,
+   "reasoning": "Statement about afk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37283,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37284,
+   "reasoning": "Gg and proposal to end quickly; somewhat condescending but no insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37285,
+   "reasoning": "Fuck you aimed at someone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2453,
+   "id": 37286,
+   "reasoning": "Request to let them push.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37287,
+   "reasoning": "Sarcastic nice blink into stun mocking AM.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37288,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37290,
+   "reasoning": "Wait request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37291,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37292,
+   "reasoning": "Answer yes.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37293,
+   "reasoning": "Disconnect statement, impatience.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37294,
+   "reasoning": "Question blaming for no defense, mild.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37295,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:37:02+00:00"
+}

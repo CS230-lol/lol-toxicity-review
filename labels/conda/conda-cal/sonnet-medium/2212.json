@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2212,
+ "labels": [
+  {
+   "game": 2212,
+   "id": 33469,
+   "reasoning": "Laughter, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33471,
+   "reasoning": "Sarcastic wp and mocking WR as account buyer, belittling teammate.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33473,
+   "reasoning": "Exclamation/question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33474,
+   "reasoning": "Asking to end game, blaming afk player mildly.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33475,
+   "reasoning": "Urging to end, 'ffs' exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33476,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33477,
+   "reasoning": "Coordination advice.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33479,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33480,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33481,
+   "reasoning": "Game talk, sad emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33482,
+   "reasoning": "Coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33483,
+   "reasoning": "Game talk about enemy alchemist.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33484,
+   "reasoning": "Sarcastic commend request mocking WR as MVP who makes game worse.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33485,
+   "reasoning": "Game opinion about qop.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33487,
+   "reasoning": "Coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33488,
+   "reasoning": "Song lyrics joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33489,
+   "reasoning": "Song lyrics.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33490,
+   "reasoning": "Gloating ez.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33491,
+   "reasoning": "Mocking ez with -25 and laughter, gloating back.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33492,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33493,
+   "reasoning": "Complaint about teammate, mild profanity not clearly insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33494,
+   "reasoning": "Relief comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33495,
+   "reasoning": "Commend request (typo).",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2212,
+   "id": 33496,
+   "reasoning": "Mocking ez -25 gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33498,
+   "reasoning": "Mocking enemy team as 1k brains.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33499,
+   "reasoning": "Sad emote and laughter.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:36:55+00:00"
+}

@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2670,
+ "labels": [
+  {
+   "game": 2670,
+   "id": 40143,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2670,
+   "id": 40145,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40146,
+   "reasoning": "Sarcastic praise plus noob insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40147,
+   "reasoning": "Insult 'kid' with fcup.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40148,
+   "reasoning": "Laughter, likely mocking.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40149,
+   "reasoning": "Exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40150,
+   "reasoning": "Mocks timber's 0 assists.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40151,
+   "reasoning": "stfu and ez gloating.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40152,
+   "reasoning": "Acknowledgment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40153,
+   "reasoning": "Calls player noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40155,
+   "reasoning": "Asks enemy to leave, sarcastic politeness.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40156,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40157,
+   "reasoning": "Asks to leave/end, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40158,
+   "reasoning": "Gloating ez game.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:37:17+00:00"
+}

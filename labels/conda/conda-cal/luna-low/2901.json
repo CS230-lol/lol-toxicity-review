@@ -1,0 +1,152 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2901,
+ "labels": [
+  {
+   "game": 2901,
+   "id": 43059,
+   "reasoning": "Aimed at opponents; calls them bad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2901,
+   "id": 43060,
+   "reasoning": "No target; exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43061,
+   "reasoning": "No player targeted; describes connection situation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43062,
+   "reasoning": "No clear toxic meaning or target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43064,
+   "reasoning": "Generic game-end greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43065,
+   "reasoning": "Excited reaction, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43066,
+   "reasoning": "Emoticon with no directed meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43067,
+   "reasoning": "Explains their connection; not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43068,
+   "reasoning": "Simple response without clear target or toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43072,
+   "reasoning": "Unclear phrase; no evident target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43073,
+   "reasoning": "Spanish exclamation; no target evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43074,
+   "reasoning": "Emoticon; no directed meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43075,
+   "reasoning": "Spelled-out exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43076,
+   "reasoning": "Expresses own distress; not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43078,
+   "reasoning": "Laughter; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43079,
+   "reasoning": "Friendly emoticon; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43080,
+   "reasoning": "Directly tells Slark to fuck off.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2901,
+   "id": 43081,
+   "reasoning": "Standalone exclamation, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43082,
+   "reasoning": "Unclear slang; no clear target or toxic intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2901,
+   "id": 43083,
+   "reasoning": "Requests reports against BS and Omni.",
+   "label": "A",
+   "context_label": "A"
+  }
+ ],
+ "at": "2026-10-26T22:27:05+00:00"
+}

@@ -1,0 +1,47 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5657392040,
+ "labels": [
+  {
+   "game": 5657392040,
+   "id": 2,
+   "reasoning": "Complaint about chat tone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657392040,
+   "id": 23,
+   "reasoning": "Insult 'pussys' aimed at enemies.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5657392040,
+   "id": 283,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657392040,
+   "id": 285,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5657392040,
+   "id": 286,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:26+00:00"
+}

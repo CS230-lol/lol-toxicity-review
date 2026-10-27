@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 2377,
+ "labels": [
+  {
+   "game": 2377,
+   "id": 36280,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36281,
+   "reasoning": "Asks to wait, rc (recall/ready check); wait request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36282,
+   "reasoning": "Mentions pausing, complaint about mid clashing; pause-related.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36283,
+   "reasoning": "Dismissive 'who cares' toward the pause request.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36284,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36285,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36286,
+   "reasoning": "Draft advice, mildly critical of team but no insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36287,
+   "reasoning": "Insult aimed at the enemy team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36288,
+   "reasoning": "Laughter emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36289,
+   "reasoning": "Game talk, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36291,
+   "reasoning": "Gloating ez top.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36297,
+   "reasoning": "Belittles AM player's play, blaming without direct insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36298,
+   "reasoning": "Sarcastic ez repeated, mocking blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36299,
+   "reasoning": "Telling others not to blame.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36300,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36301,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36302,
+   "reasoning": "Sarcastic mocking of AM pick.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36303,
+   "reasoning": "Calls AM player noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36304,
+   "reasoning": "Insults enemies as crybabies and shit.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36305,
+   "reasoning": "Profane insult toward opponent's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36306,
+   "reasoning": "Self-statement, mildly gloating.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36307,
+   "reasoning": "Mocking blame shouting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36308,
+   "reasoning": "Game info, tips.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36309,
+   "reasoning": "Crude insult jokingly aimed at AM's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36310,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36313,
+   "reasoning": "Plain ty.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36316,
+   "reasoning": "Asks to end, wtf exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36320,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36321,
+   "reasoning": "Mocking AM's pick with nice.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:37:02+00:00"
+}

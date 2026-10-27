@@ -1,0 +1,89 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2173,
+ "labels": [
+  {
+   "game": 2173,
+   "id": 33015,
+   "reasoning": "Says 'rekt' without a clearly identified target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33017,
+   "reasoning": "Invites opponents to push while joking about his team's surrender.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33018,
+   "reasoning": "Sarcastically mocks opponents for needing Roshan before pushing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33019,
+   "reasoning": "Jokes about a player taking cheese; no clear insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33020,
+   "reasoning": "Asks teammates to defend; profanity is an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33021,
+   "reasoning": "Concedes the game and tells opponents to finish.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33023,
+   "reasoning": "Gloats to opponents that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33024,
+   "reasoning": "Belittles the opponent's Undying pick as lame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33025,
+   "reasoning": "Explains that the hero was randomly selected.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33026,
+   "reasoning": "Calls the Undying–Venomancer combination easy, mocking the opposing picks.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33027,
+   "reasoning": "Continues his explanation without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:33:34+00:00"
+}

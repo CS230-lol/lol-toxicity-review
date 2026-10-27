@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2700,
+ "labels": [
+  {
+   "game": 2700,
+   "id": 40497,
+   "reasoning": "asks wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40498,
+   "reasoning": "asks wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40499,
+   "reasoning": "agreement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40500,
+   "reasoning": "thanks",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40501,
+   "reasoning": "about waiting",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40503,
+   "reasoning": "laugh apology",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40504,
+   "reasoning": "wait plus insult at enemies",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40505,
+   "reasoning": "complaint about waiting",
+   "label": "A",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40506,
+   "reasoning": "pause request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40507,
+   "reasoning": "about pause",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40508,
+   "reasoning": "exclamation",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40509,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40510,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40511,
+   "reasoning": "banter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40512,
+   "reasoning": "provocation to pudge",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40513,
+   "reasoning": "reply",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40514,
+   "reasoning": "quitting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40515,
+   "reasoning": "report suggestion",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2700,
+   "id": 40516,
+   "reasoning": "agreement laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40517,
+   "reasoning": "insult fcker",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40518,
+   "reasoning": "profanity at chaos",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40519,
+   "reasoning": "gloating at legion",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40521,
+   "reasoning": "taunt",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40522,
+   "reasoning": "retort",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40523,
+   "reasoning": "fuck yourself",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40524,
+   "reasoning": "sarcastic retort",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40525,
+   "reasoning": "fuck yourself",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40526,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40527,
+   "reasoning": "game talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40528,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40529,
+   "reasoning": "ggwp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40530,
+   "reasoning": "noob",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40531,
+   "reasoning": "end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40532,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40533,
+   "reasoning": "wp",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40534,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40535,
+   "reasoning": "laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40537,
+   "reasoning": "bragging",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40539,
+   "reasoning": "dismissive",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40541,
+   "reasoning": "ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40542,
+   "reasoning": "mocking mmr",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40543,
+   "reasoning": "insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40544,
+   "reasoning": "kys",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40545,
+   "reasoning": "dismissive",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40546,
+   "reasoning": "fuck yourself",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2700,
+   "id": 40547,
+   "reasoning": "laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40548,
+   "reasoning": "laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40549,
+   "reasoning": "laugh",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2700,
+   "id": 40550,
+   "reasoning": "retort",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2700,
+   "id": 40551,
+   "reasoning": "laugh",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:39:42+00:00"
+}

@@ -1,0 +1,166 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1024,
+ "labels": [
+  {
+   "game": 1024,
+   "id": 16611,
+   "reasoning": "Announces teleporting out.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16613,
+   "reasoning": "Expresses frustration and asks another player why.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16614,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16615,
+   "reasoning": "Exclaims at Nyx without directly insulting them.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16616,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16617,
+   "reasoning": "Directs a profane insult at Nyx.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16618,
+   "reasoning": "Complains about the ring and its usefulness.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16619,
+   "reasoning": "Calls Nyx stupid for hunting despite the enemy's gem.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16620,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16622,
+   "reasoning": "Says Nyx was reported and calls them a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16623,
+   "reasoning": "Questions a player's poor score during the argument.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16624,
+   "reasoning": "Dismisses the score and belittles the other player's play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16625,
+   "reasoning": "Laughs during the dispute without adding an insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16626,
+   "reasoning": "Sarcastically mocks the other player's ability to learn.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16628,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16629,
+   "reasoning": "Says good game and mentions lag.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16630,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16631,
+   "reasoning": "Calls Tinker pro, with no clear evidence of sarcasm.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16632,
+   "reasoning": "Says 'FU' to another player after mentioning a disconnect.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1024,
+   "id": 16633,
+   "reasoning": "Calls it a nice game with a smiley.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1024,
+   "id": 16634,
+   "reasoning": "Suggests a different player would have been better.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1024,
+   "id": 16636,
+   "reasoning": "Calls the mid player stupid.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:31:40+00:00"
+}

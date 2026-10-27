@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660282098,
+ "labels": [
+  {
+   "game": 5660282098,
+   "id": 0,
+   "reasoning": "Question about champion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 114,
+   "reasoning": "Confusion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 128,
+   "reasoning": "Blaming jungler; diff convention.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 186,
+   "reasoning": "Sarcastic thanks for giving soul.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 206,
+   "reasoning": "Mocking Varus's flash use.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 220,
+   "reasoning": "Sarcastic thanks for baron.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 221,
+   "reasoning": "Reply YW.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 222,
+   "reasoning": "Heart emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660282098,
+   "id": 252,
+   "reasoning": "Taunting enemies to run.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 307,
+   "reasoning": "Telling teammate to get better at Brand; belittling.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660282098,
+   "id": 314,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:48:20+00:00"
+}

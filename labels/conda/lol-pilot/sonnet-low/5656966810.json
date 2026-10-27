@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5656966810,
+ "labels": [
+  {
+   "game": 5656966810,
+   "id": 9,
+   "reasoning": "Playful taunt at start of game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5656966810,
+   "id": 141,
+   "reasoning": "Blames jungler with 'gap', no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5656966810,
+   "id": 323,
+   "reasoning": "Plain gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:17+00:00"
+}

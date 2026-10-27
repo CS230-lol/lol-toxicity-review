@@ -1,0 +1,327 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 592,
+ "labels": [
+  {
+   "game": 592,
+   "id": 9429,
+   "reasoning": "Greeting to a hero.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9430,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9431,
+   "reasoning": "Insulting 'fucking bash lord' aimed at a player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9432,
+   "reasoning": "Greeting and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9433,
+   "reasoning": "Exclamation about a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9434,
+   "reasoning": "Encouragement to come back.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9435,
+   "reasoning": "Mild taunt, ambiguous.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9436,
+   "reasoning": "Statement about losing.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9437,
+   "reasoning": "Smiley.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9438,
+   "reasoning": "Calls friend stupid, though joking.",
+   "label": "E",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9439,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9441,
+   "reasoning": "Standard gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9442,
+   "reasoning": "Rip.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9443,
+   "reasoning": "Insults own team.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 592,
+   "id": 9444,
+   "reasoning": "Empty message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9445,
+   "reasoning": "Blaming Lina's laning, no insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9446,
+   "reasoning": "Defending, game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9449,
+   "reasoning": "Sarcastic blame remark.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9450,
+   "reasoning": "Joking blame on a player.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9451,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9453,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9454,
+   "reasoning": "Sarcastic/mocking comment on a play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9455,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9456,
+   "reasoning": "Game comment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9457,
+   "reasoning": "Banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9458,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9459,
+   "reasoning": "Gloating about winning a fight.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9460,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9461,
+   "reasoning": "Laughing at riki.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9462,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9463,
+   "reasoning": "Question about game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9465,
+   "reasoning": "Mocking the enemy team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9466,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9467,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9468,
+   "reasoning": "Gloating 'get rekt son'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9469,
+   "reasoning": "Told-you-so about teammate.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9470,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9471,
+   "reasoning": "Clarification.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9472,
+   "reasoning": "Laughter at Zeus.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9473,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9474,
+   "reasoning": "Yolo.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9475,
+   "reasoning": "wp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9476,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 592,
+   "id": 9479,
+   "reasoning": "Sarcastic 'pro pick'.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 592,
+   "id": 9480,
+   "reasoning": "Sarcastic 'riki pro' with laughter.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:35:46+00:00"
+}

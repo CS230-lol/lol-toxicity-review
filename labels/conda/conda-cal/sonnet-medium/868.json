@@ -1,0 +1,68 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-medium",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "medium",
+ "context": "compact",
+ "game_id": 868,
+ "labels": [
+  {
+   "game": 868,
+   "id": 14215,
+   "reasoning": "Calls someone noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14216,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14217,
+   "reasoning": "gg end.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14219,
+   "reasoning": "Agreement and ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14220,
+   "reasoning": "Self-claim, banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14221,
+   "reasoning": "Calls him noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 868,
+   "id": 14222,
+   "reasoning": "Question and laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 868,
+   "id": 14223,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:46+00:00"
+}

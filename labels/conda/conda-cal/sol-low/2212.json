@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2212,
+ "labels": [
+  {
+   "game": 2212,
+   "id": 33469,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33471,
+   "reasoning": "Mocks WR as an account buyer, following an explicit insult.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33473,
+   "reasoning": "An untargeted expression of surprise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33474,
+   "reasoning": "Says to end the game; mentions being AFK.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33475,
+   "reasoning": "Urges teammates to kill the opponents and end; profanity is an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33476,
+   "reasoning": "A greeting without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33477,
+   "reasoning": "Reminds a teammate to defend home.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33479,
+   "reasoning": "Teases opponents for fighting megas instead of ending.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33480,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33481,
+   "reasoning": "Jokes that opponents keep targeting the speaker.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33482,
+   "reasoning": "Asks teammates to defend against megas.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33483,
+   "reasoning": "Comments on Alchemist's incoming farm.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33484,
+   "reasoning": "Sarcastically calls WR MVP while blaming him for worsening the game.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33485,
+   "reasoning": "Credits QOP for the early game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33487,
+   "reasoning": "Asks teammates to defend base.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33488,
+   "reasoning": "Sings a song lyric.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33489,
+   "reasoning": "Continues the song lyric.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33490,
+   "reasoning": "Gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33491,
+   "reasoning": "Taunts opponents with their apparent rating loss.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33492,
+   "reasoning": "A smiley without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33493,
+   "reasoning": "Comments that Undying is very tanky; profanity emphasizes the observation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33494,
+   "reasoning": "Expresses relief that the game ended.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2212,
+   "id": 33495,
+   "reasoning": "Likely asks others to commend Undying, misspelling 'commend'.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2212,
+   "id": 33496,
+   "reasoning": "Taunts opponents about losing rating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2212,
+   "id": 33498,
+   "reasoning": "Insults a team's intelligence as '1k brains'.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2212,
+   "id": 33499,
+   "reasoning": "Sad face and laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:34:11+00:00"
+}

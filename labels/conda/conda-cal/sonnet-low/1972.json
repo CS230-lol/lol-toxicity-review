@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1972,
+ "labels": [
+  {
+   "game": 1972,
+   "id": 30250,
+   "reasoning": "End request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30251,
+   "reasoning": "Ez-style gloating.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30252,
+   "reasoning": "Insulting the player's mother.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30253,
+   "reasoning": "Neutral.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30254,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30255,
+   "reasoning": "Tagalog profanity and bobo insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30256,
+   "reasoning": "Demeaning nationality insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30257,
+   "reasoning": "Mocking sad, BH.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30259,
+   "reasoning": "Typo/unclear.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30260,
+   "reasoning": "Calls the enemy team noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1972,
+   "id": 30262,
+   "reasoning": "Retort, mild provocation.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1972,
+   "id": 30264,
+   "reasoning": "ggwp.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1972,
+   "id": 30266,
+   "reasoning": "ggwp and leaving.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:29:04+00:00"
+}

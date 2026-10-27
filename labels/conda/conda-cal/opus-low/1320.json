@@ -1,0 +1,124 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1320,
+ "labels": [
+  {
+   "game": 1320,
+   "id": 20868,
+   "reasoning": "wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1320,
+   "id": 20869,
+   "reasoning": "unclear",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20870,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20871,
+   "reasoning": "calls enemies idiots",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20872,
+   "reasoning": "bare question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20873,
+   "reasoning": "bare question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20874,
+   "reasoning": "calls enemies idiots",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20875,
+   "reasoning": "gloating ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20876,
+   "reasoning": "mocking enemies",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20878,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20879,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20880,
+   "reasoning": "ez gloat",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20881,
+   "reasoning": "idiots, misspelled, aimed at enemies",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1320,
+   "id": 20884,
+   "reasoning": "commend request, with gloating",
+   "label": "A",
+   "context_label": "I"
+  },
+  {
+   "game": 1320,
+   "id": 20885,
+   "reasoning": "reaction",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1320,
+   "id": 20886,
+   "reasoning": "bare question",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:38:26+00:00"
+}

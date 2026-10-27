@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 637,
+ "labels": [
+  {
+   "game": 637,
+   "id": 10172,
+   "reasoning": "Belittles teammate lina's play and blames feeding, no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10174,
+   "reasoning": "Agreement with teammate, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10175,
+   "reasoning": "Means wait, an action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 637,
+   "id": 10176,
+   "reasoning": "Confused question, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10177,
+   "reasoning": "Sarcastic mock of enemy's run.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10178,
+   "reasoning": "Reaction, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10179,
+   "reasoning": "Bare question, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10180,
+   "reasoning": "Telling razor player to chill, mild and not insulting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10181,
+   "reasoning": "Laughter, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10184,
+   "reasoning": "Thanks, friendly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10185,
+   "reasoning": "Game-end message and thanks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10186,
+   "reasoning": "Mocks mid player as too fail, no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10187,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10188,
+   "reasoning": "Belittles carry player's performance, no profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10189,
+   "reasoning": "Mocks mid and carry as too fail.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10190,
+   "reasoning": "Mocking sad remark about teammates.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10191,
+   "reasoning": "Sarcastic ez jab at enemy botlane.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10193,
+   "reasoning": "Taunt at enemy, boastful, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10194,
+   "reasoning": "Praise for mirana, no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 637,
+   "id": 10195,
+   "reasoning": "Ez mocking enemy katushka player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 637,
+   "id": 10196,
+   "reasoning": "Agreement with ez mock, playful.",
+   "label": "O",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:21:39+00:00"
+}

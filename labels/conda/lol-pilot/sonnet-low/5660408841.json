@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660408841,
+ "labels": [
+  {
+   "game": 5660408841,
+   "id": 99,
+   "reasoning": "Unclear game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660408841,
+   "id": 169,
+   "reasoning": "Bare question mark; after killing P8 it is mild mockery.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660408841,
+   "id": 295,
+   "reasoning": "Game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660408841,
+   "id": 302,
+   "reasoning": "Friendly gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:48:23+00:00"
+}

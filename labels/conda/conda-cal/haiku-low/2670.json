@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2670,
+ "labels": [
+  {
+   "game": 2670,
+   "id": 40143,
+   "reasoning": "Requests report of Timber; reporting action.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2670,
+   "id": 40145,
+   "reasoning": "Exclamation 'wtf' not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40146,
+   "reasoning": "Sarcastic 'nice reaction' plus 'noob' aimed at opponent.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40147,
+   "reasoning": "Calls opponent 'kid' mockingly; no explicit profanity.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40148,
+   "reasoning": "Laughter, mocking tone possibly at opponents but no insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40149,
+   "reasoning": "Exclamation 'WHAT'; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40150,
+   "reasoning": "Mocks teammate's low assists score for Timber.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2670,
+   "id": 40151,
+   "reasoning": "'stfu' insult aimed at teammate plus ez mockery.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40152,
+   "reasoning": "Neutral acknowledgement 'Ok'.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40153,
+   "reasoning": "Calls opponent 'noob' aimed at a person.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2670,
+   "id": 40155,
+   "reasoning": "Asks player to leave politely; no insult, but pressure to quit.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40156,
+   "reasoning": "Laughter-like 'lol' with no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40157,
+   "reasoning": "Asks player to leave and go end; pushy but no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2670,
+   "id": 40158,
+   "reasoning": "Post-game gg wp with 'ez game' mocking the loss.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:23:00+00:00"
+}

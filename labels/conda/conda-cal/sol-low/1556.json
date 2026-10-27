@@ -1,0 +1,96 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1556,
+ "labels": [
+  {
+   "game": 1556,
+   "id": 24226,
+   "reasoning": "Says 'GG' without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24229,
+   "reasoning": "Mocks P4 for arriving at runes late.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24230,
+   "reasoning": "Questions a teammate's decision to deny Shadow Fiend an item.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24231,
+   "reasoning": "Complains about Moon Shard with untargeted profanity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24232,
+   "reasoning": "Says 'gg' without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24234,
+   "reasoning": "Calls the mid player a noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1556,
+   "id": 24235,
+   "reasoning": "Explains why Shadow Fiend did not take Aegis.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24236,
+   "reasoning": "Clarifies to Shadow Fiend that the prior insult targeted someone else.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24237,
+   "reasoning": "Asks to watch another player's stream; context suggests a jab at their play.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24238,
+   "reasoning": "Belittles the player's stream by invoking a low matchmaking rank.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1556,
+   "id": 24240,
+   "reasoning": "A variant of 'gg' without an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1556,
+   "id": 24241,
+   "reasoning": "Says 'GG' without targeting anyone.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:32:26+00:00"
+}

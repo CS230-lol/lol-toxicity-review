@@ -1,0 +1,26 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660342454,
+ "labels": [
+  {
+   "game": 5660342454,
+   "id": 265,
+   "reasoning": "Laughter without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660342454,
+   "id": 533,
+   "reasoning": "Asks about a pentakill; neutral game question.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:50:54+00:00"
+}

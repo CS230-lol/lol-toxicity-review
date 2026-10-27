@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2453,
+ "labels": [
+  {
+   "game": 2453,
+   "id": 37280,
+   "reasoning": "Asks others to wait for an AFK teammate.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37281,
+   "reasoning": "Reports team is AFK; no clear toxic intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37283,
+   "reasoning": "Ordinary “gg.”",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37284,
+   "reasoning": "Coordinates a quick push and next match; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37285,
+   "reasoning": "Directly insults the recipient with “fuck you.”",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2453,
+   "id": 37286,
+   "reasoning": "Requests that opponents let them push.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37287,
+   "reasoning": "Sarcastic praise mocks AM's blink into stun.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37288,
+   "reasoning": "Laughter; no clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37290,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37291,
+   "reasoning": "Asks whether someone is coming; game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37292,
+   "reasoning": "Confirms they are coming.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37293,
+   "reasoning": "Reports a disconnect and urges action; no toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37294,
+   "reasoning": "Questions why the team is not defending; gameplay complaint.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37295,
+   "reasoning": "“Ez” gloats at opponents.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:26:24+00:00"
+}

@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2005,
+ "labels": [
+  {
+   "game": 2005,
+   "id": 30683,
+   "reasoning": "Asks players to wait; the ambiguous aside is not clearly aimed as an insult.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30684,
+   "reasoning": "Politely asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30688,
+   "reasoning": "Profanity is an exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30689,
+   "reasoning": "Comments on the match rating without clearly attacking anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30691,
+   "reasoning": "Asks others to play fairly during the pause dispute.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30692,
+   "reasoning": "Announces opposition to pausing.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30693,
+   "reasoning": "Profanity alone is an exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30694,
+   "reasoning": "Praises Bara; no bad play is established by the chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30697,
+   "reasoning": "Asks others to wait, then laughs.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30698,
+   "reasoning": "Joins the joking discussion about not pausing.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30699,
+   "reasoning": "Gives advice not to buy Heart.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30701,
+   "reasoning": "Jokingly asks teammates to commend him if they fail.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30704,
+   "reasoning": "Laughs at the exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30706,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30707,
+   "reasoning": "Expresses confusion.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30708,
+   "reasoning": "Tells WR they owe him a favor; not clearly demeaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30709,
+   "reasoning": "Offers a conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30710,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30711,
+   "reasoning": "Laughs without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30712,
+   "reasoning": "Offers conventional good-game praise.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30713,
+   "reasoning": "Asks others to commend him.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30715,
+   "reasoning": "Profanity is an exclamation, not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30716,
+   "reasoning": "Expresses affection, not hostility.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30717,
+   "reasoning": "Laughs at the closing exchange.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30718,
+   "reasoning": "Sends punctuation without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:33:34+00:00"
+}

@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1641,
+ "labels": [
+  {
+   "game": 1641,
+   "id": 25574,
+   "reasoning": "Asks how long the wait will be; no target or toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25575,
+   "reasoning": "Sexual joke in reply; not aimed as an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25577,
+   "reasoning": "Unclear single-letter message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25580,
+   "reasoning": "Unclear fragments; no discernible toxic intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25581,
+   "reasoning": "Neutral reaction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25582,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25583,
+   "reasoning": "Suggests ending the game; not a report, pause, wait, or remake request.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25584,
+   "reasoning": "Bare number with no clear target or meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25585,
+   "reasoning": "Mocks AM as poor, belittling a player.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25586,
+   "reasoning": "Laughter/slang without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25587,
+   "reasoning": "Unclear abbreviation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25588,
+   "reasoning": "Single letter without discernible intent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25589,
+   "reasoning": "Complains teammates are making the speaker mad; no direct insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25592,
+   "reasoning": "Frustrated exclamation and status update, not directed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25593,
+   "reasoning": "Complains about inability to buy back; game-related statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25594,
+   "reasoning": "Laughter without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25595,
+   "reasoning": "Asks for a game action from teammates.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25596,
+   "reasoning": "Calls an unspecified player a noob, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25597,
+   "reasoning": "Laughter and sad emotes without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25599,
+   "reasoning": "Laughter and sad emotes without a clear target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25600,
+   "reasoning": "Says GG to AM; no clear mockery from wording alone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1641,
+   "id": 25601,
+   "reasoning": "Calls an unspecified player a noob, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1641,
+   "id": 25602,
+   "reasoning": "Says ez, gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25603,
+   "reasoning": "Says ez, gloating at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 1641,
+   "id": 25605,
+   "reasoning": "Complains about mid's items and late item timing; game criticism.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:11+00:00"
+}

@@ -1,0 +1,215 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2377,
+ "labels": [
+  {
+   "game": 2377,
+   "id": 36280,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36281,
+   "reasoning": "asks wait, reconnect",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36282,
+   "reasoning": "pause talk",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2377,
+   "id": 36283,
+   "reasoning": "dismissive about pause",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36284,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36285,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36286,
+   "reasoning": "mocking enemy draft",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36287,
+   "reasoning": "insults own team",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36288,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36289,
+   "reasoning": "cosmetic talk",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36291,
+   "reasoning": "gloating ez",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36297,
+   "reasoning": "belittles AM teammate play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36298,
+   "reasoning": "ez mockery",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36299,
+   "reasoning": "discourages blame",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36300,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36301,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36302,
+   "reasoning": "sarcastic mocking AM",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36303,
+   "reasoning": "noob insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36304,
+   "reasoning": "insults enemy team",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36305,
+   "reasoning": "profane insult",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36306,
+   "reasoning": "statement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36307,
+   "reasoning": "mocking blame",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2377,
+   "id": 36308,
+   "reasoning": "game info",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36309,
+   "reasoning": "abusive at AM",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2377,
+   "id": 36310,
+   "reasoning": "greeting",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36313,
+   "reasoning": "thanks",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36316,
+   "reasoning": "asks end",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36320,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2377,
+   "id": 36321,
+   "reasoning": "sarcastic about AM",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:39:17+00:00"
+}

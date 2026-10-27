@@ -1,0 +1,26 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660234160,
+ "labels": [
+  {
+   "game": 5660234160,
+   "id": 208,
+   "reasoning": "Standalone question mark with no explicit target.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660234160,
+   "id": 424,
+   "reasoning": "P10 sends a routine good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:29+00:00"
+}

@@ -1,0 +1,159 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 441,
+ "labels": [
+  {
+   "game": 441,
+   "id": 6530,
+   "reasoning": "Wishes everyone good luck.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6531,
+   "reasoning": "Explains the dire team's random picks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6532,
+   "reasoning": "Acknowledges the previous message.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6533,
+   "reasoning": "Jokes approvingly about random picks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6534,
+   "reasoning": "Comments on dire's lineup and Lina's pick without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6536,
+   "reasoning": "Agrees with teammate's earlier response; no insult in this utterance.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6537,
+   "reasoning": "Jokes about Gabe Newell rewarding brave random picks.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6538,
+   "reasoning": "Coordinates with teammate about Anti-Mage.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6539,
+   "reasoning": "Mentions an in-game item.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6540,
+   "reasoning": "Tells teammates he is heading mid.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6541,
+   "reasoning": "Informs players that Morphling disconnected.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6542,
+   "reasoning": "Ambiguous remark about Morphling, without clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6543,
+   "reasoning": "Questions someone's hero choice, implicitly belittling it.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6544,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6545,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6546,
+   "reasoning": "Laughs while sarcastically calling the game hard.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6547,
+   "reasoning": "Sarcastically thanks Morphling and mocks his expected rewards.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 441,
+   "id": 6548,
+   "reasoning": "Asks opponents to finish the match.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6552,
+   "reasoning": "Comments that someone is tanky.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6553,
+   "reasoning": "Congratulates opponents on their deserved win.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 441,
+   "id": 6554,
+   "reasoning": "Offers a friendly good game.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:30:41+00:00"
+}

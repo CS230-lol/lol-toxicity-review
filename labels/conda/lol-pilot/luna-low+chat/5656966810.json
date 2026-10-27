@@ -1,0 +1,33 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5656966810,
+ "labels": [
+  {
+   "game": 5656966810,
+   "id": 9,
+   "reasoning": "P1 playfully challenges someone; no clear insult or target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5656966810,
+   "id": 141,
+   "reasoning": "P5 blames the jungle role for repeated losses.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5656966810,
+   "id": 323,
+   "reasoning": "P7 offers a conventional good-game message.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:49:16+00:00"
+}

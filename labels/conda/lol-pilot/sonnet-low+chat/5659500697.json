@@ -1,0 +1,68 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659500697,
+ "labels": [
+  {
+   "game": 5659500697,
+   "id": 147,
+   "reasoning": "Meaningless fragment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 237,
+   "reasoning": "Honor request for teammate plus sarcastic 'game winning engage' mocking j4.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659500697,
+   "id": 244,
+   "reasoning": "Game talk about his top laner.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 248,
+   "reasoning": "Score question, mild mockery possible.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659500697,
+   "id": 249,
+   "reasoning": "Comment about teammate deserving loss; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 259,
+   "reasoning": "Sarcastic 'game winning engage' mocking j4, plus honor.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659500697,
+   "id": 369,
+   "reasoning": "Complaint about champion, not a person.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659500697,
+   "id": 380,
+   "reasoning": "Variant of gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:42+00:00"
+}

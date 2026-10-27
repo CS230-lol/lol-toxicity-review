@@ -1,0 +1,131 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 98,
+ "labels": [
+  {
+   "game": 98,
+   "id": 1072,
+   "reasoning": "Single word 'Sec', no insult or mockery; game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1073,
+   "reasoning": "Asks teammate mepo whether their farm is fine; a plain question, not insulting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1074,
+   "reasoning": "Telling teammate to finish and announcing being AFK; no insult or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1075,
+   "reasoning": "Plain 'gg' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1076,
+   "reasoning": "Telling teammate to finish and announcing AFK; no insulting words.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1079,
+   "reasoning": "Short 'OK?' after the surrender talk; no mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1080,
+   "reasoning": "Belittles teammate shaker's play ('so bad') without an insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1081,
+   "reasoning": "Mocks teammates by telling them to gg, followed by laughing emote.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1082,
+   "reasoning": "Continues blaming teammate druid; belittling but no insulting word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1083,
+   "reasoning": "'pls' with laughing emote, mocking a teammate's request.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1084,
+   "reasoning": "Sarcastic 'what a great sylla' mocking teammates' play.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1085,
+   "reasoning": "Sarcastic jab that the druid plays for the challenge; mocks teammate.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1088,
+   "reasoning": "'ez mid' gloating at the enemy mid player, plus gg.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1089,
+   "reasoning": "Plain 'gg' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1090,
+   "reasoning": "Plain 'gg' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 98,
+   "id": 1091,
+   "reasoning": "Mocks teammate shaker's mid play with 'rofl'; belittling without insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 98,
+   "id": 1092,
+   "reasoning": "'gg ez' gloating at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:21:39+00:00"
+}

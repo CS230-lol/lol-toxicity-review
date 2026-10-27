@@ -1,0 +1,159 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5660438990,
+ "labels": [
+  {
+   "game": 5660438990,
+   "id": 5,
+   "reasoning": "P1 threatens an opponent with “I’ll get you,” without a clear insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 16,
+   "reasoning": "P6 requests reporting Pyke.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5660438990,
+   "id": 25,
+   "reasoning": "P10 sends a heart emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 28,
+   "reasoning": "P6 sends a bare question mark; no context establishes a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 29,
+   "reasoning": "P10 laughs; no clear target or derision.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 34,
+   "reasoning": "P6 sends a bare question mark; no context establishes a target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 62,
+   "reasoning": "P6 says “OKAY,” with no toxic meaning apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 82,
+   "reasoning": "P2 laughs; no clear target or derision.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 89,
+   "reasoning": "P6 calls someone trash, then taunts them about giving stacks.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660438990,
+   "id": 114,
+   "reasoning": "P10 sends a heart emoticon.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 116,
+   "reasoning": "P6 mocks an opponent’s intentional feeding.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 125,
+   "reasoning": "P4 comments on lucky critical hits; game-related complaint, not personal attack.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 132,
+   "reasoning": "P6 belittles P4’s chances and gloats about a lethality advantage.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 152,
+   "reasoning": "P6 mocks P4 for getting a first kill only when P6 was not fighting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 180,
+   "reasoning": "P4 gloats about winning despite a numerical disadvantage.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 181,
+   "reasoning": "P6 says “ERZ,” apparently an “easy” taunt.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 182,
+   "reasoning": "P7 says “g,” likely a brief good-game sign-off.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 183,
+   "reasoning": "P10 says good game; routine sign-off.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 185,
+   "reasoning": "P6 taunts the opposing team with “EZ.”",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660438990,
+   "id": 186,
+   "reasoning": "P8 says good game; routine sign-off.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660438990,
+   "id": 187,
+   "reasoning": "P6 taunts the opposing team with “EZ.”",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:51:04+00:00"
+}

@@ -1,0 +1,397 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659792621,
+ "labels": [
+  {
+   "game": 5659792621,
+   "id": 0,
+   "reasoning": "Rank question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 1,
+   "reasoning": "Joke answer.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 2,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 3,
+   "reasoning": "Self-deprecating.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 5,
+   "reasoning": "Banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 6,
+   "reasoning": "Joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 7,
+   "reasoning": "Stat claim.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 8,
+   "reasoning": "Banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 9,
+   "reasoning": "Banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 10,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 11,
+   "reasoning": "Laughing question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 12,
+   "reasoning": "Claim.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 18,
+   "reasoning": "Complaint about tower.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 64,
+   "reasoning": "Lag complaint, wtf exclamation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 65,
+   "reasoning": "Belittles teammate/enemy mildly.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 66,
+   "reasoning": "Belittles enemy renekton, no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 67,
+   "reasoning": "Self-deprecating.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 72,
+   "reasoning": "Banter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 74,
+   "reasoning": "Banter question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 77,
+   "reasoning": "Answer.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 86,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 102,
+   "reasoning": "Exclamation of frustration, not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 105,
+   "reasoning": "Game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 109,
+   "reasoning": "Fuck you aimed at player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 110,
+   "reasoning": "Complaint about game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 113,
+   "reasoning": "Calls play stupid, aimed at player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 120,
+   "reasoning": "gtfo telling someone off, laughing.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 126,
+   "reasoning": "Sarcastic mocking of flash.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 128,
+   "reasoning": "Sarcastic blame.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 131,
+   "reasoning": "Self-blame.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 163,
+   "reasoning": "Bro, lol.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 166,
+   "reasoning": "Sarcastic insane, ggf.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 191,
+   "reasoning": "Mocks kids; hostile.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 197,
+   "reasoning": "Joke.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 202,
+   "reasoning": "Provoking question about low rank.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 209,
+   "reasoning": "Sarcastic retort.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 213,
+   "reasoning": "Condescending, says they should be higher rank.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 221,
+   "reasoning": "Emote.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 223,
+   "reasoning": "Is this guy slow, mocking.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 228,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 230,
+   "reasoning": "Explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 232,
+   "reasoning": "Excuse.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 235,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 236,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 240,
+   "reasoning": "Argument, profanity not aimed.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 250,
+   "reasoning": "Explanation.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 259,
+   "reasoning": "Greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 260,
+   "reasoning": "Mocks P6 for losing to Riven.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659792621,
+   "id": 261,
+   "reasoning": "Fragment.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 262,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 265,
+   "reasoning": "Crude insult aimed at enemy plus real ez gloating.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659792621,
+   "id": 296,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 298,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 301,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659792621,
+   "id": 303,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:47:52+00:00"
+}

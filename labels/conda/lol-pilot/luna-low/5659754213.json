@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5659754213,
+ "labels": [
+  {
+   "game": 5659754213,
+   "id": 295,
+   "reasoning": "P8’s “uh” has no apparent target or toxic meaning.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659754213,
+   "id": 612,
+   "reasoning": "P2 requests a report of top for alleged sabotage.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 5659754213,
+   "id": 622,
+   "reasoning": "P8 says gg without a clear toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659754213,
+   "id": 623,
+   "reasoning": "P10 says gg without a clear toxic target.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:45:55+00:00"
+}

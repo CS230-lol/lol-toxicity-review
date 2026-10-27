@@ -1,0 +1,117 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 5660245705,
+ "labels": [
+  {
+   "game": 5660245705,
+   "id": 78,
+   "reasoning": "P4 asks teammates to return to base faster; game coordination.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 166,
+   "reasoning": "P3 mocks Syndra as an inactive farmer after repeated lane kills.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 232,
+   "reasoning": "P3 questions enemies’ respect for Locke’s damage; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 240,
+   "reasoning": "P10 asks a bare question; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 243,
+   "reasoning": "P3 references an opponent’s flash; ordinary game talk.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 265,
+   "reasoning": "P3 tells a pursuer to go away and compares them to a roach.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5660245705,
+   "id": 342,
+   "reasoning": "P4 thanks Caitlyn, then corrects the name; friendly response after a kill.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 352,
+   "reasoning": "P9’s carrot remark is unclear and not clearly aimed as an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 386,
+   "reasoning": "P3 laughs; no target or mockery evident.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 500,
+   "reasoning": "P3 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 537,
+   "reasoning": "P2 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 550,
+   "reasoning": "P4 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 554,
+   "reasoning": "P3 says good games; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5660245705,
+   "id": 556,
+   "reasoning": "P9 gloats that the game was easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5660245705,
+   "id": 558,
+   "reasoning": "P10 says good game; conventional farewell.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:46:49+00:00"
+}

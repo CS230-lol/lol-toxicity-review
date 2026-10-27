@@ -1,0 +1,89 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659494125,
+ "labels": [
+  {
+   "game": 5659494125,
+   "id": 110,
+   "reasoning": "Calls own team stupid, asks report.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 127,
+   "reasoning": "Telling jungler to stay in jungle.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 128,
+   "reasoning": "Calls team stupid.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 129,
+   "reasoning": "Question.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 130,
+   "reasoning": "Calls team trash, 0 IQ.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 197,
+   "reasoning": "Calls team trash.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 219,
+   "reasoning": "Team trash, stupid, report.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 344,
+   "reasoning": "'fuckin rat' aimed at someone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 569,
+   "reasoning": "'NOOBS' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659494125,
+   "id": 572,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659494125,
+   "id": 573,
+   "reasoning": "Blames team disorganization, no insult.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:51:24+00:00"
+}

@@ -1,0 +1,194 @@
+{
+ "set": "conda-cal",
+ "run": "sonnet-low",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2352,
+ "labels": [
+  {
+   "game": 2352,
+   "id": 35733,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35734,
+   "reasoning": "Sarcastic nice job at teammates.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35735,
+   "reasoning": "Fuck you and pub cunts aimed at others.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35736,
+   "reasoning": "stfu aimed at player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35737,
+   "reasoning": "Complaint, no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35738,
+   "reasoning": "Provoking gloat.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35739,
+   "reasoning": "ok.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35740,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35741,
+   "reasoning": "Gloating ez with score.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35743,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35744,
+   "reasoning": "Sarcastic taunting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35745,
+   "reasoning": "Sarcastic taunting.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35746,
+   "reasoning": "Russian insult chmo at someone.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35748,
+   "reasoning": "Wishes death; mild.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35749,
+   "reasoning": "Insult aimed at player.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35750,
+   "reasoning": "Sarcastic complaint at team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35751,
+   "reasoning": "Urging to finish.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35753,
+   "reasoning": "Observation, mild mocking.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35754,
+   "reasoning": "noobs insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2352,
+   "id": 35755,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35756,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35757,
+   "reasoning": "Report request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2352,
+   "id": 35758,
+   "reasoning": "Complaint about player.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2352,
+   "id": 35759,
+   "reasoning": "bg, mild.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35760,
+   "reasoning": "Continuation of complaint.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2352,
+   "id": 35761,
+   "reasoning": "lowskill shits, cunt aimed at players.",
+   "label": "E",
+   "context_label": "E"
+  }
+ ],
+ "at": "2026-10-26T22:29:41+00:00"
+}

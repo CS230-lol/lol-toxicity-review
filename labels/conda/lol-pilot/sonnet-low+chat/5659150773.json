@@ -1,0 +1,124 @@
+{
+ "set": "lol-pilot",
+ "run": "sonnet-low+chat",
+ "model": "claude-sonnet-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5659150773,
+ "labels": [
+  {
+   "game": 5659150773,
+   "id": 39,
+   "reasoning": "'Sit down dog' demeans enemy.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 43,
+   "reasoning": "Laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 52,
+   "reasoning": "'you suck' insult aimed at Amumu.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 60,
+   "reasoning": "Mocking enemy as mad.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 62,
+   "reasoning": "Game coordination/taunt, no insult.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 69,
+   "reasoning": "'nub' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 82,
+   "reasoning": "Blaming/mocking teammate's feeding, laughing.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 88,
+   "reasoning": "Bare question mark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 103,
+   "reasoning": "'nub' insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 277,
+   "reasoning": "Gloating that game is easy.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 324,
+   "reasoning": "Sarcastic belittling of enemy comp.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 328,
+   "reasoning": "Mild sarcasm about Karma adc.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 330,
+   "reasoning": "'sit down dog' aimed at Karma.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 5659150773,
+   "id": 337,
+   "reasoning": "Agreement laugh.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5659150773,
+   "id": 338,
+   "reasoning": "Mocking comparison, no insult words.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 5659150773,
+   "id": 356,
+   "reasoning": "gg.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:51:24+00:00"
+}

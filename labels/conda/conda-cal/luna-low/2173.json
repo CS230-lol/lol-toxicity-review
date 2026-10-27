@@ -1,0 +1,89 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2173,
+ "labels": [
+  {
+   "game": 2173,
+   "id": 33015,
+   "reasoning": "“Rekt” is conventionally labeled other; no clear taunt from chat alone.",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33017,
+   "reasoning": "Sarcastically invites opponents to push after saying they are France.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33018,
+   "reasoning": "Sarcastically mocks opponents for needing Roshan.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33019,
+   "reasoning": "Calls someone a poor cheese lover, a belittling jab.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33020,
+   "reasoning": "Questions defense with standalone “wtf”; not aimed as an insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33021,
+   "reasoning": "Announces the game is over and asks opponents to end it.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33023,
+   "reasoning": "“Ez” gloats at opponents.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33024,
+   "reasoning": "Calls the hero picker lame, mocking their choice.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33025,
+   "reasoning": "Explains that the hero was random; neutral response.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2173,
+   "id": 33026,
+   "reasoning": "“Ez” gloats about the hero matchup; laughter is non-toxic.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2173,
+   "id": 33027,
+   "reasoning": "Neutral continuation of the discussion.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:52+00:00"
+}

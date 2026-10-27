@@ -1,0 +1,61 @@
+{
+ "set": "conda-cal",
+ "run": "sol-low",
+ "model": "gpt-6-sol",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2860,
+ "labels": [
+  {
+   "game": 2860,
+   "id": 42458,
+   "reasoning": "Bare question mark has no clear target or event context.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42459,
+   "reasoning": "Calls teammates retards and idiots while blaming their support play.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42460,
+   "reasoning": "Calls teammates fucking idiots.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2860,
+   "id": 42461,
+   "reasoning": "Expresses dismay without insulting anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42462,
+   "reasoning": "Says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42463,
+   "reasoning": "Says good game to everyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2860,
+   "id": 42464,
+   "reasoning": "Compliments everyone as well played.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:35:06+00:00"
+}

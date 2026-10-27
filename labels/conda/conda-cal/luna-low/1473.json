@@ -1,0 +1,362 @@
+{
+ "set": "conda-cal",
+ "run": "luna-low",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 1473,
+ "labels": [
+  {
+   "game": 1473,
+   "id": 23211,
+   "reasoning": "Asks teammates to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23212,
+   "reasoning": "Asks others to wait.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23213,
+   "reasoning": "Neutral conversational remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23215,
+   "reasoning": "Laughter or exclamation; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23216,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23217,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23218,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23220,
+   "reasoning": "Brief ambiguous game chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23221,
+   "reasoning": "Brief ambiguous game chat.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23222,
+   "reasoning": "Apology without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23223,
+   "reasoning": "Laughter and reaction; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23224,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23225,
+   "reasoning": "Friendly laughter; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23227,
+   "reasoning": "Apology without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23228,
+   "reasoning": "Accepts apology and asks to end the game.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23230,
+   "reasoning": "Apology without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23231,
+   "reasoning": "Calls teammates fuckers, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23232,
+   "reasoning": "Casual remark; no clear target or mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23233,
+   "reasoning": "Requests commendations.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23234,
+   "reasoning": "Calls someone a noob, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23235,
+   "reasoning": "Requests commendation; calls Naga funny without clear mockery.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23236,
+   "reasoning": "Calls a male player a noob, an explicit insult.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 1473,
+   "id": 23238,
+   "reasoning": "Unclear game-related statement; no evident toxicity.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23240,
+   "reasoning": "Requests commendations.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23241,
+   "reasoning": "Praise and laughter; no clear target of mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23242,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23243,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23244,
+   "reasoning": "Calls the game funny; neutral reaction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23246,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23247,
+   "reasoning": "Neutral comment about difficulty.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23248,
+   "reasoning": "Says nice game; no clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23249,
+   "reasoning": "Compliments the players' game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23251,
+   "reasoning": "Surprised exclamation; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23252,
+   "reasoning": "Neutral remark followed by laughter.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23253,
+   "reasoning": "Unclear game-related remark and reaction.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23255,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23256,
+   "reasoning": "Apology without a toxic target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23257,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23258,
+   "reasoning": "Comments about Luna; no explicit insult or clear mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23259,
+   "reasoning": "Reaction and laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23260,
+   "reasoning": "Laughter mentioning Slardar; context does not establish mockery.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23261,
+   "reasoning": "Unclear game-related statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23262,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23263,
+   "reasoning": "Unclear game-related statement.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23264,
+   "reasoning": "Asks to end the game; other text is neutral.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 1473,
+   "id": 23265,
+   "reasoning": "Laughter or exclamation; no target.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23266,
+   "reasoning": "Good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23267,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23268,
+   "reasoning": "Good-game greeting.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 1473,
+   "id": 23272,
+   "reasoning": "Laughter; no target apparent.",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:25:05+00:00"
+}

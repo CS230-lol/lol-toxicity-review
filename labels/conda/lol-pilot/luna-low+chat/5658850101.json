@@ -1,0 +1,40 @@
+{
+ "set": "lol-pilot",
+ "run": "luna-low+chat",
+ "model": "gpt-6-luna",
+ "tool": "codex",
+ "effort": "low",
+ "context": "chat",
+ "game_id": 5658850101,
+ "labels": [
+  {
+   "game": 5658850101,
+   "id": 38,
+   "reasoning": "P1 asks a neutral question about an ability cooldown.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658850101,
+   "id": 446,
+   "reasoning": "P2 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658850101,
+   "id": 448,
+   "reasoning": "P4 says good game.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 5658850101,
+   "id": 449,
+   "reasoning": "P2 says the game was easy, then adds a likely typo.",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:49:16+00:00"
+}

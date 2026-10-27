@@ -1,0 +1,103 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 106,
+ "labels": [
+  {
+   "game": 106,
+   "id": 1194,
+   "reasoning": "Asks teammates to wait; game action request.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1195,
+   "reasoning": "'lol' laughter, not aimed at anyone insultingly.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1196,
+   "reasoning": "Commend request for a teammate.",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 106,
+   "id": 1199,
+   "reasoning": "'haha' laughter; no insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1200,
+   "reasoning": "'fuck' as an exclamation not aimed at anyone.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1201,
+   "reasoning": "'izi storm' mocks enemy storm as easy; no insult word.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1203,
+   "reasoning": "Plain 'gg' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1204,
+   "reasoning": "'noob storm' insults a player directly with the word noob.",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 106,
+   "id": 1205,
+   "reasoning": "'gg ez' gloating at the opposing team.",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 106,
+   "id": 1206,
+   "reasoning": "'jjaja' laughter, no target insult.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1207,
+   "reasoning": "Plain 'gg wp' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1208,
+   "reasoning": "Plain 'gg wp' closing remark.",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 106,
+   "id": 1209,
+   "reasoning": "Commend request for teammate jug; the 'good player' may be sarcastic.",
+   "label": "A",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:21:39+00:00"
+}

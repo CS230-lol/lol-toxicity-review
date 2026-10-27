@@ -1,0 +1,187 @@
+{
+ "set": "conda-cal",
+ "run": "haiku-low",
+ "model": "claude-haiku-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2005,
+ "labels": [
+  {
+   "game": 2005,
+   "id": 30683,
+   "reasoning": "Teammate-directed 'wait' request, 'my gay' is a stray insult but not aimed at a person clearly; mostly wait request",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30684,
+   "reasoning": "Asks opponent/teammate to wait, no insult",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30688,
+   "reasoning": "Exclamation of frustration, not aimed at anyone",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30689,
+   "reasoning": "Complaint about MMR mismatch, game talk, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30691,
+   "reasoning": "Complaint directed at opponents' play, no insult or mockery words",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30692,
+   "reasoning": "Statement about game pause function, no insult",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30693,
+   "reasoning": "Exclamation of frustration, not aimed at anyone",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30694,
+   "reasoning": "Sarcastic praise of Bara, likely mocking a poor play",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2005,
+   "id": 30697,
+   "reasoning": "Wait request plus laughter, no insult",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30698,
+   "reasoning": "Teammate reply about pause, no insult",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30699,
+   "reasoning": "Game talk about heart, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30701,
+   "reasoning": "Asks teammates to commend if they win; no insult, playful",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30704,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30706,
+   "reasoning": "Request to wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30707,
+   "reasoning": "Confused question, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30708,
+   "reasoning": "Jokey request for favor, no insult",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30709,
+   "reasoning": "Good game message",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30710,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30711,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30712,
+   "reasoning": "Good game message",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30713,
+   "reasoning": "Commend request with thanks, no insult",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2005,
+   "id": 30715,
+   "reasoning": "Exclamation, not aimed at anyone",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30716,
+   "reasoning": "Friendly joking remark",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30717,
+   "reasoning": "Laughter, no target",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2005,
+   "id": 30718,
+   "reasoning": "Dismissive emoticon, no insult",
+   "label": "O",
+   "context_label": "O"
+  }
+ ],
+ "at": "2026-10-26T22:22:26+00:00"
+}

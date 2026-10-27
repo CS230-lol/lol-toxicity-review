@@ -1,0 +1,110 @@
+{
+ "set": "conda-cal",
+ "run": "opus-low",
+ "model": "claude-opus-5-5",
+ "tool": "claude",
+ "effort": "low",
+ "context": "compact",
+ "game_id": 2453,
+ "labels": [
+  {
+   "game": 2453,
+   "id": 37280,
+   "reasoning": "asks wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37281,
+   "reasoning": "afk statement",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37283,
+   "reasoning": "gg",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37284,
+   "reasoning": "coordination",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37285,
+   "reasoning": "fuck you",
+   "label": "E",
+   "context_label": "E"
+  },
+  {
+   "game": 2453,
+   "id": 37286,
+   "reasoning": "request",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37287,
+   "reasoning": "mocking AM",
+   "label": "I",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37288,
+   "reasoning": "laughter",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37290,
+   "reasoning": "wait",
+   "label": "A",
+   "context_label": "A"
+  },
+  {
+   "game": 2453,
+   "id": 37291,
+   "reasoning": "question",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37292,
+   "reasoning": "yes",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37293,
+   "reasoning": "complaint",
+   "label": "O",
+   "context_label": "O"
+  },
+  {
+   "game": 2453,
+   "id": 37294,
+   "reasoning": "question to team",
+   "label": "O",
+   "context_label": "I"
+  },
+  {
+   "game": 2453,
+   "id": 37295,
+   "reasoning": "ez",
+   "label": "I",
+   "context_label": "I"
+  }
+ ],
+ "at": "2026-10-26T22:39:17+00:00"
+}
