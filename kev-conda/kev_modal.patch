@@ -1,0 +1,80 @@
+--- kev_modal.py.orig	2026-11-10 21:44:28
++++ kev_modal.py	2026-12-01 08:07:36
+@@ -43,16 +43,24 @@
+ GPU_HOURLY = {"H100": 3.95, "H200": 4.54, "B200": 6.25, "A100-80GB": 2.50, "A100": 2.10, "L40S": 1.95, "A10G": 1.10, "L4": 0.80, "T4": 0.59}
+ NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,79}")
+ PARTITIONS = ("train", "calibration", "development")
++CAUSAL_CONV1D = "https://github.com/Dao-AILab/causal-conv1d/releases/download/v1.7.0/causal_conv1d-1.7.0%2Bcu12torch2.8cxx11abiTRUE-cp313-cp313-linux_x86_64.whl"
+ 
+ app = modal.App(APP_NAME)
+ image = (
+     modal.Image.debian_slim(python_version="3.13")
+     .apt_install("git")
+     .run_commands(f"git clone {KEV_REPO} {KEV_ROOT} && git -C {KEV_ROOT} checkout --quiet {KEV_REF}")
+-    .uv_pip_install(f"kev[serve] @ file://{KEV_ROOT}")
++    # CS230 (2026-12-01): torch, transformers and peft pinned to Kev's uv.lock at KEV_REF, the versions Kev's own runs and the
++    # GameTox fine-tune recorded; unpinned, a fresh build takes whatever is newest
++    .uv_pip_install(f"kev[serve] @ file://{KEV_ROOT}", "torch==2.8.0", "transformers==5.17.0", "peft==0.21.0")
+     # Gated DeltaNet kernels for the Qwen3.5 hybrid backbones; torch 2.8 pins triton 3.4, fla needs >= 3.7.1 on Hopper.
+-    # Pinned: the endpoint's fused kernels (kev.fused_qwen35) patch this fla's kernel launches and refuse any other version
+-    .uv_pip_install("flash-linear-attention==0.5.2", "triton>=3.7.1")
++    # Pinned: the endpoint's fused kernels (kev.fused_qwen35) patch this fla's kernel launches and refuse any other version.
++    # CS230: triton pinned to 3.8.0, what Kev's own H100 runs recorded. triton 3.9 breaks fla 0.5.2's import, and transformers
++    # then silently falls back to its slow PyTorch DeltaNet (kev-tuning/ec2/setup_ec2.sh, iris-kev-lol-tuning README).
++    .uv_pip_install("flash-linear-attention==0.5.2", "triton==3.8.0")
++    # CS230: causal-conv1d's CUDA kernel for the DeltaNet short convolution, installed the way Kev's own image does it
++    # (modal_app.py at KEV_REF); --no-deps so resolving its torch requirement can't put back torch's pinned triton 3.4
++    .uv_pip_install(CAUSAL_CONV1D, extra_options="--no-deps")
+     .env({"HF_HOME": HF, "HF_HUB_DISABLE_PROGRESS_BARS": "1", "TOKENIZERS_PARALLELISM": "false", "PYTHONUNBUFFERED": "1",
+           "TRITON_CACHE_DIR": f"{HF}/triton-cache"})   # compiled DeltaNet kernels persist on the cache volume: saves ~1 min per cold start
+     .env(SETTINGS)
+@@ -77,17 +85,29 @@
+     """Load each partition through the training path and count the records Kev's context cannot hold."""
+     from kev.api import render
+     from kev.data import load_records, materialize
+-    from kev.model import MAX_STATE, fits
++    from kev.model import MAX_PACKED, MAX_STATE, encode
++
++    def packed(rec):   # CS230: kev.model.fits(rec, tok) with its default limits, keeping the packed length
++        try:
++            return len(encode(tok, rec, strict=True)["ids"])
++        except ValueError:
++            return None
+     report = {}
+     for part in names:
+         path = Path(directory) / f"{part}.jsonl"
+         if not path.exists():
+             continue
+         records = load_records(path)
+-        over = [r["_meta"]["id"] for r in records if not fits(materialize(r), tok)]
++        lengths = [packed(materialize(r)) for r in records]
++        over = [r["_meta"]["id"] for r, n in zip(records, lengths) if n is None or n > MAX_PACKED]
++        fit = sorted(n for n in lengths if n is not None and n <= MAX_PACKED)
+         state_tokens = sorted(len(tok(render(r["state"]), add_special_tokens=False).input_ids) for r in records)
+         report[part] = {"records": len(records), "over_limit": len(over), "over_limit_ids": over[:20],
+                         "state_tokens": {"median": state_tokens[len(state_tokens) // 2], "max": state_tokens[-1], "limit": MAX_STATE},
++                        # CS230: training adds up to one option (about 15 tokens) to each choice question after this check, and an
++                        # augmented record over the packed limit aborts kev.train mid-epoch; near_limit = records within 128 tokens
++                        "packed_tokens": {"median": fit[len(fit) // 2], "max": fit[-1], "near_limit": sum(n > MAX_PACKED - 128 for n in fit),
++                                          "limit": MAX_PACKED} if fit else None,
+                         "questions_per_record": round(sum(len(r["questions"]) for r in records) / len(records), 2)}
+     return report
+ 
+@@ -523,7 +543,7 @@
+ 
+ 
+ @app.local_entrypoint()
+-def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU):
++def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU, timeout: int = 3600):
+     """Score a checkpoint (run name on the volume, Hub id) or a System One endpoint (--remote URL, key from KEV_REMOTE_API_KEY)
+     on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present."""
+     if bool(run) == bool(remote): raise SystemExit("give exactly one of --run or --remote")
+@@ -533,7 +553,7 @@
+     if remote:
+         result = run_evaluate_remote.remote(name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
+     else:
+-        result = run_evaluate.with_options(gpu=gpu).remote(name, run)
++        result = run_evaluate.with_options(gpu=gpu, timeout=timeout).remote(name, run)   # CS230: timeout, for the 47,700-question CONDA test
+     print(f"\n== {name}: {run or remote}")
+     print_result(result)
+     print(f"\nreports in {download_run(name)}/ (result.json, errors.jsonl, development/report.json)")
