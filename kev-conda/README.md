@@ -3,7 +3,7 @@
 Prep for the milestone's remaining work items 1 and 2. Fine-tune Kev on CONDA, then test it and the CONDA-trained
 baselines (RNN-NLU, Joint BERT) on the other datasets through the question all four share, `toxic`.
 
-**Status (2026-12-01, 18:35 PST):** data built and checked. A pre-launch review (recipe, data, team plans, launcher, run
+**Status (2026-12-01, 18:45 PST):** data built and checked. A pre-launch review (recipe, data, team plans, launcher, run
 time, evals) found no blockers, and the launcher was patched as it recommended (see
 [Launcher changes](#launcher-changes-2026-12-01)). `validate` passed for both sizes: 0 records over the limit, and the
 longest packed record is 1,760 of 2,048 tokens.
@@ -11,14 +11,16 @@ longest packed record is 1,760 of 2,048 tokens.
 - `kev4b-conda-v1` (Modal app `ap-PrdgIYweQycrogNy7iDZ4Q`, 08:14 to 11:58 PST) trained at 2.57 s per optimizer step. The
   checkpoint was saved at 11:38, then calibration (T = 1.366) and development were scored: accuracy 0.964 over 7,108
   development questions (intent 0.926, toxic 0.947). At 11:57 the local client died on a DNS error and Modal cancelled
-  the job (see the `--spawn` change), so result.json has no baseline comparison on development and no forgetting check.
+  the job (see the `--spawn` change), before the baseline comparison on development and the forgetting check.
   A separate analysis scored rows.json the way `score_kev.py --conda` maps answers, using conda_eval.py (its script
   isn't in this folder yet). On development (1,346 utterances) that gives UCA 0.926, T-F1 0.970, JSA 0.869 and toxic F1 0.864.
   Released Kev-4B's calibration scores did finish (`baseline/calibration/`), so calibration stands in for the missing
   comparison. Released Kev-4B scores UCA 0.813, T-F1 0.602 and JSA 0.348 there, and the fine-tune adds +0.111, +0.369
   and +0.526, plus +0.069 toxic accuracy (paired bootstrap over utterances; every 95% CI is above 0). The forgetting
-  check has no stand-in yet: the new `regression` step (see Launcher changes) runs it, and the result will be added
-  here. Reports: [`results/kev4b-conda-v1/`](results/kev4b-conda-v1/) (`result.json`, `config.json`).
+  check was run on its own at 18:32 with `./launch.sh regression kev4b-conda-v1` and shows no drop. On the 417
+  decision-v7 records (443 clean questions), the fine-tune and released Kev-4B both score 0.862: they answer 18
+  questions differently, and the fine-tune fixed 8 and broke 8. NLL is 0.621 against 0.561, and Brier 0.235 against 0.225.
+  Reports: [`results/kev4b-conda-v1/`](results/kev4b-conda-v1/) (`result.json`, `config.json`).
 - `kev08b-conda-v1` (app `ap-aYyZoMiAatzCIYki5ycGeL`, 12:08 to 13:16 PST, started with `--spawn`) finished in full in
   66 min on the H100 (about 0.67 s per step). Development accuracy is 0.952 over 7,108 questions (intent 0.918, toxic
   0.941), against 0.704 for released Kev-0.8B on the same records (paired bootstrap +0.248, 95% CI 0.235 to 0.263;

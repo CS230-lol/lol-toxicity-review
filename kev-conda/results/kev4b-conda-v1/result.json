@@ -2278,5 +2278,104 @@
     },
     "n_questions": 7108
   },
-  "errors": 60
+  "errors": 60,
+  "regression": {
+    "n": 417,
+    "suite": "evals/v7/decision-v7",
+    "finetuned": {
+      "n": 443,
+      "nll": 0.6209544334786337,
+      "acc": 0.8623024830699775,
+      "ece": 0.09083989100783268,
+      "brier": 0.23476202708863525,
+      "mean_conf": 0.9525773402054467,
+      "confident_error_rate": 0.07674943566591422,
+      "coverage_at_0_9": 0.8600451467268623,
+      "accuracy_at_0_9": 0.910761154855643,
+      "coverage_at_5pct_error": 0.6952595936794582,
+      "coverage_at_1pct_error": 0.45598194130925507,
+      "aurc": 0.03703312550298301,
+      "error_rate_at_0_9": 0.08923884514435695,
+      "confidence_bias": 0.09027485713546923,
+      "top_bins": {
+        "0.9": {
+          "n": 381,
+          "errors": 34,
+          "error_rate": 0.08923884514435695
+        },
+        "0.95": {
+          "n": 354,
+          "errors": 24,
+          "error_rate": 0.06779661016949153
+        },
+        "0.99": {
+          "n": 315,
+          "errors": 17,
+          "error_rate": 0.05396825396825397
+        }
+      },
+      "selective": {
+        "0.5": {
+          "coverage": 0.5011286681715575,
+          "accuracy": 0.9864864864864865,
+          "confidence_cutoff": 0.999620557762329
+        },
+        "0.8": {
+          "coverage": 0.801354401805869,
+          "accuracy": 0.9323943661971831,
+          "confidence_cutoff": 0.9499648667877187
+        }
+      },
+      "score_mae": 0.4754965242857946,
+      "ranked_probability_score": 0.08960351706491405
+    },
+    "baseline": {
+      "n": 443,
+      "nll": 0.5611382989799142,
+      "acc": 0.8623024830699775,
+      "ece": 0.0914264716438821,
+      "brier": 0.2245706016629404,
+      "mean_conf": 0.9431846111068573,
+      "confident_error_rate": 0.05869074492099323,
+      "coverage_at_0_9": 0.8261851015801355,
+      "accuracy_at_0_9": 0.9289617486338798,
+      "coverage_at_5pct_error": 0.7516930022573364,
+      "coverage_at_1pct_error": 0.5169300225733634,
+      "aurc": 0.03262043125863866,
+      "error_rate_at_0_9": 0.07103825136612021,
+      "confidence_bias": 0.08088212803687977,
+      "top_bins": {
+        "0.9": {
+          "n": 366,
+          "errors": 26,
+          "error_rate": 0.07103825136612021
+        },
+        "0.95": {
+          "n": 340,
+          "errors": 18,
+          "error_rate": 0.052941176470588235
+        },
+        "0.99": {
+          "n": 304,
+          "errors": 10,
+          "error_rate": 0.03289473684210526
+        }
+      },
+      "selective": {
+        "0.5": {
+          "coverage": 0.5011286681715575,
+          "accuracy": 0.990990990990991,
+          "confidence_cutoff": 0.9997822057175795
+        },
+        "0.8": {
+          "coverage": 0.801354401805869,
+          "accuracy": 0.9436619718309859,
+          "confidence_cutoff": 0.929263034553907
+        }
+      },
+      "score_mae": 0.45371526593164213,
+      "ranked_probability_score": 0.08316906358218736
+    },
+    "run_separately": "run_regression, 2026-12-02 02:34 UTC, NVIDIA H100 80GB HBM3"
+  }
 }
