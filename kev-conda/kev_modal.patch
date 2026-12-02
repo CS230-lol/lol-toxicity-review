@@ -1,5 +1,5 @@
 --- kev_modal.py.orig	2026-11-10 21:44:28
-+++ kev_modal.py	2026-12-01 08:07:36
++++ kev_modal.py	2026-12-01 18:32:02
 @@ -43,16 +43,24 @@
  GPU_HOURLY = {"H100": 3.95, "H200": 4.54, "B200": 6.25, "A100-80GB": 2.50, "A100": 2.10, "L40S": 1.95, "A10G": 1.10, "L4": 0.80, "T4": 0.59}
  NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,79}")
@@ -60,16 +60,86 @@
                          "questions_per_record": round(sum(len(r["questions"]) for r in records) / len(records), 2)}
      return report
  
-@@ -523,7 +543,7 @@
+@@ -314,6 +334,35 @@
+     result["wall_seconds"] = round(time.time() - started); result["gpu"] = torch.cuda.get_device_name(0)
+     write_json(out / "result.json", result); runs.commit(); hf_cache.commit()
+     return result
++
++
++@app.function(image=image, gpu=GPU, cpu=4, memory=(32768, 131072), timeout=3600, retries=0, volumes=VOLUMES, secrets=hf_secret)
++def run_regression(name, n_groups=300):
++    """CS230: run_train's forgetting check (its `if regression:` block: same sample, checkpoints and metrics) for a run
++    whose job stopped before reaching it. It adds result["regression"] and regression/; nothing else in the run changes."""
++    import torch
++    from kev.metrics import metrics
++    from kev.suite import write_json
++
++    runs.reload()
++    out = Path(RUNS) / name
++    result = json.loads((out / "result.json").read_text(encoding="utf-8"))
++    if "regression" in result or (out / "regression").exists():
++        raise FileExistsError(f"/runs/{name} already has a regression check")
++    if not (out / "checkpoint" / "head.pt").exists():
++        raise FileNotFoundError(f"/runs/{name}/checkpoint has no head.pt")
++    run, init_from = str(out / "checkpoint"), resolve_checkpoint(result["init_from"])
++    sample = regression_sample(n_groups, result["config"]["seed"])
++    stage(f"regression check: {len(sample)} public decision-v7 development records")
++    _, r_rows, _ = score_checkpoint(run, sample, out / "regression/finetuned")
++    regression = {"n": len(sample), "suite": "evals/v7/decision-v7", "finetuned": metrics([r for r in r_rows if r["variant"] == "clean"])}
++    _, rb_rows, _ = score_checkpoint(init_from, sample, out / "regression/baseline")
++    regression["baseline"] = metrics([r for r in rb_rows if r["variant"] == "clean"])
++    regression["run_separately"] = f"run_regression, {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}, {torch.cuda.get_device_name(0)}"
++    result["regression"] = regression
++    tmp = out / "result.json.tmp"
++    write_json(tmp, result); tmp.replace(out / "result.json"); runs.commit(); hf_cache.commit()
++    return regression
+ 
+ 
+ def evaluate_data(name, predictor, calibrate, **fields):
+@@ -509,13 +558,20 @@
+ 
+ @app.local_entrypoint()
+ def train(data: str, name: str, init_from: str = DEFAULT_INIT, epochs: int = 1, lr: float = 0.0, replay: int = 2000, batch: int = 0, accum: int = 0,
+-          seed: int = 0, p_none_pair: float = 0.25, regression: int = 300, baseline: bool = True, gpu: str = GPU, timeout: int = 10800):
++          seed: int = 0, p_none_pair: float = 0.25, regression: int = 300, baseline: bool = True, gpu: str = GPU, timeout: int = 10800,
++          spawn: bool = False):
+     """Delta fine-tune `init_from` on data/train.jsonl, calibrate on calibration.jsonl, score development.jsonl against the
+     baseline and pull the reports to runs/<name>/. lr/batch/accum default to the init checkpoint's own training args (lr capped at 5e-5)."""
+     check_name(name)
+     counts = upload_data(name, data, PARTITIONS)
+     config = {"init_from": init_from, "epochs": epochs, "lr": lr, "replay": replay, "batch": batch, "accum": accum, "seed": seed, "p_none_pair": p_none_pair}
+     print(f"uploaded {counts} to /runs/{name}/data; training on {gpu}, cost bound ${bound(gpu, timeout):.2f} for the {timeout}s timeout (typical: 0.8B ~8 min, 4B ~12-15 min for 400-1000 records, 9B ~30 min)", flush=True)
++    if spawn:
++        # CS230: fire and forget (use with `modal run --detach`). A client that dies with an error while waiting on .remote()
++        # tells the server the entrypoint failed, and the server cancels the run: that killed kev4b-conda-v1's scoring.
++        call = run_train.with_options(gpu=gpu, timeout=timeout).spawn(name, config, baseline, regression)
++        print(f"spawned {call.object_id}; it keeps running after this client exits. When the app stops: modal run {os.path.relpath(__file__)}::pull --name {name}", flush=True)
++        return
+     result = run_train.with_options(gpu=gpu, timeout=timeout).remote(name, config, baseline, regression)
+     print_result(result)
+     target, script = download_run(name), os.path.relpath(__file__)
+@@ -523,7 +579,19 @@
  
  
  @app.local_entrypoint()
 -def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU):
++def regression(name: str, groups: int = 300, gpu: str = GPU, spawn: bool = True):
++    """CS230: the forgetting check of /runs/<name>, for a run whose job stopped before it (see run_regression).
++    Spawned by default, so run it with `modal run --detach` and pull the run when the app stops."""
++    fn = run_regression.with_options(gpu=gpu)
++    if spawn:
++        call = fn.spawn(name, groups)
++        print(f"spawned {call.object_id}; when the app stops: modal run {os.path.relpath(__file__)}::pull --name {name}", flush=True)
++        return
++    print(json.dumps(fn.remote(name, groups), indent=1))
++
++
++@app.local_entrypoint()
 +def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU, timeout: int = 3600):
      """Score a checkpoint (run name on the volume, Hub id) or a System One endpoint (--remote URL, key from KEV_REMOTE_API_KEY)
      on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present."""
      if bool(run) == bool(remote): raise SystemExit("give exactly one of --run or --remote")
-@@ -533,7 +553,7 @@
+@@ -533,7 +601,7 @@
      if remote:
          result = run_evaluate_remote.remote(name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
      else:

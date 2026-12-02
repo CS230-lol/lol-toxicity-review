@@ -7,6 +7,7 @@
 #   ./launch.sh eval-conda RUN            full CONDA test (Table 2 metrics + toxic), then scores it locally  (~$1)
 #   ./launch.sh eval-transfer RUN [SET..] transfer sets (default: the four conda-q sets), then scores them   (~$0.5 each)
 #   ./launch.sh pull NAME                 download a finished run's reports into $KM_DIR/runs/NAME
+#   ./launch.sh regression NAME           the forgetting check alone, for a run whose job stopped before it (~15 min, ~$1)
 #
 # RUN is a run name on the Modal volume (e.g. kev4b-conda-v1) or a Hub id (jaredpalmer/kev-4b, CS230-lol/...).
 # Private CS230-lol models need KEV_HF_SECRET=<Modal secret holding HF_TOKEN> in the environment.
@@ -66,9 +67,12 @@ train() {
   [ "$(hf_sha "$1")" = "$2" ] || { echo "refusing: $1 is no longer at $2 on the Hub (results would not match the other fine-tunes)"; exit 1; }
   echo "training $name from $1 on $data ($TRAIN_GPU, timeout ${TRAIN_TIMEOUT}s)"
   cd "$KM_DIR" && mkdir -p logs
+  # --spawn: the client uploads, spawns the run and exits, so a network error on this machine can't cancel it
+  # (a client that died while waiting killed kev4b-conda-v1's scoring). Logs and reports stay on Modal until pulled.
   nohup "${MODAL[@]}" run --detach kev_modal.py::train --data "$data" --name "$name" --init-from "$1" \
-    --epochs 1 --lr 2e-5 --replay 2000 --gpu "$TRAIN_GPU" --timeout "$TRAIN_TIMEOUT" > "logs/train-$name.log" 2>&1 &
-  echo "started (pid $!); follow: tail -f $KM_DIR/logs/train-$name.log ; reports land in $KM_DIR/runs/$name/"
+    --epochs 1 --lr 2e-5 --replay 2000 --gpu "$TRAIN_GPU" --timeout "$TRAIN_TIMEOUT" --spawn > "logs/train-$name.log" 2>&1 &
+  echo "started (pid $!); the app id is in $KM_DIR/logs/train-$name.log. Follow: ${MODAL[*]} app logs <ap-id>"
+  echo "when the app shows stopped in '${MODAL[*]} app list': ./launch.sh pull $name (reports land in $KM_DIR/runs/$name/)"
 }
 
 evaluate_one() {  # run, data dir, eval name -> runs/<name>/development/rows.json
@@ -95,6 +99,13 @@ eval_transfer() {
 
 pull() { cd "$KM_DIR" && "${MODAL[@]}" run kev_modal.py::pull --name "$1"; }
 
+regression() {  # run_train's forgetting check for a run whose job stopped before it; spawned like train, pull when it stops
+  cd "$KM_DIR" && mkdir -p logs
+  nohup "${MODAL[@]}" run --detach kev_modal.py::regression --name "$1" --gpu "$TRAIN_GPU" > "logs/regression-$1.log" 2>&1 &
+  echo "started (pid $!); the app id is in $KM_DIR/logs/regression-$1.log"
+  echo "when '${MODAL[*]} app list' shows it stopped: ./launch.sh pull $1"
+}
+
 step=${1:-}; [ $# -gt 0 ] && shift
 case "$step" in
   preflight) preflight ;;
@@ -103,5 +114,6 @@ case "$step" in
   eval-conda) eval_conda "${1:?run name or Hub id}" ;;
   eval-transfer) eval_transfer "${1:?run name or Hub id}" "${@:2}" ;;
   pull) pull "${1:?run name}" ;;
-  *) sed -n '2,15p' "$0"; exit 2 ;;
+  regression) regression "${1:?run name}" ;;
+  *) sed -n '2,16p' "$0"; exit 2 ;;
 esac
