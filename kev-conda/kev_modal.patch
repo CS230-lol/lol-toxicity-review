@@ -1,5 +1,5 @@
 --- kev_modal.py.orig	2026-11-10 21:44:28
-+++ kev_modal.py	2026-12-01 18:32:02
++++ kev_modal.py	2026-12-02 13:30:57
 @@ -43,16 +43,24 @@
  GPU_HOURLY = {"H100": 3.95, "H200": 4.54, "B200": 6.25, "A100-80GB": 2.50, "A100": 2.10, "L40S": 1.95, "A10G": 1.10, "L4": 0.80, "T4": 0.59}
  NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,79}")
@@ -96,7 +96,32 @@
  
  
  def evaluate_data(name, predictor, calibrate, **fields):
-@@ -509,13 +558,20 @@
+@@ -475,16 +524,20 @@
+ 
+ 
+ def download_run(name, checkpoint=False, into="runs"):
+-    """Reports, logs and errors of a run into runs/<name>/ (weights only with checkpoint=True; prediction dumps are skipped)."""
++    """Reports, logs and errors of a run into runs/<name>/ (weights only with checkpoint=True; prediction dumps are skipped).
++    CS230: each file is written under a .part name and renamed once complete, and result.json files come last, so a local
++    result.json means the whole pull finished (launch.sh collect relies on that; the listing comes back newest first)."""
+     from modal.volume import FileEntryType
+     target = Path(into) / name
+-    for e in runs.listdir(f"/{name}", recursive=True):
+-        if e.type != FileEntryType.FILE: continue
++    entries = [e for e in runs.listdir(f"/{name}", recursive=True) if e.type == FileEntryType.FILE]
++    for e in sorted(entries, key=lambda e: Path(e.path).name == "result.json"):
+         rel = Path(e.path.lstrip("/")).relative_to(name)
+         if (rel.parts[0] == "checkpoint" and not checkpoint) or rel.parts[0] == "data" or rel.name == "predictions.jsonl": continue
+         dest = target / rel; dest.parent.mkdir(parents=True, exist_ok=True)
+-        with dest.open("wb") as f:
++        part = dest.with_name(f".{dest.name}.{os.getpid()}.part")   # per process: two overlapping pulls can't share one
++        with part.open("wb") as f:
+             for chunk in runs.read_file(e.path): f.write(chunk)
++        os.replace(part, dest)
+     return target
+ 
+ 
+@@ -509,13 +562,20 @@
  
  @app.local_entrypoint()
  def train(data: str, name: str, init_from: str = DEFAULT_INIT, epochs: int = 1, lr: float = 0.0, replay: int = 2000, batch: int = 0, accum: int = 0,
@@ -118,7 +143,7 @@
      result = run_train.with_options(gpu=gpu, timeout=timeout).remote(name, config, baseline, regression)
      print_result(result)
      target, script = download_run(name), os.path.relpath(__file__)
-@@ -523,7 +579,19 @@
+@@ -523,17 +583,37 @@
  
  
  @app.local_entrypoint()
@@ -135,16 +160,28 @@
 +
 +
 +@app.local_entrypoint()
-+def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU, timeout: int = 3600):
++def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU, timeout: int = 3600,
++             spawn: bool = False):
      """Score a checkpoint (run name on the volume, Hub id) or a System One endpoint (--remote URL, key from KEV_REMOTE_API_KEY)
-     on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present."""
+-    on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present."""
++    on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present. With --spawn (use it
++    with `modal run --detach`) the eval is spawned and this client exits at once; pull the reports when the app stops."""
      if bool(run) == bool(remote): raise SystemExit("give exactly one of --run or --remote")
-@@ -533,7 +601,7 @@
+     check_name(name)
+     counts = upload_data(name, data, ("development",), ("calibration",))
+     print(f"uploaded {counts}", flush=True)
      if remote:
-         result = run_evaluate_remote.remote(name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
+-        result = run_evaluate_remote.remote(name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
++        fn, args = run_evaluate_remote.with_options(timeout=timeout), (name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
      else:
 -        result = run_evaluate.with_options(gpu=gpu).remote(name, run)
-+        result = run_evaluate.with_options(gpu=gpu, timeout=timeout).remote(name, run)   # CS230: timeout, for the 47,700-question CONDA test
++        fn, args = run_evaluate.with_options(gpu=gpu, timeout=timeout), (name, run)   # CS230: timeout, for the 47,700-question CONDA test
++    if spawn:
++        # CS230: fire and forget, as in train: a client that dies with an error while waiting on .remote() cancels the eval
++        call = fn.spawn(*args)
++        print(f"spawned {call.object_id}; it keeps running after this client exits. When the app stops: modal run {os.path.relpath(__file__)}::pull --name {name}", flush=True)
++        return
++    result = fn.remote(*args)
      print(f"\n== {name}: {run or remote}")
      print_result(result)
      print(f"\nreports in {download_run(name)}/ (result.json, errors.jsonl, development/report.json)")

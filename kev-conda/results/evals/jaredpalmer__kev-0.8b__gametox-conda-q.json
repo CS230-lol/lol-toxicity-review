@@ -1,0 +1,23 @@
+{
+ "model": "jaredpalmer/kev-0.8b",
+ "set": "gametox-conda-q",
+ "rows": "runs/eval-gametox-conda-q-jaredpalmer-kev-0-8b-v1/development/rows.json",
+ "toxic_question": {
+  "n": 5375,
+  "missing": 0,
+  "accuracy": 0.8595348837209302,
+  "macro_f1": 0.6832194621219662,
+  "toxic_f1": 0.4468864468864469,
+  "precision": 0.8944281524926686,
+  "recall": 0.2978515625
+ },
+ "toxic_from_intent": {
+  "n": 5375,
+  "missing": 0,
+  "accuracy": 0.8591627906976744,
+  "macro_f1": 0.6998373878661973,
+  "toxic_f1": 0.48115147361206306,
+  "precision": 0.8068965517241379,
+  "recall": 0.3427734375
+ }
+}

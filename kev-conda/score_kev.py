@@ -2,7 +2,8 @@
 
   python3 score_kev.py <rows.json> <transfer set dir> --model NAME [--out DIR]
       Any <target>-<variant> dir from make_transfer_sets.py. Reports the toxic question (vs the target's toxic gold),
-      toxic derived from the intent question (E or I, how the baselines get toxic), and 4-way intent where gold exists.
+      toxic derived from the intent question (E or I, how the baselines get toxic), and 4-way intent where gold exists
+      and the intent question was asked.
       On LoL, the toxic numbers are also given against toxic_intent (conda_class is E or I).
   python3 score_kev.py <rows.json> <data>/conda/test --conda --model NAME [--out DIR]
       The full CONDA test from make_conda_kev.py: UCA, U-F1, T-F1, JSA via conda-repro's conda_eval.py, plus toxic.
@@ -50,7 +51,7 @@ def summarize(gold, preds):
         res["toxic_question_vs_toxic_intent"] = metrics.binary(ti, [p["toxic"] for p in preds])
         if "toxic_from_intent" in res:
             res["toxic_from_intent_vs_toxic_intent"] = metrics.binary(ti, [p["toxic_from_intent"] for p in preds])
-    if gold and gold[0].get("intent") is not None:
+    if gold and gold[0].get("intent") is not None and any(p["intent"] is not None for p in preds):  # native-q asks no intent
         res["intent"] = metrics.intent([g["intent"] for g in gold], [p["intent"] for p in preds])
     return res
 
