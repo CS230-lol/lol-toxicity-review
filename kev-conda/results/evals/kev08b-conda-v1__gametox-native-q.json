@@ -1,0 +1,14 @@
+{
+ "model": "kev08b-conda-v1",
+ "set": "gametox-native-q",
+ "rows": "runs/eval-gametox-native-q-kev08b-conda-v1-v1/development/rows.json",
+ "toxic_question": {
+  "n": 5375,
+  "missing": 0,
+  "accuracy": 0.878139534883721,
+  "macro_f1": 0.748919350310076,
+  "toxic_f1": 0.5687952600394997,
+  "precision": 0.8727272727272727,
+  "recall": 0.421875
+ }
+}

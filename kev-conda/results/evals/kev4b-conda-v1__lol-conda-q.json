@@ -1,0 +1,53 @@
+{
+ "model": "kev4b-conda-v1",
+ "set": "lol-conda-q",
+ "rows": "runs/eval-lol-conda-q-kev4b-conda-v1-v1/development/rows.json",
+ "toxic_question": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.717478930010993,
+  "macro_f1": 0.5683649511500884,
+  "toxic_f1": 0.31466666666666665,
+  "precision": 0.8349056603773585,
+  "recall": 0.19386637458926614
+ },
+ "toxic_from_intent": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.7178453646024184,
+  "macro_f1": 0.5686408222988962,
+  "toxic_f1": 0.31494661921708184,
+  "precision": 0.8388625592417062,
+  "recall": 0.19386637458926614
+ },
+ "toxic_question_vs_toxic_intent": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.757420300476365,
+  "macro_f1": 0.5966255477021072,
+  "toxic_f1": 0.341948310139165,
+  "precision": 0.8113207547169812,
+  "recall": 0.21662468513853905
+ },
+ "toxic_from_intent_vs_toxic_intent": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.7570538658849395,
+  "macro_f1": 0.5957050588065734,
+  "toxic_f1": 0.3402985074626866,
+  "precision": 0.8104265402843602,
+  "recall": 0.21536523929471033
+ },
+ "intent": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.7401978746793697,
+  "macro_f1": 0.5753550067544151,
+  "f1": {
+   "E": 0.5690140845070423,
+   "I": 0.16307692307692306,
+   "A": 0.7272727272727273,
+   "O": 0.8420562921609677
+  }
+ }
+}

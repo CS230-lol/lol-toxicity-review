@@ -1,0 +1,187 @@
+--- kev_modal.py.orig	2026-11-10 21:44:28
++++ kev_modal.py	2026-12-02 13:30:57
+@@ -43,16 +43,24 @@
+ GPU_HOURLY = {"H100": 3.95, "H200": 4.54, "B200": 6.25, "A100-80GB": 2.50, "A100": 2.10, "L40S": 1.95, "A10G": 1.10, "L4": 0.80, "T4": 0.59}
+ NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,79}")
+ PARTITIONS = ("train", "calibration", "development")
++CAUSAL_CONV1D = "https://github.com/Dao-AILab/causal-conv1d/releases/download/v1.7.0/causal_conv1d-1.7.0%2Bcu12torch2.8cxx11abiTRUE-cp313-cp313-linux_x86_64.whl"
+ 
+ app = modal.App(APP_NAME)
+ image = (
+     modal.Image.debian_slim(python_version="3.13")
+     .apt_install("git")
+     .run_commands(f"git clone {KEV_REPO} {KEV_ROOT} && git -C {KEV_ROOT} checkout --quiet {KEV_REF}")
+-    .uv_pip_install(f"kev[serve] @ file://{KEV_ROOT}")
++    # CS230 (2026-12-01): torch, transformers and peft pinned to Kev's uv.lock at KEV_REF, the versions Kev's own runs and the
++    # GameTox fine-tune recorded; unpinned, a fresh build takes whatever is newest
++    .uv_pip_install(f"kev[serve] @ file://{KEV_ROOT}", "torch==2.8.0", "transformers==5.17.0", "peft==0.21.0")
+     # Gated DeltaNet kernels for the Qwen3.5 hybrid backbones; torch 2.8 pins triton 3.4, fla needs >= 3.7.1 on Hopper.
+-    # Pinned: the endpoint's fused kernels (kev.fused_qwen35) patch this fla's kernel launches and refuse any other version
+-    .uv_pip_install("flash-linear-attention==0.5.2", "triton>=3.7.1")
++    # Pinned: the endpoint's fused kernels (kev.fused_qwen35) patch this fla's kernel launches and refuse any other version.
++    # CS230: triton pinned to 3.8.0, what Kev's own H100 runs recorded. triton 3.9 breaks fla 0.5.2's import, and transformers
++    # then silently falls back to its slow PyTorch DeltaNet (kev-tuning/ec2/setup_ec2.sh, iris-kev-lol-tuning README).
++    .uv_pip_install("flash-linear-attention==0.5.2", "triton==3.8.0")
++    # CS230: causal-conv1d's CUDA kernel for the DeltaNet short convolution, installed the way Kev's own image does it
++    # (modal_app.py at KEV_REF); --no-deps so resolving its torch requirement can't put back torch's pinned triton 3.4
++    .uv_pip_install(CAUSAL_CONV1D, extra_options="--no-deps")
+     .env({"HF_HOME": HF, "HF_HUB_DISABLE_PROGRESS_BARS": "1", "TOKENIZERS_PARALLELISM": "false", "PYTHONUNBUFFERED": "1",
+           "TRITON_CACHE_DIR": f"{HF}/triton-cache"})   # compiled DeltaNet kernels persist on the cache volume: saves ~1 min per cold start
+     .env(SETTINGS)
+@@ -77,17 +85,29 @@
+     """Load each partition through the training path and count the records Kev's context cannot hold."""
+     from kev.api import render
+     from kev.data import load_records, materialize
+-    from kev.model import MAX_STATE, fits
++    from kev.model import MAX_PACKED, MAX_STATE, encode
++
++    def packed(rec):   # CS230: kev.model.fits(rec, tok) with its default limits, keeping the packed length
++        try:
++            return len(encode(tok, rec, strict=True)["ids"])
++        except ValueError:
++            return None
+     report = {}
+     for part in names:
+         path = Path(directory) / f"{part}.jsonl"
+         if not path.exists():
+             continue
+         records = load_records(path)
+-        over = [r["_meta"]["id"] for r in records if not fits(materialize(r), tok)]
++        lengths = [packed(materialize(r)) for r in records]
++        over = [r["_meta"]["id"] for r, n in zip(records, lengths) if n is None or n > MAX_PACKED]
++        fit = sorted(n for n in lengths if n is not None and n <= MAX_PACKED)
+         state_tokens = sorted(len(tok(render(r["state"]), add_special_tokens=False).input_ids) for r in records)
+         report[part] = {"records": len(records), "over_limit": len(over), "over_limit_ids": over[:20],
+                         "state_tokens": {"median": state_tokens[len(state_tokens) // 2], "max": state_tokens[-1], "limit": MAX_STATE},
++                        # CS230: training adds up to one option (about 15 tokens) to each choice question after this check, and an
++                        # augmented record over the packed limit aborts kev.train mid-epoch; near_limit = records within 128 tokens
++                        "packed_tokens": {"median": fit[len(fit) // 2], "max": fit[-1], "near_limit": sum(n > MAX_PACKED - 128 for n in fit),
++                                          "limit": MAX_PACKED} if fit else None,
+                         "questions_per_record": round(sum(len(r["questions"]) for r in records) / len(records), 2)}
+     return report
+ 
+@@ -314,6 +334,35 @@
+     result["wall_seconds"] = round(time.time() - started); result["gpu"] = torch.cuda.get_device_name(0)
+     write_json(out / "result.json", result); runs.commit(); hf_cache.commit()
+     return result
++
++
++@app.function(image=image, gpu=GPU, cpu=4, memory=(32768, 131072), timeout=3600, retries=0, volumes=VOLUMES, secrets=hf_secret)
++def run_regression(name, n_groups=300):
++    """CS230: run_train's forgetting check (its `if regression:` block: same sample, checkpoints and metrics) for a run
++    whose job stopped before reaching it. It adds result["regression"] and regression/; nothing else in the run changes."""
++    import torch
++    from kev.metrics import metrics
++    from kev.suite import write_json
++
++    runs.reload()
++    out = Path(RUNS) / name
++    result = json.loads((out / "result.json").read_text(encoding="utf-8"))
++    if "regression" in result or (out / "regression").exists():
++        raise FileExistsError(f"/runs/{name} already has a regression check")
++    if not (out / "checkpoint" / "head.pt").exists():
++        raise FileNotFoundError(f"/runs/{name}/checkpoint has no head.pt")
++    run, init_from = str(out / "checkpoint"), resolve_checkpoint(result["init_from"])
++    sample = regression_sample(n_groups, result["config"]["seed"])
++    stage(f"regression check: {len(sample)} public decision-v7 development records")
++    _, r_rows, _ = score_checkpoint(run, sample, out / "regression/finetuned")
++    regression = {"n": len(sample), "suite": "evals/v7/decision-v7", "finetuned": metrics([r for r in r_rows if r["variant"] == "clean"])}
++    _, rb_rows, _ = score_checkpoint(init_from, sample, out / "regression/baseline")
++    regression["baseline"] = metrics([r for r in rb_rows if r["variant"] == "clean"])
++    regression["run_separately"] = f"run_regression, {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}, {torch.cuda.get_device_name(0)}"
++    result["regression"] = regression
++    tmp = out / "result.json.tmp"
++    write_json(tmp, result); tmp.replace(out / "result.json"); runs.commit(); hf_cache.commit()
++    return regression
+ 
+ 
+ def evaluate_data(name, predictor, calibrate, **fields):
+@@ -475,16 +524,20 @@
+ 
+ 
+ def download_run(name, checkpoint=False, into="runs"):
+-    """Reports, logs and errors of a run into runs/<name>/ (weights only with checkpoint=True; prediction dumps are skipped)."""
++    """Reports, logs and errors of a run into runs/<name>/ (weights only with checkpoint=True; prediction dumps are skipped).
++    CS230: each file is written under a .part name and renamed once complete, and result.json files come last, so a local
++    result.json means the whole pull finished (launch.sh collect relies on that; the listing comes back newest first)."""
+     from modal.volume import FileEntryType
+     target = Path(into) / name
+-    for e in runs.listdir(f"/{name}", recursive=True):
+-        if e.type != FileEntryType.FILE: continue
++    entries = [e for e in runs.listdir(f"/{name}", recursive=True) if e.type == FileEntryType.FILE]
++    for e in sorted(entries, key=lambda e: Path(e.path).name == "result.json"):
+         rel = Path(e.path.lstrip("/")).relative_to(name)
+         if (rel.parts[0] == "checkpoint" and not checkpoint) or rel.parts[0] == "data" or rel.name == "predictions.jsonl": continue
+         dest = target / rel; dest.parent.mkdir(parents=True, exist_ok=True)
+-        with dest.open("wb") as f:
++        part = dest.with_name(f".{dest.name}.{os.getpid()}.part")   # per process: two overlapping pulls can't share one
++        with part.open("wb") as f:
+             for chunk in runs.read_file(e.path): f.write(chunk)
++        os.replace(part, dest)
+     return target
+ 
+ 
+@@ -509,13 +562,20 @@
+ 
+ @app.local_entrypoint()
+ def train(data: str, name: str, init_from: str = DEFAULT_INIT, epochs: int = 1, lr: float = 0.0, replay: int = 2000, batch: int = 0, accum: int = 0,
+-          seed: int = 0, p_none_pair: float = 0.25, regression: int = 300, baseline: bool = True, gpu: str = GPU, timeout: int = 10800):
++          seed: int = 0, p_none_pair: float = 0.25, regression: int = 300, baseline: bool = True, gpu: str = GPU, timeout: int = 10800,
++          spawn: bool = False):
+     """Delta fine-tune `init_from` on data/train.jsonl, calibrate on calibration.jsonl, score development.jsonl against the
+     baseline and pull the reports to runs/<name>/. lr/batch/accum default to the init checkpoint's own training args (lr capped at 5e-5)."""
+     check_name(name)
+     counts = upload_data(name, data, PARTITIONS)
+     config = {"init_from": init_from, "epochs": epochs, "lr": lr, "replay": replay, "batch": batch, "accum": accum, "seed": seed, "p_none_pair": p_none_pair}
+     print(f"uploaded {counts} to /runs/{name}/data; training on {gpu}, cost bound ${bound(gpu, timeout):.2f} for the {timeout}s timeout (typical: 0.8B ~8 min, 4B ~12-15 min for 400-1000 records, 9B ~30 min)", flush=True)
++    if spawn:
++        # CS230: fire and forget (use with `modal run --detach`). A client that dies with an error while waiting on .remote()
++        # tells the server the entrypoint failed, and the server cancels the run: that killed kev4b-conda-v1's scoring.
++        call = run_train.with_options(gpu=gpu, timeout=timeout).spawn(name, config, baseline, regression)
++        print(f"spawned {call.object_id}; it keeps running after this client exits. When the app stops: modal run {os.path.relpath(__file__)}::pull --name {name}", flush=True)
++        return
+     result = run_train.with_options(gpu=gpu, timeout=timeout).remote(name, config, baseline, regression)
+     print_result(result)
+     target, script = download_run(name), os.path.relpath(__file__)
+@@ -523,17 +583,37 @@
+ 
+ 
+ @app.local_entrypoint()
+-def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU):
++def regression(name: str, groups: int = 300, gpu: str = GPU, spawn: bool = True):
++    """CS230: the forgetting check of /runs/<name>, for a run whose job stopped before it (see run_regression).
++    Spawned by default, so run it with `modal run --detach` and pull the run when the app stops."""
++    fn = run_regression.with_options(gpu=gpu)
++    if spawn:
++        call = fn.spawn(name, groups)
++        print(f"spawned {call.object_id}; when the app stops: modal run {os.path.relpath(__file__)}::pull --name {name}", flush=True)
++        return
++    print(json.dumps(fn.remote(name, groups), indent=1))
++
++
++@app.local_entrypoint()
++def evaluate(data: str, name: str, run: str = "", remote: str = "", remote_model: str = "kev-latest", gpu: str = GPU, timeout: int = 3600,
++             spawn: bool = False):
+     """Score a checkpoint (run name on the volume, Hub id) or a System One endpoint (--remote URL, key from KEV_REMOTE_API_KEY)
+-    on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present."""
++    on data/development.jsonl; a checkpoint is also calibrated on data/calibration.jsonl when present. With --spawn (use it
++    with `modal run --detach`) the eval is spawned and this client exits at once; pull the reports when the app stops."""
+     if bool(run) == bool(remote): raise SystemExit("give exactly one of --run or --remote")
+     check_name(name)
+     counts = upload_data(name, data, ("development",), ("calibration",))
+     print(f"uploaded {counts}", flush=True)
+     if remote:
+-        result = run_evaluate_remote.remote(name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
++        fn, args = run_evaluate_remote.with_options(timeout=timeout), (name, remote, remote_model, os.environ.get("KEV_REMOTE_API_KEY", "local"))
+     else:
+-        result = run_evaluate.with_options(gpu=gpu).remote(name, run)
++        fn, args = run_evaluate.with_options(gpu=gpu, timeout=timeout), (name, run)   # CS230: timeout, for the 47,700-question CONDA test
++    if spawn:
++        # CS230: fire and forget, as in train: a client that dies with an error while waiting on .remote() cancels the eval
++        call = fn.spawn(*args)
++        print(f"spawned {call.object_id}; it keeps running after this client exits. When the app stops: modal run {os.path.relpath(__file__)}::pull --name {name}", flush=True)
++        return
++    result = fn.remote(*args)
+     print(f"\n== {name}: {run or remote}")
+     print_result(result)
+     print(f"\nreports in {download_run(name)}/ (result.json, errors.jsonl, development/report.json)")

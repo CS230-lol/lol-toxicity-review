@@ -1,0 +1,14 @@
+{
+ "model": "jaredpalmer/kev-0.8b",
+ "set": "jigsaw-native-q",
+ "rows": "runs/eval-jigsaw-native-q-jaredpalmer-kev-0-8b-v1/development/rows.json",
+ "toxic_question": {
+  "n": 1000,
+  "missing": 0,
+  "accuracy": 0.631,
+  "macro_f1": 0.6309701085787949,
+  "toxic_f1": 0.6342913776015857,
+  "precision": 0.6286836935166994,
+  "recall": 0.64
+ }
+}

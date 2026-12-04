@@ -1,0 +1,23 @@
+{
+ "model": "jaredpalmer/kev-0.8b",
+ "set": "lol-native-q",
+ "rows": "runs/eval-lol-native-q-jaredpalmer-kev-0-8b-v1/development/rows.json",
+ "toxic_question": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.6844998167827043,
+  "macro_f1": 0.556031015696609,
+  "toxic_f1": 0.317208564631245,
+  "precision": 0.5747126436781609,
+  "recall": 0.21905805038335158
+ },
+ "toxic_question_vs_toxic_intent": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.7134481495053133,
+  "macro_f1": 0.5670250718622841,
+  "toxic_f1": 0.31523642732049034,
+  "precision": 0.5172413793103449,
+  "recall": 0.22670025188916876
+ }
+}

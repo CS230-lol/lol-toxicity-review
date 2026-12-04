@@ -1,0 +1,35 @@
+{
+ "model": "jaredpalmer/kev-0.8b",
+ "set": "conda-conda-q",
+ "rows": "runs/eval-conda-conda-q-jaredpalmer-kev-0-8b-v1/development/rows.json",
+ "toxic_question": {
+  "n": 8974,
+  "missing": 0,
+  "accuracy": 0.8593715177178516,
+  "macro_f1": 0.6994581047572139,
+  "toxic_f1": 0.4802306425041186,
+  "precision": 0.8793363499245852,
+  "recall": 0.33031161473087817
+ },
+ "toxic_from_intent": {
+  "n": 8974,
+  "missing": 0,
+  "accuracy": 0.8822152886115444,
+  "macro_f1": 0.7850823191725081,
+  "toxic_f1": 0.6405984359061544,
+  "precision": 0.8010204081632653,
+  "recall": 0.5337110481586402
+ },
+ "intent": {
+  "n": 8974,
+  "missing": 0,
+  "accuracy": 0.7967461555605081,
+  "macro_f1": 0.5893027445420075,
+  "f1": {
+   "E": 0.48354278874925194,
+   "I": 0.48661417322834644,
+   "A": 0.49497293116782676,
+   "O": 0.8920810850226046
+  }
+ }
+}

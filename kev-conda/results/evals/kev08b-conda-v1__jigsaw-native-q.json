@@ -1,0 +1,14 @@
+{
+ "model": "kev08b-conda-v1",
+ "set": "jigsaw-native-q",
+ "rows": "runs/eval-jigsaw-native-q-kev08b-conda-v1-v1/development/rows.json",
+ "toxic_question": {
+  "n": 1000,
+  "missing": 0,
+  "accuracy": 0.689,
+  "macro_f1": 0.6886185577332232,
+  "toxic_f1": 0.677720207253886,
+  "precision": 0.7032258064516129,
+  "recall": 0.654
+ }
+}

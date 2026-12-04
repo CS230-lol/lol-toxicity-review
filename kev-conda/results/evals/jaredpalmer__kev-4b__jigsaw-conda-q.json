@@ -1,0 +1,23 @@
+{
+ "model": "jaredpalmer/kev-4b",
+ "set": "jigsaw-conda-q",
+ "rows": "runs/eval-jigsaw-conda-q-jaredpalmer-kev-4b-v1/development/rows.json",
+ "toxic_question": {
+  "n": 1000,
+  "missing": 0,
+  "accuracy": 0.725,
+  "macro_f1": 0.7219343259435274,
+  "toxic_f1": 0.751131221719457,
+  "precision": 0.6859504132231405,
+  "recall": 0.83
+ },
+ "toxic_from_intent": {
+  "n": 1000,
+  "missing": 0,
+  "accuracy": 0.712,
+  "macro_f1": 0.7110278978483618,
+  "toxic_f1": 0.7277882797731569,
+  "precision": 0.6899641577060932,
+  "recall": 0.77
+ }
+}

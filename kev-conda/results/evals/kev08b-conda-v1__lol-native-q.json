@@ -1,0 +1,23 @@
+{
+ "model": "kev08b-conda-v1",
+ "set": "lol-native-q",
+ "rows": "runs/eval-lol-native-q-kev08b-conda-v1-v1/development/rows.json",
+ "toxic_question": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.7013558079882741,
+  "macro_f1": 0.5660110071192119,
+  "toxic_f1": 0.3236514522821577,
+  "precision": 0.6678082191780822,
+  "recall": 0.21358159912376778
+ },
+ "toxic_question_vs_toxic_intent": {
+  "n": 2729,
+  "missing": 0,
+  "accuracy": 0.73616709417369,
+  "macro_f1": 0.5861661097996795,
+  "toxic_f1": 0.3370165745856354,
+  "precision": 0.6267123287671232,
+  "recall": 0.2304785894206549
+ }
+}
