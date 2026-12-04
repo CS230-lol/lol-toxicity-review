@@ -68,7 +68,7 @@ Regenerate, then check:
 
 ```bash
 cd kev-conda
-# KEV_TUNING: kev-tuning checkout (defaults to ../experiments/jigsaw once that repo is here)
+# KEV_TUNING: kev-tuning checkout (default ../experiments/jigsaw)
 # CONDA_REPRO: conda-repro checkout (defaults used below: ../experiments/conda-repro)
 D=data
 CONDA_REPRO=${CONDA_REPRO:-../experiments/conda-repro}

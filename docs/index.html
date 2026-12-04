@@ -139,7 +139,7 @@
         <td class="num up">0.794</td>
       </tr>
       <tr>
-        <td>Jigsaw, 7 questions</td>
+        <td><a href="../experiments/jigsaw/README.md">Jigsaw, 7 questions</a></td>
         <td>kev-4b</td>
         <td>accuracy</td>
         <td class="num">0.759</td>
@@ -200,15 +200,27 @@
   <p>So a failed transfer can be new slang, or the wrong rule, or both. This matrix does not separate them. The LoL miss, with AUC still at 0.79, is the place that separation would matter most.</p>
 </section>
 
+<section>
+  <h2>04</h2>
+  <h3>What is in this repo.</h3>
+  <p>The four fine-tunes and the labeling pilot are here. The headline transfer table in section 02 is not: it was scored in the separate <code>evaluation</code> repo.</p>
+  <table>
+    <thead>
+      <tr><th>Path</th><th>What</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><a href="../README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Two cheap LLMs versus hand labels on 38 games.</td></tr>
+      <tr><td><a href="../experiments/iris/results/RESULTS.md">experiments/iris</a></td><td>LoL fine-tune (from iris-kev-lol-tuning). Weights and the labelled games are on Hugging Face.</td></tr>
+      <tr><td><a href="../experiments/gametox/README.md">experiments/gametox</a></td><td>GameTox fine-tune, including kev_data and the scored runs. Adapter weights are on Hugging Face.</td></tr>
+      <tr><td><a href="../experiments/jigsaw/README.md">experiments/jigsaw</a></td><td>Jigsaw fine-tune and its zero-shot CONDA eval (from kev-tuning). Raw Jigsaw and the weights are on Hugging Face.</td></tr>
+      <tr><td><a href="../kev-conda/results/evals/summary.md">kev-conda</a></td><td>CONDA fine-tune and the conda-q / native-q matrix. Different question from section 02.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Still outside this repo: <a href="https://github.com/CS230-lol/evaluation/blob/kev-conda-results/reports/kev-conda-transfer-dataset-toxicity-v1.md">evaluation</a> (section 02), <a href="https://github.com/CS230-lol/conda-repro">conda-repro</a> (RNN-NLU and Joint BERT), and the Kev library itself.</p>
+</section>
+
 <footer>
-  <p>Scored 4 Dec 2026. LoL and the CONDA fine-tune live in this repo. The headline transfer table is a different scoring pass from the conda-q matrix.</p>
-  <ul>
-    <li><a href="../experiments/iris/results/RESULTS.md">experiments/iris</a> — LoL in-domain table (migrated from iris-kev-lol-tuning)</li>
-    <li><a href="../kev-conda/results/evals/summary.md">kev-conda</a> — CONDA fine-tune and the conda-q / native-q matrix</li>
-    <li><a href="../experiments/gametox/README.md">experiments/gametox</a> — GameTox in-domain table (migrated from gametox-kev-tuning)</li>
-    <li><a href="https://github.com/CS230-lol/kev-tuning">kev-tuning</a> — Jigsaw in-domain table</li>
-    <li><a href="https://github.com/CS230-lol/evaluation/blob/kev-conda-results/reports/kev-conda-transfer-dataset-toxicity-v1.md">evaluation</a> — headline transfer table, branch <code>kev-conda-results</code></li>
-  </ul>
+  <p>Scored 4 Dec 2026. Section 02 and the conda-q matrix are different scoring passes.</p>
 </footer>
 </body>
 </html>
