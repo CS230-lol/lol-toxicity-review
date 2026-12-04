@@ -32,8 +32,9 @@ both sizes: 0 records over the limit, and the longest packed record is 1,760 of 
   models. The 4B ran on L40S, the 0.8B on L4. About $10 in all, estimated from app lifetimes. Scores:
   [`results/evals/`](results/evals/): one `<model>__<set>.json` of `score_kev.py` metrics per eval, and `summary.md`,
   the full output of `summarize_scores.py` with the paired bootstraps. The per-item `.preds.jsonl` files those
-  bootstraps need stay outside git, in `~/code/cs230/data/kev-conda/scores`. Manifest:
-  `~/code/cs230/transfer/logs/evals.tsv`. Reports: `~/code/cs230/transfer/runs/eval-*`.
+  bootstraps need stay outside git, under `data/scores` (override with `DATA`). Launcher logs and pulled reports
+  land in `$KM_DIR/logs` and `$KM_DIR/runs` (`KM_DIR` defaults to this directory; put `kev_modal.py` there or point
+  `KM_DIR` at the checkout that has it).
 
 ## What's here
 
@@ -49,10 +50,10 @@ both sizes: 0 records over the limit, and the longest packed record is 1,760 of 
 | `check_prep.py` | Offline checks of everything above; rerun after regenerating anything |
 | `summarize_scores.py` | The four models' Kev scores (released and CONDA-tuned, 4B and 0.8B) as Markdown tables, and each fine-tune against released Kev of its size (paired bootstraps) |
 | `launch.sh` | The Modal steps. Each one runs only when you name it |
-| `kev_modal.patch` | What was changed in `~/code/cs230/transfer/kev_modal.py` on 2026-12-01 and 2026-12-02 (the original is `kev_modal.py.orig` there). To update a launcher that has an older version of the patch, start again from the original, which drops any other edits: `cp kev_modal.py.orig kev_modal.py && patch kev_modal.py < <this folder>/kev_modal.patch`. eval-conda and eval-transfer need its `evaluate --spawn`, and collect needs its `download_run`, which writes result.json last |
+| `kev_modal.patch` | Diff against the `kev_modal.py` used on 2026-12-01 and 2026-12-02. Apply it onto your copy: `patch kev_modal.py < kev_modal.patch`. eval-conda and eval-transfer need its `evaluate --spawn`, and collect needs its `download_run`, which writes result.json last |
 | `results/` | Each training run's `result.json` and `config.json`, copied from the Modal volume `kev-finetune-runs` (rows.json, logs and weights stay there). `evals/` holds `score_kev.py`'s metrics for each of the 28 evals and `summarize_scores.py`'s full output (`summary.md`) |
 
-Generated data lives outside git, in `~/code/cs230/data/kev-conda/`:
+Generated data lives outside git, in `kev-conda/data` (`DATA`, gitignored):
 
 ```
 conda/        train, calibration, development (byte-identical to the Nov 10 data) + test/ (CONDA_valid) + criteria.json
@@ -66,7 +67,16 @@ scores/       <model>__<set>.json (metrics) and .preds.jsonl (per-item answers),
 Regenerate, then check:
 
 ```bash
-cd ~/code/lol-toxicity-review/.claude/worktrees/cs230-milestone-review-da9f74/kev-conda && D=~/code/cs230/data/kev-conda && python3 -I make_conda_kev.py ~/code/cs230/conda-repro/repo/CONDA/data $D/conda && python3 -I make_conda_kev.py ~/code/cs230/conda-repro/repo/CONDA/data $D/conda-notok --no-tokens && python3 -I make_transfer_sets.py $D $D/transfer && python3 -I make_baseline_data.py ~/code/cs230/conda-repro $D/transfer $D/baselines && python3 -I check_prep.py
+cd kev-conda
+# KEV_TUNING: kev-tuning checkout (defaults to ../experiments/jigsaw once that repo is here)
+# CONDA_REPRO: conda-repro checkout (defaults used below: ../experiments/conda-repro)
+D=data
+CONDA_REPRO=${CONDA_REPRO:-../experiments/conda-repro}
+python3 -I make_conda_kev.py "$CONDA_REPRO/repo/CONDA/data" "$D/conda"
+python3 -I make_conda_kev.py "$CONDA_REPRO/repo/CONDA/data" "$D/conda-notok" --no-tokens
+python3 -I make_transfer_sets.py "$D" "$D/transfer"
+python3 -I make_baseline_data.py "$CONDA_REPRO" "$D/transfer" "$D/baselines"
+python3 -I check_prep.py --data "$D"
 ```
 
 ## Decisions built in
@@ -102,7 +112,7 @@ cd ~/code/lol-toxicity-review/.claude/worktrees/cs230-milestone-review-da9f74/ke
 
 ## Launcher changes (2026-12-01 and 12-02)
 
-The pre-launch review and the runs led to these changes in `~/code/cs230/transfer/kev_modal.py`. The diff is `kev_modal.patch` here,
+The pre-launch review and the runs led to these changes in `kev_modal.py`. The diff is `kev_modal.patch` here,
 and the original is `kev_modal.py.orig` next to the launcher. KEV_REF is unchanged (`fc4a17e`).
 
 - **Image pinned to Kev's own H100 setup**, which its recorded runs and the GameTox fine-tune used: torch 2.8.0,
@@ -191,7 +201,7 @@ Run from `kev-conda/`. Each step prints where its outputs go.
    ```
    Every eval is spawned and keeps running on Modal after the command returns. Rerun `./launch.sh collect` (free) until it
    reports 0 pending: it pulls each finished eval into `$KM_DIR/runs/<eval>/`, writes the scores to
-   `~/code/cs230/data/kev-conda/scores/`, and names any eval that failed. A failed eval's name is used up, so relaunch it
+   `$DATA/scores/`, and names any eval that failed. A failed eval's name is used up, so relaunch it
    under a new TAG (`TAG=v2 ./launch.sh eval-transfer RUN SET`); collect reads every TAG and keeps the latest per model
    and set.
    Optional, for the rest of Table 1's empty cells: the in-domain models on the other datasets. The Jigsaw models are
@@ -203,23 +213,22 @@ Run from `kev-conda/`. Each step prints where its outputs go.
 6. **Baselines:** retrain once each with the combined test file, then score.
    - **RNN-NLU** runs on CPU, in the same TF 1.15 image REPRO.md uses:
      ```bash
-     docker run --rm -v ~/code/cs230/conda-repro:/w -v ~/code/cs230/data/kev-conda/baselines:/d -w /w/repo/rnn-nlu python:3.7-slim-bookworm sh -c 'pip install -q tensorflow==1.15.5 protobuf==3.20.3 && python run_multi-task_rnn.py --data_dir /d/rnn-nlu --train_dir /d/rnn-nlu-model --task joint --max_sequence_length 80 --max_training_steps 1200 --steps_per_checkpoint 1200'
+     docker run --rm -v "$CONDA_REPRO":/w -v "$D/baselines":/d -w /w/repo/rnn-nlu python:3.7-slim-bookworm sh -c 'pip install -q tensorflow==1.15.5 protobuf==3.20.3 && python run_multi-task_rnn.py --data_dir /d/rnn-nlu --train_dir /d/rnn-nlu-model --task joint --max_sequence_length 80 --max_training_steps 1200 --steps_per_checkpoint 1200'
      ```
      ```bash
-     python3 -I score_baselines.py ~/code/cs230/data/kev-conda/baselines ~/code/cs230/data/kev-conda/baselines/rnn-nlu-model/test_results/Test.pred.label --pred-seq ~/code/cs230/data/kev-conda/baselines/rnn-nlu-model/test_results/Test.pred.seq.out --model rnn-nlu --out ~/code/cs230/data/kev-conda/scores
+     python3 -I score_baselines.py "$D/baselines" "$D/baselines/rnn-nlu-model/test_results/Test.pred.label" --pred-seq "$D/baselines/rnn-nlu-model/test_results/Test.pred.seq.out" --model rnn-nlu --out "$D/scores"
      ```
-   - **Joint BERT** needs a GPU; on this Mac it falls back to CPU, which is slow. Chao-Ting's devcontainer is the easy
-     route. Settings are unchanged from REPRO.md, only `--data_dir` and `--model_dir` differ:
+   - **Joint BERT** needs a GPU; without one it falls back to CPU, which is slow. Settings are unchanged from REPRO.md, only `--data_dir` and `--model_dir` differ:
      ```bash
-     cd ~/code/cs230/conda-repro/repo/JointBERT && .venv/bin/python main.py --task conda --data_dir ~/code/cs230/data/kev-conda/baselines/jointbert --model_type bert --model_dir ~/code/cs230/data/kev-conda/baselines/jointbert-model --do_train --do_eval --num_train_epochs 2 --max_seq_len 128 --logging_steps 758 --save_steps 758
+     cd "$CONDA_REPRO/repo/JointBERT" && .venv/bin/python main.py --task conda --data_dir "$D/baselines/jointbert" --model_type bert --model_dir "$D/baselines/jointbert-model" --do_train --do_eval --num_train_epochs 2 --max_seq_len 128 --logging_steps 758 --save_steps 758
      ```
      ```bash
-     python3 -I score_baselines.py ~/code/cs230/data/kev-conda/baselines ~/code/cs230/data/kev-conda/baselines/jointbert-model/test.pred.label --pred-seq ~/code/cs230/data/kev-conda/baselines/jointbert-model/test.pred.seq.out --model jointbert --out ~/code/cs230/data/kev-conda/scores
+     python3 -I score_baselines.py "$D/baselines" "$D/baselines/jointbert-model/test.pred.label" --pred-seq "$D/baselines/jointbert-model/test.pred.seq.out" --model jointbert --out "$D/scores"
      ```
 7. **Compare** any two models on one dataset with a paired bootstrap. For example, CONDA-tuned Kev asked `toxic` directly
    vs Joint BERT's E/I mapping on LoL:
    ```bash
-   S=~/code/cs230/data/kev-conda/scores && python3 -I compare.py $S/kev4b-conda-v1__lol-conda-q.preds.jsonl $S/jointbert__lol.preds.jsonl ~/code/cs230/data/kev-conda/transfer/lol-conda-q/gold.jsonl --field-a toxic --field-b toxic_from_intent
+   S=$D/scores && python3 -I compare.py $S/kev4b-conda-v1__lol-conda-q.preds.jsonl $S/jointbert__lol.preds.jsonl $D/transfer/lol-conda-q/gold.jsonl --field-a toxic --field-b toxic_from_intent
    ```
 
 ## Results

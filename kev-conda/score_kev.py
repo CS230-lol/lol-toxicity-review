@@ -24,6 +24,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import metrics  # noqa: E402
 
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 CODE = {"explicit": "E", "implicit": "I", "action": "A", "other": "O"}
 SLOT = {"toxic": "T", "character": "C", "dota": "D", "slang": "S", "pronoun": "P", "other": "O"}
 
@@ -119,6 +121,6 @@ if __name__ == "__main__":
     ap.add_argument("rows"); ap.add_argument("set_dir")
     ap.add_argument("--model", required=True)
     ap.add_argument("--conda", action="store_true", help="set_dir is the full CONDA test dir (with token questions)")
-    ap.add_argument("--conda-eval", default="~/code/cs230/conda-repro/scripts/conda_eval.py")
+    ap.add_argument("--conda-eval", default=os.path.expanduser(os.environ.get("CONDA_EVAL", os.path.join(_ROOT, "experiments", "conda-repro", "scripts", "conda_eval.py"))))
     ap.add_argument("--out", default="scores")
     main(ap.parse_args())

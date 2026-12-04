@@ -23,7 +23,7 @@ The train/calibration/development output is byte-identical to the earlier conda_
 check_prep.py), so data made before this script still matches it.
 
 Usage: python3 make_conda_kev.py <CONDA/data dir> <out dir> [--no-tokens] [--kev-tuning DIR]
-  --kev-tuning: a checkout of CS230-lol/kev-tuning (default ~/code/cs230/kev-tuning; built against 6793b58)
+  --kev-tuning: a checkout of CS230-lol/kev-tuning (default $KEV_TUNING, else experiments/jigsaw; built against 6793b58)
 """
 import argparse
 import collections
@@ -32,6 +32,9 @@ import os
 import random
 import shutil
 import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
 
 TOXIC = {"type": "noul", "instructions": "Is the REPLY toxic: does it insult, humiliate, mock or provoke another player?",
          "criteria": {"true": "Explicit or implicit toxicity: toxic words aimed at others, or sarcasm and mocking meant to "
@@ -101,7 +104,9 @@ def describe(name, n_utt, recs):
     print(f"{name}: {n_utt} utterances -> {len(recs)} records ({a} intent+toxic), {nq} questions ({soft} soft); toxic {tox}/{a}")
 
 
-def main(src, out, tokens=True, kev_tuning="~/code/cs230/kev-tuning"):
+def main(src, out, tokens=True, kev_tuning=None):
+    if kev_tuning is None:
+        kev_tuning = os.path.join(ROOT, "experiments", "jigsaw")
     c2k = import_conda_to_kev(kev_tuning)
     records_for = make_records_for(c2k, tokens)
     train = c2k.load(os.path.join(src, "CONDA_train.csv"))
@@ -143,6 +148,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("src"); ap.add_argument("out")
     ap.add_argument("--no-tokens", action="store_true", help="intent + toxic records only (no per-token questions)")
-    ap.add_argument("--kev-tuning", default=os.environ.get("KEV_TUNING", "~/code/cs230/kev-tuning"))
+    ap.add_argument("--kev-tuning", default=os.path.expanduser(os.environ.get("KEV_TUNING", os.path.join(ROOT, "experiments", "jigsaw"))))
     a = ap.parse_args()
     main(a.src, a.out, tokens=not a.no_tokens, kev_tuning=a.kev_tuning)

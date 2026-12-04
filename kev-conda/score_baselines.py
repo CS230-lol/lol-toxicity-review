@@ -18,6 +18,8 @@ import json
 import os
 import sys
 
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import metrics  # noqa: E402
 
@@ -65,6 +67,6 @@ if __name__ == "__main__":
     ap.add_argument("data"); ap.add_argument("pred")
     ap.add_argument("--model", required=True)
     ap.add_argument("--pred-seq")
-    ap.add_argument("--conda-eval", default="~/code/cs230/conda-repro/scripts/conda_eval.py")
+    ap.add_argument("--conda-eval", default=os.path.expanduser(os.environ.get("CONDA_EVAL", os.path.join(_ROOT, "experiments", "conda-repro", "scripts", "conda_eval.py"))))
     ap.add_argument("--out", default="scores")
     main(ap.parse_args())

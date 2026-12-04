@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import metrics  # noqa: E402
 
-DEFAULT_SCORES = "~/code/cs230/data/kev-conda/scores"
+DEFAULT_SCORES = os.path.join(HERE, "data", "scores")
 COPIES = os.path.join(HERE, "results", "evals")  # the metric files copied into git, where they exist
 
 MODELS = [("jaredpalmer/kev-4b", "Kev-4B released"), ("kev4b-conda-v1", "Kev-4B (CONDA)"),
@@ -190,6 +190,6 @@ def main(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--scores", default=DEFAULT_SCORES)
-    ap.add_argument("--data", default="~/code/cs230/data/kev-conda")
+    ap.add_argument("--data", default=os.path.join(HERE, "data"))
     ap.add_argument("--n", type=int, default=1000)
     main(ap.parse_args())

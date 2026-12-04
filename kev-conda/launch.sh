@@ -18,8 +18,8 @@ set -euo pipefail
 
 MODAL=(uvx --from modal==1.6.3 modal)
 HERE=$(cd "$(dirname "$0")" && pwd)
-KM_DIR=${KM_DIR:-$HOME/code/cs230/transfer}           # kev_modal.py; runs/ and logs/ land here
-DATA=${DATA:-$HOME/code/cs230/data/kev-conda}         # output of make_conda_kev.py / make_transfer_sets.py
+KM_DIR=${KM_DIR:-$HERE}                                # directory that holds kev_modal.py; runs/ and logs/ land here
+DATA=${DATA:-$HERE/data}                               # output of make_conda_kev.py / make_transfer_sets.py
 SCORES=${SCORES:-$DATA/scores}
 TAG=${TAG:-v1}                                        # bump for a re-run: names on the volume are immutable
 TRAIN_GPU=${TRAIN_GPU:-H100}

@@ -1,6 +1,6 @@
 """Offline checks for the prepared data and the scorers (seconds, no GPU, no network). Rerun after regenerating anything.
 
-  python3 check_prep.py [--data ~/code/cs230/data/kev-conda] [--old ~/code/cs230/data/conda-train]
+  python3 check_prep.py [--data kev-conda/data] [--old DIR]
 
 1. The CONDA training partitions are byte-identical to the earlier conda_train_to_kev.py output (--old), if present.
 2. Every Kev record is well formed: label valid for its question type and options, unique ids, state length.
@@ -166,6 +166,6 @@ def main(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--data", default="~/code/cs230/data/kev-conda")
-    ap.add_argument("--old", default="~/code/cs230/data/conda-train")
+    ap.add_argument("--data", default=os.path.join(HERE, "data"))
+    ap.add_argument("--old", default=os.environ.get("CONDA_TRAIN_OLD", ""), help="earlier converter output; skipped if missing")
     main(ap.parse_args())

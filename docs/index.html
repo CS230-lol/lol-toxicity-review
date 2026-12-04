@@ -190,7 +190,7 @@
       </tr>
     </tbody>
   </table>
-  <p class="note">The 0.8B CONDA model is worse on its own test (F1 0.506, AUC 0.813) but almost ties the 4B on LoL (F1 0.467 vs 0.472). Extra size does not fix that cell. AUC above F1 means the ranking is better than the untuned 0.5 cutoff.</p>
+  <p class="note">The 0.8B CONDA model is worse on its own test (F1 0.506, AUC 0.813) but almost ties the 4B on LoL (F1 0.467 vs 0.472). Extra size does not fix that cell. AUC above F1 means the ranking is better than the untuned 0.5 cutoff. A second CONDA fine-tune matrix, asked with CONDA’s own question rather than <code>dataset-toxicity-v1</code>, is in <a href="../kev-conda/results/evals/summary.md">kev-conda/results/evals/summary.md</a>. Same shape: LoL toxic F1 falls to 0.315 for the tuned 4B, from 0.504 for released kev-4b.</p>
 </section>
 
 <section>
@@ -201,12 +201,13 @@
 </section>
 
 <footer>
-  <p>Scored 4 Dec 2026. LoL fine-tune lives in this repo; the other sources do not, yet.</p>
+  <p>Scored 4 Dec 2026. LoL and the CONDA fine-tune live in this repo. The headline transfer table is a different scoring pass from the conda-q matrix.</p>
   <ul>
     <li><a href="../experiments/iris/results/RESULTS.md">experiments/iris</a> — LoL in-domain table (migrated from iris-kev-lol-tuning)</li>
+    <li><a href="../kev-conda/results/evals/summary.md">kev-conda</a> — CONDA fine-tune and the conda-q / native-q matrix</li>
     <li><a href="https://github.com/CS230-lol/gametox-kev-tuning">gametox-kev-tuning</a> — GameTox in-domain table</li>
     <li><a href="https://github.com/CS230-lol/kev-tuning">kev-tuning</a> — Jigsaw in-domain table</li>
-    <li><a href="https://github.com/CS230-lol/evaluation/blob/kev-conda-results/reports/kev-conda-transfer-dataset-toxicity-v1.md">evaluation</a> — CONDA transfer table, branch <code>kev-conda-results</code></li>
+    <li><a href="https://github.com/CS230-lol/evaluation/blob/kev-conda-results/reports/kev-conda-transfer-dataset-toxicity-v1.md">evaluation</a> — headline transfer table, branch <code>kev-conda-results</code></li>
   </ul>
 </footer>
 </body>

@@ -29,7 +29,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_conda_kev import TOXIC, import_conda_to_kev  # noqa: E402
+from make_conda_kev import TOXIC, import_conda_to_kev, ROOT  # noqa: E402
 
 CODE = {"explicit": "E", "implicit": "I", "action": "A", "other": "O"}
 NAME = {v: k for k, v in CODE.items()}
@@ -140,8 +140,8 @@ def main(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("data"); ap.add_argument("out")
-    ap.add_argument("--jigsaw", default=os.path.expanduser("~/code/cs230/data/jigsaw/kev"))
-    ap.add_argument("--gametox", default=os.path.expanduser("~/code/cs230/gametox-kev-tuning/kev_data"))
-    ap.add_argument("--lol", default=os.path.expanduser("~/code/cs230/data/lol/data/kev/lol-text"))
-    ap.add_argument("--kev-tuning", default=os.environ.get("KEV_TUNING", "~/code/cs230/kev-tuning"))
+    ap.add_argument("--jigsaw", default=os.path.expanduser(os.environ.get("JIGSAW_KEV", os.path.join(ROOT, "data", "jigsaw", "kev"))))
+    ap.add_argument("--gametox", default=os.path.expanduser(os.environ.get("GAMETOX_DATA", os.path.join(ROOT, "experiments", "gametox", "kev_data"))))
+    ap.add_argument("--lol", default=os.path.expanduser(os.environ.get("LOL_KEV", os.path.join(ROOT, "data", "lol", "lol-text"))))
+    ap.add_argument("--kev-tuning", default=os.path.expanduser(os.environ.get("KEV_TUNING", os.path.join(ROOT, "experiments", "jigsaw"))))
     main(ap.parse_args())
