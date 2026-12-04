@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Three findings · CS230 toxicity</title>
+<title>CS230 · Kev toxicity findings</title>
 <style>
   :root {
     --ink: #1c1915;
@@ -18,7 +18,7 @@
   html { background: var(--paper); }
   body {
     margin: 0 auto;
-    max-width: 740px;
+    max-width: 820px;
     padding: 56px 24px 80px;
     color: var(--ink);
     font: 18px/1.5 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
@@ -97,164 +97,138 @@
 </head>
 <body>
 <header>
-  <p class="kicker">CS230 · Kev toxicity fine-tunes</p>
-  <h1>Three findings</h1>
-  <p class="lede">Fine-tuning Kev on a dataset’s own labels works. Carrying that model to another dataset’s labels does not, and the miss is largest where the definition of “toxic” changes.</p>
+  <p class="kicker">CS230 · Kev toxicity</p>
+  <h1>What each experiment found</h1>
+  <p class="lede">Each write-up is its own section. A number in one section is not comparable to a number in another: the questions, the gold, and sometimes the threshold differ.</p>
 </header>
 
 <section>
-  <h2>01</h2>
-  <h3>On a dataset’s own test set, fine-tuning helps.</h3>
-  <p>Each number below is the released Kev checkpoint versus the same size trained on that dataset. Metrics are not interchangeable across rows: GameTox and LoL report toxic-class F1, Jigsaw reports accuracy over seven questions.</p>
+  <h2>01 · LoL</h2>
+  <h3>Fine-tuning helps every question. Context helps less than size.</h3>
+  <p>Iris’s labels are an LLM committee, not people. The main gold is chat-only meaning. Accuracy below is the mean over five questions. Toxic F1 is the toxic answer only. <a href="../experiments/iris/results/RESULTS.md">Full tables</a>.</p>
   <table>
     <thead>
-      <tr>
-        <th>Test set</th>
-        <th>Model</th>
-        <th>Metric</th>
-        <th class="num">Base</th>
-        <th class="num">Tuned</th>
-      </tr>
+      <tr><th>Model</th><th class="num">Accuracy</th><th class="num">Toxic F1</th></tr>
     </thead>
     <tbody>
-      <tr>
-        <td><a href="../experiments/gametox/README.md">GameTox</a></td>
-        <td>kev-4b</td>
-        <td>toxic F1</td>
-        <td class="num">0.660</td>
-        <td class="num up">0.810</td>
-      </tr>
-      <tr>
-        <td>GameTox</td>
-        <td>kev-4b</td>
-        <td>accuracy</td>
-        <td class="num">0.859</td>
-        <td class="num up">0.928</td>
-      </tr>
-      <tr>
-        <td><a href="../experiments/iris/results/RESULTS.md">LoL, chat input</a></td>
-        <td>kev-4b, 2 epochs</td>
-        <td>toxic F1</td>
-        <td class="num">0.550</td>
-        <td class="num up">0.794</td>
-      </tr>
-      <tr>
-        <td><a href="../experiments/jigsaw/README.md">Jigsaw, 7 questions</a></td>
-        <td>kev-4b</td>
-        <td>accuracy</td>
-        <td class="num">0.759</td>
-        <td class="num up">0.838</td>
-      </tr>
+      <tr><td>kev-0.8b, chat input, as released</td><td class="num">0.413</td><td class="num">0.474</td></tr>
+      <tr><td>kev-0.8b, chat, 2 epochs</td><td class="num up">0.794</td><td class="num up">0.733</td></tr>
+      <tr><td>kev-4b, chat input, as released</td><td class="num">0.620</td><td class="num">0.550</td></tr>
+      <tr><td>kev-4b, chat, 2 epochs</td><td class="num up">0.849</td><td class="num up">0.794</td></tr>
     </tbody>
   </table>
-  <p class="note">A CONDA-tuned kev-4b, scored on CONDA’s own validation set at threshold 0.5, reaches toxic F1 0.720 and ROC-AUC 0.935. There is no matched base row in that table.</p>
+  <p>Chat beats text by 2.6 accuracy points at two epochs, but chat also takes more steps. Matched at 2,042 steps, chat still wins by 1.5. The 4B fine-tune is 5.4 points above the 0.8B. Public decision-v7 accuracy does not drop. Scores fall 2–3 points on the game-aware gold, which used events the model never sees. A review of confident errors is not an independent human check.</p>
 </section>
 
 <section>
-  <h2>02</h2>
-  <h3>A CONDA-trained model does not transfer evenly.</h3>
-  <p>Same checkpoints, each test set’s own question and its own gold labels (<code>dataset-toxicity-v1</code>, threshold 0.5). The model sees earlier chat it was not trained on. Full table, including Brier and ECE: <a href="../experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a>.</p>
+  <h2>02 · GameTox</h2>
+  <h3>One epoch on kev-4b raises toxic F1 from 0.660 to 0.810.</h3>
+  <p>Classes 1–5 are one toxic class. Test set: 5,375 messages. Calibrated probabilities, threshold 0.5. <a href="../experiments/gametox/README.md">Report</a>.</p>
   <table>
     <thead>
-      <tr>
-        <th>Model</th>
-        <th>Test set</th>
-        <th class="num">Acc</th>
-        <th class="num">F1</th>
-        <th class="num">ROC-AUC</th>
-      </tr>
+      <tr><th>Model</th><th class="num">Accuracy</th><th class="num">Toxic F1</th><th class="num">ECE</th></tr>
     </thead>
     <tbody>
-      <tr>
-        <td>kev-4b-conda</td>
-        <td>CONDA (own test)</td>
-        <td class="num">0.870</td>
-        <td class="num">0.720</td>
-        <td class="num">0.935</td>
-      </tr>
-      <tr>
-        <td>kev-4b-conda</td>
-        <td>GameTox</td>
-        <td class="num">0.903</td>
-        <td class="num">0.708</td>
-        <td class="num">0.918</td>
-      </tr>
-      <tr>
-        <td>kev-4b-conda</td>
-        <td>Jigsaw</td>
-        <td class="num">0.794</td>
-        <td class="num">0.780</td>
-        <td class="num">0.886</td>
-      </tr>
-      <tr class="weak">
-        <td>kev-4b-conda</td>
-        <td>LoL</td>
-        <td class="num">0.727</td>
-        <td class="num">0.472</td>
-        <td class="num">0.791</td>
-      </tr>
-      <tr>
-        <td>kev-0.8b-conda</td>
-        <td>CONDA (own test)</td>
-        <td class="num">0.652</td>
-        <td class="num">0.506</td>
-        <td class="num">0.813</td>
-      </tr>
-      <tr>
-        <td>kev-0.8b-conda</td>
-        <td>GameTox</td>
-        <td class="num">0.889</td>
-        <td class="num">0.653</td>
-        <td class="num">0.822</td>
-      </tr>
-      <tr>
-        <td>kev-0.8b-conda</td>
-        <td>Jigsaw</td>
-        <td class="num">0.705</td>
-        <td class="num">0.631</td>
-        <td class="num">0.836</td>
-      </tr>
-      <tr class="weak">
-        <td>kev-0.8b-conda</td>
-        <td>LoL</td>
-        <td class="num">0.690</td>
-        <td class="num">0.467</td>
-        <td class="num">0.709</td>
-      </tr>
+      <tr><td>kev-4b, as released</td><td class="num">0.859</td><td class="num">0.660</td><td class="num">0.078</td></tr>
+      <tr><td>kev-4b-gametox</td><td class="num up">0.928</td><td class="num up">0.810</td><td class="num">0.019</td></tr>
     </tbody>
   </table>
-  <p class="note">The 0.8B model is worse on its own test but almost ties the 4B on LoL. Extra size does not fix that cell. AUC above F1 means the ranking is better than the untuned 0.5 cutoff. A second CONDA matrix, asked with CONDA’s own question rather than <code>dataset-toxicity-v1</code>, is in <a href="../kev-conda/results/evals/summary.md">kev-conda/results/evals/summary.md</a>. Same shape: LoL toxic F1 falls to 0.315 for the tuned 4B, from 0.504 for released kev-4b. Reply-only runs are stored under <code>experiments/evaluation/runs</code> and are not in this table.</p>
+  <p class="note">A threshold chosen for macro-F1 on development (0.66) does not improve test toxic F1 (0.804). The headline above is the 0.5 cutoff the write-up leads with. No 0.8B GameTox result is reported there.</p>
 </section>
 
 <section>
-  <h2>03</h2>
-  <h3>Those off-diagonals mix two different shifts.</h3>
-  <p>Domain shift is the same rule on different chat: “report this noob” versus “gg ez”. Label-definition shift is the rule itself moving. CONDA calls a message toxic only when it is aimed at someone — a bare “wtf” can be non-toxic even though the word is profanity. GameTox and Jigsaw treat untargeted profanity as toxic. LoL’s labels also require a target.</p>
-  <p>So a failed transfer can be new slang, or the wrong rule, or both. This matrix does not separate them. The LoL miss, with AUC still at 0.79, is the place that separation would matter most.</p>
+  <h2>03 · Jigsaw</h2>
+  <h3>Thread context helps on Jigsaw. A whole match of chat hurts on CONDA.</h3>
+  <p>In-domain accuracy is over seven questions on 1,000 held-out articles. Calibrated. <a href="../experiments/jigsaw/README.md">Write-up</a>.</p>
+  <table>
+    <thead>
+      <tr><th>Model</th><th class="num">Base</th><th class="num">Tuned</th><th>decision-v7</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>kev-0.8b</td><td class="num">0.586</td><td class="num up">0.814</td><td>0.813 → 0.813</td></tr>
+      <tr><td>kev-4b</td><td class="num">0.759</td><td class="num up">0.838</td><td>0.860 → 0.860</td></tr>
+      <tr><td>Llama-Kev-8B-r4</td><td class="num">0.740</td><td class="num up">0.845</td><td>0.851 → 0.831</td></tr>
+    </tbody>
+  </table>
+  <p>Zero-shot on CONDA, utterance only, intent asked as E/I/A/O. UCA is four-way intent accuracy. The Jigsaw fine-tune lifts kev-4b from 0.811 to 0.853. Giving the whole match as context lowers every model. Joint BERT trained on CONDA scores 0.924, and the small RNN-NLU 0.902. That gap is training on CONDA labels, not a like-for-like comparison. Mapping the seven Jigsaw answers onto intent gets explicit F1 0.785 and almost no implicit.</p>
 </section>
 
 <section>
-  <h2>04</h2>
-  <h3>What is in this repo.</h3>
-  <p>The four fine-tunes, the labeling pilot, and the transfer eval are here.</p>
+  <h2>04 · CONDA, in domain</h2>
+  <h3>Both sizes gain, including on messages that never appear in training.</h3>
+  <p>Toxic accuracy / toxic F1 on CONDA’s own question. UCA is four-way intent accuracy, the paper’s Table 2 metric. <a href="../kev-conda/README.md">Write-up</a>.</p>
   <table>
     <thead>
-      <tr><th>Path</th><th>What</th></tr>
+      <tr><th>Model</th><th class="num">Toxic acc</th><th class="num">Toxic F1</th><th class="num">UCA</th></tr>
     </thead>
     <tbody>
-      <tr><td><a href="../README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Two cheap LLMs versus hand labels on 38 games.</td></tr>
-      <tr><td><a href="../experiments/iris/results/RESULTS.md">experiments/iris</a></td><td>LoL fine-tune (from iris-kev-lol-tuning). Weights and the labelled games are on Hugging Face.</td></tr>
-      <tr><td><a href="../experiments/gametox/README.md">experiments/gametox</a></td><td>GameTox fine-tune, including kev_data and the scored runs. Adapter weights are on Hugging Face.</td></tr>
-      <tr><td><a href="../experiments/jigsaw/README.md">experiments/jigsaw</a></td><td>Jigsaw fine-tune and its zero-shot CONDA eval (from kev-tuning). Raw Jigsaw and the weights are on Hugging Face.</td></tr>
-      <tr><td><a href="../experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>Transfer eval (from evaluation, branch kev-conda-results). Section 02 is the scored dataset-toxicity-v1 table. Predictions for the other prompt variants are in runs/.</td></tr>
-      <tr><td><a href="../kev-conda/results/evals/summary.md">kev-conda</a></td><td>CONDA fine-tune and the conda-q / native-q matrix. Different question from section 02.</td></tr>
+      <tr><td>kev-4b, as released</td><td class="num">0.879</td><td class="num">0.692</td><td class="num">0.810</td></tr>
+      <tr><td>kev-4b, CONDA</td><td class="num up">0.947</td><td class="num up">0.855</td><td class="num">0.922</td></tr>
+      <tr><td>kev-0.8b, as released</td><td class="num">0.859</td><td class="num">0.480</td><td class="num">0.797</td></tr>
+      <tr><td>kev-0.8b, CONDA</td><td class="num up">0.940</td><td class="num up">0.835</td><td class="num">0.915</td></tr>
     </tbody>
   </table>
-  <p class="note">Still outside this repo: <a href="https://github.com/CS230-lol/conda-repro">conda-repro</a> (RNN-NLU and Joint BERT) and the Kev library itself. Weights and the raw Jigsaw file stay on Hugging Face.</p>
+  <p>On the 5,781 test messages with no train match, the 4B still gains (toxic F1 0.839, UCA 0.900). The overall scores are a little higher than that. Joint slot accuracy depends on how never-asked <code>[SEPA]</code> tokens are filled: 0.877 if they are labelled SEPA, 0.668 if they are labelled O. The RNN-NLU and Joint BERT retrains in this folder were not run.</p>
+</section>
+
+<section>
+  <h2>05 · CONDA transferred, same question family</h2>
+  <h3>At a 0.5 cutoff the 4B loses toxic F1 on LoL. The ranking does not.</h3>
+  <p>Fine-tune minus released Kev of the same size. Toxic asked directly. Each set’s own toxic gold. Paired bootstrap; a star means the 95% interval excludes 0. This is the conda-q pass, not section 06. <a href="../kev-conda/results/evals/summary.md">Scores</a>.</p>
+  <table>
+    <thead>
+      <tr><th>Test set</th><th class="num">4B toxic F1</th><th class="num">0.8B toxic F1</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>CONDA</td><td class="num up">+0.163 *</td><td class="num up">+0.355 *</td></tr>
+      <tr><td>Jigsaw</td><td class="num">−0.087 *</td><td class="num up">+0.370 *</td></tr>
+      <tr><td>GameTox</td><td class="num">+0.000</td><td class="num up">+0.147 *</td></tr>
+      <tr class="weak"><td>LoL</td><td class="num">−0.189 *</td><td class="num up">+0.136 *</td></tr>
+    </tbody>
+  </table>
+  <p>The 4B fine-tune answers toxic less often. On LoL, recall falls from 0.376 to 0.194 while precision rises. AUC of p(toxic) still rises on every set, including LoL (0.750 to 0.835). A threshold chosen for F1 on that set’s own calibration split puts the 4B ahead of released kev-4b on all six transfer comparisons. That threshold uses the target’s labels, so it is no longer zero-shot. The 0.8B fine-tune raises accuracy in every comparison the write-up ran. On these conda-q sets the gain is mostly recall. Released kev-0.8b barely answers toxic.</p>
+</section>
+
+<section>
+  <h2>06 · CONDA transferred, each set’s own question</h2>
+  <h3>The other scoring pass. It includes earlier chat the model was not trained on.</h3>
+  <p>Prompt <code>dataset-toxicity-v1</code>, threshold 0.5, each test set’s own wording and its own gold. 68 CONDA messages are skipped because they exceed Kev’s context. No released-Kev row was scored in this pass. <a href="../experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">Report</a>.</p>
+  <table>
+    <thead>
+      <tr><th>Model</th><th>Test set</th><th class="num">Acc</th><th class="num">F1</th><th class="num">ROC-AUC</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>kev-4b-conda</td><td>CONDA</td><td class="num">0.870</td><td class="num">0.720</td><td class="num">0.935</td></tr>
+      <tr><td>kev-4b-conda</td><td>GameTox</td><td class="num">0.903</td><td class="num">0.708</td><td class="num">0.918</td></tr>
+      <tr><td>kev-4b-conda</td><td>Jigsaw</td><td class="num">0.794</td><td class="num">0.780</td><td class="num">0.886</td></tr>
+      <tr class="weak"><td>kev-4b-conda</td><td>LoL</td><td class="num">0.727</td><td class="num">0.472</td><td class="num">0.791</td></tr>
+      <tr><td>kev-0.8b-conda</td><td>CONDA</td><td class="num">0.652</td><td class="num">0.506</td><td class="num">0.813</td></tr>
+      <tr><td>kev-0.8b-conda</td><td>GameTox</td><td class="num">0.889</td><td class="num">0.653</td><td class="num">0.822</td></tr>
+      <tr><td>kev-0.8b-conda</td><td>Jigsaw</td><td class="num">0.705</td><td class="num">0.631</td><td class="num">0.836</td></tr>
+      <tr class="weak"><td>kev-0.8b-conda</td><td>LoL</td><td class="num">0.690</td><td class="num">0.467</td><td class="num">0.709</td></tr>
+    </tbody>
+  </table>
+  <p>The evaluation write-up asks that the off-diagonal be read as two changes at once: a new domain, and a different definition of toxic, under a question the model was not trained on. It does not separate them. Reply-only predictions are saved and were not scored.</p>
+</section>
+
+<section>
+  <h2>Where</h2>
+  <table>
+    <thead><tr><th>Path</th><th>What</th></tr></thead>
+    <tbody>
+      <tr><td><a href="../experiments/iris/results/RESULTS.md">experiments/iris</a></td><td>LoL fine-tune. Section 01.</td></tr>
+      <tr><td><a href="../experiments/gametox/README.md">experiments/gametox</a></td><td>GameTox fine-tune. Section 02.</td></tr>
+      <tr><td><a href="../experiments/jigsaw/README.md">experiments/jigsaw</a></td><td>Jigsaw fine-tune and its zero-shot CONDA eval. Section 03.</td></tr>
+      <tr><td><a href="../kev-conda/README.md">kev-conda</a></td><td>CONDA fine-tune and the conda-q transfer. Sections 04 and 05.</td></tr>
+      <tr><td><a href="../experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>dataset-toxicity-v1 transfer. Section 06.</td></tr>
+      <tr><td><a href="../README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Not a scored fine-tune.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Still outside this repo: conda-repro (RNN-NLU and Joint BERT) and the Kev library. Weights stay on Hugging Face.</p>
 </section>
 
 <footer>
-  <p>Scored 4 Dec 2026. Section 02 and the conda-q matrix are different scoring passes.</p>
+  <p>Each section follows that experiment’s own write-up. Sections 05 and 06 are different questions and are not one matrix.</p>
 </footer>
 </body>
 </html>
