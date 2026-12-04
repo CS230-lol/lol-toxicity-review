@@ -105,7 +105,7 @@
 <section>
   <h2>01 · LoL</h2>
   <h3>Fine-tuning helps every question. Context helps less than size.</h3>
-  <p>Iris’s labels are an LLM committee, not people. The main gold is chat-only meaning. Accuracy below is the mean over five questions. Toxic F1 is the toxic answer only. <a href="../experiments/iris/results/RESULTS.md">Full tables</a>.</p>
+  <p>Iris’s labels are an LLM committee, not people. The main gold is chat-only meaning. Accuracy below is the mean over five questions. Toxic F1 is the toxic answer only. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/iris/results/RESULTS.md">Full tables</a>.</p>
   <table>
     <thead>
       <tr><th>Model</th><th class="num">Accuracy</th><th class="num">Toxic F1</th></tr>
@@ -123,7 +123,7 @@
 <section>
   <h2>02 · GameTox</h2>
   <h3>One epoch on kev-4b raises toxic F1 from 0.660 to 0.810.</h3>
-  <p>Classes 1–5 are one toxic class. Test set: 5,375 messages. Calibrated probabilities, threshold 0.5. <a href="../experiments/gametox/README.md">Report</a>.</p>
+  <p>Classes 1–5 are one toxic class. Test set: 5,375 messages. Calibrated probabilities, threshold 0.5. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/gametox/README.md">Report</a>.</p>
   <table>
     <thead>
       <tr><th>Model</th><th class="num">Accuracy</th><th class="num">Toxic F1</th><th class="num">ECE</th></tr>
@@ -139,7 +139,7 @@
 <section>
   <h2>03 · Jigsaw</h2>
   <h3>Thread context helps on Jigsaw. A whole match of chat hurts on CONDA.</h3>
-  <p>In-domain accuracy is over seven questions on 1,000 held-out articles. Calibrated. <a href="../experiments/jigsaw/README.md">Write-up</a>.</p>
+  <p>In-domain accuracy is over seven questions on 1,000 held-out articles. Calibrated. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/jigsaw/README.md">Write-up</a>.</p>
   <table>
     <thead>
       <tr><th>Model</th><th class="num">Base</th><th class="num">Tuned</th><th>decision-v7</th></tr>
@@ -156,7 +156,7 @@
 <section>
   <h2>04 · CONDA, in domain</h2>
   <h3>Both sizes gain, including on messages that never appear in training.</h3>
-  <p>Toxic accuracy / toxic F1 on CONDA’s own question. UCA is four-way intent accuracy, the paper’s Table 2 metric. <a href="../kev-conda/README.md">Write-up</a>.</p>
+  <p>Toxic accuracy / toxic F1 on CONDA’s own question. UCA is four-way intent accuracy, the paper’s Table 2 metric. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/kev-conda/README.md">Write-up</a>.</p>
   <table>
     <thead>
       <tr><th>Model</th><th class="num">Toxic acc</th><th class="num">Toxic F1</th><th class="num">UCA</th></tr>
@@ -174,7 +174,7 @@
 <section>
   <h2>05 · CONDA transferred, same question family</h2>
   <h3>At a 0.5 cutoff the 4B loses toxic F1 on LoL. The ranking does not.</h3>
-  <p>Fine-tune minus released Kev of the same size. Toxic asked directly. Each set’s own toxic gold. Paired bootstrap; a star means the 95% interval excludes 0. This is the conda-q pass, not section 06. <a href="../kev-conda/results/evals/summary.md">Scores</a>.</p>
+  <p>Fine-tune minus released Kev of the same size. Toxic asked directly. Each set’s own toxic gold. Paired bootstrap; a star means the 95% interval excludes 0. This is the conda-q pass, not section 06. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/kev-conda/results/evals/summary.md">Scores</a>.</p>
   <table>
     <thead>
       <tr><th>Test set</th><th class="num">4B toxic F1</th><th class="num">0.8B toxic F1</th></tr>
@@ -192,7 +192,7 @@
 <section>
   <h2>06 · CONDA transferred, each set’s own question</h2>
   <h3>The other scoring pass. It includes earlier chat the model was not trained on.</h3>
-  <p>Prompt <code>dataset-toxicity-v1</code>, threshold 0.5, each test set’s own wording and its own gold. 68 CONDA messages are skipped because they exceed Kev’s context. No released-Kev row was scored in this pass. <a href="../experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">Report</a>.</p>
+  <p>Prompt <code>dataset-toxicity-v1</code>, threshold 0.5, each test set’s own wording and its own gold. 68 CONDA messages are skipped because they exceed Kev’s context. No released-Kev row was scored in this pass. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">Report</a>.</p>
   <table>
     <thead>
       <tr><th>Model</th><th>Test set</th><th class="num">Acc</th><th class="num">F1</th><th class="num">ROC-AUC</th></tr>
@@ -216,12 +216,12 @@
   <table>
     <thead><tr><th>Path</th><th>What</th></tr></thead>
     <tbody>
-      <tr><td><a href="../experiments/iris/results/RESULTS.md">experiments/iris</a></td><td>LoL fine-tune. Section 01.</td></tr>
-      <tr><td><a href="../experiments/gametox/README.md">experiments/gametox</a></td><td>GameTox fine-tune. Section 02.</td></tr>
-      <tr><td><a href="../experiments/jigsaw/README.md">experiments/jigsaw</a></td><td>Jigsaw fine-tune and its zero-shot CONDA eval. Section 03.</td></tr>
-      <tr><td><a href="../kev-conda/README.md">kev-conda</a></td><td>CONDA fine-tune and the conda-q transfer. Sections 04 and 05.</td></tr>
-      <tr><td><a href="../experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>dataset-toxicity-v1 transfer. Section 06.</td></tr>
-      <tr><td><a href="../README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Not a scored fine-tune.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/iris/results/RESULTS.md">experiments/iris</a></td><td>LoL fine-tune. Section 01.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/gametox/README.md">experiments/gametox</a></td><td>GameTox fine-tune. Section 02.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/jigsaw/README.md">experiments/jigsaw</a></td><td>Jigsaw fine-tune and its zero-shot CONDA eval. Section 03.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/kev-conda/README.md">kev-conda</a></td><td>CONDA fine-tune and the conda-q transfer. Sections 04 and 05.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>dataset-toxicity-v1 transfer. Section 06.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Not a scored fine-tune.</td></tr>
     </tbody>
   </table>
   <p class="note">Still outside this repo: conda-repro (RNN-NLU and Joint BERT) and the Kev library. Weights stay on Hugging Face.</p>
