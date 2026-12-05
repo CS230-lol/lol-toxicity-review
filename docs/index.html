@@ -142,7 +142,7 @@
 
 <section id="03">
   <h2><a href="#03">03 · Jigsaw</a></h2>
-  <h3>Thread context helps on Jigsaw. A whole match of chat hurts on CONDA.</h3>
+  <h3>Thread context helps on Jigsaw. Earlier conversation lines hurt on CONDA.</h3>
   <p>In-domain accuracy is over seven questions on 1,000 held-out articles. Calibrated. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/jigsaw/README.md">Write-up</a>.</p>
   <table>
     <thead>
@@ -154,7 +154,7 @@
       <tr><td>Llama-Kev-8B-r4</td><td class="num">0.740</td><td class="num up">0.845</td><td>0.851 → 0.831</td></tr>
     </tbody>
   </table>
-  <p>Zero-shot on CONDA, utterance only, intent asked as E/I/A/O. UCA is four-way intent accuracy. The Jigsaw fine-tune lifts kev-4b from 0.811 to 0.853. Giving the whole match as context lowers every model. Joint BERT trained on CONDA scores 0.924, and the small RNN-NLU 0.902. That gap is training on CONDA labels, not a like-for-like comparison. Mapping the seven Jigsaw answers onto intent gets explicit F1 0.785 and almost no implicit.</p>
+  <p>Zero-shot on CONDA, utterance only, intent asked as E/I/A/O. UCA is four-way intent accuracy. The Jigsaw fine-tune lifts kev-4b from 0.811 to 0.853. Giving the earlier lines of the same CONDA conversation as context (several players, not a reply chain, shown in the Jigsaw thread format) lowers every model. Joint BERT trained on CONDA scores 0.924, and the small RNN-NLU 0.902. That gap is training on CONDA labels, not a like-for-like comparison. Mapping the seven Jigsaw answers onto intent gets explicit F1 0.785 and almost no implicit.</p>
 </section>
 
 <section id="04">
