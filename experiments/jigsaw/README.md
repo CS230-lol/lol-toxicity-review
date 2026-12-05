@@ -60,7 +60,9 @@ Full 24-row matrix (incl. per-slot T-F1 and the Jigsaw-questions → intent mapp
 - The Jigsaw fine-tune improves kev-4b on every metric; kev-0.8b gains only with context.
 - Llama-Kev-8B-r4 gains the most from the fine-tune (UCA 0.736 → 0.815, explicit F1 0.239 → 0.718), but still trails
   kev-4b-jigsaw on every metric. Its untuned UCA (0.736) is below the always-O baseline, and context costs it about as much as kev-0.8b (−0.18 to −0.22 UCA).
-- CONDA conversation context hurts every model (a match's whole chat, unlike Jigsaw reply chains).
+- CONDA conversation context hurts every model. The context is the earlier utterances of the same `conversationId`
+  (a short stretch of chat from several players, median 4 earlier lines), which `conda/conda_to_kev.py` renders in the
+  Jigsaw THREAD/REPLY format although the lines are not replies to one another.
 - Mapping the 7 Jigsaw answers to intent gets the best explicit F1 (0.785) but almost no implicit (≈0.07); A is 0 by construction.
 - CONDA token labels are exact lexicon matches: a lexicon lookup scores T-F1 1.000, so token scores measure lexicon guessing.
 - Zero-shot vs CONDA-trained baselines is a reference, not a like-for-like comparison. Even the small RNN-NLU beats
