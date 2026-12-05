@@ -1,0 +1,74 @@
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/320 [00:00<00:40,  7.82it/s]
+Loading weights:  78%|███████▊  | 248/320 [00:00<00:00, 1304.92it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1154.99it/s]
+/home/ubuntu/kev/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2082.11it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+delta: warm start from /home/ubuntu/.cache/huggingface/hub/models--jaredpalmer--kev-0.8b/snapshots/bf75a6a8848ea6960ff2ed108d9ed44c2941174f: 372 lora tensors and the pointer head loaded
+device=cuda world=1 trainable params=11.3M
+replay: 2000 of 12576 suite training records mixed with 2547 from /home/ubuntu/item3/ec2/runs/jigsaw-0.8b-insult2/data/train.jsonl
+dropped 1 of 4547 records that exceed the training context (384 state / 1024 branch / 2048 packed tokens)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+4546 training requests (holdout=[]), questions by type {'noul': 3362, 'score': 15837, 'choice': 1072}
+ep0 step 10/569 loss 0.606 kl 0.000 anchor 0.000 0.362s/rec
+ep0 step 20/569 loss 0.571 kl 0.000 anchor 0.000 0.392s/rec
+ep0 step 30/569 loss 0.559 kl 0.000 anchor 0.000 0.417s/rec
+ep0 step 40/569 loss 0.331 kl 0.000 anchor 0.000 0.406s/rec
+ep0 step 50/569 loss 0.438 kl 0.000 anchor 0.000 0.393s/rec
+ep0 step 60/569 loss 0.356 kl 0.000 anchor 0.000 0.392s/rec
+ep0 step 70/569 loss 0.427 kl 0.000 anchor 0.000 0.389s/rec
+ep0 step 80/569 loss 0.483 kl 0.000 anchor 0.000 0.389s/rec
+ep0 step 90/569 loss 0.312 kl 0.000 anchor 0.000 0.379s/rec
+ep0 step 100/569 loss 0.328 kl 0.000 anchor 0.000 0.376s/rec
+ep0 step 110/569 loss 0.422 kl 0.000 anchor 0.000 0.377s/rec
+ep0 step 120/569 loss 0.360 kl 0.000 anchor 0.000 0.376s/rec
+ep0 step 130/569 loss 0.446 kl 0.000 anchor 0.000 0.373s/rec
+ep0 step 140/569 loss 0.350 kl 0.000 anchor 0.000 0.367s/rec
+ep0 step 150/569 loss 0.403 kl 0.000 anchor 0.000 0.369s/rec
+ep0 step 160/569 loss 0.298 kl 0.000 anchor 0.000 0.367s/rec
+ep0 step 170/569 loss 0.469 kl 0.000 anchor 0.000 0.367s/rec
+ep0 step 180/569 loss 0.251 kl 0.000 anchor 0.000 0.363s/rec
+ep0 step 190/569 loss 0.432 kl 0.000 anchor 0.000 0.364s/rec
+ep0 step 200/569 loss 0.647 kl 0.000 anchor 0.000 0.363s/rec
+ep0 step 210/569 loss 0.363 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 220/569 loss 0.419 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 230/569 loss 0.353 kl 0.000 anchor 0.000 0.362s/rec
+ep0 step 240/569 loss 0.359 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 250/569 loss 0.312 kl 0.000 anchor 0.000 0.359s/rec
+ep0 step 260/569 loss 0.378 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 270/569 loss 0.449 kl 0.000 anchor 0.000 0.358s/rec
+ep0 step 280/569 loss 0.401 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 290/569 loss 0.393 kl 0.000 anchor 0.000 0.357s/rec
+ep0 step 300/569 loss 0.353 kl 0.000 anchor 0.000 0.359s/rec
+ep0 step 310/569 loss 0.659 kl 0.000 anchor 0.000 0.358s/rec
+ep0 step 320/569 loss 0.283 kl 0.000 anchor 0.000 0.356s/rec
+ep0 step 330/569 loss 0.294 kl 0.000 anchor 0.000 0.356s/rec
+ep0 step 340/569 loss 0.289 kl 0.000 anchor 0.000 0.355s/rec
+ep0 step 350/569 loss 0.469 kl 0.000 anchor 0.000 0.353s/rec
+ep0 step 360/569 loss 0.417 kl 0.000 anchor 0.000 0.354s/rec
+ep0 step 370/569 loss 0.302 kl 0.000 anchor 0.000 0.351s/rec
+ep0 step 380/569 loss 0.308 kl 0.000 anchor 0.000 0.351s/rec
+ep0 step 390/569 loss 0.297 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 400/569 loss 0.399 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 410/569 loss 0.246 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 420/569 loss 0.302 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 430/569 loss 0.294 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 440/569 loss 0.498 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 450/569 loss 0.512 kl 0.000 anchor 0.000 0.351s/rec
+ep0 step 460/569 loss 0.363 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 470/569 loss 0.413 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 480/569 loss 0.297 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 490/569 loss 0.335 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 500/569 loss 0.308 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 510/569 loss 0.422 kl 0.000 anchor 0.000 0.347s/rec
+ep0 step 520/569 loss 0.309 kl 0.000 anchor 0.000 0.348s/rec
+ep0 step 530/569 loss 0.237 kl 0.000 anchor 0.000 0.347s/rec
+ep0 step 540/569 loss 0.404 kl 0.000 anchor 0.000 0.347s/rec
+ep0 step 550/569 loss 0.323 kl 0.000 anchor 0.000 0.346s/rec
+ep0 step 560/569 loss 0.393 kl 0.000 anchor 0.000 0.348s/rec
+saved /home/ubuntu/item3/ec2/runs/jigsaw-0.8b-insult2/checkpoint
