@@ -36,6 +36,33 @@ def trim(records, tok):
     return n
 
 
+def write_pred(out, rows, utts):
+    """Kev rows of one chunk -> <out>/pred.tsv: utterance index, intent, p(toxic=true) from the Jigsaw toxic question.
+    Row ids are custom/<n> with n counted over the whole loaded file, so the chunk's lowest id is its first record."""
+    ans = {}
+    for r in rows:
+        if r["variant"] == "clean":
+            p = r["p"]
+            ans.setdefault(int(r["id"].split("/")[1]), {})[r["question"]] = (r["keys"][max(range(len(p)), key=p.__getitem__)], dict(zip(r["keys"], p)))
+    first = min(ans)
+    assert max(ans) - first < len(utts), (first, max(ans), len(utts))
+    with open(out / "pred.tsv", "w") as f:
+        for i, u in enumerate(utts):
+            a = ans.get(first + i, {})
+            intent = INTENT_CODE.get(a.get("intent", ("<none>",))[0], "<none>")
+            tox = a.get("toxic")
+            f.write(f"{u}\t{intent}\t{tox[1]['true']:.4f}\n" if tox else f"{u}\t{intent}\t\n")
+
+
+def repair():
+    """Rebuild every pred.tsv from its saved Kev rows (kev/rows.json), where those are present."""
+    index = [json.loads(l)["utt"] for l in open(DATA / "spk_index.jsonl")]
+    for rows_path in sorted(RESULTS.glob("*/spk/chunk_*/kev/rows.json")):
+        out = rows_path.parent.parent
+        start = int(out.name.split("_")[1]) * CHUNK
+        write_pred(out, json.loads(rows_path.read_text()), index[start:start + CHUNK])
+
+
 def run(model, until):
     import gc
     import torch
@@ -64,18 +91,7 @@ def run(model, until):
             t0 = time.time()
             shutil.rmtree(out, ignore_errors=True)
             _, rows = evaluate_records(records[start:start + CHUNK], predictor, out / "kev")
-            ans = {}
-            for r in rows:
-                if r["variant"] == "clean":
-                    p = r["p"]
-                    ans.setdefault(int(r["id"].split("/")[1]), {})[r["question"]] = (r["keys"][max(range(len(p)), key=p.__getitem__)], dict(zip(r["keys"], p)))
-            with open(out / "pred.tsv", "w") as f:  # utt, intent, p(toxic=true) from the Jigsaw toxic question
-                for i in range(len(records[start:start + CHUNK])):
-                    a = ans.get(i, {})
-                    intent = INTENT_CODE.get(a.get("intent", ("<none>",))[0], "<none>")
-                    tox = a.get("toxic")
-                    ptrue = f"{tox[1]['true']:.4f}" if tox else ""
-                    f.write(f"{index[start + i]}\t{intent}\t{ptrue}\n")
+            write_pred(out, rows, index[start:start + CHUNK])
             last = time.time() - t0
             km.stage(f"{model}: chunk {c} done in {last:.0f}s ({min(start + CHUNK, len(records))}/{len(records)})")
     finally:
@@ -95,6 +111,7 @@ def scores(gold, pred, idx):
 
 
 def compare(b=1000, seed=230):
+    repair()
     gold = [l.strip() for l in open(DATA / "gold.label")]
     out, lines = {}, ["| Model | n | Context | UCA | Toxic F1 |", "|---|---|---|---|---|"]
     diffs = ["| Model | Comparison | n | ΔUCA [95% CI] | ΔToxic F1 [95% CI] |", "|---|---|---|---|---|"]
