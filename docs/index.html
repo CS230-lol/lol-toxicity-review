@@ -56,6 +56,7 @@
     letter-spacing: -0.02em;
   }
   p { margin: 0 0 14px; }
+  .wide { overflow-x: auto; }
   table {
     width: 100%;
     border-collapse: collapse;
@@ -78,6 +79,7 @@
   }
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   tr.weak td { background: #f8efe6; }
+  tr.own td { background: #eef6f1; }
   .note {
     margin: 8px 0 0;
     font: 13px/1.45 ui-sans-serif, system-ui, sans-serif;
@@ -192,7 +194,7 @@
 <section>
   <h2>06 · CONDA transferred, each set’s own question</h2>
   <h3>The other scoring pass. It includes earlier chat the model was not trained on.</h3>
-  <p>Prompt <code>dataset-toxicity-v1</code>, threshold 0.5, each test set’s own wording and its own gold. 68 CONDA messages are skipped because they exceed Kev’s context. No released-Kev row was scored in this pass. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">Report</a>.</p>
+  <p>Prompt <code>dataset-toxicity-v1</code>, threshold 0.5, each test set’s own wording and its own gold. 68 CONDA messages are skipped because they exceed Kev’s context. No released-Kev row was scored in this pass. The 4B rows are repeated in section 07 with the other three 4B models. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">Report</a>.</p>
   <table>
     <thead>
       <tr><th>Model</th><th>Test set</th><th class="num">Acc</th><th class="num">F1</th><th class="num">ROC-AUC</th></tr>
@@ -209,6 +211,42 @@
     </tbody>
   </table>
   <p>The evaluation write-up asks that the off-diagonal be read as two changes at once: a new domain, and a different definition of toxic, under a question the model was not trained on. It does not separate them. Reply-only predictions are saved and were not scored.</p>
+</section>
+
+<section>
+  <h2>07</h2>
+  <h3>The four 4B fine-tunes, scored the same way.</h3>
+  <p>Yes. These cells are comparable with each other. Each model saw that test set’s own question (<code>dataset-toxicity-v1</code>) and that test set’s own full input. Threshold 0.5. The toxic class only. A column has the same messages: GameTox 5,375, LoL 2,729, Jigsaw 1,000, CONDA 8,906. The 68 CONDA messages that do not fit are left out for every model, not scored as wrong. The diagonal is that model’s own test set.</p>
+  <div class="wide">
+  <table>
+    <thead>
+      <tr>
+        <th>Model</th><th>Test set</th>
+        <th class="num">n</th><th class="num">Acc</th><th class="num">F1</th>
+        <th class="num">Macro-F1</th><th class="num">ROC-AUC</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="own"><td>kev-4b-gametox</td><td>GameTox</td><td class="num">5,375</td><td class="num">0.927</td><td class="num">0.808</td><td class="num">0.881</td><td class="num">0.958</td></tr>
+      <tr><td>kev-4b-gametox</td><td>Jigsaw</td><td class="num">1,000</td><td class="num">0.769</td><td class="num">0.750</td><td class="num">0.768</td><td class="num">0.867</td></tr>
+      <tr><td>kev-4b-gametox</td><td>LoL</td><td class="num">2,729</td><td class="num">0.767</td><td class="num">0.624</td><td class="num">0.728</td><td class="num">0.831</td></tr>
+      <tr><td>kev-4b-gametox</td><td>CONDA</td><td class="num">8,906</td><td class="num">0.843</td><td class="num">0.654</td><td class="num">0.776</td><td class="num">0.892</td></tr>
+      <tr class="own"><td>kev-4b-lol</td><td>LoL</td><td class="num">2,729</td><td class="num">0.864</td><td class="num">0.796</td><td class="num">0.847</td><td class="num">0.937</td></tr>
+      <tr><td>kev-4b-lol</td><td>GameTox</td><td class="num">5,375</td><td class="num">0.897</td><td class="num">0.693</td><td class="num">0.816</td><td class="num">0.901</td></tr>
+      <tr><td>kev-4b-lol</td><td>Jigsaw</td><td class="num">1,000</td><td class="num">0.749</td><td class="num">0.752</td><td class="num">0.749</td><td class="num">0.841</td></tr>
+      <tr><td>kev-4b-lol</td><td>CONDA</td><td class="num">8,906</td><td class="num">0.867</td><td class="num">0.686</td><td class="num">0.801</td><td class="num">0.913</td></tr>
+      <tr class="own"><td>kev-4b-jigsaw</td><td>Jigsaw</td><td class="num">1,000</td><td class="num">0.857</td><td class="num">0.861</td><td class="num">0.857</td><td class="num">0.936</td></tr>
+      <tr><td>kev-4b-jigsaw</td><td>GameTox</td><td class="num">5,375</td><td class="num">0.878</td><td class="num">0.683</td><td class="num">0.804</td><td class="num">0.873</td></tr>
+      <tr><td>kev-4b-jigsaw</td><td>LoL</td><td class="num">2,729</td><td class="num">0.760</td><td class="num">0.603</td><td class="num">0.716</td><td class="num">0.823</td></tr>
+      <tr><td>kev-4b-jigsaw</td><td>CONDA</td><td class="num">8,906</td><td class="num">0.850</td><td class="num">0.670</td><td class="num">0.787</td><td class="num">0.902</td></tr>
+      <tr class="own"><td>kev-4b-conda</td><td>CONDA</td><td class="num">8,906</td><td class="num">0.870</td><td class="num">0.720</td><td class="num">0.818</td><td class="num">0.935</td></tr>
+      <tr><td>kev-4b-conda</td><td>GameTox</td><td class="num">5,375</td><td class="num">0.903</td><td class="num">0.708</td><td class="num">0.825</td><td class="num">0.918</td></tr>
+      <tr><td>kev-4b-conda</td><td>Jigsaw</td><td class="num">1,000</td><td class="num">0.794</td><td class="num">0.780</td><td class="num">0.793</td><td class="num">0.886</td></tr>
+      <tr class="weak"><td>kev-4b-conda</td><td>LoL</td><td class="num">2,729</td><td class="num">0.727</td><td class="num">0.472</td><td class="num">0.644</td><td class="num">0.791</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Not comparable with sections 01–05, which use each experiment’s own questions. The CONDA rows are the stored <code>dataset-toxicity-v1</code> scores, rounded to three decimals. The other three models are the same matrix; their run folders are not in this repo yet. Latency and cost are left off. gpt-oss is left off.</p>
 </section>
 
 <section>
