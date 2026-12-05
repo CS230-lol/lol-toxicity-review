@@ -1,8 +1,10 @@
 # Fine-tuned Kev vs LLMs: evaluation pipeline
 
-Migrated from [CS230-lol/evaluation](https://github.com/CS230-lol/evaluation), branch `kev-conda-results`. Paths are relative to this directory (`experiments/evaluation`). `KEV_ROOT` defaults to `~/kev`.
+Migrated from [CS230-lol/evaluation](https://github.com/CS230-lol/evaluation): branch `kev-conda-results` (`7ab347d`), merged with `main` (`7c90978`). Local checkpoint and home paths are replaced (`SET_TO_LOCAL_CHECKPOINT` in `config/models.json`; `run` in `output/gpt-oss-*/*/metrics.json` is relative). Paths are relative to this directory (`experiments/evaluation`). `KEV_ROOT` defaults to `~/kev`.
 
 The scored transfer table is [reports/kev-conda-transfer-dataset-toxicity-v1.md](reports/kev-conda-transfer-dataset-toxicity-v1.md). Each of those eight runs also has a `score.json` next to its predictions. Reply-only and `standard-toxicity-v1` runs are in `runs/` but are not in that table.
+
+The master table, on every test set, is [reports/master_results.md](reports/master_results.md): released Kev-4B, the four 4B fine-tunes, Llama-Kev-8B-r4 and its Jigsaw fine-tune, gpt-oss-120b (low and high), Llama-3.1-8B-Instruct and Qwen3.5-4B (thinking off). Its runs are copied under `output/<model>/<dataset>/` (predictions and `run.json`; `metrics.json` per test set for the LLMs, `summary.json` and `results.md` per Kev model); `scripts/master_table.py` reads `runs/`, which here holds only the CONDA-Kev runs, so the table is kept as generated in the evaluation repo.
 
 Compares one fine-tuned Kev model with one LLM, with reasoning off or on, on the fine-tuned model's own test set.
 The metrics cover quality (accuracy, precision, recall, F1, ROC-AUC, PR-AUC), cost, latency and failures.
@@ -12,7 +14,7 @@ The metrics cover quality (accuracy, precision, recall, F1, ROC-AUC, PR-AUC), co
 | `kev-4b-gametox` | GameTox test | 5,375 (1,024) |
 | `kev-0.8b-lol` | Surrender.GG lol-test, chat input | 2,729 (913) |
 | `kev-4b-jigsaw` | Jigsaw held-out articles | 1,000 (500) |
-| (a CONDA-tuned Kev, to be registered) | CONDA_valid, Dota 2 chat (`prepare_conda.py`) | 8,974 (1,765) |
+| `kev-4b-conda`, `kev-0.8b-conda` | CONDA_valid, Dota 2 chat (`prepare_conda.py`) | 8,974 (1,765) |
 
 Every Kev model can also run on every test set (`scripts/eval_kev_all.sh`, table in `reports/kev_matrix.md`).
 Developers of fine-tuned Kev models: follow `KEV_EVAL_GUIDE.md`. Current status and next steps: `HANDOFF.md`.
@@ -33,9 +35,14 @@ report.py                 reports/<dataset>.md and plots (F1 vs cost, F1 vs late
 matrix.py                 every Kev model x every test set -> reports/kev_matrix.md
 plan_kev_eval.py          the plan of a Kev job (test sets, time, cost, comparisons) for the owner to confirm
 prepare_conda.py          ../CONDA/data -> data/conda/test.jsonl
-scripts/                  eval_kev_all.sh (one Kev model on all test sets; runs only with --confirmed), launch_gpt_oss.sh (gpt-oss full runs)
-backends/                 kev_backend.py (local GPU), bedrock_backend.py (Claude Messages API, Converse)
-data/                     the three test sets
+scripts/                  eval_kev_all.sh (one Kev model on all test sets; runs only with --confirmed), launch_gpt_oss.sh (gpt-oss full runs),
+                          master_table.py (reports/master_results.md), export_output.py (a Kev model's runs -> output/)
+export_gpt_oss.py         the gpt-oss-120b runs -> output/gpt-oss-low/, output/gpt-oss-high/
+modal_vllm.py             a kind "vllm" model (Llama-3.1-8B-Instruct, Qwen3.5-4B) on every test set, on a Modal L40S
+output/                   committed copies of the scored runs, one folder per model
+backends/                 kev_backend.py (local GPU), bedrock_backend.py (Claude Messages API, Converse),
+                          vllm_backend.py (vLLM's OpenAI-compatible server)
+data/                     the four test sets
 ```
 
 ## Usage
