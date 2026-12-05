@@ -1,0 +1,78 @@
+task                 kev acc    Jev acc    kev NLL    Jev NLL
+composition_held_and_or    0.812      0.969      0.423      0.193
+composition_held_conditional    0.531      0.594      0.664      0.767
+composition_held_or_not    0.594      0.906      0.636      0.329
+contrastive_authorization    1.000      1.000      0.083      0.016
+contrastive_deadline    0.600      0.600      0.825      1.047
+emotion                 0.512      0.562      1.322      1.165
+mmlu                    0.512      0.700      1.060      0.746
+paws                    0.800      0.775      0.499      0.571
+qnli                    0.812      0.912      0.400      0.286
+sciq                    0.950      1.000      0.169      0.088
+tweet_offensive         0.688      0.787      0.595      0.527
+{
+  "paired": {
+    "nll": {
+      "macro_nll_delta": 0.08560462200943877,
+      "ci95": [
+        0.04031985114954535,
+        0.13400372889448872
+      ],
+      "samples": 1000,
+      "groups": 544,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    },
+    "acc": {
+      "macro_acc_delta": -0.0903409090909091,
+      "ci95": [
+        -0.1286862893718456,
+        -0.05233009887839434
+      ],
+      "samples": 1000,
+      "groups": 544,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    },
+    "brier": {
+      "macro_brier_delta": 0.058247774486963985,
+      "ci95": [
+        0.021200456247764284,
+        0.09578147711490868
+      ],
+      "samples": 1000,
+      "groups": 544,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    }
+  },
+  "none_of_the_above": {
+    "candidate": {
+      "none_present": {
+        "n": 36,
+        "mean_p_none": 0.292407964771146,
+        "p_none_above_half": 0.1388888888888889
+      },
+      "none_absent": {
+        "n": 36,
+        "mean_p_none": 0.6639144754902067,
+        "p_none_above_half": 0.75
+      }
+    },
+    "reference": {
+      "none_present": {
+        "n": 36,
+        "mean_p_none": 0.2391889105521773,
+        "p_none_above_half": 0.1388888888888889
+      },
+      "none_absent": {
+        "n": 36,
+        "mean_p_none": 0.6543221210985742,
+        "p_none_above_half": 0.7222222222222222
+      }
+    }
+  }
+}

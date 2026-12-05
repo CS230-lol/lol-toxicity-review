@@ -1,0 +1,74 @@
+task                 kev acc    Jev acc    kev NLL    Jev NLL
+hard_ambiguous          0.430      0.380      1.183      1.317
+hard_judge              0.484      0.569      1.082      1.004
+hard_long_policy        0.140      0.370      2.216      1.532
+hard_multi_hop          0.363      0.427      1.483      1.304
+hard_probability        0.310      0.490      1.428      1.189
+hard_temporal_numeric    0.259      0.371      1.504      1.345
+hard_tradeoff           0.380      0.660      1.121      0.817
+{
+  "paired": {
+    "nll": {
+      "macro_nll_delta": 0.2154403595997596,
+      "ci95": [
+        0.17252681837446004,
+        0.2593541757464408
+      ],
+      "samples": 1000,
+      "groups": 650,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    },
+    "acc": {
+      "macro_acc_delta": -0.12890523411693505,
+      "ci95": [
+        -0.16346007717957675,
+        -0.0973779927626122
+      ],
+      "samples": 1000,
+      "groups": 650,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    },
+    "brier": {
+      "macro_brier_delta": 0.10675968420154024,
+      "ci95": [
+        0.08401863662203249,
+        0.13076522603206744
+      ],
+      "samples": 1000,
+      "groups": 650,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    }
+  },
+  "none_of_the_above": {
+    "candidate": {
+      "none_present": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      },
+      "none_absent": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      }
+    },
+    "reference": {
+      "none_present": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      },
+      "none_absent": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      }
+    }
+  }
+}

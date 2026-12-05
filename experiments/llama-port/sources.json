@@ -1,0 +1,26 @@
+{
+  "models": {
+    "CS230-lol/Llama-Kev-3B-r1": {
+      "revision": "c88e6f8c35c2341b97597c3665956f52fa2bde44",
+      "folder": "runs/llama-3b-r1",
+      "files": 11
+    },
+    "CS230-lol/Llama-Kev-3B-r3": {
+      "revision": "890c07284a28e49249abe1c0d5b14bab08072634",
+      "folder": "runs/llama-3b-r3",
+      "files": 7
+    },
+    "CS230-lol/Llama-Kev-8B-r4": {
+      "revision": "524f8d3a42fb70bdb2ed6c789c792d9db914bc09",
+      "folder": "runs/llama-8b-r4",
+      "files": 11
+    }
+  },
+  "dataset": {
+    "CS230-lol/llama-kev-port-evals": {
+      "revision": "9646401dccd1ae86a38df8048377bc9a22bba88e",
+      "files": 92,
+      "note": "docs/ also matches CS230-lol/kev-porting@8e8b606"
+    }
+  }
+}

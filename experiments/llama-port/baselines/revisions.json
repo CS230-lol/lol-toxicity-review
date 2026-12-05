@@ -1,0 +1,17 @@
+{
+  "kev-4b-qwen3": {
+    "repo": "jaredpalmer/kev-4b",
+    "ref": "qwen3",
+    "sha": "c4bfa11b0dc07691884f2d97f1c4c4c05c92e416"
+  },
+  "kev-8b-qwen3": {
+    "repo": "jaredpalmer/kev-8b",
+    "ref": "main",
+    "sha": "c80773da7f383f93c4dbff0c0b008e0463f9145a"
+  },
+  "note": "adapters not re-uploaded; download at sha, then replace head.pt with baselines/<name>/head.pt (recalibrated T)",
+  "code": {
+    "repo": "https://github.com/wowctchen/kev",
+    "branch": "llama-port"
+  }
+}

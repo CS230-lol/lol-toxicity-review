@@ -1,0 +1,22 @@
+2026-12-01T01:22:35Z start smoke-qwen
+2026-12-01T01:23:35Z done  smoke-qwen
+2026-12-01T01:23:35Z start smoke-llama
+2026-12-01T01:24:18Z done  smoke-llama
+2026-12-01T01:24:18Z start overfit
+overfit train acc 1.0
+2026-12-01T01:24:58Z done  overfit
+2026-12-01T01:24:58Z start probe-3b
+2026-12-01T01:26:22Z done  probe-3b
+2026-12-01T01:26:22Z start probe-8b-fp32
+8B weights: fp32
+2026-12-01T01:29:15Z done  probe-8b
+2026-12-01T01:29:15Z start llama-3b-r1
+llama-3b-r1 v7 dev acc 0.8338607594936709
+2026-12-01T02:26:54Z done  llama-3b-r1
+2026-12-01T02:26:54Z start llama-3b-r3
+llama-3b-r3 v7 dev acc 0.8267405063291139
+2026-12-01T03:24:10Z done  llama-3b-r3
+2026-12-01T03:24:10Z start llama-8b-r4
+llama-8b-r4 v7 dev acc 0.8528481012658228
+2026-12-01T05:07:43Z done  llama-8b-r4
+2026-12-01T05:07:43Z ALL DONE

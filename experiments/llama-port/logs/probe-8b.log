@@ -1,0 +1,10 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:04<00:13,  4.54s/it]Fetching 4 files:  50%|█████     | 2/4 [00:39<00:44, 22.16s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:41<00:13, 13.12s/it]Fetching 4 files: 100%|██████████| 4/4 [00:46<00:00, 10.14s/it]Fetching 4 files: 100%|██████████| 4/4 [00:46<00:00, 11.75s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<02:20,  2.07it/s]Loading weights:  12%|█▏        | 34/291 [00:00<00:03, 75.77it/s]Loading weights:  18%|█▊        | 53/291 [00:00<00:02, 98.82it/s]Loading weights:  24%|██▍       | 71/291 [00:00<00:02, 102.79it/s]Loading weights:  30%|██▉       | 87/291 [00:01<00:01, 106.94it/s]Loading weights:  35%|███▌      | 103/291 [00:01<00:01, 117.79it/s]Loading weights:  42%|████▏     | 121/291 [00:01<00:01, 124.97it/s]Loading weights:  48%|████▊     | 139/291 [00:01<00:01, 126.13it/s]Loading weights:  54%|█████▍    | 157/291 [00:01<00:01, 128.05it/s]Loading weights:  59%|█████▉    | 171/291 [00:01<00:00, 129.71it/s]Loading weights:  64%|██████▎   | 185/291 [00:01<00:00, 127.44it/s]Loading weights:  69%|██████▉   | 202/291 [00:01<00:00, 127.61it/s]Loading weights:  75%|███████▍  | 217/291 [00:01<00:00, 127.90it/s]Loading weights:  79%|███████▉  | 230/291 [00:02<00:00, 124.37it/s]Loading weights:  85%|████████▍ | 247/291 [00:02<00:00, 119.48it/s]Loading weights:  91%|█████████ | 265/291 [00:02<00:00, 127.78it/s]Loading weights:  96%|█████████▌| 278/291 [00:02<00:00, 120.63it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 114.90it/s]
+device=cuda world=1 trainable params=44.1M
+12576 training requests (holdout=[]), questions by type {'score': 3448, 'noul': 5224, 'choice': 6904}
+ep0 step 10/50 loss 2.200 kl 0.000 anchor 0.000 0.258s/rec
+ep0 step 20/50 loss 1.681 kl 0.000 anchor 0.000 0.221s/rec
+ep0 step 30/50 loss 1.751 kl 0.000 anchor 0.000 0.218s/rec
+ep0 step 40/50 loss 1.612 kl 0.000 anchor 0.000 0.204s/rec
+ep0 step 50/50 loss 1.876 kl 0.000 anchor 0.000 0.207s/rec
+saved runs/probe-8b

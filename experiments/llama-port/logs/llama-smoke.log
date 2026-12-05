@@ -1,0 +1,70 @@
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   1%|          | 1/146 [00:00<00:23,  6.28it/s]Loading weights:  59%|█████▉    | 86/146 [00:00<00:00, 402.60it/s]Loading weights:  93%|█████████▎| 136/146 [00:00<00:00, 433.33it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 389.46it/s]
+device=cuda world=1 trainable params=12.3M
+Repo card metadata block was not found. Setting CardData to empty.
+240 training requests (holdout=[]), questions by type {'noul': 160, 'choice': 120, 'score': 80}
+ep0 step 10/60 loss 2.033 kl 0.000 anchor 0.000 0.094s/rec
+ep0 step 20/60 loss 1.960 kl 0.000 anchor 0.000 0.087s/rec
+ep0 step 30/60 loss 1.946 kl 0.000 anchor 0.000 0.085s/rec
+ep0 step 40/60 loss 1.581 kl 0.000 anchor 0.000 0.084s/rec
+ep0 step 50/60 loss 1.768 kl 0.000 anchor 0.000 0.083s/rec
+ep0 step 60/60 loss 1.552 kl 0.000 anchor 0.000 0.082s/rec
+saved runs/llama-smoke
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   1%|          | 1/146 [00:00<00:19,  7.30it/s]Loading weights:  58%|█████▊    | 84/146 [00:00<00:00, 421.36it/s]Loading weights:  90%|█████████ | 132/146 [00:00<00:00, 424.64it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 401.70it/s]
+{
+  "objective": -1.4760796408858152,
+  "clean": {
+    "n": 18,
+    "nll": 1.3931545553340792,
+    "acc": 0.3888888888888889,
+    "ece": 0.16808410876803964,
+    "brier": 0.6623237726083746,
+    "mean_conf": 0.3812696984283139,
+    "confident_error_rate": 0.0,
+    "coverage_at_0_9": 0.0,
+    "accuracy_at_0_9": null,
+    "coverage_at_5pct_error": 0.0,
+    "coverage_at_1pct_error": 0.0,
+    "aurc": 0.5300411734235264,
+    "error_rate_at_0_9": null,
+    "confidence_bias": -0.0076191904605750205,
+    "top_bins": {
+      "0.9": {
+        "n": 0,
+        "errors": 0,
+        "error_rate": null
+      },
+      "0.95": {
+        "n": 0,
+        "errors": 0,
+        "error_rate": null
+      },
+      "0.99": {
+        "n": 0,
+        "errors": 0,
+        "error_rate": null
+      }
+    },
+    "selective": {
+      "0.5": {
+        "coverage": 0.5,
+        "accuracy": 0.4444444444444444,
+        "confidence_cutoff": 0.4175275688626638
+      },
+      "0.8": {
+        "coverage": 0.8333333333333334,
+        "accuracy": 0.4,
+        "confidence_cutoff": 0.22876360330690135
+      }
+    },
+    "score_mae": 1.6032095777338107,
+    "ranked_probability_score": 0.24157688540373767
+  },
+  "coverage": {
+    "requested_records": 30,
+    "requested_questions": 40,
+    "evaluated_records": 30,
+    "evaluated_questions": 40,
+    "rejected_records": 0,
+    "truncated_records": 0
+  }
+}

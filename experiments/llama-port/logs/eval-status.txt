@@ -1,0 +1,50 @@
+2026-12-01T05:41:07Z start baseline downloads
+kev-4b-qwen3 base Qwen/Qwen3-4B-Base shipped T 1.0
+kev-8b-qwen3 base Qwen/Qwen3-8B-Base shipped T 1.0
+2026-12-01T05:41:15Z start llama-3b-r1
+llama-3b-r1 wrote temperature 2.30 to runs/llama-3b-r1/head.pt
+llama-3b-r1 v7-dev acc 0.8339 ece 0.0524 brier 0.2479 nll 0.4564
+llama-3b-r1 t4-dev acc 0.6265 ece 0.0560 brier 0.4359 nll 0.7354
+llama-3b-r1 hard-dev acc 0.3333 ece 0.1665 brier 0.7674 nll 1.4485
+2026-12-01T05:48:05Z done llama-3b-r1
+2026-12-01T05:48:05Z start llama-8b-r4
+llama-8b-r4 wrote temperature 2.70 to runs/llama-8b-r4/head.pt
+llama-8b-r4 v7-dev acc 0.8528 ece 0.0586 brier 0.2220 nll 0.4237
+llama-8b-r4 t4-dev acc 0.7134 ece 0.0447 brier 0.3653 nll 0.6327
+llama-8b-r4 hard-dev acc 0.4155 ece 0.1379 brier 0.7323 nll 1.4085
+2026-12-01T06:00:28Z done llama-8b-r4
+2026-12-01T06:00:28Z start kev-4b-qwen3
+kev-4b-qwen3 wrote temperature 2.05 to runs/kev-4b-qwen3/head.pt
+kev-4b-qwen3 v7-dev acc 0.8536 ece 0.0310 brier 0.2077 nll 0.3967
+kev-4b-qwen3 t4-dev acc 0.7896 ece 0.0320 brier 0.3081 nll 0.5520
+kev-4b-qwen3 hard-dev acc 0.4829 ece 0.0558 brier 0.6394 nll 1.1933
+2026-12-01T06:08:44Z done kev-4b-qwen3
+2026-12-01T06:08:44Z start kev-8b-qwen3
+kev-8b-qwen3 wrote temperature 2.24 to runs/kev-8b-qwen3/head.pt
+kev-8b-qwen3 v7-dev acc 0.8631 ece 0.0215 brier 0.1993 nll 0.3742
+kev-8b-qwen3 t4-dev acc 0.7957 ece 0.0483 brier 0.3049 nll 0.5403
+kev-8b-qwen3 hard-dev acc 0.5189 ece 0.0601 brier 0.6087 nll 1.1261
+2026-12-01T06:22:51Z done kev-8b-qwen3
+2026-12-01T06:22:59Z FAILED compare llama-3b-r1 v7-dev
+2026-12-01T06:23:05Z FAILED compare llama-3b-r1 t4-dev
+2026-12-01T06:23:12Z FAILED compare llama-3b-r1 hard-dev
+2026-12-01T06:23:19Z FAILED compare llama-8b-r4 v7-dev
+2026-12-01T06:23:26Z FAILED compare llama-8b-r4 t4-dev
+2026-12-01T06:23:32Z FAILED compare llama-8b-r4 hard-dev
+2026-12-01T06:23:32Z compares done
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+  File "/home/ec2-user/kev/.venv/lib64/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 91, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/ec2-user/kev/.venv/lib64/python3.13/site-packages/huggingface_hub/hf_api.py", line 2137, in _inner
+    return fn(self, *args, **kwargs)
+  File "/home/ec2-user/kev/.venv/lib64/python3.13/site-packages/huggingface_hub/hf_api.py", line 6053, in upload_folder
+    add_operations = self._prepare_upload_folder_additions(
+        folder_path,
+    ...<4 lines>...
+        repo_type=repo_type,
+    )
+  File "/home/ec2-user/kev/.venv/lib64/python3.13/site-packages/huggingface_hub/hf_api.py", line 11687, in _prepare_upload_folder_additions
+    raise ValueError(f"Provided path: '{folder_path}' is not a directory")
+ValueError: Provided path: '/home/ec2-user/kev/runs/compare' is not a directory
+2026-12-01T06:23:42Z ALL DONE

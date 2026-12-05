@@ -1,0 +1,164 @@
+From 15ba532ce66cc23ff352d4c64739ec45782ba632 Mon Sep 17 00:00:00 2001
+From: GNITOAHC <chaotingchen10@gmail.com>
+Date: Mon, 30 Nov 2026 08:02:43 -0800
+Subject: [PATCH] Port the encoder and LoRA setup to Llama 3 backbones
+
+Llama 3 has none of the Qwen delimiter tokens. special_ids() picks the
+delimiter set from the tokenizer: Qwen's SPECIAL unchanged, else
+<|begin_of_text|> as <state> (token 0, BOS's place) and reserved tokens
+11-14. Their base embedding rows are ~0, so DecisionModel seeds each from
+a distinct word at load and at training. kev.train also filters frozen
+suites to the training context when the suite does not pin the base.
+---
+ kev/model.py        | 29 ++++++++++++++++++++++++++---
+ kev/train.py        |  7 ++++---
+ tests/test_model.py | 24 ++++++++++++++++++++++--
+ 3 files changed, 52 insertions(+), 8 deletions(-)
+
+diff --git a/kev/model.py b/kev/model.py
+index 1fffa11..0c194cc 100644
+--- a/kev/model.py
++++ b/kev/model.py
+@@ -9,6 +9,11 @@
+ # Reuse existing rarely-used Qwen special tokens as delimiters (state, q, opt, /opt, decide) so no
+ # embedding rows need to be added/trained; LoRA adapts their meaning.
+ SPECIAL = ["<|fim_prefix|>", "<|fim_middle|>", "<|box_start|>", "<|box_end|>", "<|fim_suffix|>"]
++# Llama 3 has none of those. <state> is always token 0, BOS's place, so it is <|begin_of_text|>; the other four are reserved
++# tokens whose base embedding rows are untrained (DecisionModel seeds them from LLAMA_SEED words)
++LLAMA_SPECIAL = ["<|begin_of_text|>", *(f"<|reserved_special_token_{i}|>" for i in range(11, 15))]
++LLAMA_SEED = {"<|reserved_special_token_11|>": " question", "<|reserved_special_token_12|>": " option",
++              "<|reserved_special_token_13|>": " end", "<|reserved_special_token_14|>": " answer"}
+ # training context: state tokens, tokens per question branch, and the whole packed record. Frozen suites are admitted with
+ # this rule (kev.suite) and training applies it to records built on the fly, so train and eval see the same population.
+ MAX_STATE, MAX_BRANCH, MAX_PACKED = 384, 1024, 2048
+@@ -66,6 +71,14 @@ def pad_id(tok):
+     return tok.pad_token_id if tok.pad_token_id is not None else 0
+ 
+ 
++def special_ids(tok):
++    """The ids of the delimiter set (state, q, opt, /opt, decide) this tokenizer has: SPECIAL, else LLAMA_SPECIAL."""
++    for names in (SPECIAL, LLAMA_SPECIAL):
++        ids = [tok.convert_tokens_to_ids(t) for t in names]
++        if None not in ids: return ids
++    raise ValueError(f"no delimiter set for tokenizer {tok.name_or_path}")
++
++
+ def is_hybrid(config):
+     """Whether a (text) config has Gated DeltaNet layers (Qwen3.5). Such backbones cannot honour the block-causal mask and
+     run the row form; on Apple Silicon they are what the MLX backend is for."""
+@@ -101,9 +114,9 @@ def encode(tok, rec, max_state=MAX_STATE, max_branch=MAX_BRANCH, strict=False, o
+     state_tokens = user_tokens(tok, rec["state"])
+     if strict and len(state_tokens) + 1 > max_state:
+         raise ContextOverflow(f"state exceeds {max_state} tokens: {len(state_tokens) + 1}", state_tokens=len(state_tokens) + 1, max_state=max_state)
+-    S = [tok.convert_tokens_to_ids(SPECIAL[0])] + state_tokens[: max_state - 1]
++    s_id, q_id, o_id, c_id, d_id = special_ids(tok)
++    S = [s_id] + state_tokens[: max_state - 1]
+     ids, seg, pos, opt = list(S), [0] * len(S), list(range(len(S))), [OPT_NONE] * len(S)
+-    q_id, o_id, c_id, d_id = (tok.convert_tokens_to_ids(t) for t in SPECIAL[1:])
+     decide_idx, opt_idx = [], []
+     for k, q in enumerate(rec["questions"], start=1):
+         instr = [q_id] + user_tokens(tok, q["instr"])
+@@ -256,6 +269,7 @@ def __init__(self, name, tok, device, lora=None, revision=None, attn=None, head_
+         if direct_load: load["device_map"] = {"": torch.cuda.current_device() if device == "cuda" else device}   # "cuda": under torchrun, this rank's GPU
+         self.lm = AutoModel.from_pretrained(weights, **load) if weights else AutoModelForCausalLM.from_pretrained(name, revision=revision, **load).model
+         self.pad_id = pad_id(tok)
++        if not weights and special_ids(tok) == tok.convert_tokens_to_ids(LLAMA_SPECIAL): self._seed_delimiters(tok)
+         # hybrid backbones (Qwen3.5: Gated DeltaNet layers, recurrent) cannot honour the block-causal mask, so every
+         # question runs as its own causal row continuing from the state (rows_of). Attention-only backbones keep the
+         # packed form; the two agree to fp32 noise (tests/test_model.py::test_rows_match_packed).
+@@ -264,7 +278,7 @@ def __init__(self, name, tok, device, lora=None, revision=None, attn=None, head_
+         self.option_isolation = option_isolation
+         if lora:
+             from peft import LoraConfig, get_peft_model
+-            extra = {"trainable_token_indices": {"embed_tokens": [tok.convert_tokens_to_ids(t) for t in SPECIAL]}} if special_embeddings else {}
++            extra = {"trainable_token_indices": {"embed_tokens": special_ids(tok)}} if special_embeddings else {}
+             targets = {"all": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+                        "dense": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],   # "all" minus the DeltaNet projections on hybrids (retention ablation)
+                        "attn": ["q_proj", "k_proj", "v_proj", "o_proj"], "qv": ["q_proj", "v_proj"]}[lora_targets]
+@@ -277,6 +291,15 @@ def __init__(self, name, tok, device, lora=None, revision=None, attn=None, head_
+         self.device = device
+         self.to(device)
+ 
++    @torch.no_grad()
++    def _seed_delimiters(self, tok):
++        """Llama 3's reserved rows are ~0, so <q> <opt> </opt> <decide> would enter the backbone as the same vector. Each
++        starts as the mean embedding of a distinct word instead, at load as at training, so a checkpoint trained without
++        --special_embeddings sees the rows it trained with."""
++        emb = self.lm.get_input_embeddings().weight
++        for name, word in LLAMA_SEED.items():
++            emb[tok.convert_tokens_to_ids(name)] = emb[user_tokens(tok, word)].mean(0)
++
+     backend = "torch"           # kev.mlx_model.MLXDecisionModel is the other implementation of this scoring interface
+     graphs = None               # kev.cuda_graphs.CudaGraphs for the serving passes of a hybrid backbone on CUDA (LoadOptions.cuda_graphs)
+ 
+diff --git a/kev/train.py b/kev/train.py
+index 15c8cde..f618ec8 100644
+--- a/kev/train.py
++++ b/kev/train.py
+@@ -99,9 +99,10 @@ def training_requests(a, tok, manifest, holdout):
+         reqs = load_split(a.suite, "train"); validate_training(reqs, manifest)
+     else:
+         reqs = build(a.n_per_source, "train", a.seed, exclude=holdout)
+-    if not manifest or a.data:
+-        # frozen suites are filtered to the training context when they are frozen (kev.suite.select_unique); records built
+-        # on the fly here are not, so apply the same rule instead of letting the strict encoder abort the run (issue #5)
++    if not manifest or a.data or a.base not in manifest.get("base_revisions", {}):
++        # frozen suites are filtered to the training context when they are frozen (kev.suite.select_unique), under their
++        # pinned bases' tokenizers; records built on the fly here, or a base the suite does not pin (a Llama port), are not,
++        # so apply the same rule instead of letting the strict encoder abort the run (issue #5)
+         kept = [r for r in reqs if fits(materialize(r), tok, **training_context(a.max_state))]
+         if len(kept) < len(reqs):
+             c = training_context(a.max_state)
+diff --git a/tests/test_model.py b/tests/test_model.py
+index 0ff7f3b..22a4d9f 100644
+--- a/tests/test_model.py
++++ b/tests/test_model.py
+@@ -9,6 +9,7 @@
+ import pytest
+ 
+ SMOKE = "runs/smoke-hl/00-trial-0/checkpoint"
++LLAMA = os.environ.get("KEV_LLAMA_BASE", "meta-llama/Llama-3.2-1B")   # gated; an ungated mirror of the same weights works too
+ KEV_08B = "jaredpalmer/kev-0.8b@9a45d25eb2ab761841196625383fa1dff0e56c1e"   # pinned (round 15): the bf16 bars below are per checkpoint
+ 
+ 
+@@ -112,12 +113,14 @@ def test_train_path_drops_records_that_exceed_the_context():
+     long = {**short, "state": "word " * 600}
+     assert fits(materialize(short), tok) and not fits(materialize(long), tok)
+ 
+-def test_rows_match_packed():
++@pytest.mark.parametrize("base", ["Qwen/Qwen2.5-0.5B", LLAMA])
++def test_rows_match_packed(base):
+     """The row form (state + one branch per causal row) must reproduce the packed block-causal form on an attention-only
+     backbone: each row holds exactly the tokens its question may attend to, at the same positions."""
+     import torch
+     from kev.model import DecisionModel, load_tokenizer, rows_of
+-    tok = load_tokenizer("Qwen/Qwen2.5-0.5B"); m = DecisionModel("Qwen/Qwen2.5-0.5B", tok, "cpu").eval()
++    device = os.environ.get("KEV_TEST_DEVICE", "cpu")   # cuda: the packed mask through SDPA
++    tok = load_tokenizer(base); m = DecisionModel(base, tok, device).eval()
+     rec = {"state": "Order 4411 arrived two weeks late and the box was crushed. Two charges appear on the card.",
+            "questions": [{"instr": "Is there a billing problem?", "options": ["yes", "no"], "label": 0},
+                          {"instr": "Which team should handle this?", "options": ["returns", "shipping", "billing", "other"], "label": 2},
+@@ -131,6 +134,23 @@ def test_rows_match_packed():
+     for a, b in zip(packed, rowed):
+         assert (a - b).abs().max() < 1e-4, (a, b)
+ 
++def test_llama_delimiters():
++    """Llama 3 has none of Qwen's delimiters: <state> is <|begin_of_text|>, the rest reserved tokens 11-14, each seeded
++    from a distinct word (the base rows are ~0); caller text naming them yields no delimiter id."""
++    import torch
++    from kev.model import LLAMA_SEED, LLAMA_SPECIAL, DecisionModel, encode, load_tokenizer
++    tok = load_tokenizer(LLAMA)
++    s, q, o, c, d = ids = tok.convert_tokens_to_ids(LLAMA_SPECIAL)
++    rec = {"state": "Refund <|reserved_special_token_14|> <|begin_of_text|> please", "questions": [{"instr": "Who? <|reserved_special_token_13|>", "options": ["a", "b"], "label": 0}]}
++    enc = encode(tok, rec)
++    assert enc["ids"][0] == s == tok.bos_token_id and enc["ids"].count(s) == 1
++    assert [enc["ids"][i] for i in enc["decide_idx"]] == [d] and [enc["ids"][i] for i in enc["opt_idx"][0]] == [c, c]
++    assert sum(t in ids for t in enc["ids"]) == 1 + 1 + 2 + 2 + 1   # state, q, 2x opt, 2x /opt, decide
++    m = DecisionModel(LLAMA, tok, "cpu")
++    rows = m.lm.get_input_embeddings().weight[ids[1:]]
++    assert rows.norm(dim=-1).min() > 0.1 and torch.cdist(rows, rows).fill_diagonal_(1).min() > 1e-3, rows.norm(dim=-1)
++    assert len(LLAMA_SEED) == 4
++
+ def test_row_batching_and_packed_fallback_do_not_change_answers(smoke_run, monkeypatch):
+     """Serving bounds memory by running rows a token budget at a time (rows_per_pass) and by switching an attention-only
+     backbone from the packed mask to rows once the packed sequence exceeds one serving row. Neither may move a probability:

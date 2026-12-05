@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  44%|████▍     | 136/310 [00:00<00:00, 1319.71it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 1670.21it/s]
+device=cuda world=1 trainable params=10.6M
+Generating train split:   0%|          | 0/10003 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 10003/10003 [00:00<00:00, 196332.30 examples/s]
+Generating test split:   0%|          | 0/3080 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 3080/3080 [00:00<00:00, 1108785.20 examples/s]
+Generating train split:   0%|          | 0/9427 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 9427/9427 [00:00<00:00, 560910.51 examples/s]
+Generating validation split:   0%|          | 0/3270 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3270/3270 [00:00<00:00, 586277.42 examples/s]
+Generating train split:   0%|          | 0/120000 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 120000/120000 [00:00<00:00, 1478212.22 examples/s]
+Generating test split:   0%|          | 0/7600 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 7600/7600 [00:00<00:00, 1364234.80 examples/s]
+Generating train split:   0%|          | 0/392702 [00:00<?, ? examples/s]Generating train split:  17%|█▋        | 65000/392702 [00:00<00:00, 642176.85 examples/s]Generating train split:  41%|████      | 160000/392702 [00:00<00:00, 821258.40 examples/s]Generating train split:  63%|██████▎   | 249000/392702 [00:00<00:00, 846933.77 examples/s]Generating train split:  88%|████████▊ | 347000/392702 [00:00<00:00, 896096.78 examples/s]Generating train split: 100%|██████████| 392702/392702 [00:00<00:00, 856583.95 examples/s]
+Generating validation_matched split:   0%|          | 0/9815 [00:00<?, ? examples/s]Generating validation_matched split: 100%|██████████| 9815/9815 [00:00<00:00, 897336.22 examples/s]
+Generating validation_mismatched split:   0%|          | 0/9832 [00:00<?, ? examples/s]Generating validation_mismatched split: 100%|██████████| 9832/9832 [00:00<00:00, 933164.30 examples/s]
+Repo card metadata block was not found. Setting CardData to empty.
+Generating train split:   0%|          | 0/8544 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 8544/8544 [00:00<00:00, 1031671.27 examples/s]
+Generating validation split:   0%|          | 0/1101 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 1101/1101 [00:00<00:00, 656888.86 examples/s]
+Generating test split:   0%|          | 0/2210 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 2210/2210 [00:00<00:00, 916040.30 examples/s]
+Generating train split:   0%|          | 0/650000 [00:00<?, ? examples/s]Generating train split:   9%|▉         | 59000/650000 [00:00<00:01, 579562.55 examples/s]Generating train split:  18%|█▊        | 120000/650000 [00:00<00:00, 592781.82 examples/s]Generating train split:  32%|███▏      | 211000/650000 [00:00<00:00, 573320.09 examples/s]Generating train split:  45%|████▍     | 292000/650000 [00:00<00:00, 551700.60 examples/s]Generating train split:  55%|█████▍    | 357000/650000 [00:00<00:00, 578364.80 examples/s]Generating train split:  67%|██████▋   | 436000/650000 [00:00<00:00, 554608.58 examples/s]Generating train split:  77%|███████▋  | 502000/650000 [00:00<00:00, 577793.34 examples/s]Generating train split:  89%|████████▉ | 580000/650000 [00:01<00:00, 554975.73 examples/s]Generating train split:  99%|█████████▉| 645000/650000 [00:01<00:00, 578205.44 examples/s]Generating train split: 100%|██████████| 650000/650000 [00:01<00:00, 564309.01 examples/s]
+Generating test split:   0%|          | 0/50000 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 50000/50000 [00:00<00:00, 607183.76 examples/s]
+dropped 1 of 240 records that exceed the training context (384 state / 1024 branch / 2048 packed tokens)
+239 training requests (holdout=[]), questions by type {'noul': 159, 'choice': 120, 'score': 80}
+ep0 step 10/60 loss 1.984 kl 0.000 anchor 0.000 0.168s/rec
+ep0 step 20/60 loss 1.388 kl 0.000 anchor 0.000 0.158s/rec
+ep0 step 30/60 loss 2.087 kl 0.000 anchor 0.000 0.156s/rec
+ep0 step 40/60 loss 1.756 kl 0.000 anchor 0.000 0.155s/rec
+ep0 step 50/60 loss 1.488 kl 0.000 anchor 0.000 0.154s/rec
+ep0 step 60/60 loss 1.720 kl 0.000 anchor 0.000 0.154s/rec
+saved runs/smoke-ec2

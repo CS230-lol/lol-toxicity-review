@@ -1,0 +1,374 @@
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:00<00:54,  4.68it/s]Loading weights:  10%|▉         | 25/254 [00:00<00:02, 76.87it/s]Loading weights:  13%|█▎        | 34/254 [00:02<00:16, 12.96it/s]Loading weights:  15%|█▌        | 39/254 [00:03<00:24,  8.90it/s]Loading weights:  17%|█▋        | 43/254 [00:03<00:22,  9.53it/s]Loading weights:  19%|█▉        | 48/254 [00:05<00:30,  6.85it/s]Loading weights:  20%|█▉        | 50/254 [00:05<00:28,  7.28it/s]Loading weights:  22%|██▏       | 57/254 [00:06<00:32,  6.10it/s]Loading weights:  25%|██▌       | 64/254 [00:06<00:21,  8.87it/s]Loading weights:  26%|██▋       | 67/254 [00:08<00:33,  5.61it/s]Loading weights:  29%|██▊       | 73/254 [00:08<00:22,  8.08it/s]Loading weights:  30%|██▉       | 76/254 [00:09<00:34,  5.23it/s]Loading weights:  32%|███▏      | 82/254 [00:09<00:23,  7.38it/s]Loading weights:  33%|███▎      | 85/254 [00:11<00:32,  5.17it/s]Loading weights:  35%|███▌      | 90/254 [00:11<00:22,  7.26it/s]Loading weights:  57%|█████▋    | 144/254 [00:11<00:02, 40.92it/s]Loading weights:  64%|██████▍   | 162/254 [00:12<00:02, 31.03it/s]Loading weights:  69%|██████▉   | 175/254 [00:15<00:05, 13.60it/s]Loading weights:  72%|███████▏  | 184/254 [00:16<00:05, 11.84it/s]Loading weights: 100%|██████████| 254/254 [00:16<00:00, 15.53it/s]
+evaluated 50/580
+evaluated 100/580
+evaluated 150/580
+evaluated 200/580
+evaluated 250/580
+evaluated 300/580
+evaluated 350/580
+evaluated 400/580
+evaluated 450/580
+evaluated 500/580
+evaluated 550/580
+{
+  "objective": -0.6949214375534708,
+  "clean": {
+    "n": 514,
+    "nll": 0.8367123416196565,
+    "acc": 0.6789883268482491,
+    "ece": 0.14221972730135818,
+    "brier": 0.4344066403348957,
+    "mean_conf": 0.8176184084892237,
+    "confident_error_rate": 0.04085603112840467,
+    "coverage_at_0_9": 0.4474708171206226,
+    "accuracy_at_0_9": 0.908695652173913,
+    "coverage_at_5pct_error": 0.35019455252918286,
+    "coverage_at_1pct_error": 0.1245136186770428,
+    "aurc": 0.13546641887680744,
+    "error_rate_at_0_9": 0.09130434782608696,
+    "confidence_bias": 0.13863008164097468,
+    "top_bins": {
+      "0.9": {
+        "n": 230,
+        "errors": 21,
+        "error_rate": 0.09130434782608696
+      },
+      "0.95": {
+        "n": 184,
+        "errors": 10,
+        "error_rate": 0.05434782608695652
+      },
+      "0.99": {
+        "n": 115,
+        "errors": 2,
+        "error_rate": 0.017391304347826087
+      }
+    },
+    "selective": {
+      "0.5": {
+        "coverage": 0.5,
+        "accuracy": 0.8871595330739299,
+        "confidence_cutoff": 0.8672996551081384
+      },
+      "0.8": {
+        "coverage": 0.8035019455252919,
+        "accuracy": 0.7433414043583535,
+        "confidence_cutoff": 0.6461675570557249
+      }
+    },
+    "score_mae": 0.31549152605328085,
+    "ranked_probability_score": 0.12315525211248894
+  },
+  "coverage": {
+    "requested_records": 580,
+    "requested_questions": 580,
+    "evaluated_records": 580,
+    "evaluated_questions": 580,
+    "rejected_records": 0,
+    "truncated_records": 0
+  }
+}
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:00<00:56,  4.50it/s]Loading weights:  26%|██▌       | 66/254 [00:00<00:00, 245.55it/s]Loading weights:  40%|███▉      | 101/254 [00:00<00:00, 267.11it/s]Loading weights:  53%|█████▎    | 134/254 [00:00<00:00, 270.58it/s]Loading weights:  65%|██████▍   | 165/254 [00:00<00:00, 263.39it/s]Loading weights:  76%|███████▋  | 194/254 [00:00<00:00, 269.32it/s]Loading weights:  89%|████████▊ | 225/254 [00:00<00:00, 271.38it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 255.15it/s]
+evaluated 50/764
+evaluated 100/764
+evaluated 150/764
+evaluated 200/764
+evaluated 250/764
+evaluated 300/764
+evaluated 350/764
+evaluated 400/764
+evaluated 450/764
+evaluated 500/764
+evaluated 550/764
+evaluated 600/764
+evaluated 650/764
+evaluated 700/764
+evaluated 750/764
+{
+  "objective": -0.9300724931752579,
+  "clean": {
+    "n": 656,
+    "nll": 0.8942116119177373,
+    "acc": 0.6265243902439024,
+    "ece": 0.16784740017740152,
+    "brier": 0.48525142690124917,
+    "mean_conf": 0.7943717904213039,
+    "confident_error_rate": 0.05030487804878049,
+    "coverage_at_0_9": 0.38109756097560976,
+    "accuracy_at_0_9": 0.868,
+    "coverage_at_5pct_error": 0.23170731707317074,
+    "coverage_at_1pct_error": 0.17073170731707318,
+    "aurc": 0.18032537070514135,
+    "error_rate_at_0_9": 0.132,
+    "confidence_bias": 0.16784740017740152,
+    "top_bins": {
+      "0.9": {
+        "n": 250,
+        "errors": 33,
+        "error_rate": 0.132
+      },
+      "0.95": {
+        "n": 188,
+        "errors": 14,
+        "error_rate": 0.07446808510638298
+      },
+      "0.99": {
+        "n": 107,
+        "errors": 1,
+        "error_rate": 0.009345794392523364
+      }
+    },
+    "selective": {
+      "0.5": {
+        "coverage": 0.5,
+        "accuracy": 0.8048780487804879,
+        "confidence_cutoff": 0.8258717286942127
+      },
+      "0.8": {
+        "coverage": 0.8003048780487805,
+        "accuracy": 0.6895238095238095,
+        "confidence_cutoff": 0.6162678553442071
+      }
+    },
+    "score_mae": 0.5642390034498259,
+    "ranked_probability_score": 0.21844860897082716
+  },
+  "coverage": {
+    "requested_records": 764,
+    "requested_questions": 764,
+    "evaluated_records": 764,
+    "evaluated_questions": 764,
+    "rejected_records": 0,
+    "truncated_records": 0
+  }
+}
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:00<00:56,  4.50it/s]Loading weights:  25%|██▍       | 63/254 [00:00<00:00, 242.98it/s]Loading weights:  39%|███▉      | 99/254 [00:00<00:00, 248.67it/s]Loading weights:  52%|█████▏    | 131/254 [00:00<00:00, 262.34it/s]Loading weights:  64%|██████▍   | 162/254 [00:00<00:00, 269.17it/s]Loading weights:  76%|███████▌  | 192/254 [00:00<00:00, 272.24it/s]Loading weights:  87%|████████▋ | 222/254 [00:00<00:00, 263.50it/s]Loading weights: 100%|██████████| 254/254 [00:01<00:00, 253.95it/s]
+evaluated 50/1204
+evaluated 100/1204
+evaluated 150/1204
+evaluated 200/1204
+evaluated 250/1204
+evaluated 300/1204
+evaluated 350/1204
+evaluated 400/1204
+evaluated 450/1204
+evaluated 500/1204
+evaluated 550/1204
+evaluated 600/1204
+evaluated 650/1204
+evaluated 700/1204
+evaluated 750/1204
+evaluated 800/1204
+evaluated 850/1204
+evaluated 900/1204
+evaluated 950/1204
+evaluated 1000/1204
+evaluated 1050/1204
+evaluated 1100/1204
+evaluated 1150/1204
+evaluated 1200/1204
+{
+  "objective": -0.47176025223996493,
+  "clean": {
+    "n": 1264,
+    "nll": 0.4564024738008764,
+    "acc": 0.8338607594936709,
+    "ece": 0.05244505764265628,
+    "brier": 0.24787262923419215,
+    "mean_conf": 0.7834579380300408,
+    "confident_error_rate": 0.00949367088607595,
+    "coverage_at_0_9": 0.43037974683544306,
+    "accuracy_at_0_9": 0.9779411764705882,
+    "coverage_at_5pct_error": 0.6020569620253164,
+    "coverage_at_1pct_error": 0.1115506329113924,
+    "aurc": 0.053393305858952494,
+    "error_rate_at_0_9": 0.022058823529411766,
+    "confidence_bias": -0.050402821463630065,
+    "top_bins": {
+      "0.9": {
+        "n": 544,
+        "errors": 12,
+        "error_rate": 0.022058823529411766
+      },
+      "0.95": {
+        "n": 398,
+        "errors": 6,
+        "error_rate": 0.01507537688442211
+      },
+      "0.99": {
+        "n": 128,
+        "errors": 0,
+        "error_rate": 0.0
+      }
+    },
+    "selective": {
+      "0.5": {
+        "coverage": 0.5,
+        "accuracy": 0.9651898734177216,
+        "confidence_cutoff": 0.8558962686092774
+      },
+      "0.8": {
+        "coverage": 0.8006329113924051,
+        "accuracy": 0.900197628458498,
+        "confidence_cutoff": 0.5654240638629994
+      }
+    },
+    "score_mae": 0.4751395390992578,
+    "ranked_probability_score": 0.07135250974823583
+  },
+  "coverage": {
+    "requested_records": 1204,
+    "requested_questions": 1468,
+    "evaluated_records": 1204,
+    "evaluated_questions": 1468,
+    "rejected_records": 0,
+    "truncated_records": 0
+  }
+}
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:00<00:59,  4.24it/s]Loading weights:  26%|██▌       | 66/254 [00:00<00:00, 243.67it/s]Loading weights:  41%|████      | 103/254 [00:00<00:00, 252.95it/s]Loading weights:  54%|█████▍    | 138/254 [00:00<00:00, 262.54it/s]Loading weights:  67%|██████▋   | 169/254 [00:00<00:00, 270.74it/s]Loading weights:  78%|███████▊  | 199/254 [00:00<00:00, 266.05it/s]Loading weights:  90%|████████▉ | 228/254 [00:00<00:00, 265.23it/s]Loading weights: 100%|██████████| 254/254 [00:01<00:00, 252.43it/s]
+evaluated 50/764
+evaluated 100/764
+evaluated 150/764
+evaluated 200/764
+evaluated 250/764
+evaluated 300/764
+evaluated 350/764
+evaluated 400/764
+evaluated 450/764
+evaluated 500/764
+evaluated 550/764
+evaluated 600/764
+evaluated 650/764
+evaluated 700/764
+evaluated 750/764
+{
+  "objective": -0.7428287354074518,
+  "clean": {
+    "n": 656,
+    "nll": 0.7353717511850975,
+    "acc": 0.6265243902439024,
+    "ece": 0.05602921576504309,
+    "brier": 0.4359107008340542,
+    "mean_conf": 0.6576115982141402,
+    "confident_error_rate": 0.001524390243902439,
+    "coverage_at_0_9": 0.12652439024390244,
+    "accuracy_at_0_9": 0.9879518072289156,
+    "coverage_at_5pct_error": 0.2804878048780488,
+    "coverage_at_1pct_error": 0.0899390243902439,
+    "aurc": 0.1807642242100491,
+    "error_rate_at_0_9": 0.012048192771084338,
+    "confidence_bias": 0.031087207970237785,
+    "top_bins": {
+      "0.9": {
+        "n": 83,
+        "errors": 1,
+        "error_rate": 0.012048192771084338
+      },
+      "0.95": {
+        "n": 39,
+        "errors": 0,
+        "error_rate": 0.0
+      },
+      "0.99": {
+        "n": 5,
+        "errors": 0,
+        "error_rate": 0.0
+      }
+    },
+    "selective": {
+      "0.5": {
+        "coverage": 0.5,
+        "accuracy": 0.8109756097560976,
+        "confidence_cutoff": 0.6403836798782253
+      },
+      "0.8": {
+        "coverage": 0.8003048780487805,
+        "accuracy": 0.6857142857142857,
+        "confidence_cutoff": 0.5173181891441345
+      }
+    },
+    "score_mae": 0.6095424545394785,
+    "ranked_probability_score": 0.19830634919313503
+  },
+  "coverage": {
+    "requested_records": 764,
+    "requested_questions": 764,
+    "evaluated_records": 764,
+    "evaluated_questions": 764,
+    "rejected_records": 0,
+    "truncated_records": 0
+  }
+}
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:00<00:59,  4.26it/s]Loading weights:  26%|██▌       | 66/254 [00:00<00:00, 248.11it/s]Loading weights:  41%|████▏     | 105/254 [00:00<00:00, 256.35it/s]Loading weights:  54%|█████▍    | 138/254 [00:00<00:00, 266.37it/s]Loading weights:  67%|██████▋   | 170/254 [00:00<00:00, 273.59it/s]Loading weights:  79%|███████▉  | 201/254 [00:00<00:00, 263.85it/s]Loading weights:  91%|█████████ | 230/254 [00:00<00:00, 270.41it/s]Loading weights: 100%|██████████| 254/254 [00:01<00:00, 251.97it/s]
+evaluated 50/700
+evaluated 100/700
+evaluated 150/700
+evaluated 200/700
+evaluated 250/700
+evaluated 300/700
+evaluated 350/700
+evaluated 400/700
+evaluated 450/700
+evaluated 500/700
+evaluated 550/700
+evaluated 600/700
+evaluated 650/700
+evaluated 700/700
+{
+  "objective": -1.4309573480689102,
+  "clean": {
+    "n": 1083,
+    "nll": 1.448486970414357,
+    "acc": 0.3333333333333333,
+    "ece": 0.16653681957982272,
+    "brier": 0.7674365266189014,
+    "mean_conf": 0.499620882714225,
+    "confident_error_rate": 0.0,
+    "coverage_at_0_9": 0.002770083102493075,
+    "accuracy_at_0_9": 1.0,
+    "coverage_at_5pct_error": 0.003693444136657433,
+    "coverage_at_1pct_error": 0.003693444136657433,
+    "aurc": 0.594089485814803,
+    "error_rate_at_0_9": 0.0,
+    "confidence_bias": 0.16628754938089169,
+    "top_bins": {
+      "0.9": {
+        "n": 3,
+        "errors": 0,
+        "error_rate": 0.0
+      },
+      "0.95": {
+        "n": 2,
+        "errors": 0,
+        "error_rate": 0.0
+      },
+      "0.99": {
+        "n": 0,
+        "errors": 0,
+        "error_rate": null
+      }
+    },
+    "selective": {
+      "0.5": {
+        "coverage": 0.5004616805170822,
+        "accuracy": 0.38191881918819187,
+        "confidence_cutoff": 0.4869966615810244
+      },
+      "0.8": {
+        "coverage": 0.8005540166204986,
+        "accuracy": 0.3460207612456747,
+        "confidence_cutoff": 0.34551517719843283
+      }
+    },
+    "score_mae": 1.1633094834943312,
+    "ranked_probability_score": 0.15111692003125404
+  },
+  "coverage": {
+    "requested_records": 700,
+    "requested_questions": 1083,
+    "evaluated_records": 700,
+    "evaluated_questions": 1083,
+    "rejected_records": 0,
+    "truncated_records": 0
+  }
+}

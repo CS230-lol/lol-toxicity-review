@@ -1,0 +1,11 @@
+[90mHint: A new version of huggingface_hub (2.5.0) is available! You are using version 1.32.0.[0m
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g --claude` to teach your AI agents how to use the `hf` CLI.[0m
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files:   6%|▋         | 1/16 [00:00<00:02,  5.69it/s]Fetching 16 files:  44%|████▍     | 7/16 [00:00<00:00, 21.94it/s]Fetching 16 files:  75%|███████▌  | 12/16 [00:00<00:00, 30.47it/s]Fetching 16 files: 100%|██████████| 16/16 [00:01<00:00,  9.58it/s]Fetching 16 files: 100%|██████████| 16/16 [00:01<00:00, 11.71it/s]
+[32m✓ Downloaded[0m
+  path: /home/ec2-user/kev/runs/kev-4b-qwen3
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Still waiting to acquire lock on /home/ec2-user/kev/runs/kev-8b-qwen3/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on /home/ec2-user/kev/runs/kev-8b-qwen3/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on /home/ec2-user/kev/runs/kev-8b-qwen3/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Fetching 16 files:   6%|▋         | 1/16 [00:00<00:02,  5.45it/s]Fetching 16 files:  12%|█▎        | 2/16 [00:00<00:01,  7.33it/s]Fetching 16 files:  56%|█████▋    | 9/16 [00:00<00:00, 30.17it/s]Fetching 16 files:  81%|████████▏ | 13/16 [00:00<00:00, 25.03it/s]Fetching 16 files: 100%|██████████| 16/16 [00:01<00:00,  9.48it/s]Fetching 16 files: 100%|██████████| 16/16 [00:01<00:00, 11.78it/s]
+[32m✓ Downloaded[0m
+  path: /home/ec2-user/kev/runs/kev-8b-qwen3

@@ -1,0 +1,3 @@
+fit rows     T=2.70  acc 0.719 -> 0.719 | brier 0.447 -> 0.380 | ece 0.180 -> 0.050 | conf-err 0.119 -> 0.024 | cov@5% 0.22 -> 0.21
+fit rows     OOF T=[2.64, 2.89, 2.70, 2.64, 2.58] ece raw 0.144 [0.116, 0.186] -> oof 0.040 [0.028, 0.079]  delta [-0.132, -0.058] separated=True
+wrote temperature 2.70 to runs/llama-8b-r4/head.pt

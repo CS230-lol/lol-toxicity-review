@@ -1,0 +1,186 @@
+{
+  "candidate": "runs/llama-3b-r1/hard-dev",
+  "reference": "runs/kev-4b-qwen3/hard-dev",
+  "suite_sha256": "9d8dd335f5a73840b144c987ee91bb0513301128c474a7a4cd3f754a130cfa5c",
+  "clean": {
+    "candidate": {
+      "n": 1083,
+      "nll": 1.448486970414357,
+      "acc": 0.3333333333333333,
+      "ece": 0.16653681957982272,
+      "brier": 0.7674365266189014,
+      "mean_conf": 0.499620882714225,
+      "confident_error_rate": 0.0,
+      "coverage_at_0_9": 0.002770083102493075,
+      "accuracy_at_0_9": 1.0,
+      "coverage_at_5pct_error": 0.003693444136657433,
+      "coverage_at_1pct_error": 0.003693444136657433,
+      "aurc": 0.594089485814803,
+      "error_rate_at_0_9": 0.0,
+      "confidence_bias": 0.16628754938089169,
+      "top_bins": {
+        "0.9": {
+          "n": 3,
+          "errors": 0,
+          "error_rate": 0.0
+        },
+        "0.95": {
+          "n": 2,
+          "errors": 0,
+          "error_rate": 0.0
+        },
+        "0.99": {
+          "n": 0,
+          "errors": 0,
+          "error_rate": null
+        }
+      },
+      "selective": {
+        "0.5": {
+          "coverage": 0.5004616805170822,
+          "accuracy": 0.38191881918819187,
+          "confidence_cutoff": 0.4869966615810244
+        },
+        "0.8": {
+          "coverage": 0.8005540166204986,
+          "accuracy": 0.3460207612456747,
+          "confidence_cutoff": 0.34551517719843283
+        }
+      },
+      "score_mae": 1.1633094834943312,
+      "ranked_probability_score": 0.15111692003125404
+    },
+    "reference": {
+      "n": 1083,
+      "nll": 1.1933136018676405,
+      "acc": 0.48291782086795937,
+      "ece": 0.055797346210930535,
+      "brier": 0.6394172707606962,
+      "mean_conf": 0.5387151670788899,
+      "confident_error_rate": 0.008310249307479225,
+      "coverage_at_0_9": 0.036011080332409975,
+      "accuracy_at_0_9": 0.7692307692307693,
+      "coverage_at_5pct_error": 0.0,
+      "coverage_at_1pct_error": 0.0,
+      "aurc": 0.3837101297035866,
+      "error_rate_at_0_9": 0.23076923076923078,
+      "confidence_bias": 0.05579734621093052,
+      "top_bins": {
+        "0.9": {
+          "n": 39,
+          "errors": 9,
+          "error_rate": 0.23076923076923078
+        },
+        "0.95": {
+          "n": 8,
+          "errors": 2,
+          "error_rate": 0.25
+        },
+        "0.99": {
+          "n": 0,
+          "errors": 0,
+          "error_rate": null
+        }
+      },
+      "selective": {
+        "0.5": {
+          "coverage": 0.5004616805170822,
+          "accuracy": 0.6051660516605166,
+          "confidence_cutoff": 0.5219644483092428
+        },
+        "0.8": {
+          "coverage": 0.8005540166204986,
+          "accuracy": 0.532871972318339,
+          "confidence_cutoff": 0.3551764481286774
+        }
+      },
+      "score_mae": 0.9820162280177217,
+      "ranked_probability_score": 0.1285376116934178
+    }
+  },
+  "paired": {
+    "nll": {
+      "macro_nll_delta": 0.2154403595997596,
+      "ci95": [
+        0.17252681837446004,
+        0.2593541757464408
+      ],
+      "samples": 1000,
+      "groups": 650,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    },
+    "acc": {
+      "macro_acc_delta": -0.12890523411693505,
+      "ci95": [
+        -0.16346007717957675,
+        -0.0973779927626122
+      ],
+      "samples": 1000,
+      "groups": 650,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    },
+    "brier": {
+      "macro_brier_delta": 0.10675968420154024,
+      "ci95": [
+        0.08401863662203249,
+        0.13076522603206744
+      ],
+      "samples": 1000,
+      "groups": 650,
+      "aggregation": "macro",
+      "unit": "source-stratified original record; sibling questions stay together",
+      "method": "paired cluster percentile bootstrap; full statistic recomputed in each resample"
+    }
+  },
+  "nll_floor_sensitivity": {
+    "0.001": {
+      "candidate_macro_nll": 1.4309573451995021,
+      "reference_macro_nll": 1.2155169888293607
+    },
+    "1e-06": {
+      "candidate_macro_nll": 1.4309573451995021,
+      "reference_macro_nll": 1.2155169888293607
+    },
+    "1e-09": {
+      "candidate_macro_nll": 1.4309573451995021,
+      "reference_macro_nll": 1.2155169888293607
+    }
+  },
+  "none_of_the_above": {
+    "candidate": {
+      "none_present": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      },
+      "none_absent": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      }
+    },
+    "reference": {
+      "none_present": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      },
+      "none_absent": {
+        "n": 0,
+        "mean_p_none": null,
+        "p_none_above_half": null
+      }
+    }
+  },
+  "caveats": [
+    "Uncalibrated returned distributions; probabilities normalized for scoring; raw responses preserved.",
+    "Historical kev checkpoint trained on all six sources; its heldout-source status does not transfer to this study.",
+    "Jev uses a hosted alias and rounds some probabilities to zero; NLL depends on the declared floor.",
+    "CPU local latency and hosted network latency are not comparable hardware benchmarks.",
+    "This is a development-suite comparison, not the locked final test."
+  ]
+}

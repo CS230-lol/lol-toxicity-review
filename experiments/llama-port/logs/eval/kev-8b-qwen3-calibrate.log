@@ -1,0 +1,3 @@
+fit rows     T=2.24  acc 0.760 -> 0.760 | brier 0.367 -> 0.325 | ece 0.136 -> 0.036 | conf-err 0.086 -> 0.017 | cov@5% 0.44 -> 0.42
+fit rows     OOF T=[2.24, 2.24, 2.24, 2.19, 2.14] ece raw 0.108 [0.086, 0.142] -> oof 0.026 [0.021, 0.066]  delta [-0.100, -0.040] separated=True
+wrote temperature 2.24 to runs/kev-8b-qwen3/head.pt
