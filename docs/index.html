@@ -137,7 +137,7 @@
       <tr><td>kev-4b-gametox</td><td class="num up">0.928</td><td class="num up">0.810</td><td class="num">0.019</td></tr>
     </tbody>
   </table>
-  <p class="note">A threshold chosen for macro-F1 on development (0.66) does not improve test toxic F1 (0.804). The table above uses the 0.5 cutoff. No 0.8B GameTox result is reported there.</p>
+  <p class="note">A threshold chosen for macro-F1 on development (0.66) does not improve test toxic F1 (0.804). The table above uses the 0.5 cutoff. No 0.8B GameTox result is in that write-up. A later run of kev-0.8b-gametox, scored the same way as <a href="#07">section 07</a>, has toxic F1 0.784 on GameTox. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/gametox-kev-0.8b/results.md">That run</a>.</p>
 </section>
 
 <section id="03">
@@ -204,8 +204,8 @@
     <tbody>
       <tr><td>kev-4b-conda</td><td>CONDA</td><td class="num">0.870</td><td class="num">0.720</td><td class="num">0.935</td></tr>
       <tr><td>kev-4b-conda</td><td>GameTox</td><td class="num">0.903</td><td class="num">0.708</td><td class="num">0.918</td></tr>
-      <tr><td>kev-4b-conda</td><td>Jigsaw</td><td class="num">0.794</td><td class="num">0.780</td><td class="num">0.886</td></tr>
-      <tr class="weak"><td>kev-4b-conda</td><td>LoL</td><td class="num">0.727</td><td class="num">0.472</td><td class="num">0.791</td></tr>
+      <tr><td>kev-4b-conda</td><td>Jigsaw</td><td class="num">0.795</td><td class="num">0.782</td><td class="num">0.886</td></tr>
+      <tr class="weak"><td>kev-4b-conda</td><td>LoL</td><td class="num">0.728</td><td class="num">0.473</td><td class="num">0.791</td></tr>
       <tr><td>kev-0.8b-conda</td><td>CONDA</td><td class="num">0.652</td><td class="num">0.506</td><td class="num">0.813</td></tr>
       <tr><td>kev-0.8b-conda</td><td>GameTox</td><td class="num">0.889</td><td class="num">0.653</td><td class="num">0.822</td></tr>
       <tr><td>kev-0.8b-conda</td><td>Jigsaw</td><td class="num">0.705</td><td class="num">0.631</td><td class="num">0.836</td></tr>
@@ -243,12 +243,12 @@
       <tr><td>kev-4b-jigsaw</td><td>CONDA</td><td class="num">8,906</td><td class="num">0.850</td><td class="num">0.670</td><td class="num">0.787</td><td class="num">0.902</td></tr>
       <tr class="own"><td>kev-4b-conda</td><td>CONDA</td><td class="num">8,906</td><td class="num">0.870</td><td class="num">0.720</td><td class="num">0.818</td><td class="num">0.935</td></tr>
       <tr><td>kev-4b-conda</td><td>GameTox</td><td class="num">5,375</td><td class="num">0.903</td><td class="num">0.708</td><td class="num">0.825</td><td class="num">0.918</td></tr>
-      <tr><td>kev-4b-conda</td><td>Jigsaw</td><td class="num">1,000</td><td class="num">0.794</td><td class="num">0.780</td><td class="num">0.793</td><td class="num">0.886</td></tr>
-      <tr class="weak"><td>kev-4b-conda</td><td>LoL</td><td class="num">2,729</td><td class="num">0.727</td><td class="num">0.472</td><td class="num">0.644</td><td class="num">0.791</td></tr>
+      <tr><td>kev-4b-conda</td><td>Jigsaw</td><td class="num">1,000</td><td class="num">0.795</td><td class="num">0.782</td><td class="num">0.794</td><td class="num">0.886</td></tr>
+      <tr class="weak"><td>kev-4b-conda</td><td>LoL</td><td class="num">2,729</td><td class="num">0.728</td><td class="num">0.473</td><td class="num">0.645</td><td class="num">0.791</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">Not the same scoring as <a href="#01">sections 01</a>–<a href="#05">05</a>. Those use each experiment’s own questions. The CONDA rows are the stored <code>dataset-toxicity-v1</code> scores, rounded to three decimals. The GameTox, LoL, and Jigsaw rows are from the same matrix; those run folders are not in this repo.</p>
+  <p class="note">Not the same scoring as <a href="#01">sections 01</a>–<a href="#05">05</a>. Those use each experiment’s own questions. These rows are the evaluation repo’s EC2 scores, three decimals. <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/gametox-kev-4b/results.md">GameTox</a>, <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/lol-kev-4b/results.md">LoL</a>, <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/jigsaw-kev-4b/results.md">Jigsaw</a>, <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/conda-kev-4b/results.md">CONDA</a>.</p>
 </section>
 
 <section id="recipe">
@@ -280,7 +280,8 @@
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/gametox/README.md">experiments/gametox</a></td><td>GameTox fine-tune. Section 02.</td></tr>
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/jigsaw/README.md">experiments/jigsaw</a></td><td>Jigsaw fine-tune and its zero-shot CONDA eval. Section 03.</td></tr>
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/kev-conda/README.md">kev-conda</a></td><td>CONDA fine-tune and the conda-q transfer. Sections 04 and 05.</td></tr>
-      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>dataset-toxicity-v1 transfer. Section 06.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>CONDA transfer, including the 0.8B rows. Section 06.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/conda-kev-4b/results.md">experiments/evaluation/output</a></td><td>The four 4B models, plus kev-0.8b-gametox, on every test set. Section 07.</td></tr>
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Not a scored fine-tune.</td></tr>
     </tbody>
   </table>
