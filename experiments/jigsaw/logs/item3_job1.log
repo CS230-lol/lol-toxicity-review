@@ -1,0 +1,704 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1769.50it/s]
+[00:43:49] jaredpalmer/kev-0.8b: dropped 0 oldest lines to fit
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1979.69it/s]
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:09<50:40,  9.53s/it]Loading weights:  90%|████████▉ | 287/320 [00:09<00:00, 41.44it/s]Loading weights: 100%|██████████| 320/320 [00:10<00:00, 30.62it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:45:38] jaredpalmer/kev-0.8b: chunk 0 done in 93s (500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:47:09] jaredpalmer/kev-0.8b: chunk 1 done in 91s (1000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:48:39] jaredpalmer/kev-0.8b: chunk 2 done in 90s (1500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:50:09] jaredpalmer/kev-0.8b: chunk 3 done in 90s (2000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:51:40] jaredpalmer/kev-0.8b: chunk 4 done in 91s (2500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:53:10] jaredpalmer/kev-0.8b: chunk 5 done in 90s (3000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:54:41] jaredpalmer/kev-0.8b: chunk 6 done in 91s (3500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:56:12] jaredpalmer/kev-0.8b: chunk 7 done in 90s (4000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:57:43] jaredpalmer/kev-0.8b: chunk 8 done in 91s (4500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[00:59:14] jaredpalmer/kev-0.8b: chunk 9 done in 91s (5000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:00:45] jaredpalmer/kev-0.8b: chunk 10 done in 91s (5500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:02:17] jaredpalmer/kev-0.8b: chunk 11 done in 92s (6000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:03:48] jaredpalmer/kev-0.8b: chunk 12 done in 91s (6500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:05:18] jaredpalmer/kev-0.8b: chunk 13 done in 91s (7000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:06:49] jaredpalmer/kev-0.8b: chunk 14 done in 91s (7500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:08:20] jaredpalmer/kev-0.8b: chunk 15 done in 91s (8000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:09:51] jaredpalmer/kev-0.8b: chunk 16 done in 91s (8500/8974)
+evaluated 50/474
+evaluated 100/474
+evaluated 150/474
+evaluated 200/474
+evaluated 250/474
+evaluated 300/474
+evaluated 350/474
+evaluated 400/474
+evaluated 450/474
+[01:11:17] jaredpalmer/kev-0.8b: chunk 17 done in 86s (8974/8974)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  22%|██▏       | 2/9 [00:00<00:00, 18.97it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 11.81it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00,  9.21it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 10.02it/s]
+[01:11:39] CS230-lol/kev-0.8b-jigsaw-toxicity: dropped 0 oldest lines to fit
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2058.16it/s]
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:38,  8.28it/s]Loading weights:  75%|███████▍  | 239/320 [00:00<00:00, 1293.14it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1149.84it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:13:16] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 0 done in 91s (500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:14:47] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 1 done in 92s (1000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:16:17] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 2 done in 90s (1500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:17:47] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 3 done in 90s (2000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:19:18] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 4 done in 91s (2500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:20:48] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 5 done in 90s (3000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:22:19] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 6 done in 91s (3500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:23:50] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 7 done in 90s (4000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:25:21] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 8 done in 91s (4500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:26:51] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 9 done in 91s (5000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:28:22] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 10 done in 91s (5500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:29:54] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 11 done in 92s (6000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:31:25] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 12 done in 91s (6500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:32:55] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 13 done in 90s (7000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:34:26] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 14 done in 91s (7500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:35:57] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 15 done in 91s (8000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[01:37:28] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 16 done in 91s (8500/8974)
+evaluated 50/474
+evaluated 100/474
+evaluated 150/474
+evaluated 200/474
+evaluated 250/474
+evaluated 300/474
+evaluated 350/474
+evaluated 400/474
+evaluated 450/474
+[01:38:54] CS230-lol/kev-0.8b-jigsaw-toxicity: chunk 17 done in 86s (8974/8974)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  89%|████████▉ | 8/9 [00:00<00:00, 12.39it/s]Fetching 9 files: 100%|██████████| 9/9 [00:02<00:00,  4.08it/s]
+[02:16:02] CS230-lol/kev-4b-jigsaw-toxicity: dropped 0 oldest lines to fit
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2030.16it/s]
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights:   0%|          | 1/426 [00:33<3:56:53, 33.44s/it]Loading weights:  47%|████▋     | 199/426 [00:34<00:27,  8.18it/s]Loading weights:  52%|█████▏    | 222/426 [00:36<00:24,  8.24it/s]Loading weights:  54%|█████▍    | 232/426 [00:37<00:23,  8.41it/s]Loading weights:  56%|█████▌    | 238/426 [00:39<00:23,  7.93it/s]Loading weights:  57%|█████▋    | 242/426 [00:39<00:23,  7.99it/s]Loading weights:  58%|█████▊    | 249/426 [00:39<00:19,  8.86it/s]Loading weights:  59%|█████▉    | 252/426 [00:41<00:23,  7.53it/s]Loading weights:  60%|█████▉    | 255/426 [00:41<00:21,  7.85it/s]Loading weights:  60%|██████    | 257/426 [00:41<00:23,  7.30it/s]Loading weights:  61%|██████    | 259/426 [00:42<00:27,  6.15it/s]Loading weights:  62%|██████▏   | 265/426 [00:43<00:21,  7.32it/s]Loading weights:  64%|██████▍   | 273/426 [00:43<00:17,  8.69it/s]Loading weights:  65%|██████▌   | 277/426 [00:44<00:19,  7.48it/s]Loading weights:  65%|██████▌   | 279/426 [00:44<00:18,  7.75it/s]Loading weights:  67%|██████▋   | 287/426 [00:44<00:12, 10.96it/s]Loading weights:  68%|██████▊   | 289/426 [00:45<00:12, 11.16it/s]Loading weights:  68%|██████▊   | 291/426 [00:46<00:20,  6.73it/s]Loading weights:  69%|██████▉   | 293/426 [00:46<00:22,  5.88it/s]Loading weights:  71%|███████   | 302/426 [00:46<00:10, 11.71it/s]Loading weights:  72%|███████▏  | 305/426 [00:47<00:18,  6.58it/s]Loading weights:  72%|███████▏  | 307/426 [00:48<00:17,  6.99it/s]Loading weights:  73%|███████▎  | 310/426 [00:48<00:15,  7.46it/s]Loading weights:  73%|███████▎  | 312/426 [00:49<00:22,  5.03it/s]Loading weights:  75%|███████▍  | 318/426 [00:49<00:13,  7.86it/s]Loading weights:  77%|███████▋  | 326/426 [00:50<00:11,  8.37it/s]Loading weights:  77%|███████▋  | 330/426 [00:51<00:11,  8.22it/s]Loading weights:  78%|███████▊  | 332/426 [00:51<00:13,  7.19it/s]Loading weights:  80%|███████▉  | 340/426 [00:51<00:07, 10.82it/s]Loading weights:  81%|████████  | 343/426 [00:52<00:07, 10.61it/s]Loading weights:  81%|████████  | 345/426 [00:53<00:12,  6.56it/s]Loading weights:  81%|████████  | 346/426 [00:53<00:12,  6.39it/s]Loading weights:  83%|████████▎ | 354/426 [00:53<00:06, 11.12it/s]Loading weights:  84%|████████▎ | 356/426 [00:53<00:05, 11.89it/s]Loading weights:  84%|████████▍ | 358/426 [00:54<00:11,  5.81it/s]Loading weights:  85%|████████▍ | 360/426 [00:55<00:10,  6.04it/s]Loading weights:  85%|████████▌ | 363/426 [00:55<00:07,  7.88it/s]Loading weights:  86%|████████▌ | 365/426 [00:56<00:14,  4.24it/s]Loading weights:  89%|████████▉ | 379/426 [00:57<00:05,  8.56it/s]Loading weights:  90%|████████▉ | 383/426 [00:57<00:05,  8.07it/s]Loading weights:  90%|█████████ | 385/426 [00:58<00:06,  6.37it/s]Loading weights:  93%|█████████▎| 397/426 [00:59<00:03,  7.35it/s]Loading weights:  96%|█████████▌| 408/426 [01:00<00:01,  9.54it/s]Loading weights:  96%|█████████▋| 411/426 [01:01<00:01,  8.21it/s]Loading weights:  97%|█████████▋| 413/426 [01:02<00:01,  6.67it/s]Loading weights:  98%|█████████▊| 416/426 [01:02<00:01,  7.76it/s]Loading weights:  98%|█████████▊| 418/426 [01:02<00:01,  6.45it/s]Loading weights: 100%|█████████▉| 424/426 [01:03<00:00,  9.27it/s]Loading weights: 100%|██████████| 426/426 [01:03<00:00,  6.76it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[02:24:52] CS230-lol/kev-4b-jigsaw-toxicity: chunk 0 done in 458s (500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[02:32:33] CS230-lol/kev-4b-jigsaw-toxicity: chunk 1 done in 462s (1000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[02:40:11] CS230-lol/kev-4b-jigsaw-toxicity: chunk 2 done in 457s (1500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[02:47:45] CS230-lol/kev-4b-jigsaw-toxicity: chunk 3 done in 455s (2000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[02:55:30] CS230-lol/kev-4b-jigsaw-toxicity: chunk 4 done in 465s (2500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:03:08] CS230-lol/kev-4b-jigsaw-toxicity: chunk 5 done in 458s (3000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:10:50] CS230-lol/kev-4b-jigsaw-toxicity: chunk 6 done in 462s (3500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:18:29] CS230-lol/kev-4b-jigsaw-toxicity: chunk 7 done in 458s (4000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:26:10] CS230-lol/kev-4b-jigsaw-toxicity: chunk 8 done in 462s (4500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:33:53] CS230-lol/kev-4b-jigsaw-toxicity: chunk 9 done in 463s (5000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:41:35] CS230-lol/kev-4b-jigsaw-toxicity: chunk 10 done in 462s (5500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:49:22] CS230-lol/kev-4b-jigsaw-toxicity: chunk 11 done in 467s (6000/8974)
+[03:49:22] CS230-lol/kev-4b-jigsaw-toxicity: stopping before chunk 12 (6000 of 8974 utterances done), deadline
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 1845.21it/s]
+[03:49:44] jaredpalmer/kev-4b: dropped 0 oldest lines to fit
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 2082.49it/s]
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights:   0%|          | 1/426 [00:00<02:54,  2.43it/s]Loading weights:  27%|██▋       | 114/426 [00:00<00:01, 292.60it/s]Loading weights:  42%|████▏     | 181/426 [00:00<00:00, 314.68it/s]Loading weights:  55%|█████▍    | 233/426 [00:00<00:00, 313.18it/s]Loading weights:  65%|██████▌   | 277/426 [00:01<00:00, 304.67it/s]Loading weights:  74%|███████▍  | 316/426 [00:01<00:00, 310.27it/s]Loading weights:  83%|████████▎ | 353/426 [00:01<00:00, 315.97it/s]Loading weights:  91%|█████████▏| 389/426 [00:01<00:00, 315.71it/s]Loading weights: 100%|█████████▉| 424/426 [00:01<00:00, 307.65it/s]Loading weights: 100%|██████████| 426/426 [00:01<00:00, 285.13it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[03:57:35] jaredpalmer/kev-4b: chunk 0 done in 460s (500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:05:17] jaredpalmer/kev-4b: chunk 1 done in 462s (1000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:12:55] jaredpalmer/kev-4b: chunk 2 done in 458s (1500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:20:29] jaredpalmer/kev-4b: chunk 3 done in 454s (2000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:28:12] jaredpalmer/kev-4b: chunk 4 done in 463s (2500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:35:49] jaredpalmer/kev-4b: chunk 5 done in 457s (3000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:43:31] jaredpalmer/kev-4b: chunk 6 done in 462s (3500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:51:10] jaredpalmer/kev-4b: chunk 7 done in 460s (4000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[04:58:53] jaredpalmer/kev-4b: chunk 8 done in 463s (4500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[05:06:34] jaredpalmer/kev-4b: chunk 9 done in 461s (5000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[05:14:16] jaredpalmer/kev-4b: chunk 10 done in 462s (5500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[05:22:02] jaredpalmer/kev-4b: chunk 11 done in 466s (6000/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[05:29:43] jaredpalmer/kev-4b: chunk 12 done in 461s (6500/8974)
+evaluated 50/500
+evaluated 100/500
+evaluated 150/500
+evaluated 200/500
+evaluated 250/500
+evaluated 300/500
+evaluated 350/500
+evaluated 400/500
+evaluated 450/500
+evaluated 500/500
+[05:37:21] jaredpalmer/kev-4b: chunk 13 done in 458s (7000/8974)
+[05:37:21] jaredpalmer/kev-4b: stopping before chunk 14 (7000 of 8974 utterances done), deadline

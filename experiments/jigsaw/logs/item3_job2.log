@@ -1,0 +1,170 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1855.43it/s]
+[01:39:07] Qwen/Qwen3.5-0.8B-Base from jaredpalmer/kev-0.8b; config {"lr": 2e-05, "batch": 4, "accum": 2, "checkpointing": 1, "epochs": 1, "seed": 0, "replay": 2000, "p_none_pair": 0.25}; data {"train": [2547, 1], "calibration": [449, 0], "development": [1000, 0]}
+delta: warm start from /home/ubuntu/.cache/huggingface/hub/models--jaredpalmer--kev-0.8b/snapshots/bf75a6a8848ea6960ff2ed108d9ed44c2941174f: 372 lora tensors and the pointer head loaded
+device=cuda world=1 trainable params=11.3M
+replay: 2000 of 12576 suite training records mixed with 2547 from /home/ubuntu/item3/ec2/runs/jigsaw-0.8b-insult2/data/train.jsonl
+dropped 1 of 4547 records that exceed the training context (384 state / 1024 branch / 2048 packed tokens)
+ep0 step 10/569 loss 0.606 kl 0.000 anchor 0.000 0.362s/rec
+ep0 step 20/569 loss 0.571 kl 0.000 anchor 0.000 0.392s/rec
+ep0 step 30/569 loss 0.559 kl 0.000 anchor 0.000 0.417s/rec
+ep0 step 40/569 loss 0.331 kl 0.000 anchor 0.000 0.406s/rec
+ep0 step 50/569 loss 0.438 kl 0.000 anchor 0.000 0.393s/rec
+ep0 step 60/569 loss 0.356 kl 0.000 anchor 0.000 0.392s/rec
+ep0 step 70/569 loss 0.427 kl 0.000 anchor 0.000 0.389s/rec
+ep0 step 80/569 loss 0.483 kl 0.000 anchor 0.000 0.389s/rec
+ep0 step 90/569 loss 0.312 kl 0.000 anchor 0.000 0.379s/rec
+ep0 step 100/569 loss 0.328 kl 0.000 anchor 0.000 0.376s/rec
+ep0 step 110/569 loss 0.422 kl 0.000 anchor 0.000 0.377s/rec
+ep0 step 120/569 loss 0.360 kl 0.000 anchor 0.000 0.376s/rec
+ep0 step 130/569 loss 0.446 kl 0.000 anchor 0.000 0.373s/rec
+ep0 step 140/569 loss 0.350 kl 0.000 anchor 0.000 0.367s/rec
+ep0 step 150/569 loss 0.403 kl 0.000 anchor 0.000 0.369s/rec
+ep0 step 160/569 loss 0.298 kl 0.000 anchor 0.000 0.367s/rec
+ep0 step 170/569 loss 0.469 kl 0.000 anchor 0.000 0.367s/rec
+ep0 step 180/569 loss 0.251 kl 0.000 anchor 0.000 0.363s/rec
+ep0 step 190/569 loss 0.432 kl 0.000 anchor 0.000 0.364s/rec
+ep0 step 200/569 loss 0.647 kl 0.000 anchor 0.000 0.363s/rec
+ep0 step 210/569 loss 0.363 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 220/569 loss 0.419 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 230/569 loss 0.353 kl 0.000 anchor 0.000 0.362s/rec
+ep0 step 240/569 loss 0.359 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 250/569 loss 0.312 kl 0.000 anchor 0.000 0.359s/rec
+ep0 step 260/569 loss 0.378 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 270/569 loss 0.449 kl 0.000 anchor 0.000 0.358s/rec
+ep0 step 280/569 loss 0.401 kl 0.000 anchor 0.000 0.360s/rec
+ep0 step 290/569 loss 0.393 kl 0.000 anchor 0.000 0.357s/rec
+ep0 step 300/569 loss 0.353 kl 0.000 anchor 0.000 0.359s/rec
+ep0 step 310/569 loss 0.659 kl 0.000 anchor 0.000 0.358s/rec
+ep0 step 320/569 loss 0.283 kl 0.000 anchor 0.000 0.356s/rec
+ep0 step 330/569 loss 0.294 kl 0.000 anchor 0.000 0.356s/rec
+ep0 step 340/569 loss 0.289 kl 0.000 anchor 0.000 0.355s/rec
+ep0 step 350/569 loss 0.469 kl 0.000 anchor 0.000 0.353s/rec
+ep0 step 360/569 loss 0.417 kl 0.000 anchor 0.000 0.354s/rec
+ep0 step 370/569 loss 0.302 kl 0.000 anchor 0.000 0.351s/rec
+ep0 step 380/569 loss 0.308 kl 0.000 anchor 0.000 0.351s/rec
+ep0 step 390/569 loss 0.297 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 400/569 loss 0.399 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 410/569 loss 0.246 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 420/569 loss 0.302 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 430/569 loss 0.294 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 440/569 loss 0.498 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 450/569 loss 0.512 kl 0.000 anchor 0.000 0.351s/rec
+ep0 step 460/569 loss 0.363 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 470/569 loss 0.413 kl 0.000 anchor 0.000 0.350s/rec
+ep0 step 480/569 loss 0.297 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 490/569 loss 0.335 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 500/569 loss 0.308 kl 0.000 anchor 0.000 0.349s/rec
+ep0 step 510/569 loss 0.422 kl 0.000 anchor 0.000 0.347s/rec
+ep0 step 520/569 loss 0.309 kl 0.000 anchor 0.000 0.348s/rec
+ep0 step 530/569 loss 0.237 kl 0.000 anchor 0.000 0.347s/rec
+ep0 step 540/569 loss 0.404 kl 0.000 anchor 0.000 0.347s/rec
+ep0 step 550/569 loss 0.323 kl 0.000 anchor 0.000 0.346s/rec
+ep0 step 560/569 loss 0.393 kl 0.000 anchor 0.000 0.348s/rec
+saved /home/ubuntu/item3/ec2/runs/jigsaw-0.8b-insult2/checkpoint
+[02:08:00] scoring on 449 calibration + 1000 development records
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:38,  8.20it/s]Loading weights:  78%|███████▊  | 248/320 [00:00<00:00, 1332.29it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1175.56it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+evaluated 50/449
+evaluated 100/449
+evaluated 150/449
+evaluated 200/449
+evaluated 250/449
+evaluated 300/449
+evaluated 350/449
+evaluated 400/449
+evaluated 50/1000
+evaluated 100/1000
+evaluated 150/1000
+evaluated 200/1000
+evaluated 250/1000
+evaluated 300/1000
+evaluated 350/1000
+evaluated 400/1000
+evaluated 450/1000
+evaluated 500/1000
+evaluated 550/1000
+evaluated 600/1000
+evaluated 650/1000
+evaluated 700/1000
+evaluated 750/1000
+evaluated 800/1000
+evaluated 850/1000
+evaluated 900/1000
+evaluated 950/1000
+evaluated 1000/1000
+[02:11:26] scoring baseline jaredpalmer/kev-0.8b on the same records
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2016.92it/s]
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:50,  6.37it/s]Loading weights:  90%|████████▉ | 287/320 [00:00<00:00, 1355.49it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1146.43it/s]
+evaluated 50/449
+evaluated 100/449
+evaluated 150/449
+evaluated 200/449
+evaluated 250/449
+evaluated 300/449
+evaluated 350/449
+evaluated 400/449
+evaluated 50/1000
+evaluated 100/1000
+evaluated 150/1000
+evaluated 200/1000
+evaluated 250/1000
+evaluated 300/1000
+evaluated 350/1000
+evaluated 400/1000
+evaluated 450/1000
+evaluated 500/1000
+evaluated 550/1000
+evaluated 600/1000
+evaluated 650/1000
+evaluated 700/1000
+evaluated 750/1000
+evaluated 800/1000
+evaluated 850/1000
+evaluated 900/1000
+evaluated 950/1000
+evaluated 1000/1000
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:45,  6.96it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1504.12it/s]
+evaluated 50/417
+evaluated 100/417
+evaluated 150/417
+evaluated 200/417
+evaluated 250/417
+evaluated 300/417
+evaluated 350/417
+evaluated 400/417
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  11%|█         | 1/9 [00:00<00:00,  9.63it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 81.49it/s]
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:43,  7.38it/s]Loading weights:  95%|█████████▌| 304/320 [00:00<00:00, 1532.97it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1301.27it/s]
+evaluated 50/417
+evaluated 100/417
+evaluated 150/417
+evaluated 200/417
+evaluated 250/417
+evaluated 300/417
+evaluated 350/417
+evaluated 400/417
+
+== development partition (7000 questions), fitted temperature 1.04 (baseline 1.74)
+                                           jaredpalmer/kev-0.8b raw  jaredpalmer/kev-0.8b calibrated          jigsaw-0.8b-insult2 raw   jigsaw-0.8b-insult2 calibrated
+accuracy                                                      0.597                            0.597                            0.813                            0.813
+brier (lower is better)                                       0.538                            0.522                            0.267                            0.267
+nll (lower is better)                                         0.888                            0.835                            0.463                            0.463
+ece (lower is better)                                         0.086                            0.061                            0.011                            0.009
+confident errors (p>=0.9, wrong)                              0.041                            0.002                            0.023                            0.021
+coverage at 5% error                                           0.00                             0.00                             0.47                             0.47
+mean confidence                                               0.684                            0.586                            0.814                            0.809
+
+per question (calibrated accuracy / brier):
+  identity_attack          baseline 0.333 / 0.690   finetuned 0.787 / 0.293   n=1000
+  insult                   baseline 0.535 / 0.580   finetuned 0.652 / 0.455   n=1000
+  obscene                  baseline 0.663 / 0.493   finetuned 0.782 / 0.311   n=1000
+  severe_toxicity          baseline 0.456 / 0.644   finetuned 0.866 / 0.221   n=1000
+  sexual_explicit          baseline 0.844 / 0.336   finetuned 0.917 / 0.131   n=1000
+  threat                   baseline 0.718 / 0.466   finetuned 0.890 / 0.179   n=1000
+  toxic                    baseline 0.631 / 0.449   finetuned 0.798 / 0.282   n=1000
+  acc delta (finetuned - baseline): +0.216  95% CI [+0.202, +0.228]  significant
+  brier delta (finetuned - baseline): -0.255  95% CI [-0.267, -0.242]  significant
+  ece delta (finetuned - baseline): -0.052  95% CI [-0.061, -0.036]  significant
+
+== regression check on 417 public decision-v7 development records (raw logits): baseline acc 0.813 brier 0.299 -> finetuned acc 0.810 brier 0.313
+
+60 wrong development answers listed in errors.jsonl (most confident first)
