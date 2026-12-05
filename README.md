@@ -135,3 +135,7 @@ from `histories.parquet` (`ends_session`, `gap_after_min`), and only the ~1.2k t
   `x` clear · `e` note · `r` expand reasoning · `m` model output · `d` dark mode (also a checkbox, top right) · `[`/`]` previous/next game.
 - **Summary**: per run vs your labels: agreement, Cohen's κ, precision/recall/F1 on toxic, severity confusion matrix;
   model vs model; cost and tokens per run with a $/1k-games projection; a disagreement list where each row jumps to its line.
+
+## Kev
+
+The Llama fine-tune was trained with a copy of [wowctchen/kev](https://github.com/wowctchen/kev/tree/llama-port), branch `llama-port`, commit `15ba532`, by Chao-Ting Chen. That tree is a port of [Jared Palmer’s Kev](https://github.com/jaredpalmer/kev) (Apache-2.0) onto Llama 3. The code is in [third_party/kev](third_party/kev), with its license. The eval corpora and run outputs from that repo are not included. The Qwen fine-tunes used Palmer’s Kev, not this port.

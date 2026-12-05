@@ -9,7 +9,7 @@ Imported from the sources in `sources.json`. Paths below are relative to this di
 
 | What | Where |
 | --- | --- |
-| The port: one commit, `kev/model.py`, `kev/train.py`, `tests/test_model.py` (+52/−8) | `kev-llama-port.patch`; as a branch: [CS230-lol/kev@llama-port](https://github.com/CS230-lol/kev/tree/llama-port) `15ba532` (a fork of [wowctchen/kev@llama-port](https://github.com/wowctchen/kev/tree/llama-port)), on top of upstream `051142b` |
+| The port: one commit, `kev/model.py`, `kev/train.py`, `tests/test_model.py` (+52/−8) | `kev-llama-port.patch`; as a branch: [CS230-lol/kev@llama-port](https://github.com/CS230-lol/kev/tree/llama-port) `15ba532` (a fork of [wowctchen/kev@llama-port](https://github.com/wowctchen/kev/tree/llama-port)), on top of upstream `051142b`. The tree at that commit, without its eval corpora and run outputs, is in [third_party/kev](../../third_party/kev). |
 | Plan, how the outputs were made, results write-up | `docs/kev-porting.md`, `docs/outputs-and-evaluation.md`, `docs/results.md` (from [CS230-lol/kev-porting](https://github.com/CS230-lol/kev-porting) `8e8b606`) |
 | Training config, step log, metrics, dev reports per model | `runs/{llama-3b-r1,llama-3b-r3,llama-8b-r4}/` |
 | Same reports for the Qwen3 baselines, after temperature fitting | `baselines/{kev-4b-qwen3,kev-8b-qwen3}/`, `baselines/revisions.json` |

@@ -254,7 +254,7 @@
 <section id="recipe">
   <h2><a href="#recipe">Recipe</a></h2>
   <h3>Same trainer, not the same job.</h3>
-  <p>Every Kev fine-tune is a LoRA delta on a released checkpoint, started by <code>python -m kev.train --init_from</code>. That program is from <a href="https://github.com/jaredpalmer/kev">jaredpalmer/kev</a>, not this repo. GameTox adds a local patch that only logs the loss. The Llama row is a different checkout of that trainer.</p>
+  <p>Every Kev fine-tune is a LoRA delta on a released checkpoint, started by <code>python -m kev.train --init_from</code>. The Qwen jobs use <a href="https://github.com/jaredpalmer/kev">jaredpalmer/kev</a>. The Llama job uses the port in <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/third_party/kev">third_party/kev</a>, copied from <a href="https://github.com/wowctchen/kev/tree/llama-port">wowctchen/kev</a>. GameTox adds a local patch that only logs the loss.</p>
   <p>What those Kev commands share: rank 16, alpha 32, dropout 0.05, LoRA on all targets, not a full fine-tune. Learning rate 2e-5. No job passed a separate head rate; the GameTox step log shows the pointer head on the same schedule. bf16, seed 0, effective batch 8, 2,000 <code>decision-v7</code> replay records, <code>p_none_pair</code> 0.25. After training, a temperature is fit on that run’s calibration split. The launchers are <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/iris/finetune/kev_ec2.py">LoL</a>, <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/gametox/kev_scripts/launch_train.py">GameTox</a>, <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/jigsaw/ec2/kev_ec2.py">Jigsaw</a>, and <a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/kev-conda/launch.sh">CONDA</a>.</p>
   <table>
     <thead>
@@ -284,10 +284,11 @@
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/kev-conda-transfer-dataset-toxicity-v1.md">experiments/evaluation</a></td><td>CONDA transfer, including the 0.8B rows. Section 06.</td></tr>
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/output/conda-kev-4b/results.md">experiments/evaluation/output</a></td><td>The four 4B models, plus kev-0.8b-gametox, on every test set. Section 07.</td></tr>
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/experiments/evaluation/reports/master_results.md">experiments/evaluation/reports/master_results.md</a></td><td>Master table: released Kev-4B, the four 4B fine-tunes, the two Llama-Kev-8B models and the LLMs (gpt-oss-120b low and high, Llama-3.1-8B-Instruct, Qwen3.5-4B thinking off) on every test set.</td></tr>
+      <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/third_party/kev">third_party/kev</a></td><td>The Kev Llama port, copied from wowctchen/kev. Used for the Llama fine-tune.</td></tr>
       <tr><td><a href="https://github.com/CS230-lol/lol-toxicity-review/blob/main/README.md">app/, data/pilot/</a></td><td>LoL labeling pilot. Not a scored fine-tune.</td></tr>
     </tbody>
   </table>
-  <p class="note">Still outside this repo: conda-repro (RNN-NLU and Joint BERT) and the Kev library; the Llama port’s one commit to Kev is in experiments/llama-port. Weights stay on Hugging Face.</p>
+  <p class="note">Still outside this repo: conda-repro (RNN-NLU and Joint BERT) and the Qwen Kev checkout. The Llama port’s code is in third_party/kev; its write-up is in experiments/llama-port. Weights stay on Hugging Face.</p>
 </section>
 
 <footer>
